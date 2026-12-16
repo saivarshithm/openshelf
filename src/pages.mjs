@@ -49,7 +49,7 @@ export function profile(app,os,snapshot) {
   return `<div class="profile">
     <div class="strip"><a href="index.html">← All ${platforms[os]} apps</a><button type="button" id="share">Copy link</button></div>
     <section class="overview"><span class="logoFrame profileLogo"><img src="../icons/${icon}.png" alt=""></span><div><div class="category">${platforms[os]} / ${esc(category)}</div>
-      <div class="tagRow">${tags}${favorite(os,app)?`<a class="tag tagFavorite" href="https://github.com/0PandaDEV/awesome-windows">${pict('star')}Awesome Windows favorite</a>`:''}</div>
+      <div class="tagRow">${tags}${favorite(os,app)?`<span class="tag tagFavorite">${pict('star')}OpenShelf favorite</span>`:''}</div>
       <h1>${esc(name)}</h1><p>${esc(description)}</p>
       <div class="buttons">${blockedDownload(app,data)?'<strong>Link unavailable</strong>':`<a class="primary" href="${esc(download)}">${pict(isFile(app)?'down':'external')}${esc(action)}</a>`}
       <a class="outline" href="${esc(source)}">${pict('code')}Source</a><a class="outline" href="${esc(website)}">Website ${pict('external')}</a></div>

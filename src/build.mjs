@@ -36,7 +36,7 @@ function card(app,os,base) {
   const topics = Array.isArray(info?.topics) ? info.topics.join(' ') : ''
   const tags = appTags(app)
   const tagHtml = tags.map(t=>`<span class="tag">${icon(t.icon)}${esc(t.label)}</span>`).join('')
-  const favHtml = favorite(os,app) ? `<span class="tag tagFavorite" title="Awesome Windows editor’s favorite">${icon('star')}Favorite</span>` : ''
+  const favHtml = favorite(os,app) ? `<span class="tag tagFavorite" title="OpenShelf favorite">${icon('star')}OpenShelf favorite</span>` : ''
   const tooltip = count ? stars.toLocaleString('en')+' GitHub stars as of '+(info.stale||snapshot.checkedAt).slice(0,10) : 'Star count unavailable'
   return `<article id="app-${app.icon}" data-category="${esc(category)}" data-stars="${count?stars:-1}" data-name="${esc(name)}" data-tags="${esc(tags.map(t=>t.id).join(' '))}" data-search="${esc([name,category,description,license,topics,tags.map(t=>t.label).join(' ')].join(' ').toLowerCase())}">
     <div class="identity">
@@ -87,7 +87,7 @@ for (const [os,platform] of entries) {
   if (!publish) {
     let md = '# '+platform+' apps\n\n'+intro[os]+' [All platforms](../README.md) · [Download policies](../docs/TERMS.md)\n\n'
     md += '![Open source](../docs/badges/oss.svg) Open Source · ![Free](../docs/badges/free.svg) Free · ![Paid](../docs/badges/paid.svg) Paid'
-    if(os==='windows') md += ' · ![Favorite](../docs/badges/star.svg) [Awesome Windows](https://github.com/0PandaDEV/awesome-windows) favorite'
+    if(os==='windows') md += ' · ![Favorite](../docs/badges/star.svg) OpenShelf favorite'
     md += '\n\n'
     for (const category of categories) {
       md += '## '+category+'\n\n| Logo | Website | What it does | Install | Tags |\n|---|---|---|---|---|\n'

@@ -2,7 +2,7 @@
 
 Free, open-source software for your PC. [All platforms](../README.md) · [Download policies](../docs/TERMS.md)
 
-![Open source](../docs/badges/oss.svg) Open Source · ![Free](../docs/badges/free.svg) Free · ![Paid](../docs/badges/paid.svg) Paid · ![Favorite](../docs/badges/star.svg) [Awesome Windows](https://github.com/0PandaDEV/awesome-windows) favorite
+![Open source](../docs/badges/oss.svg) Open Source · ![Free](../docs/badges/free.svg) Free · ![Paid](../docs/badges/paid.svg) Paid · ![Favorite](../docs/badges/star.svg) OpenShelf favorite
 
 ## Development
 

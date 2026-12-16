@@ -20,11 +20,15 @@ test('contributors are available without a client-side API request',()=>{
   assert.ok(!page.includes('loadPeople'))
   assert.ok(page.includes('class="peopleLink" aria-current="page"'))
 })
-test('featured apps match the Windows favorites in the guide',()=>{
+test('featured apps match the OpenShelf favorites in the guide',()=>{
   const home = read('index.html')
   const guide = readFileSync('windows/README.md','utf8')
+  assert.ok(!guide.includes('Awesome Windows'))
+  assert.ok(guide.includes('OpenShelf favorite'))
   for (const id of ['obs','sharex','zed','libreoffice','mpv','vscodium']) {
     assert.ok(home.includes('href="windows/'+id+'.html"'))
+    assert.ok(read('windows/'+id+'.html').includes('OpenShelf favorite'))
+    assert.ok(!read('windows/'+id+'.html').includes('Awesome Windows'))
     assert.ok(guide.split('\n').some(row=>row.includes('icons/'+id+'.png') && row.includes('badges/star.svg')))
   }
 })

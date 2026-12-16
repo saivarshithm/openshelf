@@ -44,7 +44,7 @@ export function validate(apps, os) {
   return apps
 }
 export const catalogs = Object.fromEntries(Object.keys(platforms).map(os => [os, validate(json(os+'/apps.json'),os)]))
-// Favorites marked by the Awesome Windows editor, limited to apps in our Windows catalog.
+// Featured picks marked as OpenShelf favorites in the Windows catalog.
 const picks = ['obs','sharex','zed','libreoffice','mpv','vscodium']
 export const featured = os => os === 'windows'
   ? picks.map(id=>catalogs.windows.find(app=>app.icon===id)).filter(Boolean)

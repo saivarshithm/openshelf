@@ -15,11 +15,11 @@ Every platform guide includes logos, descriptions, publisher websites, installat
 
 Applications are labeled consistently with **Open Source**, **Free** and **Paid** tags across the website and Markdown tables. Direct publisher packages (such as `.apk`, `.exe`, `.msi`, `.dmg` and `.ipa` installers) are listed alongside store listings; review the [download policies](docs/TERMS.md) before installing.
 
-## Windows favorites
+## OpenShelf favorites
 
-These six apps are marked as personal favorites in [Awesome Windows](https://github.com/0PandaDEV/awesome-windows). Open a profile for installation options, source links and app details.
+These six apps are featured OpenShelf favorites for Windows. Open a profile for installation options, source links and app details.
 
-![Favorite](docs/badges/star.svg) Favorite · ![Open source](docs/badges/oss.svg) Open Source · ![Free](docs/badges/free.svg) Free · ![Paid](docs/badges/paid.svg) Paid option, when applicable
+![Favorite](docs/badges/star.svg) OpenShelf favorite · ![Open source](docs/badges/oss.svg) Open Source · ![Free](docs/badges/free.svg) Free · ![Paid](docs/badges/paid.svg) Paid option, when applicable
 
 | <img src="site/icons/obs.png" width="42" alt=""> | <img src="site/icons/sharex.png" width="42" alt=""> | <img src="site/icons/zed.png" width="42" alt=""> | <img src="site/icons/libreoffice.png" width="42" alt=""> | <img src="site/icons/mpv.png" width="42" alt=""> | <img src="site/icons/vscodium.png" width="42" alt=""> |
 | :---: | :---: | :---: | :---: | :---: | :---: |
