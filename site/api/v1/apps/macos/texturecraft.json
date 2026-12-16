@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/texturecraft.png",
   "logo": {
     "width": 256,
@@ -77,6 +76,13 @@
   },
   "related": [
     {
+      "id": "macos/cadcraft",
+      "name": "CADCraft",
+      "category": "Design & 3D",
+      "profileUrl": "macos/cadcraft.html",
+      "apiUrl": "api/v1/apps/macos/cadcraft.json"
+    },
+    {
       "id": "macos/designcraft",
       "name": "DesignCraft",
       "category": "Design & 3D",
@@ -89,13 +95,6 @@
       "category": "Design & 3D",
       "profileUrl": "macos/figcraft.html",
       "apiUrl": "api/v1/apps/macos/figcraft.json"
-    },
-    {
-      "id": "macos/materialcraft",
-      "name": "MaterialCraft",
-      "category": "Design & 3D",
-      "profileUrl": "macos/materialcraft.html",
-      "apiUrl": "api/v1/apps/macos/materialcraft.json"
     }
   ],
   "alsoOn": [

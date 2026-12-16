@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/artcraft-launcher.png",
   "logo": {
     "width": 256,
@@ -73,6 +72,13 @@
   },
   "related": [
     {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
       "id": "macos/rectangle",
       "name": "Rectangle",
       "category": "Utilities",
@@ -85,13 +91,6 @@
       "category": "Utilities",
       "profileUrl": "macos/stats.html",
       "apiUrl": "api/v1/apps/macos/stats.json"
-    },
-    {
-      "id": "macos/alttab",
-      "name": "AltTab",
-      "category": "Utilities",
-      "profileUrl": "macos/alttab.html",
-      "apiUrl": "api/v1/apps/macos/alttab.json"
     }
   ],
   "alsoOn": [

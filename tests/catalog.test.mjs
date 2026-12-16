@@ -26,16 +26,17 @@ test('contributors are available without a client-side API request',()=>{
   assert.ok(!page.includes('loadPeople'))
   assert.ok(page.includes('class="peopleLink" aria-current="page"'))
 })
-test('featured apps match the OpenShelf favorites in the guide',()=>{
+test('platform previews and API use alphabetical catalog order',()=>{
   const home = read('index.html')
-  const guide = readFileSync('windows/README.md','utf8')
-  assert.ok(!guide.includes('Awesome Windows'))
-  assert.ok(guide.includes('OpenShelf favorite'))
-  for (const id of ['obs','sharex','zed','libreoffice','mpv','vscodium']) {
-    assert.ok(home.includes('href="windows/'+id+'.html"'))
-    assert.ok(read('windows/'+id+'.html').includes('OpenShelf favorite'))
-    assert.ok(!read('windows/'+id+'.html').includes('Awesome Windows'))
-    assert.ok(guide.split('\n').some(row=>row.includes('icons/'+id+'.png') && row.includes('badges/star.svg')))
+  for (const [os,apps] of Object.entries(catalogs)) {
+    const sorted = [...apps].sort((a,b)=>a.name.localeCompare(b.name,'en'))
+    const feed = JSON.parse(read('api/v1/'+os+'.json'))
+    assert.deepEqual(feed.apps.map(a=>a.icon),sorted.map(a=>a.icon))
+    const preview=home.split('data-shelf="'+os+'"')[1].split('</a>\n    </div>')[0]
+    const links=[...preview.matchAll(/href="([^"]+)"/g)].map(m=>m[1]).filter(link=>link.startsWith(os+'/'))
+    assert.deepEqual(links,sorted.slice(0,4).map(a=>os+'/'+a.icon+'.html'))
+    const guide=readFileSync(os+'/README.md','utf8')
+    for (const app of apps) assert.ok(guide.includes('icons/'+app.icon+'.png'))
   }
 })
 test('an API outage keeps previous stars and a missing file loses its button',async()=>{
@@ -288,7 +289,8 @@ for(const path of ['index.html','404.html','contributors.html','terms.html','cop
     assert.ok(!/ style="/i.test(page), 'Inline style attribute violates CSP')
     for(const [,url] of page.matchAll(/(?:src|href)="([^"]+)"/g)) {
       if (url.startsWith('https://')) continue
-      const [file,fragment]=url.split('#')
+      const [pathAndQuery,fragment]=url.split('#')
+      const [file]=pathAndQuery.split('?')
       const target = file ? resolve(root,dirname(path),file) : resolve(root,path)
       assert.ok(existsSync(target),url)
       if(fragment && !/^(?:c|q)=/.test(fragment)) assert.ok(readFileSync(target,'utf8').includes('id="'+fragment+'"'),fragment)

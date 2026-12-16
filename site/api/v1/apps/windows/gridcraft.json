@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/gridcraft.png",
   "logo": {
     "width": 256,
@@ -77,11 +76,18 @@
   },
   "related": [
     {
-      "id": "windows/libreoffice",
-      "name": "LibreOffice",
+      "id": "windows/calibre",
+      "name": "calibre",
       "category": "Productivity",
-      "profileUrl": "windows/libreoffice.html",
-      "apiUrl": "api/v1/apps/windows/libreoffice.json"
+      "profileUrl": "windows/calibre.html",
+      "apiUrl": "api/v1/apps/windows/calibre.json"
+    },
+    {
+      "id": "windows/deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "profileUrl": "windows/deckcraft.html",
+      "apiUrl": "api/v1/apps/windows/deckcraft.json"
     },
     {
       "id": "windows/joplin",
@@ -89,13 +95,6 @@
       "category": "Productivity",
       "profileUrl": "windows/joplin.html",
       "apiUrl": "api/v1/apps/windows/joplin.json"
-    },
-    {
-      "id": "windows/sumatra",
-      "name": "SumatraPDF",
-      "category": "Productivity",
-      "profileUrl": "windows/sumatra.html",
-      "apiUrl": "api/v1/apps/windows/sumatra.json"
     }
   ],
   "alsoOn": [

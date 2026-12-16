@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/vlc.png",
   "logo": {
     "width": 128,
@@ -87,25 +86,25 @@
   },
   "related": [
     {
-      "id": "windows/obs",
-      "name": "OBS Studio",
-      "category": "Media",
-      "profileUrl": "windows/obs.html",
-      "apiUrl": "api/v1/apps/windows/obs.json"
-    },
-    {
-      "id": "windows/mpv",
-      "name": "mpv",
-      "category": "Media",
-      "profileUrl": "windows/mpv.html",
-      "apiUrl": "api/v1/apps/windows/mpv.json"
-    },
-    {
       "id": "windows/audacity",
       "name": "Audacity",
       "category": "Media",
       "profileUrl": "windows/audacity.html",
       "apiUrl": "api/v1/apps/windows/audacity.json"
+    },
+    {
+      "id": "windows/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "windows/effectcraft.html",
+      "apiUrl": "api/v1/apps/windows/effectcraft.json"
+    },
+    {
+      "id": "windows/filmcraft",
+      "name": "FilmCraft",
+      "category": "Media",
+      "profileUrl": "windows/filmcraft.html",
+      "apiUrl": "api/v1/apps/windows/filmcraft.json"
     }
   ],
   "alsoOn": []

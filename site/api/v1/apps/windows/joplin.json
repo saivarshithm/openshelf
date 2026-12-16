@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/joplin.png",
   "logo": {
     "width": 128,
@@ -93,25 +92,25 @@
   },
   "related": [
     {
-      "id": "windows/libreoffice",
-      "name": "LibreOffice",
+      "id": "windows/calibre",
+      "name": "calibre",
       "category": "Productivity",
-      "profileUrl": "windows/libreoffice.html",
-      "apiUrl": "api/v1/apps/windows/libreoffice.json"
+      "profileUrl": "windows/calibre.html",
+      "apiUrl": "api/v1/apps/windows/calibre.json"
     },
     {
-      "id": "windows/sumatra",
-      "name": "SumatraPDF",
+      "id": "windows/deckcraft",
+      "name": "DeckCraft",
       "category": "Productivity",
-      "profileUrl": "windows/sumatra.html",
-      "apiUrl": "api/v1/apps/windows/sumatra.json"
+      "profileUrl": "windows/deckcraft.html",
+      "apiUrl": "api/v1/apps/windows/deckcraft.json"
     },
     {
-      "id": "windows/standardnotes",
-      "name": "Standard Notes",
+      "id": "windows/gridcraft",
+      "name": "GridCraft",
       "category": "Productivity",
-      "profileUrl": "windows/standardnotes.html",
-      "apiUrl": "api/v1/apps/windows/standardnotes.json"
+      "profileUrl": "windows/gridcraft.html",
+      "apiUrl": "api/v1/apps/windows/gridcraft.json"
     }
   ],
   "alsoOn": []

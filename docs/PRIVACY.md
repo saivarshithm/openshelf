@@ -8,11 +8,11 @@ OpenShelf sets no analytics or advertising cookies, loads no tracking scripts an
 
 App profiles with previews load images from third-party project, documentation or store hosts. The host receives your IP address and request details. The site requests images without a referring URL. The directory grid uses local app icons.
 
-## Hosting and optional requests
+## Hosting and repository requests
 
 When deployed on GitHub Pages, GitHub logs visitor IP addresses for security. Read [About GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) and the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for details about processing, retention and your choices.
 
-Choosing Refresh GitHub stars contacts GitHub for repositories on the selected platform. The contributor page shows public commit authors from the build and loads profile pictures from GitHub. These services receive your IP address and request details. The directory works without using either option. Scheduled link checks use the build server and send no visitor data.
+GitHub app profiles check public repository stats on opening and about every 90 seconds while visible. Refresh GitHub stars checks matching repositories on the selected platform. The header also checks the OpenShelf star count. The tab temporarily stores public counts keyed by repository in session storage. Local storage may retain the time when GitHub requests can resume after a rate limit. The contributor page shows public commit authors from the build and loads profile pictures from GitHub. These services receive your IP address and request details. Saved listings remain available if these requests fail. Scheduled link checks use the build server and send no visitor data.
 
 ## Suggestions and public records
 

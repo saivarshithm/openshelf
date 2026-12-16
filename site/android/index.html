@@ -54,70 +54,19 @@
 <button class="primary suggest"><svg><use href="#plus"/></svg>Suggest an app</button>
 </nav></header>
 <main>
-    <div class="strip"><a href="../index.html#platforms">← Platform index</a><span>Android directory</span></div>
+    <div class="strip"><a href="../index.html#platforms">← Platform index</a><a id="trendLink" href="../index.html?platform=android#trending">Trending on Android ↗</a></div>
     <section class="hero"><div><h1>Android apps</h1><p>Open-source apps for Android phones and tablets.</p></div>
     <img src="../assets/android.svg" alt=""></section>
     <div class="bar">
     <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search Android apps" placeholder="Search name, license, language, or topic…" autocomplete="off"><button type="button" id="clearInput" hidden aria-label="Clear search">×</button><kbd>/</kbd></label>
-    <div class="sortPills" role="group" aria-label="Sort apps"><button type="button" class="sortPill" data-sort="featured" aria-pressed="true">Featured</button><button type="button" class="sortPill" data-sort="stars" aria-pressed="false">Most stars</button><button type="button" class="sortPill" data-sort="az" aria-pressed="false">Name A–Z</button><button type="button" class="sortPill" data-sort="za" aria-pressed="false">Name Z–A</button></div>
+    <div class="sortPills" role="group" aria-label="Sort apps"><button type="button" class="sortPill" data-sort="az" aria-pressed="true">Name A–Z</button><button type="button" class="sortPill" data-sort="za" aria-pressed="false">Name Z–A</button><button type="button" class="sortPill" data-sort="stars" aria-pressed="false">Most stars</button></div>
     </div>
     <div class="filterRow"><div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (14)</button><button type="button" class="catPill" data-cat="Communication" aria-pressed="false">Communication (1)</button><button type="button" class="catPill" data-cat="Development" aria-pressed="false">Development (1)</button><button type="button" class="catPill" data-cat="Education" aria-pressed="false">Education (1)</button><button type="button" class="catPill" data-cat="Files" aria-pressed="false">Files (1)</button><button type="button" class="catPill" data-cat="Fitness" aria-pressed="false">Fitness (1)</button><button type="button" class="catPill" data-cat="Graphics" aria-pressed="false">Graphics (2)</button><button type="button" class="catPill" data-cat="Media" aria-pressed="false">Media (3)</button><button type="button" class="catPill" data-cat="Security" aria-pressed="false">Security (2)</button><button type="button" class="catPill" data-cat="Travel" aria-pressed="false">Travel (1)</button><button type="button" class="catPill" data-cat="Utilities" aria-pressed="false">Utilities (1)</button></div><div class="quickPills" role="group" aria-label="Quick filters"><button type="button" class="quickPill" data-quick="direct" aria-pressed="false"><svg aria-hidden="true"><use href="#down"/></svg>Direct installer</button></div></div>
     <div class="summary"><output id="count" aria-live="polite">14 apps</output>
     <details><summary>Checked 2026-12-16 / GitHub stars</summary>
-    <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
+    <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refresh checks matching GitHub repositories and reuses results for 90 seconds.</p>
     <button type="button" id="refresh"><svg aria-hidden="true"><use href="#refreshIcon"/></svg>Refresh GitHub stars</button><output id="result"></output></details></div>
-    <div id="grid"><article id="app-mochy" data-category="Media" data-stars="8112" data-name="Mochy Music" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="mochy music media play music, customize the player and organize playlists with the universal android build. gpl-3.0 kotlin apk music music-player player player-video players open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="mochy.html" aria-label="Mochy Music details"><img src="../icons/mochy.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="mochy.html">Mochy Music</a></h2>
-        <div class="category">Media</div>
-      </div>
-      <a class="stars" href="https://github.com/realidkroo/Mochy-Music/stargazers" title="8,112 GitHub stars as of 2026-12-16" aria-label="8,112 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>8.1K*</span></a>
-    </div>
-    <p class="cardDesc">Play music, customize the player and organize playlists with the universal Android build.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="mochy.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/realidkroo/Mochy-Music" class="source" aria-label="Mochy Music source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/realidkroo/Mochy-Music/releases/download/mochy-10.3.1/app-universal-foss-release.apk" aria-label="Mochy Music · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
-    </div>
-  </article>
-<article id="app-opengym" data-category="Fitness" data-stars="26808" data-name="openGym" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="opengym fitness plan workouts and log sets, reps and weights offline, with optional self-hosted sync. agpl-3.0 javascript apk apple-watch bodyweight docker fitness fitness-tracker gym health ios mcp nodejs passkeys progressive-web-applications pwa react self-hosted self-hosting vite webauthn weightlifting workout-tracker open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="opengym.html" aria-label="openGym details"><img src="../icons/opengym.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="opengym.html">openGym</a></h2>
-        <div class="category">Fitness</div>
-      </div>
-      <a class="stars" href="https://github.com/DuarteSantos8/openGym/stargazers" title="26,808 GitHub stars as of 2026-12-16" aria-label="26,808 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>26.8K*</span></a>
-    </div>
-    <p class="cardDesc">Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="opengym.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/DuarteSantos8/openGym" class="source" aria-label="openGym source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-1.4.7.apk" aria-label="openGym · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
-    </div>
-  </article>
-<article id="app-antennapod" data-category="Media" data-stars="8463" data-name="AntennaPod" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="antennapod media queue podcast episodes, adjust playback speed and schedule offline downloads. gpl-3.0 java google play android apps podcast-manager podcasting20 open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="antennapod.html" aria-label="AntennaPod details"><img src="../icons/antennapod.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="antennapod.html">AntennaPod</a></h2>
-        <div class="category">Media</div>
-      </div>
-      <a class="stars" href="https://github.com/AntennaPod/AntennaPod/stargazers" title="8,463 GitHub stars as of 2026-12-16" aria-label="8,463 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>8.5K*</span></a>
-    </div>
-    <p class="cardDesc">Queue podcast episodes, adjust playback speed and schedule offline downloads.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="antennapod.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/AntennaPod/AntennaPod" class="source" aria-label="AntennaPod source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://play.google.com/store/apps/details?id=de.danoeh.antennapod" aria-label="AntennaPod · Google Play"><svg aria-hidden="true"><use href="#external"/></svg>Google Play</a>
-    </div>
-  </article>
-<article id="app-aegis" data-category="Security" data-stars="13828" data-name="Aegis" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="aegis security generate two-factor login codes and export encrypted backups of your accounts. gpl-3.0 java google play 2fa android authenticator encryption fingerprint hotp otp secure totp open source free ">
+    <div id="grid"><article id="app-aegis" data-category="Security" data-stars="13828" data-name="Aegis" data-direct="0" data-tags="open-source free" data-search="aegis security generate two-factor login codes and export encrypted backups of your accounts. gpl-3.0 java google play 2fa android authenticator encryption fingerprint hotp otp secure totp open source free">
     <div class="identity">
       <a class="logo logoFrame" href="aegis.html" aria-label="Aegis details"><img src="../icons/aegis.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -134,109 +83,24 @@
       <a class="download" href="https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis" aria-label="Aegis · Google Play"><svg aria-hidden="true"><use href="#external"/></svg>Google Play</a>
     </div>
   </article>
-<article id="app-newpipe" data-category="Media" data-stars="41458" data-name="NewPipe" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="newpipe media play videos in the background and keep channel subscriptions on your device. gpl-3.0 java apk 4k android bandcamp download-videos newpipe peertube soundcloud translation video watch youtube-video open source free ">
+<article id="app-antennapod" data-category="Media" data-stars="8463" data-name="AntennaPod" data-direct="0" data-tags="open-source free" data-search="antennapod media queue podcast episodes, adjust playback speed and schedule offline downloads. gpl-3.0 java google play android apps podcast-manager podcasting20 open source free">
     <div class="identity">
-      <a class="logo logoFrame" href="newpipe.html" aria-label="NewPipe details"><img src="../icons/newpipe.png" width="44" height="44" alt=""></a>
+      <a class="logo logoFrame" href="antennapod.html" aria-label="AntennaPod details"><img src="../icons/antennapod.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
-        <h2><a href="newpipe.html">NewPipe</a></h2>
+        <h2><a href="antennapod.html">AntennaPod</a></h2>
         <div class="category">Media</div>
       </div>
-      <a class="stars" href="https://github.com/TeamNewPipe/NewPipe/stargazers" title="41,458 GitHub stars as of 2026-12-16" aria-label="41,458 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>41.5K*</span></a>
+      <a class="stars" href="https://github.com/AntennaPod/AntennaPod/stargazers" title="8,463 GitHub stars as of 2026-12-16" aria-label="8,463 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>8.5K*</span></a>
     </div>
-    <p class="cardDesc">Play videos in the background and keep channel subscriptions on your device.</p>
+    <p class="cardDesc">Queue podcast episodes, adjust playback speed and schedule offline downloads.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
 
     <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="newpipe.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/TeamNewPipe/NewPipe" class="source" aria-label="NewPipe source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk" aria-label="NewPipe · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
+      <div class="actionLinks"><a class="readMore" href="antennapod.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/AntennaPod/AntennaPod" class="source" aria-label="AntennaPod source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://play.google.com/store/apps/details?id=de.danoeh.antennapod" aria-label="AntennaPod · Google Play"><svg aria-hidden="true"><use href="#external"/></svg>Google Play</a>
     </div>
   </article>
-<article id="app-fossify" data-category="Graphics" data-stars="4028" data-name="Fossify Gallery" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="fossify gallery graphics organize photo folders, crop images and hide albums from the main view. gpl-3.0 kotlin google play android foss gallery kotlin open-source open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="fossify.html" aria-label="Fossify Gallery details"><img src="../icons/fossify.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="fossify.html">Fossify Gallery</a></h2>
-        <div class="category">Graphics</div>
-      </div>
-      <a class="stars" href="https://github.com/FossifyOrg/Gallery/stargazers" title="4,028 GitHub stars as of 2026-12-16" aria-label="4,028 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>4K*</span></a>
-    </div>
-    <p class="cardDesc">Organize photo folders, crop images and hide albums from the main view.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="fossify.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/FossifyOrg/Gallery" class="source" aria-label="Fossify Gallery source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://play.google.com/store/apps/details?id=org.fossify.gallery" aria-label="Fossify Gallery · Google Play"><svg aria-hidden="true"><use href="#external"/></svg>Google Play</a>
-    </div>
-  </article>
-<article id="app-kiwix" data-category="Education" data-stars="-1" data-name="Kiwix" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="kiwix education read wikipedia, project gutenberg books and educational archives offline on android. gpl-3.0  apk  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="kiwix.html" aria-label="Kiwix details"><img src="../icons/kiwix.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="kiwix.html">Kiwix</a></h2>
-        <div class="category">Education</div>
-      </div>
-      <a class="stars" href="https://github.com/kiwix/kiwix-android/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—*</span></a>
-    </div>
-    <p class="cardDesc">Read Wikipedia, Project Gutenberg books and educational archives offline on Android.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="kiwix.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/kiwix/kiwix-android" class="source" aria-label="Kiwix source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-universal-standalone.apk" aria-label="Kiwix · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
-    </div>
-  </article>
-<article id="app-flectar" data-category="Communication" data-stars="-1" data-name="Flectar Mail" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="flectar mail communication check email, calendar and contacts in a fast native rust client with offline storage. agpl-3.0  apk  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="flectar.html" aria-label="Flectar Mail details"><img src="../icons/flectar.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="flectar.html">Flectar Mail</a></h2>
-        <div class="category">Communication</div>
-      </div>
-      <a class="stars" href="https://github.com/flectar/mail/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Check email, calendar and contacts in a fast native Rust client with offline storage.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="flectar.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/flectar/mail" class="source" aria-label="Flectar Mail source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-android-arm64.apk" aria-label="Flectar Mail · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
-    </div>
-  </article>
-<article id="app-opencode" data-category="Development" data-stars="-1" data-name="OpenCode" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="opencode development monitor coding sessions, review diffs and message opencode agents on android. mit  google play  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="opencode.html" aria-label="OpenCode details"><img src="../icons/opencode.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="opencode.html">OpenCode</a></h2>
-        <div class="category">Development</div>
-      </div>
-      <a class="stars" href="https://github.com/anomalyco/opencode/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Monitor coding sessions, review diffs and message OpenCode agents on Android.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="opencode.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/anomalyco/opencode" class="source" aria-label="OpenCode source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://play.google.com/store/apps/details?id=ai.opencode.mobilecode" aria-label="OpenCode · Google Play"><svg aria-hidden="true"><use href="#external"/></svg>Google Play</a>
-    </div>
-  </article>
-<article id="app-localsend" data-category="Files" data-stars="-1" data-name="LocalSend" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="localsend files send photos and files offline over local wi-fi between android, desktop and iphone. apache-2.0  apk  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="localsend.html" aria-label="LocalSend details"><img src="../icons/localsend.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="localsend.html">LocalSend</a></h2>
-        <div class="category">Files</div>
-      </div>
-      <a class="stars" href="https://github.com/localsend/localsend/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Send photos and files offline over local Wi-Fi between Android, desktop and iPhone.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="localsend.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/localsend/localsend" class="source" aria-label="LocalSend source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk" aria-label="LocalSend · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
-    </div>
-  </article>
-<article id="app-bitwarden" data-category="Security" data-stars="-1" data-name="Bitwarden" data-favorite="0" data-direct="0" data-tags="open-source free paid" data-search="bitwarden security autofill logins, passkeys and encrypted notes securely on android. gpl-3.0  google play  open source free paid ">
+<article id="app-bitwarden" data-category="Security" data-stars="-1" data-name="Bitwarden" data-direct="0" data-tags="open-source free paid" data-search="bitwarden security autofill logins, passkeys and encrypted notes securely on android. gpl-3.0  google play  open source free paid">
     <div class="identity">
       <a class="logo logoFrame" href="bitwarden.html" aria-label="Bitwarden details"><img src="../icons/bitwarden.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -253,24 +117,7 @@
       <a class="download" href="https://play.google.com/store/apps/details?id=com.x8bit.bitwarden" aria-label="Bitwarden · Google Play"><svg aria-hidden="true"><use href="#external"/></svg>Google Play</a>
     </div>
   </article>
-<article id="app-ente" data-category="Graphics" data-stars="-1" data-name="Ente Photos" data-favorite="0" data-direct="1" data-tags="open-source free paid" data-search="ente photos graphics back up and organize end-to-end encrypted photos and albums on android. agpl-3.0  apk  open source free paid ">
-    <div class="identity">
-      <a class="logo logoFrame" href="ente.html" aria-label="Ente Photos details"><img src="../icons/ente.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="ente.html">Ente Photos</a></h2>
-        <div class="category">Graphics</div>
-      </div>
-      <a class="stars" href="https://github.com/ente-io/ente/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Back up and organize end-to-end encrypted photos and albums on Android.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span><span class="tag"><svg aria-hidden="true"><use href="#tag-paid"/></svg>Paid</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="ente.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/ente-io/ente" class="source" aria-label="Ente Photos source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/ente-io/ente/releases/download/photos-v1.3.72/ente-photos-v1.3.72.apk" aria-label="Ente Photos · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
-    </div>
-  </article>
-<article id="app-breezy" data-category="Utilities" data-stars="-1" data-name="Breezy Weather" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="breezy weather utilities check forecasts, air quality and widgets in a clean material design weather app. lgpl-3.0  apk  open source free ">
+<article id="app-breezy" data-category="Utilities" data-stars="-1" data-name="Breezy Weather" data-direct="1" data-tags="open-source free" data-search="breezy weather utilities check forecasts, air quality and widgets in a clean material design weather app. lgpl-3.0  apk  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="breezy.html" aria-label="Breezy Weather details"><img src="../icons/breezy.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -287,7 +134,160 @@
       <a class="download" href="https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.2/breezy-weather-v6.2.2_standard.apk" aria-label="Breezy Weather · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
     </div>
   </article>
-<article id="app-organicmaps" data-category="Travel" data-stars="-1" data-name="Organic Maps" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="organic maps travel download detailed offline vector maps for turn-by-turn navigation without tracking. apache-2.0  apk  open source free ">
+<article id="app-ente" data-category="Graphics" data-stars="-1" data-name="Ente Photos" data-direct="1" data-tags="open-source free paid" data-search="ente photos graphics back up and organize end-to-end encrypted photos and albums on android. agpl-3.0  apk  open source free paid">
+    <div class="identity">
+      <a class="logo logoFrame" href="ente.html" aria-label="Ente Photos details"><img src="../icons/ente.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="ente.html">Ente Photos</a></h2>
+        <div class="category">Graphics</div>
+      </div>
+      <a class="stars" href="https://github.com/ente-io/ente/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Back up and organize end-to-end encrypted photos and albums on Android.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span><span class="tag"><svg aria-hidden="true"><use href="#tag-paid"/></svg>Paid</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="ente.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/ente-io/ente" class="source" aria-label="Ente Photos source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/ente-io/ente/releases/download/photos-v1.3.72/ente-photos-v1.3.72.apk" aria-label="Ente Photos · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
+    </div>
+  </article>
+<article id="app-flectar" data-category="Communication" data-stars="-1" data-name="Flectar Mail" data-direct="1" data-tags="open-source free" data-search="flectar mail communication check email, calendar and contacts in a fast native rust client with offline storage. agpl-3.0  apk  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="flectar.html" aria-label="Flectar Mail details"><img src="../icons/flectar.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="flectar.html">Flectar Mail</a></h2>
+        <div class="category">Communication</div>
+      </div>
+      <a class="stars" href="https://github.com/flectar/mail/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Check email, calendar and contacts in a fast native Rust client with offline storage.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="flectar.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/flectar/mail" class="source" aria-label="Flectar Mail source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-android-arm64.apk" aria-label="Flectar Mail · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
+    </div>
+  </article>
+<article id="app-fossify" data-category="Graphics" data-stars="4028" data-name="Fossify Gallery" data-direct="0" data-tags="open-source free" data-search="fossify gallery graphics organize photo folders, crop images and hide albums from the main view. gpl-3.0 kotlin google play android foss gallery kotlin open-source open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="fossify.html" aria-label="Fossify Gallery details"><img src="../icons/fossify.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="fossify.html">Fossify Gallery</a></h2>
+        <div class="category">Graphics</div>
+      </div>
+      <a class="stars" href="https://github.com/FossifyOrg/Gallery/stargazers" title="4,028 GitHub stars as of 2026-12-16" aria-label="4,028 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>4K*</span></a>
+    </div>
+    <p class="cardDesc">Organize photo folders, crop images and hide albums from the main view.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="fossify.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/FossifyOrg/Gallery" class="source" aria-label="Fossify Gallery source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://play.google.com/store/apps/details?id=org.fossify.gallery" aria-label="Fossify Gallery · Google Play"><svg aria-hidden="true"><use href="#external"/></svg>Google Play</a>
+    </div>
+  </article>
+<article id="app-kiwix" data-category="Education" data-stars="-1" data-name="Kiwix" data-direct="1" data-tags="open-source free" data-search="kiwix education read wikipedia, project gutenberg books and educational archives offline on android. gpl-3.0  apk  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="kiwix.html" aria-label="Kiwix details"><img src="../icons/kiwix.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="kiwix.html">Kiwix</a></h2>
+        <div class="category">Education</div>
+      </div>
+      <a class="stars" href="https://github.com/kiwix/kiwix-android/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—*</span></a>
+    </div>
+    <p class="cardDesc">Read Wikipedia, Project Gutenberg books and educational archives offline on Android.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="kiwix.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/kiwix/kiwix-android" class="source" aria-label="Kiwix source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-universal-standalone.apk" aria-label="Kiwix · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
+    </div>
+  </article>
+<article id="app-localsend" data-category="Files" data-stars="-1" data-name="LocalSend" data-direct="1" data-tags="open-source free" data-search="localsend files send photos and files offline over local wi-fi between android, desktop and iphone. apache-2.0  apk  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="localsend.html" aria-label="LocalSend details"><img src="../icons/localsend.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="localsend.html">LocalSend</a></h2>
+        <div class="category">Files</div>
+      </div>
+      <a class="stars" href="https://github.com/localsend/localsend/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Send photos and files offline over local Wi-Fi between Android, desktop and iPhone.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="localsend.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/localsend/localsend" class="source" aria-label="LocalSend source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk" aria-label="LocalSend · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
+    </div>
+  </article>
+<article id="app-mochy" data-category="Media" data-stars="8112" data-name="Mochy Music" data-direct="1" data-tags="open-source free" data-search="mochy music media play music, customize the player and organize playlists with the universal android build. gpl-3.0 kotlin apk music music-player player player-video players open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="mochy.html" aria-label="Mochy Music details"><img src="../icons/mochy.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="mochy.html">Mochy Music</a></h2>
+        <div class="category">Media</div>
+      </div>
+      <a class="stars" href="https://github.com/realidkroo/Mochy-Music/stargazers" title="8,112 GitHub stars as of 2026-12-16" aria-label="8,112 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>8.1K*</span></a>
+    </div>
+    <p class="cardDesc">Play music, customize the player and organize playlists with the universal Android build.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="mochy.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/realidkroo/Mochy-Music" class="source" aria-label="Mochy Music source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/realidkroo/Mochy-Music/releases/download/mochy-10.3.1/app-universal-foss-release.apk" aria-label="Mochy Music · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
+    </div>
+  </article>
+<article id="app-newpipe" data-category="Media" data-stars="41458" data-name="NewPipe" data-direct="1" data-tags="open-source free" data-search="newpipe media play videos in the background and keep channel subscriptions on your device. gpl-3.0 java apk 4k android bandcamp download-videos newpipe peertube soundcloud translation video watch youtube-video open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="newpipe.html" aria-label="NewPipe details"><img src="../icons/newpipe.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="newpipe.html">NewPipe</a></h2>
+        <div class="category">Media</div>
+      </div>
+      <a class="stars" href="https://github.com/TeamNewPipe/NewPipe/stargazers" title="41,458 GitHub stars as of 2026-12-16" aria-label="41,458 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>41.5K*</span></a>
+    </div>
+    <p class="cardDesc">Play videos in the background and keep channel subscriptions on your device.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="newpipe.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/TeamNewPipe/NewPipe" class="source" aria-label="NewPipe source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk" aria-label="NewPipe · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
+    </div>
+  </article>
+<article id="app-opencode" data-category="Development" data-stars="-1" data-name="OpenCode" data-direct="0" data-tags="open-source free" data-search="opencode development monitor coding sessions, review diffs and message opencode agents on android. mit  google play  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="opencode.html" aria-label="OpenCode details"><img src="../icons/opencode.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="opencode.html">OpenCode</a></h2>
+        <div class="category">Development</div>
+      </div>
+      <a class="stars" href="https://github.com/anomalyco/opencode/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Monitor coding sessions, review diffs and message OpenCode agents on Android.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="opencode.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/anomalyco/opencode" class="source" aria-label="OpenCode source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://play.google.com/store/apps/details?id=ai.opencode.mobilecode" aria-label="OpenCode · Google Play"><svg aria-hidden="true"><use href="#external"/></svg>Google Play</a>
+    </div>
+  </article>
+<article id="app-opengym" data-category="Fitness" data-stars="26808" data-name="openGym" data-direct="1" data-tags="open-source free" data-search="opengym fitness plan workouts and log sets, reps and weights offline, with optional self-hosted sync. agpl-3.0 javascript apk apple-watch bodyweight docker fitness fitness-tracker gym health ios mcp nodejs passkeys progressive-web-applications pwa react self-hosted self-hosting vite webauthn weightlifting workout-tracker open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="opengym.html" aria-label="openGym details"><img src="../icons/opengym.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="opengym.html">openGym</a></h2>
+        <div class="category">Fitness</div>
+      </div>
+      <a class="stars" href="https://github.com/DuarteSantos8/openGym/stargazers" title="26,808 GitHub stars as of 2026-12-16" aria-label="26,808 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>26.8K*</span></a>
+    </div>
+    <p class="cardDesc">Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="opengym.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/DuarteSantos8/openGym" class="source" aria-label="openGym source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-1.4.7.apk" aria-label="openGym · APK"><svg aria-hidden="true"><use href="#down"/></svg>APK</a>
+    </div>
+  </article>
+<article id="app-organicmaps" data-category="Travel" data-stars="-1" data-name="Organic Maps" data-direct="1" data-tags="open-source free" data-search="organic maps travel download detailed offline vector maps for turn-by-turn navigation without tracking. apache-2.0  apk  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="organicmaps.html" aria-label="Organic Maps details"><img src="../icons/organicmaps.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -313,6 +313,7 @@
   </div>
   <div class="footerLinks">
     <a href="../contributors.html">Contributors</a>
+    <a href="https://github.com/saivarshithm/openshelf/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a>
     <button type="button" class="footerLink aboutTrigger">About</button>
     <a href="../terms.html">Terms &amp; policies</a>
     <a href="../privacy.html">Privacy</a>

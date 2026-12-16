@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/deckcraft.png",
   "logo": {
     "width": 256,
@@ -77,6 +76,13 @@
   },
   "related": [
     {
+      "id": "macos/gridcraft",
+      "name": "GridCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/gridcraft.html",
+      "apiUrl": "api/v1/apps/macos/gridcraft.json"
+    },
+    {
       "id": "macos/maccy",
       "name": "Maccy",
       "category": "Productivity",
@@ -89,13 +95,6 @@
       "category": "Productivity",
       "profileUrl": "macos/pdfcraft.html",
       "apiUrl": "api/v1/apps/macos/pdfcraft.json"
-    },
-    {
-      "id": "macos/wordcraft",
-      "name": "WordCraft",
-      "category": "Productivity",
-      "profileUrl": "macos/wordcraft.html",
-      "apiUrl": "api/v1/apps/macos/wordcraft.json"
     }
   ],
   "alsoOn": [

@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 1,
+  "source": "GitHub API",
+  "metric": "netStars",
+  "from": "2026-12-16T16:59:39.859Z",
+  "to": "2026-12-16T17:44:16.457Z",
+  "platforms": {
+    "windows": [
+      {
+        "name": "Arke",
+        "category": "Files",
+        "icon": "arke",
+        "source": "https://github.com/Koimsurai/Arke",
+        "stars": 16080,
+        "gain": 23
+      },
+      {
+        "name": "Craft Anything",
+        "category": "Development",
+        "icon": "craft-anything",
+        "source": "https://github.com/storytold/craft-anything",
+        "stars": 53288,
+        "gain": 15
+      },
+      {
+        "name": "OpenCode",
+        "category": "Development",
+        "icon": "opencode",
+        "source": "https://github.com/anomalyco/opencode",
+        "stars": 233548,
+        "gain": 10
+      },
+      {
+        "name": "Ollama",
+        "category": "Development",
+        "icon": "ollama",
+        "source": "https://github.com/ollama/ollama",
+        "stars": 190383,
+        "gain": 8
+      },
+      {
+        "name": "PdfCraft",
+        "category": "Productivity",
+        "icon": "pdfcraft",
+        "source": "https://github.com/storytold/pdfcraft",
+        "stars": 23624,
+        "gain": 8
+      },
+      {
+        "name": "RustDesk",
+        "category": "Utilities",
+        "icon": "rustdesk",
+        "source": "https://github.com/rustdesk/rustdesk",
+        "stars": 135783,
+        "gain": 6
+      },
+      {
+        "name": "LocalSend",
+        "category": "Files",
+        "icon": "localsend",
+        "source": "https://github.com/localsend/localsend",
+        "stars": 104311,
+        "gain": 5
+      },
+      {
+        "name": "PhotoCraft",
+        "category": "Graphics",
+        "icon": "photocraft",
+        "source": "https://github.com/storytold/photocraft",
+        "stars": 84765,
+        "gain": 4
+      },
+      {
+        "name": "Flectar Mail",
+        "category": "Communication",
+        "icon": "flectar",
+        "source": "https://github.com/flectar/mail",
+        "stars": 4949,
+        "gain": 3
+      },
+      {
+        "name": "VSCodium",
+        "category": "Development",
+        "icon": "vscodium",
+        "source": "https://github.com/VSCodium/vscodium",
+        "stars": 34533,
+        "gain": 3
+      },
+      {
+        "name": "CADCraft",
+        "category": "Design & 3D",
+        "icon": "cadcraft",
+        "source": "https://github.com/storytold/cadcraft",
+        "stars": 9067,
+        "gain": 2
+      },
+      {
+        "name": "PowerToys",
+        "category": "Utilities",
+        "icon": "powertoys",
+        "source": "https://github.com/microsoft/PowerToys",
+        "stars": 142415,
+        "gain": 2
+      },
+      {
+        "name": "ShareX",
+        "category": "Utilities",
+        "icon": "sharex",
+        "source": "https://github.com/ShareX/ShareX",
+        "stars": 42325,
+        "gain": 2
+      },
+      {
+        "name": "Syncthing",
+        "category": "Files",
+        "icon": "syncthing",
+        "source": "https://github.com/syncthing/syncthing",
+        "stars": 91758,
+        "gain": 2
+      },
+      {
+        "name": "Alacritty",
+        "category": "Development",
+        "icon": "alacritty",
+        "source": "https://github.com/alacritty/alacritty",
+        "stars": 66487,
+        "gain": 1
+      },
+      {
+        "name": "FilmCraft",
+        "category": "Media",
+        "icon": "filmcraft",
+        "source": "https://github.com/storytold/filmcraft",
+        "stars": 19990,
+        "gain": 1
+      },
+      {
+        "name": "FreeCAD",
+        "category": "Design & 3D",
+        "icon": "freecad",
+        "source": "https://github.com/FreeCAD/FreeCAD",
+        "stars": 36625,
+        "gain": 1
+      },
+      {
+        "name": "Insomnia",
+        "category": "Development",
+        "icon": "insomnia",
+        "source": "https://github.com/Kong/insomnia",
+        "stars": 40228,
+        "gain": 1
+      },
+      {
+        "name": "Krita",
+        "category": "Graphics",
+        "icon": "krita",
+        "source": "https://github.com/KDE/krita",
+        "stars": 10964,
+        "gain": 1
+      },
+      {
+        "name": "LightCraft",
+        "category": "Graphics",
+        "icon": "lightcraft",
+        "source": "https://github.com/storytold/lightcraft",
+        "stars": 17034,
+        "gain": 1
+      },
+      {
+        "name": "MaterialCraft",
+        "category": "Design & 3D",
+        "icon": "materialcraft",
+        "source": "https://github.com/storytold/materialcraft",
+        "stars": 571,
+        "gain": 1
+      },
+      {
+        "name": "mpv",
+        "category": "Media",
+        "icon": "mpv",
+        "source": "https://github.com/mpv-player/mpv",
+        "stars": 38629,
+        "gain": 1
+      },
+      {
+        "name": "OBS Studio",
+        "category": "Media",
+        "icon": "obs",
+        "source": "https://github.com/obsproject/obs-studio",
+        "stars": 81057,
+        "gain": 1
+      },
+      {
+        "name": "SoundCraft",
+        "category": "Media",
+        "icon": "soundcraft",
+        "source": "https://github.com/storytold/soundcraft",
+        "stars": 4810,
+        "gain": 1
+      },
+      {
+        "name": "Transmission",
+        "category": "Networking",
+        "icon": "transmission",
+        "source": "https://github.com/transmission/transmission",
+        "stars": 15569,
+        "gain": 1
+      },
+      {
+        "name": "Zed",
+        "category": "Development",
+        "icon": "zed",
+        "source": "https://github.com/zed-industries/zed",
+        "stars": 97036,
+        "gain": 1
+      }
+    ],
+    "macos": [
+      {
+        "name": "Craft Anything",
+        "category": "Development",
+        "icon": "craft-anything",
+        "source": "https://github.com/storytold/craft-anything",
+        "stars": 53288,
+        "gain": 15
+      },
+      {
+        "name": "OpenCode",
+        "category": "Development",
+        "icon": "opencode",
+        "source": "https://github.com/anomalyco/opencode",
+        "stars": 233548,
+        "gain": 10
+      },
+      {
+        "name": "Ollama",
+        "category": "Development",
+        "icon": "ollama",
+        "source": "https://github.com/ollama/ollama",
+        "stars": 190383,
+        "gain": 8
+      },
+      {
+        "name": "PdfCraft",
+        "category": "Productivity",
+        "icon": "pdfcraft",
+        "source": "https://github.com/storytold/pdfcraft",
+        "stars": 23624,
+        "gain": 8
+      },
+      {
+        "name": "LocalSend",
+        "category": "Files",
+        "icon": "localsend",
+        "source": "https://github.com/localsend/localsend",
+        "stars": 104311,
+        "gain": 5
+      },
+      {
+        "name": "PhotoCraft",
+        "category": "Graphics",
+        "icon": "photocraft",
+        "source": "https://github.com/storytold/photocraft",
+        "stars": 84765,
+        "gain": 4
+      },
+      {
+        "name": "Flectar Mail",
+        "category": "Communication",
+        "icon": "flectar",
+        "source": "https://github.com/flectar/mail",
+        "stars": 4949,
+        "gain": 3
+      },
+      {
+        "name": "CADCraft",
+        "category": "Design & 3D",
+        "icon": "cadcraft",
+        "source": "https://github.com/storytold/cadcraft",
+        "stars": 9067,
+        "gain": 2
+      },
+      {
+        "name": "CotEditor",
+        "category": "Development",
+        "icon": "coteditor",
+        "source": "https://github.com/coteditor/CotEditor",
+        "stars": 8792,
+        "gain": 1
+      },
+      {
+        "name": "FilmCraft",
+        "category": "Media",
+        "icon": "filmcraft",
+        "source": "https://github.com/storytold/filmcraft",
+        "stars": 19990,
+        "gain": 1
+      },
+      {
+        "name": "LightCraft",
+        "category": "Graphics",
+        "icon": "lightcraft",
+        "source": "https://github.com/storytold/lightcraft",
+        "stars": 17034,
+        "gain": 1
+      },
+      {
+        "name": "MaterialCraft",
+        "category": "Design & 3D",
+        "icon": "materialcraft",
+        "source": "https://github.com/storytold/materialcraft",
+        "stars": 571,
+        "gain": 1
+      },
+      {
+        "name": "SoundCraft",
+        "category": "Media",
+        "icon": "soundcraft",
+        "source": "https://github.com/storytold/soundcraft",
+        "stars": 4810,
+        "gain": 1
+      }
+    ],
+    "ios": [
+      {
+        "name": "OpenCode",
+        "category": "Development",
+        "icon": "opencode",
+        "source": "https://github.com/anomalyco/opencode",
+        "stars": 233548,
+        "gain": 10
+      },
+      {
+        "name": "LocalSend",
+        "category": "Files",
+        "icon": "localsend",
+        "source": "https://github.com/localsend/localsend",
+        "stars": 104311,
+        "gain": 5
+      },
+      {
+        "name": "Flectar Mail",
+        "category": "Communication",
+        "icon": "flectar",
+        "source": "https://github.com/flectar/mail",
+        "stars": 4949,
+        "gain": 3
+      },
+      {
+        "name": "openGym",
+        "category": "Fitness",
+        "icon": "opengym",
+        "source": "https://github.com/DuarteSantos8/openGym",
+        "stars": 26841,
+        "gain": 2
+      },
+      {
+        "name": "Ente Photos",
+        "category": "Graphics",
+        "icon": "ente",
+        "source": "https://github.com/ente-io/ente",
+        "stars": 31111,
+        "gain": 1
+      }
+    ],
+    "android": [
+      {
+        "name": "OpenCode",
+        "category": "Development",
+        "icon": "opencode",
+        "source": "https://github.com/anomalyco/opencode",
+        "stars": 233548,
+        "gain": 10
+      },
+      {
+        "name": "Mochy Music",
+        "category": "Media",
+        "icon": "mochy",
+        "source": "https://github.com/realidkroo/Mochy-Music",
+        "stars": 8210,
+        "gain": 7
+      },
+      {
+        "name": "LocalSend",
+        "category": "Files",
+        "icon": "localsend",
+        "source": "https://github.com/localsend/localsend",
+        "stars": 104311,
+        "gain": 5
+      },
+      {
+        "name": "Flectar Mail",
+        "category": "Communication",
+        "icon": "flectar",
+        "source": "https://github.com/flectar/mail",
+        "stars": 4949,
+        "gain": 3
+      },
+      {
+        "name": "openGym",
+        "category": "Fitness",
+        "icon": "opengym",
+        "source": "https://github.com/DuarteSantos8/openGym",
+        "stars": 26841,
+        "gain": 2
+      },
+      {
+        "name": "Aegis",
+        "category": "Security",
+        "icon": "aegis",
+        "source": "https://github.com/beemdevelopment/Aegis",
+        "stars": 13831,
+        "gain": 1
+      },
+      {
+        "name": "Ente Photos",
+        "category": "Graphics",
+        "icon": "ente",
+        "source": "https://github.com/ente-io/ente",
+        "stars": 31111,
+        "gain": 1
+      }
+    ]
+  }
+}

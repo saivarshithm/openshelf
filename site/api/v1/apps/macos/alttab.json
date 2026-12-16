@@ -19,7 +19,6 @@
     "Free",
     "Paid"
   ],
-  "favorite": false,
   "logoUrl": "icons/alttab.png",
   "logo": {
     "width": 180,
@@ -99,6 +98,13 @@
   },
   "related": [
     {
+      "id": "macos/artcraft-launcher",
+      "name": "ArtCraft Launcher",
+      "category": "Utilities",
+      "profileUrl": "macos/artcraft-launcher.html",
+      "apiUrl": "api/v1/apps/macos/artcraft-launcher.json"
+    },
+    {
       "id": "macos/rectangle",
       "name": "Rectangle",
       "category": "Utilities",
@@ -111,13 +117,6 @@
       "category": "Utilities",
       "profileUrl": "macos/stats.html",
       "apiUrl": "api/v1/apps/macos/stats.json"
-    },
-    {
-      "id": "macos/artcraft-launcher",
-      "name": "ArtCraft Launcher",
-      "category": "Utilities",
-      "profileUrl": "macos/artcraft-launcher.html",
-      "apiUrl": "api/v1/apps/macos/artcraft-launcher.json"
     }
   ],
   "alsoOn": []

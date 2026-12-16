@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/flectar.png",
   "logo": {
     "width": 1024,
@@ -77,18 +76,11 @@
   },
   "related": [
     {
-      "id": "android/mochy",
-      "name": "Mochy Music",
-      "category": "Media",
-      "profileUrl": "android/mochy.html",
-      "apiUrl": "api/v1/apps/android/mochy.json"
-    },
-    {
-      "id": "android/opengym",
-      "name": "openGym",
-      "category": "Fitness",
-      "profileUrl": "android/opengym.html",
-      "apiUrl": "api/v1/apps/android/opengym.json"
+      "id": "android/aegis",
+      "name": "Aegis",
+      "category": "Security",
+      "profileUrl": "android/aegis.html",
+      "apiUrl": "api/v1/apps/android/aegis.json"
     },
     {
       "id": "android/antennapod",
@@ -96,6 +88,13 @@
       "category": "Media",
       "profileUrl": "android/antennapod.html",
       "apiUrl": "api/v1/apps/android/antennapod.json"
+    },
+    {
+      "id": "android/bitwarden",
+      "name": "Bitwarden",
+      "category": "Security",
+      "profileUrl": "android/bitwarden.html",
+      "apiUrl": "api/v1/apps/android/bitwarden.json"
     }
   ],
   "alsoOn": [

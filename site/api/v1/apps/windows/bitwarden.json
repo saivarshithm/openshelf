@@ -19,7 +19,6 @@
     "Free",
     "Paid"
   ],
-  "favorite": false,
   "logoUrl": "icons/bitwarden.png",
   "logo": {
     "width": 255,
@@ -105,25 +104,25 @@
   },
   "related": [
     {
-      "id": "windows/obs",
-      "name": "OBS Studio",
-      "category": "Media",
-      "profileUrl": "windows/obs.html",
-      "apiUrl": "api/v1/apps/windows/obs.json"
-    },
-    {
-      "id": "windows/sharex",
-      "name": "ShareX",
+      "id": "windows/7zip",
+      "name": "7-Zip",
       "category": "Utilities",
-      "profileUrl": "windows/sharex.html",
-      "apiUrl": "api/v1/apps/windows/sharex.json"
+      "profileUrl": "windows/7zip.html",
+      "apiUrl": "api/v1/apps/windows/7zip.json"
     },
     {
-      "id": "windows/zed",
-      "name": "Zed",
+      "id": "windows/alacritty",
+      "name": "Alacritty",
       "category": "Development",
-      "profileUrl": "windows/zed.html",
-      "apiUrl": "api/v1/apps/windows/zed.json"
+      "profileUrl": "windows/alacritty.html",
+      "apiUrl": "api/v1/apps/windows/alacritty.json"
+    },
+    {
+      "id": "windows/anicraft",
+      "name": "AniCraft",
+      "category": "Graphics",
+      "profileUrl": "windows/anicraft.html",
+      "apiUrl": "api/v1/apps/windows/anicraft.json"
     }
   ],
   "alsoOn": [

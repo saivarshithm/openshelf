@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/zotero.png",
   "logo": {
     "width": 256,
@@ -85,11 +84,11 @@
       "apiUrl": "api/v1/apps/macos/kiwix.json"
     },
     {
-      "id": "macos/iina",
-      "name": "IINA",
-      "category": "Media",
-      "profileUrl": "macos/iina.html",
-      "apiUrl": "api/v1/apps/macos/iina.json"
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
     }
   ],
   "alsoOn": [

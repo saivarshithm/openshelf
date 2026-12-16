@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/rustdesk.png",
   "logo": {
     "width": 128,
@@ -99,13 +98,6 @@
   },
   "related": [
     {
-      "id": "windows/sharex",
-      "name": "ShareX",
-      "category": "Utilities",
-      "profileUrl": "windows/sharex.html",
-      "apiUrl": "api/v1/apps/windows/sharex.json"
-    },
-    {
       "id": "windows/7zip",
       "name": "7-Zip",
       "category": "Utilities",
@@ -113,11 +105,18 @@
       "apiUrl": "api/v1/apps/windows/7zip.json"
     },
     {
-      "id": "windows/powertoys",
-      "name": "PowerToys",
+      "id": "windows/artcraft-launcher",
+      "name": "ArtCraft Launcher",
       "category": "Utilities",
-      "profileUrl": "windows/powertoys.html",
-      "apiUrl": "api/v1/apps/windows/powertoys.json"
+      "profileUrl": "windows/artcraft-launcher.html",
+      "apiUrl": "api/v1/apps/windows/artcraft-launcher.json"
+    },
+    {
+      "id": "windows/flameshot",
+      "name": "Flameshot",
+      "category": "Utilities",
+      "profileUrl": "windows/flameshot.html",
+      "apiUrl": "api/v1/apps/windows/flameshot.json"
     }
   ],
   "alsoOn": []

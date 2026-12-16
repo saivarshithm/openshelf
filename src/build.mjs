@@ -1,7 +1,8 @@
 import {home,profile} from './pages.mjs'
+import {leaderboard} from './trending.mjs'
 import {writeApiFiles} from './api.mjs'
 import {readFileSync, writeFileSync, mkdirSync, cpSync} from 'node:fs'
-import {platforms, catalogs, json, warnings, isFile, github, blockedDownload, favorite, featured, appTags, previewsList} from './catalog.mjs'
+import {platforms, json, warnings, isFile, github, blockedDownload, alphabetical, appTags, previewsList} from './catalog.mjs'
 
 const read = file => readFileSync(file,'utf8')
 const template = read('src/templates/template.html')
@@ -47,12 +48,10 @@ function card(app,os,base) {
   const language = info?.language || ''
   const topics = Array.isArray(info?.topics) ? info.topics.join(' ') : ''
   const tags = appTags(app)
-  const isFav = favorite(os,app)
   const direct = isFile(app)
   const tagHtml = tags.map(t=>`<span class="tag">${icon(t.icon)}${esc(t.label)}</span>`).join('')
-  const favHtml = isFav ? `<span class="tag tagFavorite" title="OpenShelf favorite">${icon('star')}OpenShelf favorite</span>` : ''
   const tooltip = count ? stars.toLocaleString('en')+' GitHub stars as of '+(info.stale||snapshot.checkedAt).slice(0,10) : 'Star count unavailable'
-  return `<article id="app-${app.icon}" data-category="${esc(category)}" data-stars="${count?stars:-1}" data-name="${esc(name)}" data-favorite="${isFav?'1':'0'}" data-direct="${direct?'1':'0'}" data-tags="${esc(tags.map(t=>t.id).join(' '))}" data-search="${esc([name,category,description,license,language,label,topics,tags.map(t=>t.label).join(' '),isFav?'favorite':''].join(' ').toLowerCase())}">
+  return `<article id="app-${app.icon}" data-category="${esc(category)}" data-stars="${count?stars:-1}" data-name="${esc(name)}" data-direct="${direct?'1':'0'}" data-tags="${esc(tags.map(t=>t.id).join(' '))}" data-search="${esc([name,category,description,license,language,label,topics,tags.map(t=>t.label).join(' ')].join(' ').toLowerCase())}">
     <div class="identity">
       <a class="logo logoFrame" href="${app.icon}.html" aria-label="${esc(name)} details"><img src="${base}icons/${app.icon}.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -62,7 +61,7 @@ function card(app,os,base) {
       ${repo?`<a class="stars" href="${esc(source)}/stargazers" title="${tooltip}" aria-label="${tooltip}">${icon('star')}<span>${count?compact(stars):'—'}${info?.stale?'*':''}</span></a>`:''}
     </div>
     <p class="cardDesc">${esc(description)}</p>
-    <div class="tagRow cardTags">${tagHtml}${favHtml}</div>
+    <div class="tagRow cardTags">${tagHtml}</div>
     ${issues.length?`<p class="notice">${esc(issues.join('. '))}</p>`:''}
     <div class="actions">
       <div class="actionLinks"><a class="readMore" href="${app.icon}.html">App info ${icon("external")}</a><a href="${esc(source)}" class="source" aria-label="${esc(name)} source code">${icon('code')}Source</a></div>
@@ -72,9 +71,11 @@ function card(app,os,base) {
 }
 
 const intro = {windows:'Free, open-source software for your PC.',macos:'Free, open-source software for your Mac.',ios:'Open-source apps for iPhone and iPad.',android:'Open-source apps for Android phones and tablets.'}
-render('index.html','Open-source apps for every device',home(),'home')
+const history = json('data/trends.json')
+const trends = leaderboard(history)
+render('index.html','Open-source apps for every device',home(trends),'home')
 for (const [os,platform] of entries) {
-  const apps = [...new Set([...featured(os),...catalogs[os]])]
+  const apps = alphabetical(os)
   const categories = [...new Set(apps.map(a=>a.category))].sort()
   mkdirSync(out+os,{recursive:true})
   for (const app of apps) {
@@ -84,20 +85,20 @@ for (const [os,platform] of entries) {
   {
     const path = os+'/index.html'
     const base = '../'
-    const quickPills = `${apps.some(a=>favorite(os,a))?`<button type="button" class="quickPill" data-quick="favorite" aria-pressed="false">${icon('star')}Favorites</button>`:''}<button type="button" class="quickPill" data-quick="direct" aria-pressed="false">${icon('down')}Direct installer</button>`
+    const quickPills = `<button type="button" class="quickPill" data-quick="direct" aria-pressed="false">${icon('down')}Direct installer</button>`
     const pills = `<div class="filterRow"><div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (${apps.length})</button>${categories.map(c=>{const n=apps.filter(a=>a.category===c).length;return `<button type="button" class="catPill" data-cat="${esc(c)}" aria-pressed="false">${esc(c)} (${n})</button>`}).join('')}</div><div class="quickPills" role="group" aria-label="Quick filters">${quickPills}</div></div>`
     render(path,platform+' apps',`
-    <div class="strip"><a href="../index.html#platforms">← Platform index</a><span>${platform} directory</span></div>
+    <div class="strip"><a href="../index.html#platforms">← Platform index</a><a id="trendLink" href="../index.html?platform=${os}#trending">Trending on ${platform} ↗</a></div>
     <section class="hero"><div><h1>${platform} apps</h1><p>${intro[os]}</p></div>
     <img src="${base}assets/${os==='windows'?'desktop':os}.svg" alt=""></section>
     <div class="bar">
     <label class="search">${icon('search')}<input type="search" aria-label="Search ${platform} apps" placeholder="Search name, license, language, or topic…" autocomplete="off"><button type="button" id="clearInput" hidden aria-label="Clear search">×</button><kbd>/</kbd></label>
-    <div class="sortPills" role="group" aria-label="Sort apps">${[['featured','Featured'],['stars','Most stars'],['az','Name A–Z'],['za','Name Z–A']].map(([val,text],i)=>`<button type="button" class="sortPill" data-sort="${val}" aria-pressed="${i===0}">${text}</button>`).join('')}</div>
+    <div class="sortPills" role="group" aria-label="Sort apps">${[['az','Name A–Z'],['za','Name Z–A'],['stars','Most stars']].map(([val,text],i)=>`<button type="button" class="sortPill" data-sort="${val}" aria-pressed="${i===0}">${text}</button>`).join('')}</div>
     </div>
     ${pills}
     <div class="summary"><output id="count" aria-live="polite">${apps.length} apps</output>
     <details><summary>Checked ${snapshot.checkedAt.slice(0,10)} / GitHub stars</summary>
-    <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
+    <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refresh checks matching GitHub repositories and reuses results for 90 seconds.</p>
     <button type="button" id="refresh">${icon('refreshIcon')}Refresh GitHub stars</button><output id="result"></output></details></div>
     <div id="grid">${apps.map(a=>card(a,os,base)).join('\n')}</div>
     <div hidden id="empty"><h2>No matching apps</h2><p>Try another search or recommend an app for ${platform}.</p><div class="buttons"><button type="button" id="clear">Clear search and filters</button><button type="button" class="suggest outline">Suggest an app</button></div></div>
@@ -106,7 +107,6 @@ for (const [os,platform] of entries) {
   if (!publish) {
     let md = '# '+platform+' apps\n\n'+intro[os]+' [All platforms](../README.md) · [Download policies](../docs/TERMS.md)\n\n'
     md += '![Open source](../docs/badges/oss.svg) Open Source · ![Free](../docs/badges/free.svg) Free · ![Paid](../docs/badges/paid.svg) Paid'
-    if(os==='windows') md += ' · ![Favorite](../docs/badges/star.svg) OpenShelf favorite'
     md += '\n\n'
     for (const category of categories) {
       md += '## '+category+'\n\n| Logo | Website | What it does | Install | Tags |\n|---|---|---|---|---|\n'
@@ -114,8 +114,7 @@ for (const [os,platform] of entries) {
         const badges = [
           a.openSource !== false ? `[![Open source](../docs/badges/oss.svg)](${a.source})` : '',
           a.free !== false ? '![Free](../docs/badges/free.svg)' : '',
-          a.paid ? '![Paid](../docs/badges/paid.svg)' : '',
-          favorite(os,a) ? '![Favorite](../docs/badges/star.svg)' : ''
+          a.paid ? '![Paid](../docs/badges/paid.svg)' : ''
         ].filter(Boolean).join(' ')
         md += `| <img src="../site/icons/${a.icon}.png" width="32" alt=""> | [${a.name}](${a.website}) | ${a.description} | [${a.label}](${a.download}) | ${badges} |\n`
       }
@@ -154,5 +153,7 @@ for(const page of ['terms','privacy','copyright']) {
   render(page+'.html',title.slice(2),'<section class="document"><h1>'+title.slice(2)+'</h1>'+html+'</section>')
 }
 writeApiFiles(out, snapshot, out+'icons')
+write('api/v1/trending.json',JSON.stringify(trends,null,2))
+write('api/v1/star-history.json',JSON.stringify(history))
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}sitemap.xml`)
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapPaths.map(u=>`  <url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>`)

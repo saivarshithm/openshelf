@@ -19,7 +19,6 @@
     "Free",
     "Paid"
   ],
-  "favorite": false,
   "logoUrl": "icons/bitwarden.png",
   "logo": {
     "width": 255,
@@ -87,18 +86,18 @@
       "apiUrl": "api/v1/apps/android/aegis.json"
     },
     {
-      "id": "android/mochy",
-      "name": "Mochy Music",
+      "id": "android/antennapod",
+      "name": "AntennaPod",
       "category": "Media",
-      "profileUrl": "android/mochy.html",
-      "apiUrl": "api/v1/apps/android/mochy.json"
+      "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json"
     },
     {
-      "id": "android/opengym",
-      "name": "openGym",
-      "category": "Fitness",
-      "profileUrl": "android/opengym.html",
-      "apiUrl": "api/v1/apps/android/opengym.json"
+      "id": "android/breezy",
+      "name": "Breezy Weather",
+      "category": "Utilities",
+      "profileUrl": "android/breezy.html",
+      "apiUrl": "api/v1/apps/android/breezy.json"
     }
   ],
   "alsoOn": [

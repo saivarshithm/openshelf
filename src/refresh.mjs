@@ -1,5 +1,6 @@
 // Only run against reviewed data on the default branch. No requests on PR builds.
 import {writeFileSync} from 'node:fs'
+import {updateTrends} from './trending.mjs'
 import {pathToFileURL} from 'node:url'
 import {catalogs, github, gitlab, json, isFile, previewsList, appStoreId} from './catalog.mjs'
 
@@ -197,6 +198,7 @@ return result
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const previous = json('data/snapshot.json')
   const updated = await refresh(catalogs, previous)
+  await updateTrends(updated)
   const repository = process.env.GITHUB_REPOSITORY || 'saivarshithm/openshelf'
   const headers = process.env.GITHUB_TOKEN ? {Authorization:'Bearer '+process.env.GITHUB_TOKEN, 'User-Agent':UA} : {'User-Agent':UA}
   try {

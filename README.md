@@ -1,6 +1,6 @@
 # [![OpenShelf — Free, open-source apps for every device](docs/media/openshelf-banner.png)](https://saivarshithm.dev/openshelf/)
 
-[Browse OpenShelf](https://saivarshithm.dev/openshelf/) · **[Suggest an app](https://saivarshithm.dev/openshelf/#suggest)** · [Contribution guide](CONTRIBUTING.md)
+[Browse OpenShelf](https://saivarshithm.dev/openshelf/) · [Trending](https://saivarshithm.dev/openshelf/#trending) · **[Suggest an app](https://saivarshithm.dev/openshelf/#suggest)** · [Contribution guide](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md)
 
 > **Which open-source app should more people know about?**
 > Tell us its name, which device you use it on, a link to the project and one thing it helps you do. Your own projects are welcome. No coding required.
@@ -20,21 +20,17 @@ Every platform guide includes logos, descriptions, publisher websites, installat
 
 Applications are labeled consistently with **Open Source**, **Free** and **Paid** tags across the website and Markdown tables. Direct publisher packages (such as `.apk`, `.exe`, `.msi`, `.dmg` and `.ipa` installers) are listed alongside store listings; review the [download policies](docs/TERMS.md) before installing.
 
-## OpenShelf favorites
-
-These six apps are featured OpenShelf favorites for Windows. Open a profile for installation options, source links and app details.
-
-![Favorite](docs/badges/star.svg) OpenShelf favorite · ![Open source](docs/badges/oss.svg) Open Source · ![Free](docs/badges/free.svg) Free · ![Paid](docs/badges/paid.svg) Paid option, when applicable
-
-| <img src="site/icons/obs.png" width="42" alt=""> | <img src="site/icons/sharex.png" width="42" alt=""> | <img src="site/icons/zed.png" width="42" alt=""> | <img src="site/icons/libreoffice.png" width="42" alt=""> | <img src="site/icons/mpv.png" width="42" alt=""> | <img src="site/icons/vscodium.png" width="42" alt=""> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [OBS Studio](https://saivarshithm.dev/openshelf/windows/obs.html) | [ShareX](https://saivarshithm.dev/openshelf/windows/sharex.html) | [Zed](https://saivarshithm.dev/openshelf/windows/zed.html) | [LibreOffice](https://saivarshithm.dev/openshelf/windows/libreoffice.html) | [mpv](https://saivarshithm.dev/openshelf/windows/mpv.html) | [VSCodium](https://saivarshithm.dev/openshelf/windows/vscodium.html) |
-
 ## Preview
 
 [![OpenShelf homepage with search and four platform drawers](docs/media/openshelf-thumbnail.png)](https://saivarshithm.dev/openshelf/)
 
 Open [index.html](site/index.html) in a browser. The homepage suggests a platform locally. Select an app for its profile, interactive multi-screenshot gallery, release notes, release files, download and repository details. The four platform links load independent pages. Search and sorting work locally without network access. No account or build step is needed to browse.
+
+## Trending and API access
+
+[Trending apps](https://saivarshithm.dev/openshelf/#trending) ranks positive changes in GitHub stars by platform and category. The board displays the actual UTC observation window, up to seven days. OpenShelf computes the rankings using the [GitHub API](https://docs.github.com/en/rest/repos/repos#get-a-repository).
+
+Read the [API guide](docs/API.md) for the static feeds, example queries and optional Rust service.
 
 ## Contributors
 

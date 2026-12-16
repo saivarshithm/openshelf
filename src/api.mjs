@@ -1,5 +1,5 @@
 import {mkdirSync, writeFileSync} from 'node:fs'
-import {appTags, catalogs, favorite, featured, github, gitlab, platforms, previewsList, warnings} from './catalog.mjs'
+import {appTags, catalogs, alphabetical, github, gitlab, platforms, previewsList, warnings} from './catalog.mjs'
 import {verifyAllLogos} from './logos.mjs'
 
 const SITE_URL = 'https://saivarshithm.dev/openshelf/'
@@ -23,7 +23,7 @@ export function buildApiData(snapshot, iconsDir = 'site/icons') {
   const updates = {outdated: [], broken: [], blocked: [], unchecked: []}
 
   for (const [os, label] of Object.entries(platforms)) {
-    const apps = [...new Set([...featured(os), ...catalogs[os]])]
+    const apps = alphabetical(os)
     const catCounts = new Map()
     const platformApps = []
 
@@ -58,7 +58,6 @@ export function buildApiData(snapshot, iconsDir = 'site/icons') {
         version: app.version || null,
         license: snap?.license || app.license || null,
         tags,
-        favorite: favorite(os, app),
         logoUrl: `icons/${app.icon}.png`,
         logo: logo ? {width: logo.width, height: logo.height, bytes: logo.bytes, sha256: logo.sha256} : null,
         preview: previews[0] || null,
@@ -203,6 +202,7 @@ export function buildApiData(snapshot, iconsDir = 'site/icons') {
       catalog: 'api/v1/catalog.json',
       categories: 'api/v1/categories.json',
       updates: 'api/v1/updates.json',
+      trending: 'api/v1/trending.json',
       logos: 'api/v1/logos.json',
       appPattern: 'api/v1/apps/{platform}/{icon}.json',
       platforms: Object.fromEntries(Object.keys(platforms).map(os => [os, `api/v1/${os}.json`]))

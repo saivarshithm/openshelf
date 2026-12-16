@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/jan.png",
   "logo": {
     "width": 256,
@@ -80,18 +79,18 @@
       "apiUrl": "api/v1/apps/macos/coteditor.json"
     },
     {
-      "id": "macos/ollama",
-      "name": "Ollama",
+      "id": "macos/craft-anything",
+      "name": "Craft Anything",
       "category": "Development",
-      "profileUrl": "macos/ollama.html",
-      "apiUrl": "api/v1/apps/macos/ollama.json"
+      "profileUrl": "macos/craft-anything.html",
+      "apiUrl": "api/v1/apps/macos/craft-anything.json"
     },
     {
-      "id": "macos/opencode",
-      "name": "OpenCode",
+      "id": "macos/ghostty",
+      "name": "Ghostty",
       "category": "Development",
-      "profileUrl": "macos/opencode.html",
-      "apiUrl": "api/v1/apps/macos/opencode.json"
+      "profileUrl": "macos/ghostty.html",
+      "apiUrl": "api/v1/apps/macos/ghostty.json"
     }
   ],
   "alsoOn": [

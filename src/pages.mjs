@@ -1,16 +1,40 @@
-import {catalogs,platforms,github,isFile,blockedDownload,warnings,featured,favorite,appTags,previewsList} from './catalog.mjs'
+import {catalogs,platforms,github,isFile,blockedDownload,warnings,alphabetical,appTags,previewsList} from './catalog.mjs'
 
 const esc = text=>String(text).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const fmt = n=>Number.isSafeInteger(n)?n.toLocaleString('en'):null
 const bytesFmt = n => !Number.isSafeInteger(n) || n <= 0 ? null : n < 1048576 ? Math.max(1, Math.round(n / 1024)) + ' KB' : (n / 1048576).toFixed(n >= 10485760 ? 0 : 1) + ' MB'
 const pict = id=>`<svg aria-hidden="true"><use href="#${id}"/></svg>`
-export function home() {
+function chart(trends) {
+  const stamp = date => date.slice(0,16).replace('T',' ')
+  const range = trends.from && trends.to ? stamp(trends.from)+' – '+stamp(trends.to)+' UTC' : 'Waiting for observations'
+  const rows = Object.entries(trends.platforms).flatMap(([os,list])=>list.map((a,i)=>
+    `<li data-os="${os}" data-group="${esc(a.category)}" ${os!=='windows'||i>=5?'hidden':''}>
+      <a href="${os}/${a.icon}.html">
+        <span class="position">${i+1}</span><img loading="lazy" src="icons/${a.icon}.png" width="42" height="42" alt="">
+        <span class="trendApp"><strong>${esc(a.name)}</strong><small>${esc(a.category)}</small></span>
+        <progress aria-hidden="true" max="${list[0].gain}" value="${a.gain}"></progress>
+        <span class="gain">+${fmt(a.gain)}<small>${fmt(a.stars)} total</small></span>${pict('external')}
+      </a></li>`)).join('')
+  const groups=Object.fromEntries(Object.entries(catalogs).map(([os,apps])=>[os,[...new Set(apps.map(a=>a.category))].sort()]))
+  return `<section id="trending" data-groups="${esc(JSON.stringify(groups))}" aria-labelledby="chartTitle">
+    <div class="chartHead"><div><h2 id="chartTitle">Trending apps</h2>
+      <p>Ranked by net GitHub stars gained</p></div>
+      <div class="chartFilters"><select id="chartOS" aria-label="Trending platform">${Object.entries(platforms).map(([id,label])=>`<option value="${id}">${label}</option>`).join('')}</select>
+      <select id="chartGroup" aria-label="Trending category"><option value="">All categories</option></select></div></div>
+    <ol>${rows}</ol>
+    <p id="noGain" hidden>No measured gains here yet. Try another category or check back after the next refresh.</p>
+    <div class="chartFoot"><div><output id="chartCount"></output> <button type="button" id="chartMore" hidden></button></div>
+    <div><time>${range}</time><br>Data from the <a href="https://docs.github.com/en/rest/repos/repos#get-a-repository">GitHub API</a> · <a href="api/v1/trending.json">OpenShelf rankings</a></div></div>
+  </section>`
+}
+
+export function home(trends) {
   const options=Object.entries(platforms)
   const drawers=options.map(([os,name])=>`<a class="drawer" href="${os}/index.html">
     ${pict(os)}<strong>${name}</strong><i></i><span>${catalogs[os].length} apps</span>${pict('external')}</a>`).join('')
-  const picks=options.map(([os,name])=>`<div data-picks="${os}" ${os==='windows'?'':'hidden'}>
-    ${featured(os).map(app=>`<a href="${os}/${app.icon}.html">
-      <div class="pickHead"><span class="logoFrame"><img width="44" height="44" alt="" src="icons/${app.icon}.png"></span>${pict('external')}</div>
+  const shelfPreview=options.map(([os,name])=>`<div data-shelf="${os}" ${os==='windows'?'':'hidden'}>
+    ${alphabetical(os).slice(0,4).map(app=>`<a href="${os}/${app.icon}.html">
+      <div class="previewHead"><span class="logoFrame"><img width="44" height="44" alt="" src="icons/${app.icon}.png"></span>${pict('external')}</div>
       <h3>${esc(app.name)}</h3><p>${esc(app.description)}</p></a>`).join('')}
     </div>`).join('')
   const categoryIndex=new Map()
@@ -38,7 +62,8 @@ export function home() {
     </div>
     <div class="cabinet"><img src="assets/cabinet.svg" alt=""><div class="drawers">${drawers}</div></div>
   </section>
-  <section class="picks"><div class="shelfTitle"><h2>From the <span>Windows</span> shelf</h2><a id="browse" href="windows/index.html">Browse all ${pict('external')}</a></div>${picks}</section>
+  ${chart(trends)}
+  <section class="shelfPreview"><div class="shelfTitle"><h2>From the <span>Windows</span> shelf</h2><a id="browse" href="windows/index.html">Browse all ${pict('external')}</a></div>${shelfPreview}</section>
   <section class="homeCats"><div class="shelfTitle"><h2>Browse by category</h2><a href="windows/index.html">Explore directory ${pict('external')}</a></div><div class="homeCatGrid">${catChips}</div></section>`
 }
 
@@ -60,7 +85,7 @@ export function profile(app,os,snapshot) {
   const license=data.license||app.license
   const latestRelease=data.latestTag||(version?'v'+version:null)
   const ratingLabel=data.storeRating!=null?`${data.storeRating.toFixed(1)} / 5 (${fmt(data.storeRatingCount)||'0'})`:null
-  const stats=[['Stars',fmt(data.stars)],['Forks',fmt(data.forks)],['License',license],['Last push',data.pushed?.slice(0,10)],['Language',data.language],['Open issues',fmt(data.openIssues)],['App Store',ratingLabel]]
+  const stats=[['Stars',fmt(data.stars)],['Forks',fmt(data.forks)],['License',license],['Last push',data.pushed?.slice(0,10)],['Language',data.language],[repo?'Issues + PRs':'Open issues',fmt(data.openIssues)],['App Store',ratingLabel]]
   const fileLabel=version?'Version '+version:label==='Get app'?'Publisher download page':label
   const packageLink=download.startsWith(source+'/releases/download/') ? download.slice(source.length+19).split('/').slice(0,-1).join('/') : ''
   const tags=appTags(app).map(t=>`<span class="tag">${pict(t.icon)}${esc(t.label)}</span>`).join('')
@@ -79,13 +104,14 @@ export function profile(app,os,snapshot) {
   return `<div class="profile" data-api="../api/v1/apps/${os}/${icon}.json">
     <div class="strip"><a href="index.html">← All ${platforms[os]} apps</a><div class="stripActions"><button type="button" id="share" class="stripBtn">${pict('shareIcon')}<span>Copy link</span></button><a class="correction stripBtn" href="${esc(reportHref)}">${pict('flag')}<span>Report issue</span></a></div></div>
     <section class="overview"><span class="logoFrame profileLogo"><img src="../icons/${icon}.png" alt=""></span><div><div class="category">${platforms[os]} / ${esc(category)}</div>
-      <div class="tagRow">${tags}${favorite(os,app)?`<span class="tag tagFavorite">${pict('star')}OpenShelf favorite</span>`:''}</div>
+      <div class="tagRow">${tags}</div>
       <h1>${esc(name)}</h1><p>${esc(description)}</p>
       <div class="buttons">${blockedDownload(app,data)?'<strong>Link unavailable</strong>':`<a class="primary" href="${esc(download)}">${pict(isFile(app)?'down':'external')}${esc(action)}${actionSize?` (${esc(actionSize)})`:''}</a>`}
       <a class="outline" href="${esc(source)}">${pict('code')}Source</a><a class="outline" href="${esc(website)}">Website ${pict('external')}</a></div>
       ${info.length?`<p class="notice">${esc(info.join('. '))}</p>`:''}</div></section>
     <div class="infoGrid"><div class="mainInfo">
       <dl class="stats">${stats.filter(([,v])=>v).map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+      ${repo?`<div class="repoCheck" data-repo="${esc(repo)}" hidden><a href="${esc(source)}">GitHub stats</a><span></span><button type="button" hidden>Retry</button></div>`:''}
       ${galleryHtml}
       ${releaseHtml}
       <h2>Installation</h2><p>${esc(fileLabel)} for ${platforms[os]}. ${mobile?'This package is distributed directly by the publisher outside an app store. Check the publisher and file signature before installation.':isFile(app)?'Check the supported architecture and file signature on the publisher’s site before installation.':label==='Get app'?'Choose the correct installer for your device on the publisher’s site.':'Check availability and system requirements in the store.'}</p>

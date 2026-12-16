@@ -10,4 +10,4 @@ The four platform pages share navigation, an illustrated device, search, filters
 
 ## App details
 
-The full-color icon and name identify the app. Link the name to the app profile and the profile to the publisher. Show a concise task description, subtle monochrome tags (`Open Source`, `Free`, `Paid`, plus `Favorite` where applicable), source code link, and one clearly labeled installation action. Place check failures next to the affected app. Never replace missing stars with zero.
+The full-color icon and name identify the app. Link the name to the app profile and the profile to the publisher. Show a concise task description, subtle monochrome tags (`Open Source`, `Free`, `Paid`), source code link, and one clearly labeled installation action. Place check failures next to the affected app. Never replace missing stars with zero.

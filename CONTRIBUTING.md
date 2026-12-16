@@ -1,5 +1,7 @@
 # Contributing to OpenShelf
 
+Please follow our [Code of Conduct](CODE_OF_CONDUCT.md) when suggesting apps, reviewing changes or joining discussions.
+
 ## Suggest a correction or an app
 
 Only humans may write and submit issues or pull requests. AI agents and bots may not submit them. The human-only workflow closes submissions from accounts GitHub identifies as bots. It cannot identify all AI use through personal accounts.

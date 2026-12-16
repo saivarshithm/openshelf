@@ -19,7 +19,6 @@
     "Free",
     "Paid"
   ],
-  "favorite": false,
   "logoUrl": "icons/bitwarden.png",
   "logo": {
     "width": 255,
@@ -80,25 +79,25 @@
   },
   "related": [
     {
-      "id": "macos/iina",
-      "name": "IINA",
-      "category": "Media",
-      "profileUrl": "macos/iina.html",
-      "apiUrl": "api/v1/apps/macos/iina.json"
-    },
-    {
-      "id": "macos/rectangle",
-      "name": "Rectangle",
+      "id": "macos/alttab",
+      "name": "AltTab",
       "category": "Utilities",
-      "profileUrl": "macos/rectangle.html",
-      "apiUrl": "api/v1/apps/macos/rectangle.json"
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
     },
     {
-      "id": "macos/maccy",
-      "name": "Maccy",
-      "category": "Productivity",
-      "profileUrl": "macos/maccy.html",
-      "apiUrl": "api/v1/apps/macos/maccy.json"
+      "id": "macos/anicraft",
+      "name": "AniCraft",
+      "category": "Graphics",
+      "profileUrl": "macos/anicraft.html",
+      "apiUrl": "api/v1/apps/macos/anicraft.json"
+    },
+    {
+      "id": "macos/anki",
+      "name": "Anki",
+      "category": "Education",
+      "profileUrl": "macos/anki.html",
+      "apiUrl": "api/v1/apps/macos/anki.json"
     }
   ],
   "alsoOn": [

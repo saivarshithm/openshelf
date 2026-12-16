@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/element.png",
   "logo": {
     "width": 128,
@@ -82,11 +81,11 @@
   },
   "related": [
     {
-      "id": "windows/thunderbird",
-      "name": "Thunderbird",
+      "id": "windows/flectar",
+      "name": "Flectar Mail",
       "category": "Communication",
-      "profileUrl": "windows/thunderbird.html",
-      "apiUrl": "api/v1/apps/windows/thunderbird.json"
+      "profileUrl": "windows/flectar.html",
+      "apiUrl": "api/v1/apps/windows/flectar.json"
     },
     {
       "id": "windows/signal",
@@ -96,11 +95,11 @@
       "apiUrl": "api/v1/apps/windows/signal.json"
     },
     {
-      "id": "windows/flectar",
-      "name": "Flectar Mail",
+      "id": "windows/thunderbird",
+      "name": "Thunderbird",
       "category": "Communication",
-      "profileUrl": "windows/flectar.html",
-      "apiUrl": "api/v1/apps/windows/flectar.json"
+      "profileUrl": "windows/thunderbird.html",
+      "apiUrl": "api/v1/apps/windows/thunderbird.json"
     }
   ],
   "alsoOn": []

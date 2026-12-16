@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/anki.png",
   "logo": {
     "width": 256,
@@ -71,13 +70,6 @@
   },
   "related": [
     {
-      "id": "macos/zotero",
-      "name": "Zotero",
-      "category": "Education",
-      "profileUrl": "macos/zotero.html",
-      "apiUrl": "api/v1/apps/macos/zotero.json"
-    },
-    {
       "id": "macos/kiwix",
       "name": "Kiwix",
       "category": "Education",
@@ -85,11 +77,18 @@
       "apiUrl": "api/v1/apps/macos/kiwix.json"
     },
     {
-      "id": "macos/iina",
-      "name": "IINA",
-      "category": "Media",
-      "profileUrl": "macos/iina.html",
-      "apiUrl": "api/v1/apps/macos/iina.json"
+      "id": "macos/zotero",
+      "name": "Zotero",
+      "category": "Education",
+      "profileUrl": "macos/zotero.html",
+      "apiUrl": "api/v1/apps/macos/zotero.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
     }
   ],
   "alsoOn": [

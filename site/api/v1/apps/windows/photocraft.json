@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/photocraft.png",
   "logo": {
     "width": 256,
@@ -116,25 +115,25 @@
   },
   "related": [
     {
+      "id": "windows/anicraft",
+      "name": "AniCraft",
+      "category": "Graphics",
+      "profileUrl": "windows/anicraft.html",
+      "apiUrl": "api/v1/apps/windows/anicraft.json"
+    },
+    {
+      "id": "windows/digikam",
+      "name": "digiKam",
+      "category": "Graphics",
+      "profileUrl": "windows/digikam.html",
+      "apiUrl": "api/v1/apps/windows/digikam.json"
+    },
+    {
       "id": "windows/gimp",
       "name": "GIMP",
       "category": "Graphics",
       "profileUrl": "windows/gimp.html",
       "apiUrl": "api/v1/apps/windows/gimp.json"
-    },
-    {
-      "id": "windows/krita",
-      "name": "Krita",
-      "category": "Graphics",
-      "profileUrl": "windows/krita.html",
-      "apiUrl": "api/v1/apps/windows/krita.json"
-    },
-    {
-      "id": "windows/inkscape",
-      "name": "Inkscape",
-      "category": "Graphics",
-      "profileUrl": "windows/inkscape.html",
-      "apiUrl": "api/v1/apps/windows/inkscape.json"
     }
   ],
   "alsoOn": [

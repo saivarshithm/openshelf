@@ -1,4 +1,107 @@
 const $ = selector => document.querySelector(selector)
+// One public API budget per IP. Share short-lived results within the tab.
+const repoStats = (() => {
+  const prefix = 'openshelf:stats:'
+  const freshFor = 90000
+  let pauseUntil = 0
+  function cached(repo) {
+    try {
+      const value = JSON.parse(sessionStorage.getItem(prefix+repo))
+      if (value && Number.isSafeInteger(value.stars) && Date.now()-value.at>=0 &&
+          Date.now()-value.at<freshFor) return value
+    } catch {}
+  }
+  function resumeTime() {
+    try { return Math.max(pauseUntil, Number(localStorage.getItem(prefix+'resume'))||0) }
+    catch { return pauseUntil }
+  }
+  async function check(repo) {
+    if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) return
+    const saved = cached(repo)
+    if (saved) return saved
+    if (resumeTime()>Date.now() || !navigator.onLine) return
+    const res = await fetch('https://api.github.com/repos/'+repo,{
+      referrerPolicy:'no-referrer',credentials:'omit',cache:'no-cache',signal:AbortSignal.timeout(9000)
+    })
+    const remaining = res.headers.get('x-ratelimit-remaining')
+    if (res.status===403 || res.status===429 || (remaining!==null && Number(remaining)<=3)) {
+      const reset = Number(res.headers.get('x-ratelimit-reset'))*1000 || 0
+      const delay = Number(res.headers.get('retry-after'))*1000 || 0
+      pauseUntil = Math.max(reset+1000,Date.now()+Math.max(delay,90000))
+      try { localStorage.setItem(prefix+'resume',String(pauseUntil)) } catch {}
+    }
+    if (!res.ok) return
+    const data = await res.json()
+    if (!Number.isSafeInteger(data.stargazers_count) || data.stargazers_count<0) return
+    const value = {at:Date.now(),stars:data.stargazers_count,forks:data.forks_count,
+      issues:data.open_issues_count,pushed:data.pushed_at}
+    try { sessionStorage.setItem(prefix+repo,JSON.stringify(value)) } catch {}
+    return value
+  }
+  return {check,cached,resumeTime,freshFor}
+})()
+
+function watchStats(panel) {
+  const list = panel.previousElementSibling
+  const status = panel.querySelector('span')
+  const button = panel.querySelector('button')
+  let checked = 0, next = 0, busy = false, failed = false, timer
+  function update(label,text) {
+    if (!text) return
+    let term = [...list.querySelectorAll('dt')].find(el=>el.textContent===label)
+    if (!term) {
+      const row = document.createElement('div')
+      term = document.createElement('dt')
+      term.textContent=label
+      row.append(term,document.createElement('dd'))
+      list.append(row)
+    }
+    term.nextElementSibling.textContent=text
+  }
+  function paint() {
+    const now = Date.now()
+    const paused = repoStats.resumeTime()>now
+    const age = checked ? 'Checked '+Math.floor((now-checked)/1000)+'s ago' : 'Saved counts'
+    status.textContent = busy ? 'Checking…' : age+(paused?' · Rate limited':failed?' · Refresh unavailable':'')
+    button.hidden = !failed || paused
+    button.disabled = busy
+  }
+  async function tick() {
+    if (document.hidden || busy) return
+    if (Date.now()<next || repoStats.resumeTime()>Date.now()) return paint()
+    busy=true
+    paint()
+    try {
+      const data=await repoStats.check(panel.dataset.repo)
+      if (!data) throw Error('Unavailable')
+      for (const [label,value] of [['Stars',data.stars],['Forks',data.forks],['Issues + PRs',data.issues]]) {
+        if (Number.isSafeInteger(value) && value>=0) update(label,value.toLocaleString('en'))
+      }
+      if (typeof data.pushed==='string' && /^\d{4}-\d\d-\d\dT/.test(data.pushed)) update('Last push',data.pushed.slice(0,10))
+      checked=data.at
+      next=checked+repoStats.freshFor
+      failed=false
+    } catch {
+      failed=true
+      next=Date.now()+repoStats.freshFor
+    } finally {busy=false;paint()}
+  }
+  function resume() {
+    clearInterval(timer)
+    if (document.hidden) return
+    tick()
+    timer=setInterval(tick,1000)
+  }
+  button.onclick=()=>{next=0;tick()}
+  document.addEventListener('visibilitychange',resume)
+  window.addEventListener('online',()=>{next=0;tick()})
+  window.addEventListener('pagehide',()=>clearInterval(timer))
+  window.addEventListener('pageshow',resume)
+  panel.hidden=false
+  resume()
+}
+if ($('.repoCheck') && location.protocol!=='file:') watchStats($('.repoCheck'))
+
 if ($('#grid')) setupDirectory()
 
 function setupDirectory() {
@@ -9,7 +112,7 @@ function setupDirectory() {
   const sortPills = [...document.querySelectorAll('.sortPill')]
   const quickPills = [...document.querySelectorAll('.quickPill')]
   let activeCat = ''
-  let activeSort = 'featured'
+  let activeSort = 'az'
   let activeQuick = ''
 
   function show() {
@@ -24,12 +127,18 @@ function setupDirectory() {
     for (const card of sorted) {
       const searchable = (card.dataset.search || '') + ' ' + card.textContent.toLowerCase()
       const matchesQuick = !activeQuick ||
-        (activeQuick === 'favorite' && card.dataset.favorite === '1') ||
         (activeQuick === 'direct' && card.dataset.direct === '1')
       card.hidden = (activeCat && activeCat !== card.dataset.category) ||
         !matchesQuick ||
         !words.every(word => searchable.includes(word))
       if (!card.hidden) count++
+    }
+    const link = $('#trendLink')
+    if (link) {
+      const url = new URL(link.href)
+      if (activeCat) url.searchParams.set('category',activeCat)
+      else url.searchParams.delete('category')
+      link.href=url.href
     }
     $('#grid').append(...sorted)
     $('#count').textContent = count+(count===1?' app':' apps')
@@ -45,7 +154,7 @@ function setupDirectory() {
     if (search.value.trim()) params.set('q', search.value.trim())
     if (activeCat) params.set('c', activeCat)
     if (activeQuick) params.set('f', activeQuick)
-    if (activeSort !== 'featured') params.set('s', activeSort)
+    if (activeSort !== 'az') params.set('s', activeSort)
     const qs = params.toString()
     const target = qs ? '#' + qs : location.pathname + location.search
     if (location.protocol !== 'file:') history.replaceState(null,'',target)
@@ -113,7 +222,7 @@ function setupDirectory() {
     search.value = ''
     activeCat = ''
     activeQuick = ''
-    activeSort = 'featured'
+    activeSort = 'az'
     syncPills()
     show()
     syncHash()
@@ -129,35 +238,37 @@ function setupDirectory() {
       setTimeout(() => { ignoreNextSlash = false }, 80)
     }
   })
+  const repos = cards.filter(card=>card.querySelector('.stars'))
+  const pathFor = card=>new URL(card.querySelector('.source').href).pathname.slice(1)
+  function applyCount(card,data) {
+    const stars=card.querySelector('.stars')
+    stars.querySelector('span').textContent = new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format(data.stars)
+    stars.title = data.stars.toLocaleString('en')+' GitHub stars · '+new Date(data.at).toLocaleString()
+    stars.setAttribute('aria-label',stars.title)
+    card.dataset.stars = data.stars
+  }
+  for (const card of repos) {
+    const data=repoStats.cached(pathFor(card))
+    if (data) applyCount(card,data)
+  }
   $('#refresh').onclick = async () => {
     const button = $('#refresh')
     button.disabled = true
-    const pending = cards.filter(card=>card.querySelector('.stars'))
-    const total = pending.length
+    const pending = repos.filter(card=>!card.hidden)
     let updated = 0
-    $('#result').textContent = 'Checking GitHub…'
-    async function worker() {
-      while (pending.length) {
-        const card = pending.shift()
-        const stars = card.querySelector('.stars')
-        try {
-          const path = new URL(card.querySelector('.source').href).pathname
-          const response = await fetch('https://api.github.com/repos'+path,{signal:AbortSignal.timeout(9000),cache:'no-store'})
-          if (response.status === 403 || response.status === 429) pending.length=0
-          if (!response.ok) continue
-          const n = (await response.json()).stargazers_count
-          if (!Number.isSafeInteger(n)) continue
-          stars.querySelector('span').textContent = new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format(n)
-          stars.title = n.toLocaleString('en')+' GitHub stars · '+new Date().toLocaleString()
-          stars.setAttribute('aria-label',stars.title)
-          card.dataset.stars = n
-          updated++
-        } catch { /* Keep the previous count when GitHub is unavailable. */ }
-      }
+    for (const card of pending) {
+      if (repoStats.resumeTime()>Date.now() || document.hidden) break
+      $('#result').textContent = 'Checking GitHub… '+updated+' of '+pending.length
+      try {
+        const data=await repoStats.check(pathFor(card))
+        if (!data) continue
+        applyCount(card,data)
+        updated++
+      } catch { /* Keep the last known count. */ }
     }
-    await Promise.all([worker(),worker(),worker()])
-    $('#result').textContent = 'Updated '+updated+' of '+total+' repositories at '+new Date().toLocaleTimeString()+
-      (updated<total?'. Unavailable counts left unchanged.':'')
+    $('#result').textContent = 'Updated '+updated+' of '+pending.length+' matching repositories.'+
+      (repoStats.resumeTime()>Date.now()?' GitHub rate limit reached.':'')+
+      (updated<pending.length?' Other counts left unchanged.':'')
     button.disabled = false
     show()
   }
@@ -253,14 +364,57 @@ theme.onclick = () => {
   applyTheme(dark)
   try { localStorage.setItem('openshelf-theme',dark?'dark':'light') } catch {}
 }
+function setupTrends(picker) {
+  const os = $('#chartOS'), group = $('#chartGroup'), more = $('#chartMore')
+  const items = [...document.querySelectorAll('#trending li')]
+  const params = new URLSearchParams(location.search)
+  let expanded = false
+  function render() {
+    const list = items.filter(row=>row.dataset.os===os.value && (!group.value || row.dataset.group===group.value))
+    const visible = expanded ? list : list.slice(0,5)
+    for (const row of items) row.hidden = !visible.includes(row)
+    let rank = 0
+    visible.forEach((row,i)=>{
+      const bar = row.querySelector('progress')
+      bar.max = visible[0].querySelector('progress').value
+      if (!i || bar.value !== visible[i-1].querySelector('progress').value) rank=i+1
+      row.querySelector('.position').textContent=String(rank).padStart(2,'0')
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const options = {duration:370,delay:Math.min(i,6)*47,fill:'backwards',easing:'ease-out'}
+        row.animate([{opacity:0,transform:'translateY(9px)'},{opacity:1,transform:'none'}],options)
+        bar.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],options)
+      }
+    })
+    $('#noGain').hidden = !!list.length
+    $('#chartCount').textContent = visible.length+' of '+list.length+' apps'
+    more.hidden = list.length<=5
+    more.textContent = expanded ? 'Show less' : 'Show all '+list.length
+    more.setAttribute('aria-expanded',String(expanded))
+  }
+  function loadPlatform(id,category='') {
+    os.value=id
+    if (!os.value) os.value=picker.value
+    const groups = new Set(JSON.parse($('#trending').dataset.groups)[os.value])
+    group.replaceChildren(new Option('All categories',''), ...[...groups].sort().map(g=>new Option(g,g)))
+    if (groups.has(category)) group.value=category
+    expanded=false
+    render()
+  }
+  loadPlatform(params.get('platform')||picker.value,params.get('category'))
+  picker.addEventListener('change',()=>loadPlatform(picker.value))
+  os.onchange=()=>loadPlatform(os.value)
+  group.onchange=()=>{expanded=false;render()}
+  more.onclick=()=>{expanded=!expanded;render(); if (!expanded) $('#trending').scrollIntoView()}
+}
 if ($('#find')) {
   const picker = $('#find select')
   const query = $('#find input')
   const quickBox = $('#quickResults')
   let catalogCache = null
   picker.value = /Android/i.test(navigator.userAgent)?'android':/iPhone|iPad|iPod/i.test(navigator.userAgent)?'ios':/Mac/i.test(navigator.platform)?(navigator.maxTouchPoints>1?'ios':'macos'):'windows'
+  if ($('#trending')) setupTrends(picker)
   function updateShelf() {
-    document.querySelectorAll('[data-picks]').forEach(row=>row.hidden=row.dataset.picks!==picker.value)
+    document.querySelectorAll('[data-shelf]').forEach(row=>row.hidden=row.dataset.shelf!==picker.value)
     $('.shelfTitle span').textContent=picker.selectedOptions[0].textContent
     $('#browse').href=picker.value+'/index.html'
     const samples={windows:['video','files','education'],android:['music','workouts','education'],ios:['maps','workouts','reading'],macos:['windows','clipboard','education']}

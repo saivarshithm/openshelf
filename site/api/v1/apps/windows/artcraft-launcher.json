@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/artcraft-launcher.png",
   "logo": {
     "width": 256,
@@ -104,18 +103,18 @@
   },
   "related": [
     {
-      "id": "windows/sharex",
-      "name": "ShareX",
-      "category": "Utilities",
-      "profileUrl": "windows/sharex.html",
-      "apiUrl": "api/v1/apps/windows/sharex.json"
-    },
-    {
       "id": "windows/7zip",
       "name": "7-Zip",
       "category": "Utilities",
       "profileUrl": "windows/7zip.html",
       "apiUrl": "api/v1/apps/windows/7zip.json"
+    },
+    {
+      "id": "windows/flameshot",
+      "name": "Flameshot",
+      "category": "Utilities",
+      "profileUrl": "windows/flameshot.html",
+      "apiUrl": "api/v1/apps/windows/flameshot.json"
     },
     {
       "id": "windows/powertoys",

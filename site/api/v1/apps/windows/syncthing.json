@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/syncthing.png",
   "logo": {
     "width": 128,
@@ -76,13 +75,6 @@
   },
   "related": [
     {
-      "id": "windows/localsend",
-      "name": "LocalSend",
-      "category": "Files",
-      "profileUrl": "windows/localsend.html",
-      "apiUrl": "api/v1/apps/windows/localsend.json"
-    },
-    {
       "id": "windows/arke",
       "name": "Arke",
       "category": "Files",
@@ -90,11 +82,18 @@
       "apiUrl": "api/v1/apps/windows/arke.json"
     },
     {
-      "id": "windows/obs",
-      "name": "OBS Studio",
-      "category": "Media",
-      "profileUrl": "windows/obs.html",
-      "apiUrl": "api/v1/apps/windows/obs.json"
+      "id": "windows/localsend",
+      "name": "LocalSend",
+      "category": "Files",
+      "profileUrl": "windows/localsend.html",
+      "apiUrl": "api/v1/apps/windows/localsend.json"
+    },
+    {
+      "id": "windows/7zip",
+      "name": "7-Zip",
+      "category": "Utilities",
+      "profileUrl": "windows/7zip.html",
+      "apiUrl": "api/v1/apps/windows/7zip.json"
     }
   ],
   "alsoOn": []

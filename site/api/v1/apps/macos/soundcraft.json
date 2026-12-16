@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/soundcraft.png",
   "logo": {
     "width": 256,
@@ -77,11 +76,11 @@
   },
   "related": [
     {
-      "id": "macos/iina",
-      "name": "IINA",
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
       "category": "Media",
-      "profileUrl": "macos/iina.html",
-      "apiUrl": "api/v1/apps/macos/iina.json"
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
     },
     {
       "id": "macos/filmcraft",
@@ -91,11 +90,11 @@
       "apiUrl": "api/v1/apps/macos/filmcraft.json"
     },
     {
-      "id": "macos/effectcraft",
-      "name": "EffectCraft",
+      "id": "macos/iina",
+      "name": "IINA",
       "category": "Media",
-      "profileUrl": "macos/effectcraft.html",
-      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
     }
   ],
   "alsoOn": [

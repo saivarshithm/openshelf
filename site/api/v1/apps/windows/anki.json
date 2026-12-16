@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/anki.png",
   "logo": {
     "width": 256,
@@ -85,11 +84,11 @@
       "apiUrl": "api/v1/apps/windows/zotero.json"
     },
     {
-      "id": "windows/obs",
-      "name": "OBS Studio",
-      "category": "Media",
-      "profileUrl": "windows/obs.html",
-      "apiUrl": "api/v1/apps/windows/obs.json"
+      "id": "windows/7zip",
+      "name": "7-Zip",
+      "category": "Utilities",
+      "profileUrl": "windows/7zip.html",
+      "apiUrl": "api/v1/apps/windows/7zip.json"
     }
   ],
   "alsoOn": [

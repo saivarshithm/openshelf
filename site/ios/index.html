@@ -54,189 +54,19 @@
 <button class="primary suggest"><svg><use href="#plus"/></svg>Suggest an app</button>
 </nav></header>
 <main>
-    <div class="strip"><a href="../index.html#platforms">← Platform index</a><span>iOS directory</span></div>
+    <div class="strip"><a href="../index.html#platforms">← Platform index</a><a id="trendLink" href="../index.html?platform=ios#trending">Trending on iOS ↗</a></div>
     <section class="hero"><div><h1>iOS apps</h1><p>Open-source apps for iPhone and iPad.</p></div>
     <img src="../assets/ios.svg" alt=""></section>
     <div class="bar">
     <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search iOS apps" placeholder="Search name, license, language, or topic…" autocomplete="off"><button type="button" id="clearInput" hidden aria-label="Clear search">×</button><kbd>/</kbd></label>
-    <div class="sortPills" role="group" aria-label="Sort apps"><button type="button" class="sortPill" data-sort="featured" aria-pressed="true">Featured</button><button type="button" class="sortPill" data-sort="stars" aria-pressed="false">Most stars</button><button type="button" class="sortPill" data-sort="az" aria-pressed="false">Name A–Z</button><button type="button" class="sortPill" data-sort="za" aria-pressed="false">Name Z–A</button></div>
+    <div class="sortPills" role="group" aria-label="Sort apps"><button type="button" class="sortPill" data-sort="az" aria-pressed="true">Name A–Z</button><button type="button" class="sortPill" data-sort="za" aria-pressed="false">Name Z–A</button><button type="button" class="sortPill" data-sort="stars" aria-pressed="false">Most stars</button></div>
     </div>
     <div class="filterRow"><div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (12)</button><button type="button" class="catPill" data-cat="Communication" aria-pressed="false">Communication (2)</button><button type="button" class="catPill" data-cat="Development" aria-pressed="false">Development (1)</button><button type="button" class="catPill" data-cat="Education" aria-pressed="false">Education (1)</button><button type="button" class="catPill" data-cat="Files" aria-pressed="false">Files (2)</button><button type="button" class="catPill" data-cat="Fitness" aria-pressed="false">Fitness (1)</button><button type="button" class="catPill" data-cat="Graphics" aria-pressed="false">Graphics (1)</button><button type="button" class="catPill" data-cat="News" aria-pressed="false">News (1)</button><button type="button" class="catPill" data-cat="Reference" aria-pressed="false">Reference (1)</button><button type="button" class="catPill" data-cat="Security" aria-pressed="false">Security (1)</button><button type="button" class="catPill" data-cat="Travel" aria-pressed="false">Travel (1)</button></div><div class="quickPills" role="group" aria-label="Quick filters"><button type="button" class="quickPill" data-quick="direct" aria-pressed="false"><svg aria-hidden="true"><use href="#down"/></svg>Direct installer</button></div></div>
     <div class="summary"><output id="count" aria-live="polite">12 apps</output>
     <details><summary>Checked 2026-12-16 / GitHub stars</summary>
-    <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
+    <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refresh checks matching GitHub repositories and reuses results for 90 seconds.</p>
     <button type="button" id="refresh"><svg aria-hidden="true"><use href="#refreshIcon"/></svg>Refresh GitHub stars</button><output id="result"></output></details></div>
-    <div id="grid"><article id="app-opengym" data-category="Fitness" data-stars="26808" data-name="openGym" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="opengym fitness plan workouts and log sets, reps and weights offline, with optional self-hosted sync. agpl-3.0 javascript app store apple-watch bodyweight docker fitness fitness-tracker gym health ios mcp nodejs passkeys progressive-web-applications pwa react self-hosted self-hosting vite webauthn weightlifting workout-tracker open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="opengym.html" aria-label="openGym details"><img src="../icons/opengym.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="opengym.html">openGym</a></h2>
-        <div class="category">Fitness</div>
-      </div>
-      <a class="stars" href="https://github.com/DuarteSantos8/openGym/stargazers" title="26,808 GitHub stars as of 2026-12-16" aria-label="26,808 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>26.8K*</span></a>
-    </div>
-    <p class="cardDesc">Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="opengym.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/DuarteSantos8/openGym" class="source" aria-label="openGym source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/app/id6822275400" aria-label="openGym · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-netnewswire" data-category="News" data-stars="10619" data-name="NetNewsWire" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="netnewswire news follow rss feeds, save stories and read downloaded articles offline on iphone or ipad. mit swift app store feed-reader ios json-feed macos rss rss-feed-reader rss-reader open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="netnewswire.html" aria-label="NetNewsWire details"><img src="../icons/netnewswire.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="netnewswire.html">NetNewsWire</a></h2>
-        <div class="category">News</div>
-      </div>
-      <a class="stars" href="https://github.com/Ranchero-Software/NetNewsWire/stargazers" title="10,619 GitHub stars as of 2026-12-16" aria-label="10,619 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>10.6K*</span></a>
-    </div>
-    <p class="cardDesc">Follow RSS feeds, save stories and read downloaded articles offline on iPhone or iPad.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="netnewswire.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/Ranchero-Software/NetNewsWire" class="source" aria-label="NetNewsWire source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/app/id1480640210" aria-label="NetNewsWire · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-wikipedia" data-category="Reference" data-stars="3489" data-name="Wikipedia" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="wikipedia reference save articles to reading lists, switch languages and look up nearby places. mit swift app store objective-c swift wikipedia open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="wikipedia.html" aria-label="Wikipedia details"><img src="../icons/wikipedia.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="wikipedia.html">Wikipedia</a></h2>
-        <div class="category">Reference</div>
-      </div>
-      <a class="stars" href="https://github.com/wikimedia/wikipedia-ios/stargazers" title="3,489 GitHub stars as of 2026-12-16" aria-label="3,489 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>3.5K*</span></a>
-    </div>
-    <p class="cardDesc">Save articles to reading lists, switch languages and look up nearby places.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="wikipedia.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/wikimedia/wikipedia-ios" class="source" aria-label="Wikipedia source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/app/id324715238" aria-label="Wikipedia · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-organicmaps" data-category="Travel" data-stars="16344" data-name="Organic Maps" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="organic maps travel download maps before a trip and get walking, cycling or driving directions offline. apache-2.0 c++ app store android app cpp cyclists hacktoberfest hikers ios java maps mobile mobile-app navigation objective-c offline offline-maps openstreetmap privacy routing tourists travelers open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="organicmaps.html" aria-label="Organic Maps details"><img src="../icons/organicmaps.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="organicmaps.html">Organic Maps</a></h2>
-        <div class="category">Travel</div>
-      </div>
-      <a class="stars" href="https://github.com/organicmaps/organicmaps/stargazers" title="16,344 GitHub stars as of 2026-12-16" aria-label="16,344 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>16.3K*</span></a>
-    </div>
-    <p class="cardDesc">Download maps before a trip and get walking, cycling or driving directions offline.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="organicmaps.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/organicmaps/organicmaps" class="source" aria-label="Organic Maps source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/app/id1567437057" aria-label="Organic Maps · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-mastodon" data-category="Communication" data-stars="2287" data-name="Mastodon" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="mastodon communication follow people across servers, browse timelines and post photos from your phone. gpl-3.0 swift app store ios mastodon open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="mastodon.html" aria-label="Mastodon details"><img src="../icons/mastodon.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="mastodon.html">Mastodon</a></h2>
-        <div class="category">Communication</div>
-      </div>
-      <a class="stars" href="https://github.com/mastodon/mastodon-ios/stargazers" title="2,287 GitHub stars as of 2026-12-16" aria-label="2,287 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>2.3K*</span></a>
-    </div>
-    <p class="cardDesc">Follow people across servers, browse timelines and post photos from your phone.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="mastodon.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/mastodon/mastodon-ios" class="source" aria-label="Mastodon source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/us/app/mastodon/id1571998974" aria-label="Mastodon · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-nextcloud" data-category="Files" data-stars="2585" data-name="Nextcloud" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="nextcloud files back up camera photos and browse files on your own nextcloud server. gpl-3.0 swift app store hacktoberfest ios nextcloud open-source open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="nextcloud.html" aria-label="Nextcloud details"><img src="../icons/nextcloud.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="nextcloud.html">Nextcloud</a></h2>
-        <div class="category">Files</div>
-      </div>
-      <a class="stars" href="https://github.com/nextcloud/ios/stargazers" title="2,585 GitHub stars as of 2026-12-16" aria-label="2,585 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>2.6K*</span></a>
-    </div>
-    <p class="cardDesc">Back up camera photos and browse files on your own Nextcloud server.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="nextcloud.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/nextcloud/ios" class="source" aria-label="Nextcloud source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/app/id1125420102" aria-label="Nextcloud · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-kiwix" data-category="Education" data-stars="-1" data-name="Kiwix" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="kiwix education read wikipedia, medical references and study guides offline on iphone and ipad. gpl-3.0  app store  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="kiwix.html" aria-label="Kiwix details"><img src="../icons/kiwix.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="kiwix.html">Kiwix</a></h2>
-        <div class="category">Education</div>
-      </div>
-      <a class="stars" href="https://github.com/kiwix/kiwix-apple/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—*</span></a>
-    </div>
-    <p class="cardDesc">Read Wikipedia, medical references and study guides offline on iPhone and iPad.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="kiwix.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/kiwix/kiwix-apple" class="source" aria-label="Kiwix source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/app/kiwix/id997079563" aria-label="Kiwix · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-flectar" data-category="Communication" data-stars="-1" data-name="Flectar Mail" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="flectar mail communication check email, calendar and contacts in a fast native rust client for iphone and ipad. agpl-3.0  ipa  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="flectar.html" aria-label="Flectar Mail details"><img src="../icons/flectar.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="flectar.html">Flectar Mail</a></h2>
-        <div class="category">Communication</div>
-      </div>
-      <a class="stars" href="https://github.com/flectar/mail/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Check email, calendar and contacts in a fast native Rust client for iPhone and iPad.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="flectar.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/flectar/mail" class="source" aria-label="Flectar Mail source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa" aria-label="Flectar Mail · IPA"><svg aria-hidden="true"><use href="#down"/></svg>IPA</a>
-    </div>
-  </article>
-<article id="app-opencode" data-category="Development" data-stars="-1" data-name="OpenCode" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="opencode development monitor coding sessions, review diffs and message opencode agents from iphone or ipad. mit  app store  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="opencode.html" aria-label="OpenCode details"><img src="../icons/opencode.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="opencode.html">OpenCode</a></h2>
-        <div class="category">Development</div>
-      </div>
-      <a class="stars" href="https://github.com/anomalyco/opencode/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Monitor coding sessions, review diffs and message OpenCode agents from iPhone or iPad.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="opencode.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/anomalyco/opencode" class="source" aria-label="OpenCode source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/us/app/opencode/id6788226734" aria-label="OpenCode · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-localsend" data-category="Files" data-stars="-1" data-name="LocalSend" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="localsend files send photos and files offline over wi-fi between iphone, android and desktop devices. apache-2.0  app store  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="localsend.html" aria-label="LocalSend details"><img src="../icons/localsend.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="localsend.html">LocalSend</a></h2>
-        <div class="category">Files</div>
-      </div>
-      <a class="stars" href="https://github.com/localsend/localsend/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Send photos and files offline over Wi-Fi between iPhone, Android and desktop devices.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="localsend.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/localsend/localsend" class="source" aria-label="LocalSend source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/app/localsend/id1661733229" aria-label="LocalSend · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-bitwarden" data-category="Security" data-stars="-1" data-name="Bitwarden" data-favorite="0" data-direct="0" data-tags="open-source free paid" data-search="bitwarden security autofill logins, passkeys and encrypted notes securely on iphone and ipad. gpl-3.0  app store  open source free paid ">
+    <div id="grid"><article id="app-bitwarden" data-category="Security" data-stars="-1" data-name="Bitwarden" data-direct="0" data-tags="open-source free paid" data-search="bitwarden security autofill logins, passkeys and encrypted notes securely on iphone and ipad. gpl-3.0  app store  open source free paid">
     <div class="identity">
       <a class="logo logoFrame" href="bitwarden.html" aria-label="Bitwarden details"><img src="../icons/bitwarden.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -253,7 +83,7 @@
       <a class="download" href="https://apps.apple.com/app/bitwarden-password-manager/id1137397744" aria-label="Bitwarden · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
     </div>
   </article>
-<article id="app-ente" data-category="Graphics" data-stars="-1" data-name="Ente Photos" data-favorite="0" data-direct="0" data-tags="open-source free paid" data-search="ente photos graphics back up and browse end-to-end encrypted photos and albums across iphone and desktop. agpl-3.0  app store  open source free paid ">
+<article id="app-ente" data-category="Graphics" data-stars="-1" data-name="Ente Photos" data-direct="0" data-tags="open-source free paid" data-search="ente photos graphics back up and browse end-to-end encrypted photos and albums across iphone and desktop. agpl-3.0  app store  open source free paid">
     <div class="identity">
       <a class="logo logoFrame" href="ente.html" aria-label="Ente Photos details"><img src="../icons/ente.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -269,6 +99,176 @@
       <div class="actionLinks"><a class="readMore" href="ente.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/ente-io/ente" class="source" aria-label="Ente Photos source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
       <a class="download" href="https://apps.apple.com/app/ente-photos/id1542026904" aria-label="Ente Photos · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
     </div>
+  </article>
+<article id="app-flectar" data-category="Communication" data-stars="-1" data-name="Flectar Mail" data-direct="1" data-tags="open-source free" data-search="flectar mail communication check email, calendar and contacts in a fast native rust client for iphone and ipad. agpl-3.0  ipa  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="flectar.html" aria-label="Flectar Mail details"><img src="../icons/flectar.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="flectar.html">Flectar Mail</a></h2>
+        <div class="category">Communication</div>
+      </div>
+      <a class="stars" href="https://github.com/flectar/mail/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Check email, calendar and contacts in a fast native Rust client for iPhone and iPad.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="flectar.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/flectar/mail" class="source" aria-label="Flectar Mail source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa" aria-label="Flectar Mail · IPA"><svg aria-hidden="true"><use href="#down"/></svg>IPA</a>
+    </div>
+  </article>
+<article id="app-kiwix" data-category="Education" data-stars="-1" data-name="Kiwix" data-direct="0" data-tags="open-source free" data-search="kiwix education read wikipedia, medical references and study guides offline on iphone and ipad. gpl-3.0  app store  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="kiwix.html" aria-label="Kiwix details"><img src="../icons/kiwix.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="kiwix.html">Kiwix</a></h2>
+        <div class="category">Education</div>
+      </div>
+      <a class="stars" href="https://github.com/kiwix/kiwix-apple/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—*</span></a>
+    </div>
+    <p class="cardDesc">Read Wikipedia, medical references and study guides offline on iPhone and iPad.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="kiwix.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/kiwix/kiwix-apple" class="source" aria-label="Kiwix source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/app/kiwix/id997079563" aria-label="Kiwix · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
+  </article>
+<article id="app-localsend" data-category="Files" data-stars="-1" data-name="LocalSend" data-direct="0" data-tags="open-source free" data-search="localsend files send photos and files offline over wi-fi between iphone, android and desktop devices. apache-2.0  app store  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="localsend.html" aria-label="LocalSend details"><img src="../icons/localsend.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="localsend.html">LocalSend</a></h2>
+        <div class="category">Files</div>
+      </div>
+      <a class="stars" href="https://github.com/localsend/localsend/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Send photos and files offline over Wi-Fi between iPhone, Android and desktop devices.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="localsend.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/localsend/localsend" class="source" aria-label="LocalSend source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/app/localsend/id1661733229" aria-label="LocalSend · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
+  </article>
+<article id="app-mastodon" data-category="Communication" data-stars="2287" data-name="Mastodon" data-direct="0" data-tags="open-source free" data-search="mastodon communication follow people across servers, browse timelines and post photos from your phone. gpl-3.0 swift app store ios mastodon open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="mastodon.html" aria-label="Mastodon details"><img src="../icons/mastodon.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="mastodon.html">Mastodon</a></h2>
+        <div class="category">Communication</div>
+      </div>
+      <a class="stars" href="https://github.com/mastodon/mastodon-ios/stargazers" title="2,287 GitHub stars as of 2026-12-16" aria-label="2,287 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>2.3K*</span></a>
+    </div>
+    <p class="cardDesc">Follow people across servers, browse timelines and post photos from your phone.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="mastodon.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/mastodon/mastodon-ios" class="source" aria-label="Mastodon source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/us/app/mastodon/id1571998974" aria-label="Mastodon · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
+  </article>
+<article id="app-netnewswire" data-category="News" data-stars="10619" data-name="NetNewsWire" data-direct="0" data-tags="open-source free" data-search="netnewswire news follow rss feeds, save stories and read downloaded articles offline on iphone or ipad. mit swift app store feed-reader ios json-feed macos rss rss-feed-reader rss-reader open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="netnewswire.html" aria-label="NetNewsWire details"><img src="../icons/netnewswire.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="netnewswire.html">NetNewsWire</a></h2>
+        <div class="category">News</div>
+      </div>
+      <a class="stars" href="https://github.com/Ranchero-Software/NetNewsWire/stargazers" title="10,619 GitHub stars as of 2026-12-16" aria-label="10,619 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>10.6K*</span></a>
+    </div>
+    <p class="cardDesc">Follow RSS feeds, save stories and read downloaded articles offline on iPhone or iPad.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="netnewswire.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/Ranchero-Software/NetNewsWire" class="source" aria-label="NetNewsWire source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/app/id1480640210" aria-label="NetNewsWire · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
+  </article>
+<article id="app-nextcloud" data-category="Files" data-stars="2585" data-name="Nextcloud" data-direct="0" data-tags="open-source free" data-search="nextcloud files back up camera photos and browse files on your own nextcloud server. gpl-3.0 swift app store hacktoberfest ios nextcloud open-source open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="nextcloud.html" aria-label="Nextcloud details"><img src="../icons/nextcloud.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="nextcloud.html">Nextcloud</a></h2>
+        <div class="category">Files</div>
+      </div>
+      <a class="stars" href="https://github.com/nextcloud/ios/stargazers" title="2,585 GitHub stars as of 2026-12-16" aria-label="2,585 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>2.6K*</span></a>
+    </div>
+    <p class="cardDesc">Back up camera photos and browse files on your own Nextcloud server.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="nextcloud.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/nextcloud/ios" class="source" aria-label="Nextcloud source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/app/id1125420102" aria-label="Nextcloud · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
+  </article>
+<article id="app-opencode" data-category="Development" data-stars="-1" data-name="OpenCode" data-direct="0" data-tags="open-source free" data-search="opencode development monitor coding sessions, review diffs and message opencode agents from iphone or ipad. mit  app store  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="opencode.html" aria-label="OpenCode details"><img src="../icons/opencode.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="opencode.html">OpenCode</a></h2>
+        <div class="category">Development</div>
+      </div>
+      <a class="stars" href="https://github.com/anomalyco/opencode/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Monitor coding sessions, review diffs and message OpenCode agents from iPhone or iPad.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="opencode.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/anomalyco/opencode" class="source" aria-label="OpenCode source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/us/app/opencode/id6788226734" aria-label="OpenCode · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
+  </article>
+<article id="app-opengym" data-category="Fitness" data-stars="26808" data-name="openGym" data-direct="0" data-tags="open-source free" data-search="opengym fitness plan workouts and log sets, reps and weights offline, with optional self-hosted sync. agpl-3.0 javascript app store apple-watch bodyweight docker fitness fitness-tracker gym health ios mcp nodejs passkeys progressive-web-applications pwa react self-hosted self-hosting vite webauthn weightlifting workout-tracker open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="opengym.html" aria-label="openGym details"><img src="../icons/opengym.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="opengym.html">openGym</a></h2>
+        <div class="category">Fitness</div>
+      </div>
+      <a class="stars" href="https://github.com/DuarteSantos8/openGym/stargazers" title="26,808 GitHub stars as of 2026-12-16" aria-label="26,808 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>26.8K*</span></a>
+    </div>
+    <p class="cardDesc">Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="opengym.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/DuarteSantos8/openGym" class="source" aria-label="openGym source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/app/id6822275400" aria-label="openGym · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
+  </article>
+<article id="app-organicmaps" data-category="Travel" data-stars="16344" data-name="Organic Maps" data-direct="0" data-tags="open-source free" data-search="organic maps travel download maps before a trip and get walking, cycling or driving directions offline. apache-2.0 c++ app store android app cpp cyclists hacktoberfest hikers ios java maps mobile mobile-app navigation objective-c offline offline-maps openstreetmap privacy routing tourists travelers open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="organicmaps.html" aria-label="Organic Maps details"><img src="../icons/organicmaps.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="organicmaps.html">Organic Maps</a></h2>
+        <div class="category">Travel</div>
+      </div>
+      <a class="stars" href="https://github.com/organicmaps/organicmaps/stargazers" title="16,344 GitHub stars as of 2026-12-16" aria-label="16,344 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>16.3K*</span></a>
+    </div>
+    <p class="cardDesc">Download maps before a trip and get walking, cycling or driving directions offline.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="organicmaps.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/organicmaps/organicmaps" class="source" aria-label="Organic Maps source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/app/id1567437057" aria-label="Organic Maps · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
+  </article>
+<article id="app-wikipedia" data-category="Reference" data-stars="3489" data-name="Wikipedia" data-direct="0" data-tags="open-source free" data-search="wikipedia reference save articles to reading lists, switch languages and look up nearby places. mit swift app store objective-c swift wikipedia open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="wikipedia.html" aria-label="Wikipedia details"><img src="../icons/wikipedia.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="wikipedia.html">Wikipedia</a></h2>
+        <div class="category">Reference</div>
+      </div>
+      <a class="stars" href="https://github.com/wikimedia/wikipedia-ios/stargazers" title="3,489 GitHub stars as of 2026-12-16" aria-label="3,489 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>3.5K*</span></a>
+    </div>
+    <p class="cardDesc">Save articles to reading lists, switch languages and look up nearby places.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="wikipedia.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/wikimedia/wikipedia-ios" class="source" aria-label="Wikipedia source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/app/id324715238" aria-label="Wikipedia · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
   </article></div>
     <div hidden id="empty"><h2>No matching apps</h2><p>Try another search or recommend an app for iOS.</p><div class="buttons"><button type="button" id="clear">Clear search and filters</button><button type="button" class="suggest outline">Suggest an app</button></div></div>
     <p class="hint">Check device compatibility on the app’s website before downloading. <a href="../terms.html#distribution">Download policies</a></p></main>
@@ -279,6 +279,7 @@
   </div>
   <div class="footerLinks">
     <a href="../contributors.html">Contributors</a>
+    <a href="https://github.com/saivarshithm/openshelf/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a>
     <button type="button" class="footerLink aboutTrigger">About</button>
     <a href="../terms.html">Terms &amp; policies</a>
     <a href="../privacy.html">Privacy</a>

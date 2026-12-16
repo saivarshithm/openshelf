@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/craft-anything.png",
   "logo": {
     "width": 256,
@@ -77,25 +76,25 @@
   },
   "related": [
     {
-      "id": "windows/zed",
-      "name": "Zed",
+      "id": "windows/alacritty",
+      "name": "Alacritty",
       "category": "Development",
-      "profileUrl": "windows/zed.html",
-      "apiUrl": "api/v1/apps/windows/zed.json"
+      "profileUrl": "windows/alacritty.html",
+      "apiUrl": "api/v1/apps/windows/alacritty.json"
     },
     {
-      "id": "windows/vscodium",
-      "name": "VSCodium",
+      "id": "windows/dbeaver",
+      "name": "DBeaver Community",
       "category": "Development",
-      "profileUrl": "windows/vscodium.html",
-      "apiUrl": "api/v1/apps/windows/vscodium.json"
+      "profileUrl": "windows/dbeaver.html",
+      "apiUrl": "api/v1/apps/windows/dbeaver.json"
     },
     {
-      "id": "windows/notepad",
-      "name": "Notepad++",
+      "id": "windows/insomnia",
+      "name": "Insomnia",
       "category": "Development",
-      "profileUrl": "windows/notepad.html",
-      "apiUrl": "api/v1/apps/windows/notepad.json"
+      "profileUrl": "windows/insomnia.html",
+      "apiUrl": "api/v1/apps/windows/insomnia.json"
     }
   ],
   "alsoOn": [

@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/netnewswire.png",
   "logo": {
     "width": 1024,
@@ -91,25 +90,25 @@
   },
   "related": [
     {
-      "id": "ios/opengym",
-      "name": "openGym",
-      "category": "Fitness",
-      "profileUrl": "ios/opengym.html",
-      "apiUrl": "api/v1/apps/ios/opengym.json"
+      "id": "ios/bitwarden",
+      "name": "Bitwarden",
+      "category": "Security",
+      "profileUrl": "ios/bitwarden.html",
+      "apiUrl": "api/v1/apps/ios/bitwarden.json"
     },
     {
-      "id": "ios/wikipedia",
-      "name": "Wikipedia",
-      "category": "Reference",
-      "profileUrl": "ios/wikipedia.html",
-      "apiUrl": "api/v1/apps/ios/wikipedia.json"
+      "id": "ios/ente",
+      "name": "Ente Photos",
+      "category": "Graphics",
+      "profileUrl": "ios/ente.html",
+      "apiUrl": "api/v1/apps/ios/ente.json"
     },
     {
-      "id": "ios/organicmaps",
-      "name": "Organic Maps",
-      "category": "Travel",
-      "profileUrl": "ios/organicmaps.html",
-      "apiUrl": "api/v1/apps/ios/organicmaps.json"
+      "id": "ios/flectar",
+      "name": "Flectar Mail",
+      "category": "Communication",
+      "profileUrl": "ios/flectar.html",
+      "apiUrl": "api/v1/apps/ios/flectar.json"
     }
   ],
   "alsoOn": []

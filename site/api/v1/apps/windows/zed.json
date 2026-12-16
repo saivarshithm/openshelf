@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": true,
   "logoUrl": "icons/zed.png",
   "logo": {
     "width": 64,
@@ -80,18 +79,18 @@
   },
   "related": [
     {
-      "id": "windows/vscodium",
-      "name": "VSCodium",
+      "id": "windows/alacritty",
+      "name": "Alacritty",
       "category": "Development",
-      "profileUrl": "windows/vscodium.html",
-      "apiUrl": "api/v1/apps/windows/vscodium.json"
+      "profileUrl": "windows/alacritty.html",
+      "apiUrl": "api/v1/apps/windows/alacritty.json"
     },
     {
-      "id": "windows/notepad",
-      "name": "Notepad++",
+      "id": "windows/craft-anything",
+      "name": "Craft Anything",
       "category": "Development",
-      "profileUrl": "windows/notepad.html",
-      "apiUrl": "api/v1/apps/windows/notepad.json"
+      "profileUrl": "windows/craft-anything.html",
+      "apiUrl": "api/v1/apps/windows/craft-anything.json"
     },
     {
       "id": "windows/dbeaver",

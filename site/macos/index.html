@@ -54,155 +54,19 @@
 <button class="primary suggest"><svg><use href="#plus"/></svg>Suggest an app</button>
 </nav></header>
 <main>
-    <div class="strip"><a href="../index.html#platforms">← Platform index</a><span>macOS directory</span></div>
+    <div class="strip"><a href="../index.html#platforms">← Platform index</a><a id="trendLink" href="../index.html?platform=macos#trending">Trending on macOS ↗</a></div>
     <section class="hero"><div><h1>macOS apps</h1><p>Free, open-source software for your Mac.</p></div>
     <img src="../assets/macos.svg" alt=""></section>
     <div class="bar">
     <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search macOS apps" placeholder="Search name, license, language, or topic…" autocomplete="off"><button type="button" id="clearInput" hidden aria-label="Clear search">×</button><kbd>/</kbd></label>
-    <div class="sortPills" role="group" aria-label="Sort apps"><button type="button" class="sortPill" data-sort="featured" aria-pressed="true">Featured</button><button type="button" class="sortPill" data-sort="stars" aria-pressed="false">Most stars</button><button type="button" class="sortPill" data-sort="az" aria-pressed="false">Name A–Z</button><button type="button" class="sortPill" data-sort="za" aria-pressed="false">Name Z–A</button></div>
+    <div class="sortPills" role="group" aria-label="Sort apps"><button type="button" class="sortPill" data-sort="az" aria-pressed="true">Name A–Z</button><button type="button" class="sortPill" data-sort="za" aria-pressed="false">Name Z–A</button><button type="button" class="sortPill" data-sort="stars" aria-pressed="false">Most stars</button></div>
     </div>
     <div class="filterRow"><div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (34)</button><button type="button" class="catPill" data-cat="Communication" aria-pressed="false">Communication (1)</button><button type="button" class="catPill" data-cat="Design &amp; 3D" aria-pressed="false">Design &amp; 3D (5)</button><button type="button" class="catPill" data-cat="Development" aria-pressed="false">Development (6)</button><button type="button" class="catPill" data-cat="Education" aria-pressed="false">Education (3)</button><button type="button" class="catPill" data-cat="Files" aria-pressed="false">Files (1)</button><button type="button" class="catPill" data-cat="Graphics" aria-pressed="false">Graphics (4)</button><button type="button" class="catPill" data-cat="Media" aria-pressed="false">Media (4)</button><button type="button" class="catPill" data-cat="Productivity" aria-pressed="false">Productivity (5)</button><button type="button" class="catPill" data-cat="Security" aria-pressed="false">Security (1)</button><button type="button" class="catPill" data-cat="Utilities" aria-pressed="false">Utilities (4)</button></div><div class="quickPills" role="group" aria-label="Quick filters"><button type="button" class="quickPill" data-quick="direct" aria-pressed="false"><svg aria-hidden="true"><use href="#down"/></svg>Direct installer</button></div></div>
     <div class="summary"><output id="count" aria-live="polite">34 apps</output>
     <details><summary>Checked 2026-12-16 / GitHub stars</summary>
-    <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
+    <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refresh checks matching GitHub repositories and reuses results for 90 seconds.</p>
     <button type="button" id="refresh"><svg aria-hidden="true"><use href="#refreshIcon"/></svg>Refresh GitHub stars</button><output id="result"></output></details></div>
-    <div id="grid"><article id="app-iina" data-category="Media" data-stars="47555" data-name="IINA" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="iina media play local videos and network streams with trackpad gestures and picture-in-picture. gpl-3.0 swift dmg hacktoberfest macos mpv swift video video-player open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="iina.html" aria-label="IINA details"><img src="../icons/iina.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="iina.html">IINA</a></h2>
-        <div class="category">Media</div>
-      </div>
-      <a class="stars" href="https://github.com/iina/iina/stargazers" title="47,555 GitHub stars as of 2026-12-16" aria-label="47,555 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>47.6K*</span></a>
-    </div>
-    <p class="cardDesc">Play local videos and network streams with trackpad gestures and picture-in-picture.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="iina.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/iina/iina" class="source" aria-label="IINA source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg" aria-label="IINA · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-rectangle" data-category="Utilities" data-stars="30517" data-name="Rectangle" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="rectangle utilities snap windows to halves, thirds or corners using keyboard shortcuts or drag targets. mit swift dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="rectangle.html" aria-label="Rectangle details"><img src="../icons/rectangle.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="rectangle.html">Rectangle</a></h2>
-        <div class="category">Utilities</div>
-      </div>
-      <a class="stars" href="https://github.com/rxhanson/Rectangle/stargazers" title="30,517 GitHub stars as of 2026-12-16" aria-label="30,517 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>30.5K*</span></a>
-    </div>
-    <p class="cardDesc">Snap windows to halves, thirds or corners using keyboard shortcuts or drag targets.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="rectangle.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/rxhanson/Rectangle" class="source" aria-label="Rectangle source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg" aria-label="Rectangle · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-maccy" data-category="Productivity" data-stars="22712" data-name="Maccy" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="maccy productivity search your clipboard history and paste earlier copies without leaving the keyboard. mit swift zip clipboard-manager maccy macos open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="maccy.html" aria-label="Maccy details"><img src="../icons/maccy.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="maccy.html">Maccy</a></h2>
-        <div class="category">Productivity</div>
-      </div>
-      <a class="stars" href="https://github.com/p0deje/Maccy/stargazers" title="22,712 GitHub stars as of 2026-12-16" aria-label="22,712 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>22.7K*</span></a>
-    </div>
-    <p class="cardDesc">Search your clipboard history and paste earlier copies without leaving the keyboard.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="maccy.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/p0deje/Maccy" class="source" aria-label="Maccy source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip" aria-label="Maccy · ZIP"><svg aria-hidden="true"><use href="#down"/></svg>ZIP</a>
-    </div>
-  </article>
-<article id="app-coteditor" data-category="Development" data-stars="8791" data-name="CotEditor" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="coteditor development edit plain text and code with syntax highlighting and encoding controls. apache-2.0 swift app store cocoa coteditor editor mac-app macos macos-app swift texteditor open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="coteditor.html" aria-label="CotEditor details"><img src="../icons/coteditor.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="coteditor.html">CotEditor</a></h2>
-        <div class="category">Development</div>
-      </div>
-      <a class="stars" href="https://github.com/coteditor/CotEditor/stargazers" title="8,791 GitHub stars as of 2026-12-16" aria-label="8,791 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>8.8K*</span></a>
-    </div>
-    <p class="cardDesc">Edit plain text and code with syntax highlighting and encoding controls.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="coteditor.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/coteditor/CotEditor" class="source" aria-label="CotEditor source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/us/app/coteditor/id1024640650" aria-label="CotEditor · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-stats" data-category="Utilities" data-stars="44062" data-name="Stats" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="stats utilities watch cpu load, memory pressure and battery levels from your menu bar. mit swift dmg battery bluetooth clock cpu disk fans gpu macos menubar monitor network sensors stats temperature open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="stats.html" aria-label="Stats details"><img src="../icons/stats.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="stats.html">Stats</a></h2>
-        <div class="category">Utilities</div>
-      </div>
-      <a class="stars" href="https://github.com/exelban/stats/stargazers" title="44,062 GitHub stars as of 2026-12-16" aria-label="44,062 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>44.1K*</span></a>
-    </div>
-    <p class="cardDesc">Watch CPU load, memory pressure and battery levels from your menu bar.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="stats.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/exelban/stats" class="source" aria-label="Stats source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg" aria-label="Stats · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-anki" data-category="Education" data-stars="-1" data-name="Anki" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="anki education remember facts, languages and exam material with spaced-repetition flashcards. agpl-3.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="anki.html" aria-label="Anki details"><img src="../icons/anki.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="anki.html">Anki</a></h2>
-        <div class="category">Education</div>
-      </div>
-      <a class="stars" href="https://github.com/ankitects/anki/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—*</span></a>
-    </div>
-    <p class="cardDesc">Remember facts, languages and exam material with spaced-repetition flashcards.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="anki.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/ankitects/anki" class="source" aria-label="Anki source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg" aria-label="Anki · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-zotero" data-category="Education" data-stars="-1" data-name="Zotero" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="zotero education collect research papers, organize citations and generate bibliographies offline. agpl-3.0  get app  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="zotero.html" aria-label="Zotero details"><img src="../icons/zotero.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="zotero.html">Zotero</a></h2>
-        <div class="category">Education</div>
-      </div>
-      <a class="stars" href="https://github.com/zotero/zotero/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—*</span></a>
-    </div>
-    <p class="cardDesc">Collect research papers, organize citations and generate bibliographies offline.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="zotero.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/zotero/zotero" class="source" aria-label="Zotero source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://www.zotero.org/download/" aria-label="Zotero · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
-    </div>
-  </article>
-<article id="app-kiwix" data-category="Education" data-stars="-1" data-name="Kiwix" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="kiwix education download wikipedia, textbooks and reference libraries for offline reading. gpl-3.0  app store  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="kiwix.html" aria-label="Kiwix details"><img src="../icons/kiwix.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="kiwix.html">Kiwix</a></h2>
-        <div class="category">Education</div>
-      </div>
-      <a class="stars" href="https://github.com/kiwix/kiwix-apple/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—*</span></a>
-    </div>
-    <p class="cardDesc">Download Wikipedia, textbooks and reference libraries for offline reading.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="kiwix.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/kiwix/kiwix-apple" class="source" aria-label="Kiwix source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://apps.apple.com/app/kiwix/id997079563" aria-label="Kiwix · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
-    </div>
-  </article>
-<article id="app-alttab" data-category="Utilities" data-stars="16657" data-name="AltTab" data-favorite="0" data-direct="1" data-tags="open-source free paid" data-search="alttab utilities windows-style alt-tab window switcher with live thumbnails for macos. gpl-3.0 swift zip alt-tab alttab expose macos mission-control task-switcher utility window-manager open source free paid ">
+    <div id="grid"><article id="app-alttab" data-category="Utilities" data-stars="16657" data-name="AltTab" data-direct="1" data-tags="open-source free paid" data-search="alttab utilities windows-style alt-tab window switcher with live thumbnails for macos. gpl-3.0 swift zip alt-tab alttab expose macos mission-control task-switcher utility window-manager open source free paid">
     <div class="identity">
       <a class="logo logoFrame" href="alttab.html" aria-label="AltTab details"><img src="../icons/alttab.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -219,245 +83,7 @@
       <a class="download" href="https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab-11.12.0.zip" aria-label="AltTab · ZIP"><svg aria-hidden="true"><use href="#down"/></svg>ZIP</a>
     </div>
   </article>
-<article id="app-flectar" data-category="Communication" data-stars="-1" data-name="Flectar Mail" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="flectar mail communication check email, calendar and contacts in a native rust and slint client with minimal memory use. agpl-3.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="flectar.html" aria-label="Flectar Mail details"><img src="../icons/flectar.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="flectar.html">Flectar Mail</a></h2>
-        <div class="category">Communication</div>
-      </div>
-      <a class="stars" href="https://github.com/flectar/mail/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Check email, calendar and contacts in a native Rust and Slint client with minimal memory use.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="flectar.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/flectar/mail" class="source" aria-label="Flectar Mail source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-macos-arm64.dmg" aria-label="Flectar Mail · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-ollama" data-category="Development" data-stars="-1" data-name="Ollama" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="ollama development download and run open-weight language models locally on macos. mit  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="ollama.html" aria-label="Ollama details"><img src="../icons/ollama.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="ollama.html">Ollama</a></h2>
-        <div class="category">Development</div>
-      </div>
-      <a class="stars" href="https://github.com/ollama/ollama/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Download and run open-weight language models locally on macOS.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="ollama.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/ollama/ollama" class="source" aria-label="Ollama source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://ollama.com/download/Ollama.dmg" aria-label="Ollama · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-artcraft-launcher" data-category="Utilities" data-stars="-1" data-name="ArtCraft Launcher" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="artcraft launcher utilities install, launch and update open-source creative tools in the artcraft suite from one place. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="artcraft-launcher.html" aria-label="ArtCraft Launcher details"><img src="../icons/artcraft-launcher.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="artcraft-launcher.html">ArtCraft Launcher</a></h2>
-        <div class="category">Utilities</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/craft-launcher/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Install, launch and update open-source creative tools in the ArtCraft suite from one place.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="artcraft-launcher.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/craft-launcher" class="source" aria-label="ArtCraft Launcher source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-macos-universal.dmg" aria-label="ArtCraft Launcher · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-opencode" data-category="Development" data-stars="-1" data-name="OpenCode" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="opencode development code alongside an open-source ai agent across repositories, terminals and local models. mit  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="opencode.html" aria-label="OpenCode details"><img src="../icons/opencode.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="opencode.html">OpenCode</a></h2>
-        <div class="category">Development</div>
-      </div>
-      <a class="stars" href="https://github.com/anomalyco/opencode/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Code alongside an open-source AI agent across repositories, terminals and local models.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="opencode.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/anomalyco/opencode" class="source" aria-label="OpenCode source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-mac-arm64.dmg" aria-label="OpenCode · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-ghostty" data-category="Development" data-stars="-1" data-name="Ghostty" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="ghostty development run a fast, native gpu-accelerated terminal emulator with platform-native macos ui. mit  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="ghostty.html" aria-label="Ghostty details"><img src="../icons/ghostty.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="ghostty.html">Ghostty</a></h2>
-        <div class="category">Development</div>
-      </div>
-      <a class="stars" href="https://github.com/ghostty-org/ghostty/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Run a fast, native GPU-accelerated terminal emulator with platform-native macOS UI.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="ghostty.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/ghostty-org/ghostty" class="source" aria-label="Ghostty source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://release.files.ghostty.org/1.4.0/Ghostty.dmg" aria-label="Ghostty · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-jan" data-category="Development" data-stars="-1" data-name="Jan" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="jan development run local ai models completely offline on apple silicon and intel macs. apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="jan.html" aria-label="Jan details"><img src="../icons/jan.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="jan.html">Jan</a></h2>
-        <div class="category">Development</div>
-      </div>
-      <a class="stars" href="https://github.com/janhq/jan/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Run local AI models completely offline on Apple Silicon and Intel Macs.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="jan.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/janhq/jan" class="source" aria-label="Jan source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_universal.dmg" aria-label="Jan · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-localsend" data-category="Files" data-stars="-1" data-name="LocalSend" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="localsend files share files offline over local wi-fi between mac, windows, ios and android. apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="localsend.html" aria-label="LocalSend details"><img src="../icons/localsend.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="localsend.html">LocalSend</a></h2>
-        <div class="category">Files</div>
-      </div>
-      <a class="stars" href="https://github.com/localsend/localsend/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Share files offline over local Wi-Fi between Mac, Windows, iOS and Android.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="localsend.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/localsend/localsend" class="source" aria-label="LocalSend source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg" aria-label="LocalSend · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-bitwarden" data-category="Security" data-stars="-1" data-name="Bitwarden" data-favorite="0" data-direct="1" data-tags="open-source free paid" data-search="bitwarden security store and autofill passwords, passkeys and secure notes across encrypted vaults. gpl-3.0  dmg  open source free paid ">
-    <div class="identity">
-      <a class="logo logoFrame" href="bitwarden.html" aria-label="Bitwarden details"><img src="../icons/bitwarden.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="bitwarden.html">Bitwarden</a></h2>
-        <div class="category">Security</div>
-      </div>
-      <a class="stars" href="https://github.com/bitwarden/clients/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Store and autofill passwords, passkeys and secure notes across encrypted vaults.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span><span class="tag"><svg aria-hidden="true"><use href="#tag-paid"/></svg>Paid</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="bitwarden.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/bitwarden/clients" class="source" aria-label="Bitwarden source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg" aria-label="Bitwarden · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-photocraft" data-category="Graphics" data-stars="-1" data-name="PhotoCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="photocraft graphics edit raster images with layers, masks, adjustment layers, filters and non-destructive tools. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="photocraft.html" aria-label="PhotoCraft details"><img src="../icons/photocraft.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="photocraft.html">PhotoCraft</a></h2>
-        <div class="category">Graphics</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/photocraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Edit raster images with layers, masks, adjustment layers, filters and non-destructive tools.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="photocraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/photocraft" class="source" aria-label="PhotoCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg" aria-label="PhotoCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-vectorcraft" data-category="Graphics" data-stars="-1" data-name="VectorCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="vectorcraft graphics create crisp vector illustrations, bezier paths, typography and scalable artwork natively in rust. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="vectorcraft.html" aria-label="VectorCraft details"><img src="../icons/vectorcraft.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="vectorcraft.html">VectorCraft</a></h2>
-        <div class="category">Graphics</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/vectorcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Create crisp vector illustrations, bezier paths, typography and scalable artwork natively in Rust.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="vectorcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/vectorcraft" class="source" aria-label="VectorCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-macos-universal.dmg" aria-label="VectorCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-filmcraft" data-category="Media" data-stars="-1" data-name="FilmCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="filmcraft media edit timelines, color grade footage, add keyframes and export video natively without bloat. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="filmcraft.html" aria-label="FilmCraft details"><img src="../icons/filmcraft.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="filmcraft.html">FilmCraft</a></h2>
-        <div class="category">Media</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/filmcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Edit timelines, color grade footage, add keyframes and export video natively without bloat.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="filmcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/filmcraft" class="source" aria-label="FilmCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg" aria-label="FilmCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-lightcraft" data-category="Graphics" data-stars="-1" data-name="LightCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="lightcraft graphics develop raw photos with local masking, tone grading and library management. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="lightcraft.html" aria-label="LightCraft details"><img src="../icons/lightcraft.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="lightcraft.html">LightCraft</a></h2>
-        <div class="category">Graphics</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/lightcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Develop RAW photos with local masking, tone grading and library management.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="lightcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/lightcraft" class="source" aria-label="LightCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-macos-universal.dmg" aria-label="LightCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-pdfcraft" data-category="Productivity" data-stars="-1" data-name="PdfCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="pdfcraft productivity read, inspect, annotate and organize pdf documents with fast native rendering. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="pdfcraft.html" aria-label="PdfCraft details"><img src="../icons/pdfcraft.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="pdfcraft.html">PdfCraft</a></h2>
-        <div class="category">Productivity</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/pdfcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Read, inspect, annotate and organize PDF documents with fast native rendering.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="pdfcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/pdfcraft" class="source" aria-label="PdfCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg" aria-label="PdfCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-effectcraft" data-category="Media" data-stars="-1" data-name="EffectCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="effectcraft media build motion graphics, keyframe curves and 3d compositing effects natively. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="effectcraft.html" aria-label="EffectCraft details"><img src="../icons/effectcraft.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="effectcraft.html">EffectCraft</a></h2>
-        <div class="category">Media</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/effectcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Build motion graphics, keyframe curves and 3D compositing effects natively.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="effectcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/effectcraft" class="source" aria-label="EffectCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg" aria-label="EffectCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-anicraft" data-category="Graphics" data-stars="-1" data-name="AniCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="anicraft graphics animate 2d characters and vector frames with rigging and timeline controls. mit / apache-2.0  dmg  open source free ">
+<article id="app-anicraft" data-category="Graphics" data-stars="-1" data-name="AniCraft" data-direct="1" data-tags="open-source free" data-search="anicraft graphics animate 2d characters and vector frames with rigging and timeline controls. mit / apache-2.0  dmg  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="anicraft.html" aria-label="AniCraft details"><img src="../icons/anicraft.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -474,126 +100,58 @@
       <a class="download" href="https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-macos-universal.dmg" aria-label="AniCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
     </div>
   </article>
-<article id="app-designcraft" data-category="Design &amp; 3D" data-stars="-1" data-name="DesignCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="designcraft design &amp; 3d lay out multi-column publications, magazines, print covers and editorial spreads. mit / apache-2.0  dmg  open source free ">
+<article id="app-anki" data-category="Education" data-stars="-1" data-name="Anki" data-direct="1" data-tags="open-source free" data-search="anki education remember facts, languages and exam material with spaced-repetition flashcards. agpl-3.0  dmg  open source free">
     <div class="identity">
-      <a class="logo logoFrame" href="designcraft.html" aria-label="DesignCraft details"><img src="../icons/designcraft.png" width="44" height="44" alt=""></a>
+      <a class="logo logoFrame" href="anki.html" aria-label="Anki details"><img src="../icons/anki.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
-        <h2><a href="designcraft.html">DesignCraft</a></h2>
-        <div class="category">Design &amp; 3D</div>
+        <h2><a href="anki.html">Anki</a></h2>
+        <div class="category">Education</div>
       </div>
-      <a class="stars" href="https://github.com/storytold/designcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+      <a class="stars" href="https://github.com/ankitects/anki/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—*</span></a>
     </div>
-    <p class="cardDesc">Lay out multi-column publications, magazines, print covers and editorial spreads.</p>
+    <p class="cardDesc">Remember facts, languages and exam material with spaced-repetition flashcards.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
 
     <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="designcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/designcraft" class="source" aria-label="DesignCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg" aria-label="DesignCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+      <div class="actionLinks"><a class="readMore" href="anki.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/ankitects/anki" class="source" aria-label="Anki source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg" aria-label="Anki · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
     </div>
   </article>
-<article id="app-figcraft" data-category="Design &amp; 3D" data-stars="-1" data-name="FigCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="figcraft design &amp; 3d design interfaces, reusable components and interactive ui prototypes. mit / apache-2.0  dmg  open source free ">
+<article id="app-artcraft-launcher" data-category="Utilities" data-stars="-1" data-name="ArtCraft Launcher" data-direct="1" data-tags="open-source free" data-search="artcraft launcher utilities install, launch and update open-source creative tools in the artcraft suite from one place. mit / apache-2.0  dmg  open source free">
     <div class="identity">
-      <a class="logo logoFrame" href="figcraft.html" aria-label="FigCraft details"><img src="../icons/figcraft.png" width="44" height="44" alt=""></a>
+      <a class="logo logoFrame" href="artcraft-launcher.html" aria-label="ArtCraft Launcher details"><img src="../icons/artcraft-launcher.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
-        <h2><a href="figcraft.html">FigCraft</a></h2>
-        <div class="category">Design &amp; 3D</div>
+        <h2><a href="artcraft-launcher.html">ArtCraft Launcher</a></h2>
+        <div class="category">Utilities</div>
       </div>
-      <a class="stars" href="https://github.com/storytold/figcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+      <a class="stars" href="https://github.com/storytold/craft-launcher/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
     </div>
-    <p class="cardDesc">Design interfaces, reusable components and interactive UI prototypes.</p>
+    <p class="cardDesc">Install, launch and update open-source creative tools in the ArtCraft suite from one place.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
 
     <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="figcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/figcraft" class="source" aria-label="FigCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-macos-universal.dmg" aria-label="FigCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+      <div class="actionLinks"><a class="readMore" href="artcraft-launcher.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/craft-launcher" class="source" aria-label="ArtCraft Launcher source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-macos-universal.dmg" aria-label="ArtCraft Launcher · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
     </div>
   </article>
-<article id="app-texturecraft" data-category="Design &amp; 3D" data-stars="-1" data-name="TextureCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="texturecraft design &amp; 3d paint pbr 3d textures, bake maps and preview lighting in real time. mit / apache-2.0  dmg  open source free ">
+<article id="app-bitwarden" data-category="Security" data-stars="-1" data-name="Bitwarden" data-direct="1" data-tags="open-source free paid" data-search="bitwarden security store and autofill passwords, passkeys and secure notes across encrypted vaults. gpl-3.0  dmg  open source free paid">
     <div class="identity">
-      <a class="logo logoFrame" href="texturecraft.html" aria-label="TextureCraft details"><img src="../icons/texturecraft.png" width="44" height="44" alt=""></a>
+      <a class="logo logoFrame" href="bitwarden.html" aria-label="Bitwarden details"><img src="../icons/bitwarden.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
-        <h2><a href="texturecraft.html">TextureCraft</a></h2>
-        <div class="category">Design &amp; 3D</div>
+        <h2><a href="bitwarden.html">Bitwarden</a></h2>
+        <div class="category">Security</div>
       </div>
-      <a class="stars" href="https://github.com/storytold/texturecraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+      <a class="stars" href="https://github.com/bitwarden/clients/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
     </div>
-    <p class="cardDesc">Paint PBR 3D textures, bake maps and preview lighting in real time.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+    <p class="cardDesc">Store and autofill passwords, passkeys and secure notes across encrypted vaults.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span><span class="tag"><svg aria-hidden="true"><use href="#tag-paid"/></svg>Paid</span></div>
 
     <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="texturecraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/texturecraft" class="source" aria-label="TextureCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg" aria-label="TextureCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+      <div class="actionLinks"><a class="readMore" href="bitwarden.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/bitwarden/clients" class="source" aria-label="Bitwarden source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg" aria-label="Bitwarden · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
     </div>
   </article>
-<article id="app-materialcraft" data-category="Design &amp; 3D" data-stars="-1" data-name="MaterialCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="materialcraft design &amp; 3d author procedural pbr materials and node graphs for 3d workflows. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="materialcraft.html" aria-label="MaterialCraft details"><img src="../icons/materialcraft.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="materialcraft.html">MaterialCraft</a></h2>
-        <div class="category">Design &amp; 3D</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/materialcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Author procedural PBR materials and node graphs for 3D workflows.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="materialcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/materialcraft" class="source" aria-label="MaterialCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-macos-universal.dmg" aria-label="MaterialCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-soundcraft" data-category="Media" data-stars="-1" data-name="SoundCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="soundcraft media record, sequence midi, mix multitrack audio and automate surround effects. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="soundcraft.html" aria-label="SoundCraft details"><img src="../icons/soundcraft.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="soundcraft.html">SoundCraft</a></h2>
-        <div class="category">Media</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/soundcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Record, sequence MIDI, mix multitrack audio and automate surround effects.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="soundcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/soundcraft" class="source" aria-label="SoundCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg" aria-label="SoundCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-wordcraft" data-category="Productivity" data-stars="-1" data-name="WordCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="wordcraft productivity write and format long documents with styles, citations and clean page layouts. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="wordcraft.html" aria-label="WordCraft details"><img src="../icons/wordcraft.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="wordcraft.html">WordCraft</a></h2>
-        <div class="category">Productivity</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/wordcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Write and format long documents with styles, citations and clean page layouts.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="wordcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/wordcraft" class="source" aria-label="WordCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-macos-universal.dmg" aria-label="WordCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-deckcraft" data-category="Productivity" data-stars="-1" data-name="DeckCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="deckcraft productivity build slide decks with master layouts, shape styling and slide-sorter views. mit / apache-2.0  dmg  open source free ">
-    <div class="identity">
-      <a class="logo logoFrame" href="deckcraft.html" aria-label="DeckCraft details"><img src="../icons/deckcraft.png" width="44" height="44" alt=""></a>
-      <div class="titleBlock">
-        <h2><a href="deckcraft.html">DeckCraft</a></h2>
-        <div class="category">Productivity</div>
-      </div>
-      <a class="stars" href="https://github.com/storytold/deckcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
-    </div>
-    <p class="cardDesc">Build slide decks with master layouts, shape styling and slide-sorter views.</p>
-    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
-    <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="deckcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/deckcraft" class="source" aria-label="DeckCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg" aria-label="DeckCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
-    </div>
-  </article>
-<article id="app-cadcraft" data-category="Design &amp; 3D" data-stars="-1" data-name="CADCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="cadcraft design &amp; 3d draft 2d/3d cad parts, mechanical brackets and technical assemblies. mit / apache-2.0  dmg  open source free ">
+<article id="app-cadcraft" data-category="Design &amp; 3D" data-stars="-1" data-name="CADCraft" data-direct="1" data-tags="open-source free" data-search="cadcraft design &amp; 3d draft 2d/3d cad parts, mechanical brackets and technical assemblies. mit / apache-2.0  dmg  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="cadcraft.html" aria-label="CADCraft details"><img src="../icons/cadcraft.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -610,7 +168,160 @@
       <a class="download" href="https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-macos-universal.dmg" aria-label="CADCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
     </div>
   </article>
-<article id="app-gridcraft" data-category="Productivity" data-stars="-1" data-name="GridCraft" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="gridcraft productivity analyze spreadsheets, pivot tables, formulas and charts in a fast native grid. mit / apache-2.0  dmg  open source free ">
+<article id="app-coteditor" data-category="Development" data-stars="8791" data-name="CotEditor" data-direct="0" data-tags="open-source free" data-search="coteditor development edit plain text and code with syntax highlighting and encoding controls. apache-2.0 swift app store cocoa coteditor editor mac-app macos macos-app swift texteditor open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="coteditor.html" aria-label="CotEditor details"><img src="../icons/coteditor.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="coteditor.html">CotEditor</a></h2>
+        <div class="category">Development</div>
+      </div>
+      <a class="stars" href="https://github.com/coteditor/CotEditor/stargazers" title="8,791 GitHub stars as of 2026-12-16" aria-label="8,791 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>8.8K*</span></a>
+    </div>
+    <p class="cardDesc">Edit plain text and code with syntax highlighting and encoding controls.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="coteditor.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/coteditor/CotEditor" class="source" aria-label="CotEditor source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/us/app/coteditor/id1024640650" aria-label="CotEditor · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
+  </article>
+<article id="app-craft-anything" data-category="Development" data-stars="-1" data-name="Craft Anything" data-direct="1" data-tags="open-source free" data-search="craft anything development create apps, websites and interactive projects inside an open native workbench. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="craft-anything.html" aria-label="Craft Anything details"><img src="../icons/craft-anything.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="craft-anything.html">Craft Anything</a></h2>
+        <div class="category">Development</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/craft-anything/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Create apps, websites and interactive projects inside an open native workbench.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="craft-anything.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/craft-anything" class="source" aria-label="Craft Anything source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-macos-universal.dmg" aria-label="Craft Anything · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-deckcraft" data-category="Productivity" data-stars="-1" data-name="DeckCraft" data-direct="1" data-tags="open-source free" data-search="deckcraft productivity build slide decks with master layouts, shape styling and slide-sorter views. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="deckcraft.html" aria-label="DeckCraft details"><img src="../icons/deckcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="deckcraft.html">DeckCraft</a></h2>
+        <div class="category">Productivity</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/deckcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Build slide decks with master layouts, shape styling and slide-sorter views.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="deckcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/deckcraft" class="source" aria-label="DeckCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg" aria-label="DeckCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-designcraft" data-category="Design &amp; 3D" data-stars="-1" data-name="DesignCraft" data-direct="1" data-tags="open-source free" data-search="designcraft design &amp; 3d lay out multi-column publications, magazines, print covers and editorial spreads. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="designcraft.html" aria-label="DesignCraft details"><img src="../icons/designcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="designcraft.html">DesignCraft</a></h2>
+        <div class="category">Design &amp; 3D</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/designcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Lay out multi-column publications, magazines, print covers and editorial spreads.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="designcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/designcraft" class="source" aria-label="DesignCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg" aria-label="DesignCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-effectcraft" data-category="Media" data-stars="-1" data-name="EffectCraft" data-direct="1" data-tags="open-source free" data-search="effectcraft media build motion graphics, keyframe curves and 3d compositing effects natively. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="effectcraft.html" aria-label="EffectCraft details"><img src="../icons/effectcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="effectcraft.html">EffectCraft</a></h2>
+        <div class="category">Media</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/effectcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Build motion graphics, keyframe curves and 3D compositing effects natively.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="effectcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/effectcraft" class="source" aria-label="EffectCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg" aria-label="EffectCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-figcraft" data-category="Design &amp; 3D" data-stars="-1" data-name="FigCraft" data-direct="1" data-tags="open-source free" data-search="figcraft design &amp; 3d design interfaces, reusable components and interactive ui prototypes. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="figcraft.html" aria-label="FigCraft details"><img src="../icons/figcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="figcraft.html">FigCraft</a></h2>
+        <div class="category">Design &amp; 3D</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/figcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Design interfaces, reusable components and interactive UI prototypes.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="figcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/figcraft" class="source" aria-label="FigCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-macos-universal.dmg" aria-label="FigCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-filmcraft" data-category="Media" data-stars="-1" data-name="FilmCraft" data-direct="1" data-tags="open-source free" data-search="filmcraft media edit timelines, color grade footage, add keyframes and export video natively without bloat. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="filmcraft.html" aria-label="FilmCraft details"><img src="../icons/filmcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="filmcraft.html">FilmCraft</a></h2>
+        <div class="category">Media</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/filmcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Edit timelines, color grade footage, add keyframes and export video natively without bloat.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="filmcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/filmcraft" class="source" aria-label="FilmCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg" aria-label="FilmCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-flectar" data-category="Communication" data-stars="-1" data-name="Flectar Mail" data-direct="1" data-tags="open-source free" data-search="flectar mail communication check email, calendar and contacts in a native rust and slint client with minimal memory use. agpl-3.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="flectar.html" aria-label="Flectar Mail details"><img src="../icons/flectar.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="flectar.html">Flectar Mail</a></h2>
+        <div class="category">Communication</div>
+      </div>
+      <a class="stars" href="https://github.com/flectar/mail/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Check email, calendar and contacts in a native Rust and Slint client with minimal memory use.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="flectar.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/flectar/mail" class="source" aria-label="Flectar Mail source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-macos-arm64.dmg" aria-label="Flectar Mail · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-ghostty" data-category="Development" data-stars="-1" data-name="Ghostty" data-direct="1" data-tags="open-source free" data-search="ghostty development run a fast, native gpu-accelerated terminal emulator with platform-native macos ui. mit  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="ghostty.html" aria-label="Ghostty details"><img src="../icons/ghostty.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="ghostty.html">Ghostty</a></h2>
+        <div class="category">Development</div>
+      </div>
+      <a class="stars" href="https://github.com/ghostty-org/ghostty/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Run a fast, native GPU-accelerated terminal emulator with platform-native macOS UI.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="ghostty.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/ghostty-org/ghostty" class="source" aria-label="Ghostty source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://release.files.ghostty.org/1.4.0/Ghostty.dmg" aria-label="Ghostty · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-gridcraft" data-category="Productivity" data-stars="-1" data-name="GridCraft" data-direct="1" data-tags="open-source free" data-search="gridcraft productivity analyze spreadsheets, pivot tables, formulas and charts in a fast native grid. mit / apache-2.0  dmg  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="gridcraft.html" aria-label="GridCraft details"><img src="../icons/gridcraft.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -627,21 +338,310 @@
       <a class="download" href="https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg" aria-label="GridCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
     </div>
   </article>
-<article id="app-craft-anything" data-category="Development" data-stars="-1" data-name="Craft Anything" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="craft anything development create apps, websites and interactive projects inside an open native workbench. mit / apache-2.0  dmg  open source free ">
+<article id="app-iina" data-category="Media" data-stars="47555" data-name="IINA" data-direct="1" data-tags="open-source free" data-search="iina media play local videos and network streams with trackpad gestures and picture-in-picture. gpl-3.0 swift dmg hacktoberfest macos mpv swift video video-player open source free">
     <div class="identity">
-      <a class="logo logoFrame" href="craft-anything.html" aria-label="Craft Anything details"><img src="../icons/craft-anything.png" width="44" height="44" alt=""></a>
+      <a class="logo logoFrame" href="iina.html" aria-label="IINA details"><img src="../icons/iina.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
-        <h2><a href="craft-anything.html">Craft Anything</a></h2>
-        <div class="category">Development</div>
+        <h2><a href="iina.html">IINA</a></h2>
+        <div class="category">Media</div>
       </div>
-      <a class="stars" href="https://github.com/storytold/craft-anything/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+      <a class="stars" href="https://github.com/iina/iina/stargazers" title="47,555 GitHub stars as of 2026-12-16" aria-label="47,555 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>47.6K*</span></a>
     </div>
-    <p class="cardDesc">Create apps, websites and interactive projects inside an open native workbench.</p>
+    <p class="cardDesc">Play local videos and network streams with trackpad gestures and picture-in-picture.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
 
     <div class="actions">
-      <div class="actionLinks"><a class="readMore" href="craft-anything.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/craft-anything" class="source" aria-label="Craft Anything source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
-      <a class="download" href="https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-macos-universal.dmg" aria-label="Craft Anything · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+      <div class="actionLinks"><a class="readMore" href="iina.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/iina/iina" class="source" aria-label="IINA source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg" aria-label="IINA · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-jan" data-category="Development" data-stars="-1" data-name="Jan" data-direct="1" data-tags="open-source free" data-search="jan development run local ai models completely offline on apple silicon and intel macs. apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="jan.html" aria-label="Jan details"><img src="../icons/jan.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="jan.html">Jan</a></h2>
+        <div class="category">Development</div>
+      </div>
+      <a class="stars" href="https://github.com/janhq/jan/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Run local AI models completely offline on Apple Silicon and Intel Macs.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="jan.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/janhq/jan" class="source" aria-label="Jan source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_universal.dmg" aria-label="Jan · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-kiwix" data-category="Education" data-stars="-1" data-name="Kiwix" data-direct="0" data-tags="open-source free" data-search="kiwix education download wikipedia, textbooks and reference libraries for offline reading. gpl-3.0  app store  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="kiwix.html" aria-label="Kiwix details"><img src="../icons/kiwix.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="kiwix.html">Kiwix</a></h2>
+        <div class="category">Education</div>
+      </div>
+      <a class="stars" href="https://github.com/kiwix/kiwix-apple/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—*</span></a>
+    </div>
+    <p class="cardDesc">Download Wikipedia, textbooks and reference libraries for offline reading.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="kiwix.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/kiwix/kiwix-apple" class="source" aria-label="Kiwix source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/app/kiwix/id997079563" aria-label="Kiwix · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
+  </article>
+<article id="app-lightcraft" data-category="Graphics" data-stars="-1" data-name="LightCraft" data-direct="1" data-tags="open-source free" data-search="lightcraft graphics develop raw photos with local masking, tone grading and library management. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="lightcraft.html" aria-label="LightCraft details"><img src="../icons/lightcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="lightcraft.html">LightCraft</a></h2>
+        <div class="category">Graphics</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/lightcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Develop RAW photos with local masking, tone grading and library management.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="lightcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/lightcraft" class="source" aria-label="LightCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-macos-universal.dmg" aria-label="LightCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-localsend" data-category="Files" data-stars="-1" data-name="LocalSend" data-direct="1" data-tags="open-source free" data-search="localsend files share files offline over local wi-fi between mac, windows, ios and android. apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="localsend.html" aria-label="LocalSend details"><img src="../icons/localsend.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="localsend.html">LocalSend</a></h2>
+        <div class="category">Files</div>
+      </div>
+      <a class="stars" href="https://github.com/localsend/localsend/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Share files offline over local Wi-Fi between Mac, Windows, iOS and Android.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="localsend.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/localsend/localsend" class="source" aria-label="LocalSend source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg" aria-label="LocalSend · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-maccy" data-category="Productivity" data-stars="22712" data-name="Maccy" data-direct="1" data-tags="open-source free" data-search="maccy productivity search your clipboard history and paste earlier copies without leaving the keyboard. mit swift zip clipboard-manager maccy macos open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="maccy.html" aria-label="Maccy details"><img src="../icons/maccy.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="maccy.html">Maccy</a></h2>
+        <div class="category">Productivity</div>
+      </div>
+      <a class="stars" href="https://github.com/p0deje/Maccy/stargazers" title="22,712 GitHub stars as of 2026-12-16" aria-label="22,712 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>22.7K*</span></a>
+    </div>
+    <p class="cardDesc">Search your clipboard history and paste earlier copies without leaving the keyboard.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="maccy.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/p0deje/Maccy" class="source" aria-label="Maccy source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip" aria-label="Maccy · ZIP"><svg aria-hidden="true"><use href="#down"/></svg>ZIP</a>
+    </div>
+  </article>
+<article id="app-materialcraft" data-category="Design &amp; 3D" data-stars="-1" data-name="MaterialCraft" data-direct="1" data-tags="open-source free" data-search="materialcraft design &amp; 3d author procedural pbr materials and node graphs for 3d workflows. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="materialcraft.html" aria-label="MaterialCraft details"><img src="../icons/materialcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="materialcraft.html">MaterialCraft</a></h2>
+        <div class="category">Design &amp; 3D</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/materialcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Author procedural PBR materials and node graphs for 3D workflows.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="materialcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/materialcraft" class="source" aria-label="MaterialCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-macos-universal.dmg" aria-label="MaterialCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-ollama" data-category="Development" data-stars="-1" data-name="Ollama" data-direct="1" data-tags="open-source free" data-search="ollama development download and run open-weight language models locally on macos. mit  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="ollama.html" aria-label="Ollama details"><img src="../icons/ollama.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="ollama.html">Ollama</a></h2>
+        <div class="category">Development</div>
+      </div>
+      <a class="stars" href="https://github.com/ollama/ollama/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Download and run open-weight language models locally on macOS.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="ollama.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/ollama/ollama" class="source" aria-label="Ollama source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://ollama.com/download/Ollama.dmg" aria-label="Ollama · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-opencode" data-category="Development" data-stars="-1" data-name="OpenCode" data-direct="1" data-tags="open-source free" data-search="opencode development code alongside an open-source ai agent across repositories, terminals and local models. mit  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="opencode.html" aria-label="OpenCode details"><img src="../icons/opencode.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="opencode.html">OpenCode</a></h2>
+        <div class="category">Development</div>
+      </div>
+      <a class="stars" href="https://github.com/anomalyco/opencode/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Code alongside an open-source AI agent across repositories, terminals and local models.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="opencode.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/anomalyco/opencode" class="source" aria-label="OpenCode source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-mac-arm64.dmg" aria-label="OpenCode · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-pdfcraft" data-category="Productivity" data-stars="-1" data-name="PdfCraft" data-direct="1" data-tags="open-source free" data-search="pdfcraft productivity read, inspect, annotate and organize pdf documents with fast native rendering. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="pdfcraft.html" aria-label="PdfCraft details"><img src="../icons/pdfcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="pdfcraft.html">PdfCraft</a></h2>
+        <div class="category">Productivity</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/pdfcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Read, inspect, annotate and organize PDF documents with fast native rendering.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="pdfcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/pdfcraft" class="source" aria-label="PdfCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg" aria-label="PdfCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-photocraft" data-category="Graphics" data-stars="-1" data-name="PhotoCraft" data-direct="1" data-tags="open-source free" data-search="photocraft graphics edit raster images with layers, masks, adjustment layers, filters and non-destructive tools. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="photocraft.html" aria-label="PhotoCraft details"><img src="../icons/photocraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="photocraft.html">PhotoCraft</a></h2>
+        <div class="category">Graphics</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/photocraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Edit raster images with layers, masks, adjustment layers, filters and non-destructive tools.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="photocraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/photocraft" class="source" aria-label="PhotoCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg" aria-label="PhotoCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-rectangle" data-category="Utilities" data-stars="30517" data-name="Rectangle" data-direct="1" data-tags="open-source free" data-search="rectangle utilities snap windows to halves, thirds or corners using keyboard shortcuts or drag targets. mit swift dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="rectangle.html" aria-label="Rectangle details"><img src="../icons/rectangle.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="rectangle.html">Rectangle</a></h2>
+        <div class="category">Utilities</div>
+      </div>
+      <a class="stars" href="https://github.com/rxhanson/Rectangle/stargazers" title="30,517 GitHub stars as of 2026-12-16" aria-label="30,517 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>30.5K*</span></a>
+    </div>
+    <p class="cardDesc">Snap windows to halves, thirds or corners using keyboard shortcuts or drag targets.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="rectangle.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/rxhanson/Rectangle" class="source" aria-label="Rectangle source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg" aria-label="Rectangle · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-soundcraft" data-category="Media" data-stars="-1" data-name="SoundCraft" data-direct="1" data-tags="open-source free" data-search="soundcraft media record, sequence midi, mix multitrack audio and automate surround effects. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="soundcraft.html" aria-label="SoundCraft details"><img src="../icons/soundcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="soundcraft.html">SoundCraft</a></h2>
+        <div class="category">Media</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/soundcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Record, sequence MIDI, mix multitrack audio and automate surround effects.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="soundcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/soundcraft" class="source" aria-label="SoundCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg" aria-label="SoundCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-stats" data-category="Utilities" data-stars="44062" data-name="Stats" data-direct="1" data-tags="open-source free" data-search="stats utilities watch cpu load, memory pressure and battery levels from your menu bar. mit swift dmg battery bluetooth clock cpu disk fans gpu macos menubar monitor network sensors stats temperature open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="stats.html" aria-label="Stats details"><img src="../icons/stats.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="stats.html">Stats</a></h2>
+        <div class="category">Utilities</div>
+      </div>
+      <a class="stars" href="https://github.com/exelban/stats/stargazers" title="44,062 GitHub stars as of 2026-12-16" aria-label="44,062 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>44.1K*</span></a>
+    </div>
+    <p class="cardDesc">Watch CPU load, memory pressure and battery levels from your menu bar.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="stats.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/exelban/stats" class="source" aria-label="Stats source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg" aria-label="Stats · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-texturecraft" data-category="Design &amp; 3D" data-stars="-1" data-name="TextureCraft" data-direct="1" data-tags="open-source free" data-search="texturecraft design &amp; 3d paint pbr 3d textures, bake maps and preview lighting in real time. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="texturecraft.html" aria-label="TextureCraft details"><img src="../icons/texturecraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="texturecraft.html">TextureCraft</a></h2>
+        <div class="category">Design &amp; 3D</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/texturecraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Paint PBR 3D textures, bake maps and preview lighting in real time.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="texturecraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/texturecraft" class="source" aria-label="TextureCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg" aria-label="TextureCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-vectorcraft" data-category="Graphics" data-stars="-1" data-name="VectorCraft" data-direct="1" data-tags="open-source free" data-search="vectorcraft graphics create crisp vector illustrations, bezier paths, typography and scalable artwork natively in rust. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="vectorcraft.html" aria-label="VectorCraft details"><img src="../icons/vectorcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="vectorcraft.html">VectorCraft</a></h2>
+        <div class="category">Graphics</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/vectorcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Create crisp vector illustrations, bezier paths, typography and scalable artwork natively in Rust.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="vectorcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/vectorcraft" class="source" aria-label="VectorCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-macos-universal.dmg" aria-label="VectorCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-wordcraft" data-category="Productivity" data-stars="-1" data-name="WordCraft" data-direct="1" data-tags="open-source free" data-search="wordcraft productivity write and format long documents with styles, citations and clean page layouts. mit / apache-2.0  dmg  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="wordcraft.html" aria-label="WordCraft details"><img src="../icons/wordcraft.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="wordcraft.html">WordCraft</a></h2>
+        <div class="category">Productivity</div>
+      </div>
+      <a class="stars" href="https://github.com/storytold/wordcraft/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Write and format long documents with styles, citations and clean page layouts.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="wordcraft.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/storytold/wordcraft" class="source" aria-label="WordCraft source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-macos-universal.dmg" aria-label="WordCraft · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
+    </div>
+  </article>
+<article id="app-zotero" data-category="Education" data-stars="-1" data-name="Zotero" data-direct="0" data-tags="open-source free" data-search="zotero education collect research papers, organize citations and generate bibliographies offline. agpl-3.0  get app  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="zotero.html" aria-label="Zotero details"><img src="../icons/zotero.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="zotero.html">Zotero</a></h2>
+        <div class="category">Education</div>
+      </div>
+      <a class="stars" href="https://github.com/zotero/zotero/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—*</span></a>
+    </div>
+    <p class="cardDesc">Collect research papers, organize citations and generate bibliographies offline.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="zotero.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/zotero/zotero" class="source" aria-label="Zotero source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://www.zotero.org/download/" aria-label="Zotero · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article></div>
     <div hidden id="empty"><h2>No matching apps</h2><p>Try another search or recommend an app for macOS.</p><div class="buttons"><button type="button" id="clear">Clear search and filters</button><button type="button" class="suggest outline">Suggest an app</button></div></div>
@@ -653,6 +653,7 @@
   </div>
   <div class="footerLinks">
     <a href="../contributors.html">Contributors</a>
+    <a href="https://github.com/saivarshithm/openshelf/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a>
     <button type="button" class="footerLink aboutTrigger">About</button>
     <a href="../terms.html">Terms &amp; policies</a>
     <a href="../privacy.html">Privacy</a>

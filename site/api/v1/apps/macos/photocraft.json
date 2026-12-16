@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/photocraft.png",
   "logo": {
     "width": 256,
@@ -77,11 +76,11 @@
   },
   "related": [
     {
-      "id": "macos/vectorcraft",
-      "name": "VectorCraft",
+      "id": "macos/anicraft",
+      "name": "AniCraft",
       "category": "Graphics",
-      "profileUrl": "macos/vectorcraft.html",
-      "apiUrl": "api/v1/apps/macos/vectorcraft.json"
+      "profileUrl": "macos/anicraft.html",
+      "apiUrl": "api/v1/apps/macos/anicraft.json"
     },
     {
       "id": "macos/lightcraft",
@@ -91,11 +90,11 @@
       "apiUrl": "api/v1/apps/macos/lightcraft.json"
     },
     {
-      "id": "macos/anicraft",
-      "name": "AniCraft",
+      "id": "macos/vectorcraft",
+      "name": "VectorCraft",
       "category": "Graphics",
-      "profileUrl": "macos/anicraft.html",
-      "apiUrl": "api/v1/apps/macos/anicraft.json"
+      "profileUrl": "macos/vectorcraft.html",
+      "apiUrl": "api/v1/apps/macos/vectorcraft.json"
     }
   ],
   "alsoOn": [

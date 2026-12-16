@@ -18,7 +18,6 @@
     "Open Source",
     "Free"
   ],
-  "favorite": false,
   "logoUrl": "icons/freecad.png",
   "logo": {
     "width": 128,
@@ -96,11 +95,11 @@
   },
   "related": [
     {
-      "id": "windows/kicad",
-      "name": "KiCad",
+      "id": "windows/cadcraft",
+      "name": "CADCraft",
       "category": "Design & 3D",
-      "profileUrl": "windows/kicad.html",
-      "apiUrl": "api/v1/apps/windows/kicad.json"
+      "profileUrl": "windows/cadcraft.html",
+      "apiUrl": "api/v1/apps/windows/cadcraft.json"
     },
     {
       "id": "windows/designcraft",

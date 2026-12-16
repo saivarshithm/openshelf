@@ -39,19 +39,6 @@
   ],
   "blocked": [
     {
-      "id": "windows/transmission",
-      "name": "Transmission",
-      "platform": "windows",
-      "warnings": [
-        "Publisher blocked automated checks (403)"
-      ],
-      "http": {
-        "website": 403,
-        "download": 403,
-        "source": 200
-      }
-    },
-    {
       "id": "windows/kodi",
       "name": "Kodi",
       "platform": "windows",
@@ -66,6 +53,19 @@
         "previews": [
           200
         ]
+      }
+    },
+    {
+      "id": "windows/transmission",
+      "name": "Transmission",
+      "platform": "windows",
+      "warnings": [
+        "Publisher blocked automated checks (403)"
+      ],
+      "http": {
+        "website": 403,
+        "download": 403,
+        "source": 200
       }
     }
   ],

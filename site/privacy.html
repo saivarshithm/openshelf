@@ -57,9 +57,9 @@
 <h2 id="browsing-and-search">Browsing and search</h2>
 <p>OpenShelf sets no analytics or advertising cookies, loads no tracking scripts and stores no search history. Search, sorting, category filters and the suggested device on the homepage run in your browser. The app icons and initial star counts are served with the page. A theme choice is saved in local browser storage so your preference persists cleanly. Your browser may cache files or remember form inputs.</p>
 <p>App profiles with previews load images from third-party project, documentation or store hosts. The host receives your IP address and request details. The site requests images without a referring URL. The directory grid uses local app icons.</p>
-<h2 id="hosting-and-optional-requests">Hosting and optional requests</h2>
+<h2 id="hosting-and-repository-requests">Hosting and repository requests</h2>
 <p>When deployed on GitHub Pages, GitHub logs visitor IP addresses for security. Read <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">About GitHub Pages</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details about processing, retention and your choices.</p>
-<p>Choosing Refresh GitHub stars contacts GitHub for repositories on the selected platform. The contributor page shows public commit authors from the build and loads profile pictures from GitHub. These services receive your IP address and request details. The directory works without using either option. Scheduled link checks use the build server and send no visitor data.</p>
+<p>GitHub app profiles check public repository stats on opening and about every 90 seconds while visible. Refresh GitHub stars checks matching repositories on the selected platform. The header also checks the OpenShelf star count. The tab temporarily stores public counts keyed by repository in session storage. Local storage may retain the time when GitHub requests can resume after a rate limit. The contributor page shows public commit authors from the build and loads profile pictures from GitHub. These services receive your IP address and request details. Saved listings remain available if these requests fail. Scheduled link checks use the build server and send no visitor data.</p>
 <h2 id="suggestions-and-public-records">Suggestions and public records</h2>
 <p>Local drafts remain in your browser until you copy or share them. On the published site, continuing to GitHub sends the fields in a URL, which may remain in browser history and service logs even before submission. Submitted issues, account names and contribution history may be public and copied by others. Never submit credentials, private contact information or sensitive data.</p>
 <h2 id="requests-and-corrections">Requests and corrections</h2>
@@ -71,6 +71,7 @@
   </div>
   <div class="footerLinks">
     <a href="contributors.html">Contributors</a>
+    <a href="https://github.com/saivarshithm/openshelf/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a>
     <button type="button" class="footerLink aboutTrigger">About</button>
     <a href="terms.html">Terms &amp; policies</a>
     <a href="privacy.html">Privacy</a>
