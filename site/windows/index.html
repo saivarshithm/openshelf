@@ -1205,7 +1205,7 @@
       <a class="download" href="https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-windows-x64.msi" aria-label="Craft Anything · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
     </div>
   </article></div>
-    <div hidden id="empty"><h2>No matching apps</h2><p>Try clearing your search terms or switching category filters.</p><button type="button" id="clear">Clear search and filters</button></div>
+    <div hidden id="empty"><h2>No matching apps</h2><p>Try another search or recommend an app for Windows.</p><div class="buttons"><button type="button" id="clear">Clear search and filters</button><button type="button" class="suggest outline">Suggest an app</button></div></div>
     <p class="hint">Check device compatibility on the app’s website before downloading. <a href="../terms.html#distribution">Download policies</a></p></main>
 <footer>
   <div class="footerBrand">
@@ -1232,14 +1232,16 @@
 <h2 id="suggestTitle">Suggest an app</h2>
 <p id="instructions">This preview prepares text to copy. Do not include private information.</p>
 <form>
-<label class="consent"><input type="checkbox" required> I’m submitting this myself. AI agents and bots may not open issues or pull requests.</label>
 <label>Platform<select name="platform"><option>Windows</option><option>macOS</option><option>iOS</option><option>Android</option></select></label>
 <label>App name<input required maxlength="80" name="app"></label>
-<label>Official website<input required type="url" pattern="https://.+" placeholder="https://" name="website"></label>
-<label>Source code<input required type="url" pattern="https://.+" placeholder="https://" name="source"></label>
+<label>Official website or source repository<input required type="url" pattern="https://.+" maxlength="350" placeholder="https://" name="website"></label>
+<label>What does it help you do?<textarea required maxlength="300" name="description" placeholder="Describe one task you use it for."></textarea></label>
+<details><summary>More links and license (optional)</summary>
+<label>Source code<input type="url" pattern="https://.+" maxlength="350" placeholder="https://" name="source"></label>
 <label>Official download or store URL<input type="url" pattern="https://.+" placeholder="https://" name="download"></label>
 <label>License or link to license<input name="license" maxlength="180"></label>
-<label>What does it do?<textarea required maxlength="300" name="description"></textarea></label>
+</details>
+<label class="consent"><input type="checkbox" required> I’m submitting this myself. AI agents and bots may not open issues or pull requests.</label>
 <button class="primary" id="submit">Prepare suggestion</button>
 <textarea hidden aria-label="Suggestion draft" readonly id="draft" rows="7"></textarea>
 </form></dialog>

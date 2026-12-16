@@ -1,6 +1,11 @@
 # [![OpenShelf — Free, open-source apps for every device](docs/media/openshelf-banner.png)](https://saivarshithm.dev/openshelf/)
 
-[Browse OpenShelf](https://saivarshithm.dev/openshelf/) · [Suggest an app](https://github.com/saivarshithm/openshelf/issues/new?template=suggest.md)
+[Browse OpenShelf](https://saivarshithm.dev/openshelf/) · **[Suggest an app](https://saivarshithm.dev/openshelf/#suggest)** · [Contribution guide](CONTRIBUTING.md)
+
+> **Which open-source app should more people know about?**
+> Tell us its name, which device you use it on, a link to the project and one thing it helps you do. Your own projects are welcome. No coding required.
+>
+> [Recommend an app](https://saivarshithm.dev/openshelf/#suggest) and review your suggestion on GitHub. A maintainer checks the license and download before adding it.
 
 Find free, open-source software for your device. Each platform has a separate illustrated directory, catalog and app guide. Start with the platform you use.
 
@@ -45,7 +50,7 @@ Thanks to the people who build, verify, and maintain OpenShelf. Browse the live 
 
 | Action | Where to start |
 | --- | --- |
-| **Suggest a new app** | Open the [app suggestion form](https://github.com/saivarshithm/openshelf/issues/new?template=suggest.md) with the official website, source repo, license, and download link. |
+| **Suggest a new app** | [Recommend an app](https://saivarshithm.dev/openshelf/#suggest) or [open a suggestion on GitHub](https://github.com/saivarshithm/openshelf/issues/new?template=suggest.md). |
 | **Report a broken or outdated link** | File a [correction report](https://github.com/saivarshithm/openshelf/issues/new?template=broken.md) when an installer, screenshot, or release changes. |
 | **Improve the directory** | Read [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md) before opening a pull request. |
 

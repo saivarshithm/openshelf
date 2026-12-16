@@ -1744,6 +1744,12 @@ footer {
 }
 
 /* Modals (Top Layer, fully theme-aware in light & dark mode) */
+.invite { margin-top: 20px; font-size: 15px; color: var(--text); }
+.invite button { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+#proposal details { margin-bottom: 15px; font-size: 14px; }
+#proposal details[open] { position: static; width: auto; box-shadow: none; padding: 0; border: 0; background: transparent; }
+#proposal summary { margin-bottom: 10px; cursor: pointer; }
+
 dialog {
   border: 1px solid var(--line-strong);
   border-radius: 14px;

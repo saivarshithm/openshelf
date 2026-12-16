@@ -166,12 +166,27 @@ function setupDirectory() {
 
 document.querySelectorAll('.aboutTrigger').forEach(b => b.onclick = () => $('#info').showModal())
 document.querySelectorAll('.close').forEach(b => b.onclick = () => b.closest('dialog').close())
-document.querySelectorAll('.suggest').forEach(b => b.onclick = () => {
+function openSuggestion() {
   $('#info').close()
   const current = $('.platforms [aria-current]')
   if (current) $('#proposal select').value = current.textContent.trim()
+  const selected = $('#find select')
+  if (selected) $('#proposal select').value = selected.selectedOptions[0].textContent
   $('#proposal').showModal()
+}
+document.querySelectorAll('.suggest').forEach(b => b.onclick = openSuggestion)
+function checkSuggestionLink() {
+  if (location.hash === '#suggest') openSuggestion()
+}
+window.addEventListener('hashchange',checkSuggestionLink)
+window.addEventListener('DOMContentLoaded',checkSuggestionLink)
+$('#proposal').addEventListener('close',()=>{
+  if (location.hash === '#suggest') history.replaceState(null,'',location.pathname+location.search)
 })
+$('#proposal form').addEventListener('invalid',e=>{
+  const group = e.target.closest('details')
+  if (group) group.open = true
+},true)
 const owner = location.hostname.match(/^([\w-]+)\.github\.io$/i)?.[1]
 const project = location.pathname.split('/')[1]
 const repo = location.protocol === 'file:' ? '' : location.hostname === 'saivarshithm.dev' && project === 'openshelf'
@@ -187,14 +202,14 @@ if (repo) {
   }
   $('.report').hidden = false
   $('.report').href = repo+'/issues/new?template=broken.md'
-  $('#instructions').textContent = 'Continue to GitHub to review and submit a public issue. Draft fields go into the URL. Never include personal details or secrets.'
+  $('#instructions').textContent = 'No coding needed. Review and submit on GitHub with your account. The issue is public and the draft appears in the URL. Leave out private details.'
   $('#submit').textContent = 'Continue to GitHub ↗'
 }
 $('#proposal form').onsubmit = e => {
   e.preventDefault()
   const {platform,app,website,source,description,download,license} = Object.fromEntries(new FormData(e.target))
   const title = 'Suggest ' + app + ' for '+platform
-  const body = [description, 'Website: '+website, 'Source: '+source,'License: '+license,'Download: '+download].join('\n\n')
+  const body = [description, 'Project: '+website, source && 'Source: '+source,license && 'License: '+license,download && 'Download: '+download].filter(Boolean).join('\n\n')
   if (repo) {
     location.href = repo + '/issues/new?' + new URLSearchParams({template:'suggest.md',title,body})
   } else {

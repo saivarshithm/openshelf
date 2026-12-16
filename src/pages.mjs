@@ -34,6 +34,7 @@ export function home() {
         <div id="quickResults" hidden role="listbox" aria-label="Matching apps"></div>
       </div>
       <div class="examples">Try <button type="button">music</button><button type="button">files</button><button type="button">notes</button></div>
+      <div class="invite">Know an app we’re missing? <button class="suggest" type="button">Recommend it</button></div>
     </div>
     <div class="cabinet"><img src="assets/cabinet.svg" alt=""><div class="drawers">${drawers}</div></div>
   </section>

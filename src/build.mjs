@@ -100,7 +100,7 @@ for (const [os,platform] of entries) {
     <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
     <button type="button" id="refresh">${icon('refreshIcon')}Refresh GitHub stars</button><output id="result"></output></details></div>
     <div id="grid">${apps.map(a=>card(a,os,base)).join('\n')}</div>
-    <div hidden id="empty"><h2>No matching apps</h2><p>Try clearing your search terms or switching category filters.</p><button type="button" id="clear">Clear search and filters</button></div>
+    <div hidden id="empty"><h2>No matching apps</h2><p>Try another search or recommend an app for ${platform}.</p><div class="buttons"><button type="button" id="clear">Clear search and filters</button><button type="button" class="suggest outline">Suggest an app</button></div></div>
     <p class="hint">Check device compatibility on the app’s website before downloading. <a href="${base}terms.html#distribution">Download policies</a></p>`,os,intro[os])
   }
   if (!publish) {

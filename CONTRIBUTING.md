@@ -6,7 +6,9 @@ Only humans may write and submit issues or pull requests. AI agents and bots may
 
 Check the directory for your device first. Use Suggest an app, or choose the appropriate issue template in the repository. An issue may become public. Never include personal information or secrets.
 
-Include one platform, the official website, a license link, the source repository, the exact installation link and a short description of a task the app helps with. Include evidence from the publisher. If an app appears on several platforms, verify each one independently.
+Use the [suggestion form](https://saivarshithm.dev/openshelf/#suggest) to share the app name, one platform, the official website or source repository and a task the app helps you do. Include the license and installer if you know them. No code changes are needed. A GitHub account is required to submit the public issue.
+
+Maintainers check for duplicates, verify the license and official platform download, then review the listing before publication. If you built the app, please mention that.
 
 ## Add an app
 
