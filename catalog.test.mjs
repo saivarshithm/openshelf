@@ -8,6 +8,14 @@ import {refresh} from './refresh.mjs'
 const root = process.env.CHECK_PUBLISH ? '_site/' : ''
 const read = file => readFileSync(root+file,'utf8')
 const app = catalogs.windows[0]
+test('featured apps match the Windows favorites in the guide',()=>{
+  const home = read('index.html')
+  const guide = readFileSync('windows/README.md','utf8')
+  for (const id of ['obs','sharex','zed','libreoffice','mpv','vscodium']) {
+    assert.ok(home.includes('href="windows/'+id+'.html"'))
+    assert.ok(guide.split('\n').some(row=>row.includes('icons/'+id+'.png') && row.includes('badges/star.svg')))
+  }
+})
 test('an API outage keeps previous stars and a missing file loses its button',async()=>{
   const key = 'windows/'+app.icon
   const previous = {checkedAt:'2026-10-01',apps:{[key]:{source:app.source,stars:42}}}

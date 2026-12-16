@@ -38,6 +38,12 @@ export function validate(apps, os) {
   return apps
 }
 export const catalogs = Object.fromEntries(Object.keys(platforms).map(os => [os, validate(json(os+'/apps.json'),os)]))
+// Favorites marked by the Awesome Windows editor, limited to apps in our Windows catalog.
+const picks = ['obs','sharex','zed','libreoffice','mpv','vscodium']
+export const featured = os => os === 'windows'
+  ? picks.map(id=>catalogs.windows.find(app=>app.icon===id)).filter(Boolean)
+  : catalogs[os].slice(0,4)
+export const favorite = (os,app) => os === 'windows' && picks.includes(app.icon)
 export const isFile = app => !['App Store','Google Play','Get app'].includes(app.label)
 export const github = source => /^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)$/.exec(source)?.[1]
 export const blockedDownload = (app, info) => info?.download === app.download &&

@@ -15,6 +15,16 @@ Every platform guide includes logos, descriptions, publisher websites, installat
 
 **Outside store** identifies a mobile package linked directly from its publisher. It does not mean the store rejected the app. Review the [download policies](TERMS.md) before installing.
 
+## Windows favorites
+
+These six apps are marked as personal favorites in [Awesome Windows](https://github.com/0PandaDEV/awesome-windows). Open a profile for installation options, source links and app details.
+
+![Favorite](badges/star.svg) Favorite · ![Open source](badges/oss.svg) Open source · ![Paid](badges/paid.svg) Paid option, when applicable
+
+| <img src="icons/obs.png" width="42" alt=""> | <img src="icons/sharex.png" width="42" alt=""> | <img src="icons/zed.png" width="42" alt=""> | <img src="icons/libreoffice.png" width="42" alt=""> | <img src="icons/mpv.png" width="42" alt=""> | <img src="icons/vscodium.png" width="42" alt=""> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [OBS Studio](https://saivarshithm.github.io/openshelf/windows/obs.html) | [ShareX](https://saivarshithm.github.io/openshelf/windows/sharex.html) | [Zed](https://saivarshithm.github.io/openshelf/windows/zed.html) | [LibreOffice](https://saivarshithm.github.io/openshelf/windows/libreoffice.html) | [mpv](https://saivarshithm.github.io/openshelf/windows/mpv.html) | [VSCodium](https://saivarshithm.github.io/openshelf/windows/vscodium.html) |
+
 ## Preview
 
 Open [index.html](index.html) in a browser. The homepage suggests a platform locally. Select an app for its profile, available preview, download and repository details. The four platform links load independent pages. Search and sorting work locally without network access. No account or build step is needed to browse.

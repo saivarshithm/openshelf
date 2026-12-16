@@ -1,6 +1,6 @@
 import {home,profile} from './pages.mjs'
 import {readFileSync, writeFileSync, mkdirSync, cpSync} from 'node:fs'
-import {platforms, catalogs, json, warnings, isFile, github, blockedDownload} from './catalog.mjs'
+import {platforms, catalogs, json, warnings, isFile, github, blockedDownload, favorite, featured} from './catalog.mjs'
 
 const read = file => readFileSync(file,'utf8')
 const template = read('template.html')
@@ -34,7 +34,7 @@ function card(app,os,base) {
   const tooltip = count ? stars.toLocaleString('en')+' GitHub stars as of '+(info.stale||snapshot.checkedAt).slice(0,10) : 'Star count unavailable'
   return `<article id="app-${app.icon}" data-category="${esc(category)}" data-stars="${count?stars:-1}" data-name="${esc(name)}">
     <div class="identity"><a class="logo" href="${app.icon}.html" aria-label="${esc(name)} details"><img src="${base}icons/${app.icon}.png" width="48" height="48" alt=""></a>
-      <div><h2><a href="${app.icon}.html">${esc(name)}</a></h2><div class="category">${esc(category)} ${tag(app,os)?`<a href="${base}terms.html#distribution" class="tag">Outside store</a>`:''}</div></div>
+      <div><h2><a href="${app.icon}.html">${esc(name)}</a></h2><div class="category">${esc(category)} ${favorite(os,app)?'<span class="favorite" title="Awesome Windows editor’s favorite">★ Favorite</span>':''} ${tag(app,os)?`<a href="${base}terms.html#distribution" class="tag">Outside store</a>`:''}</div></div>
       ${repo?`<a class="stars" href="${esc(source)}/stargazers" title="${tooltip}" aria-label="${tooltip}">${icon('star')}<span>${count?compact(stars):'—'}${info?.stale?'*':''}</span></a>`:''}
     </div>
     <p>${esc(description)}</p>
@@ -48,7 +48,7 @@ function card(app,os,base) {
 const intro = {windows:'Free, open-source software for your PC.',macos:'Free, open-source software for your Mac.',ios:'Open-source apps for iPhone and iPad.',android:'Open-source apps for Android phones and tablets.'}
 render('index.html','Open-source apps for every device',home(),'home')
 for (const [os,platform] of entries) {
-  const apps = catalogs[os]
+  const apps = [...new Set([...featured(os),...catalogs[os]])]
   const categories = [...new Set(apps.map(a=>a.category))].sort()
   mkdirSync(out+os,{recursive:true})
   for (const app of apps) render(os+'/'+app.icon+'.html',app.name+' for '+platform,profile(app,os,snapshot),os,app.description)
@@ -74,10 +74,13 @@ for (const [os,platform] of entries) {
   }
   if (!publish) {
     let md = '# '+platform+' apps\n\n'+intro[os]+' [All platforms](../README.md) · [Download policies](../TERMS.md)\n\n'
+    md += '![Open source](../badges/oss.svg) links to the source code. '
+    if(os==='windows') md += '![Favorite](../badges/star.svg) marks picks from [Awesome Windows](https://github.com/0PandaDEV/awesome-windows), independent of GitHub stars. '
+    md += '![Paid](../badges/paid.svg) marks a paid distribution option where applicable.\n\n'
     for (const category of categories) {
       md += '## '+category+'\n\n| Logo | Website | What it does | Install | Code |\n|---|---|---|---|---|\n'
       for (const a of apps.filter(a=>a.category===category).sort((a,b)=>a.name.localeCompare(b.name,'en'))) {
-        md += `| <img src="../icons/${a.icon}.png" width="32" alt=""> | [${a.name}](${a.website}) | ${a.description} | [${a.label}](${a.download})${tag(a,os)?' · Outside store':''} | [Source](${a.source}) |\n`
+        md += `| <img src="../icons/${a.icon}.png" width="32" alt=""> | [${a.name}](${a.website})${favorite(os,a)?' ![Favorite](../badges/star.svg)':''} | ${a.description} | [${a.label}](${a.download})${tag(a,os)?' · Outside store':''}${a.paid?' ![Paid](../badges/paid.svg)':''} | [![Open source](../badges/oss.svg)](${a.source}) |\n`
       }
       md+='\n'
     }

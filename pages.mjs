@@ -1,4 +1,4 @@
-import {catalogs,platforms,github,isFile,blockedDownload,warnings} from './catalog.mjs'
+import {catalogs,platforms,github,isFile,blockedDownload,warnings,featured,favorite} from './catalog.mjs'
 
 const esc = text=>String(text).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const fmt = n=>Number.isSafeInteger(n)?n.toLocaleString('en'):null
@@ -8,7 +8,7 @@ export function home() {
   const drawers=options.map(([os,name])=>`<a class="drawer" href="${os}/index.html">
     ${pict(os)}<strong>${name}</strong><i></i><span>${catalogs[os].length} apps</span>${pict('external')}</a>`).join('')
   const picks=options.map(([os,name])=>`<div data-picks="${os}" ${os==='windows'?'':'hidden'}>
-    ${catalogs[os].slice(0,4).map(app=>`<a href="${os}/${app.icon}.html">
+    ${featured(os).map(app=>`<a href="${os}/${app.icon}.html">
       <div><img width="48" height="48" alt="" src="icons/${app.icon}.png">${pict('external')}</div>
       <h3>${esc(app.name)}</h3><p>${esc(app.description)}</p></a>`).join('')}
     </div>`).join('')
@@ -42,7 +42,7 @@ export function profile(app,os,snapshot) {
   const packageLink=download.startsWith(source+'/releases/download/') ? download.slice(source.length+19).split('/').slice(0,-1).join('/') : ''
   return `<div class="profile">
     <div class="strip"><a href="index.html">← All ${platforms[os]} apps</a><button id="share">Copy link</button></div>
-    <section class="overview"><img src="../icons/${icon}.png" alt=""><div><div class="category">${platforms[os]} / ${esc(category)} ${mobile?'<a class="tag" href="../terms.html#distribution">Outside store</a>':''}</div>
+    <section class="overview"><img src="../icons/${icon}.png" alt=""><div><div class="category">${platforms[os]} / ${esc(category)} <a class="tag" href="${esc(source)}">Open source</a> ${favorite(os,app)?'<a class="tag" href="https://github.com/0PandaDEV/awesome-windows">★ Awesome Windows favorite</a>':''} ${mobile?'<a class="tag" href="../terms.html#distribution">Outside store</a>':''}</div>
       <h1>${esc(name)}</h1><p>${esc(description)}</p>
       <div class="buttons">${blockedDownload(app,data)?'<strong>Link unavailable</strong>':`<a class="primary" href="${esc(download)}">${pict(isFile(app)?'down':'external')}${esc(action)}</a>`}
       <a class="outline" href="${esc(source)}">${pict('code')}Source</a><a class="outline" href="${esc(website)}">Website ${pict('external')}</a></div>
