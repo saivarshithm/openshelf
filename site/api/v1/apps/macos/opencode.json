@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/opencode",
+  "platform": "macos",
+  "icon": "opencode",
+  "name": "OpenCode",
+  "category": "Development",
+  "description": "Code alongside an open-source AI agent across repositories, terminals and local models.",
+  "notes": null,
+  "website": "https://opencode.ai/product",
+  "source": "https://github.com/anomalyco/opencode",
+  "download": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-mac-arm64.dmg",
+  "label": "DMG",
+  "version": "2.5.1",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/opencode.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 1541,
+    "sha256": "2f2d5687a641f7fc1c3931072249a5984660375c091064fe8b374e4e43a8656c"
+  },
+  "preview": "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+  "previews": [
+    "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+    "https://opencode.ai/media/card-loops/terminal.720.3e61828d.webp",
+    "https://opencode.ai/files/site/og/product-7c9ecd8a39.png"
+  ],
+  "profileUrl": "macos/opencode.html",
+  "apiUrl": "api/v1/apps/macos/opencode.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "2.5.1",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/coteditor",
+      "name": "CotEditor",
+      "category": "Development",
+      "profileUrl": "macos/coteditor.html",
+      "apiUrl": "api/v1/apps/macos/coteditor.json"
+    },
+    {
+      "id": "macos/ollama",
+      "name": "Ollama",
+      "category": "Development",
+      "profileUrl": "macos/ollama.html",
+      "apiUrl": "api/v1/apps/macos/ollama.json"
+    },
+    {
+      "id": "macos/ghostty",
+      "name": "Ghostty",
+      "category": "Development",
+      "profileUrl": "macos/ghostty.html",
+      "apiUrl": "api/v1/apps/macos/ghostty.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/opencode.html",
+      "apiUrl": "api/v1/apps/windows/opencode.json"
+    },
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/opencode.html",
+      "apiUrl": "api/v1/apps/ios/opencode.json"
+    },
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/opencode.html",
+      "apiUrl": "api/v1/apps/android/opencode.json"
+    }
+  ]
+}

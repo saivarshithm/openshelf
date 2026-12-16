@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/ollama",
+  "platform": "macos",
+  "icon": "ollama",
+  "name": "Ollama",
+  "category": "Development",
+  "description": "Download and run open-weight language models locally on macOS.",
+  "notes": null,
+  "website": "https://ollama.com/",
+  "source": "https://github.com/ollama/ollama",
+  "download": "https://ollama.com/download/Ollama.dmg",
+  "label": "DMG",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/ollama.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 5579,
+    "sha256": "8a5d4f0444d756d1d64c6615eb163ecd71fba180bd07c4199e88461c921778d1"
+  },
+  "preview": "https://ollama.com/public/home/ready-for-work.png",
+  "previews": [
+    "https://ollama.com/public/home/ready-for-work.png",
+    "https://ollama.com/public/home/usecase-assistants.png",
+    "https://ollama.com/public/og.png"
+  ],
+  "profileUrl": "macos/ollama.html",
+  "apiUrl": "api/v1/apps/macos/ollama.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/coteditor",
+      "name": "CotEditor",
+      "category": "Development",
+      "profileUrl": "macos/coteditor.html",
+      "apiUrl": "api/v1/apps/macos/coteditor.json"
+    },
+    {
+      "id": "macos/opencode",
+      "name": "OpenCode",
+      "category": "Development",
+      "profileUrl": "macos/opencode.html",
+      "apiUrl": "api/v1/apps/macos/opencode.json"
+    },
+    {
+      "id": "macos/ghostty",
+      "name": "Ghostty",
+      "category": "Development",
+      "profileUrl": "macos/ghostty.html",
+      "apiUrl": "api/v1/apps/macos/ghostty.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/ollama.html",
+      "apiUrl": "api/v1/apps/windows/ollama.json"
+    }
+  ]
+}

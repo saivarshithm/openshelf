@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "macos/stats",
   "platform": "macos",
   "icon": "stats",
@@ -101,18 +101,18 @@
       "apiUrl": "api/v1/apps/macos/rectangle.json"
     },
     {
-      "id": "macos/iina",
-      "name": "IINA",
-      "category": "Media",
-      "profileUrl": "macos/iina.html",
-      "apiUrl": "api/v1/apps/macos/iina.json"
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
     },
     {
-      "id": "macos/maccy",
-      "name": "Maccy",
-      "category": "Productivity",
-      "profileUrl": "macos/maccy.html",
-      "apiUrl": "api/v1/apps/macos/maccy.json"
+      "id": "macos/artcraft-launcher",
+      "name": "ArtCraft Launcher",
+      "category": "Utilities",
+      "profileUrl": "macos/artcraft-launcher.html",
+      "apiUrl": "api/v1/apps/macos/artcraft-launcher.json"
     }
   ],
   "alsoOn": []

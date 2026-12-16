@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/soundcraft",
+  "platform": "macos",
+  "icon": "soundcraft",
+  "name": "SoundCraft",
+  "category": "Media",
+  "description": "Record, sequence MIDI, mix multitrack audio and automate surround effects.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/soundcraft",
+  "source": "https://github.com/storytold/soundcraft",
+  "download": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg",
+  "label": "DMG",
+  "version": "0.21.0",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/soundcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 16627,
+    "sha256": "fd6fa6a938fb734990218e23523354762b601c3f06a9b93e77a5efbdae2b0fe6"
+  },
+  "preview": "https://getartcraft.com/images/apps/soundcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/soundcraft/hero.webp",
+    "https://getartcraft.com/images/apps/soundcraft/mix.webp",
+    "https://getartcraft.com/images/apps/soundcraft/midi.webp",
+    "https://getartcraft.com/images/apps/soundcraft/automation.webp"
+  ],
+  "profileUrl": "macos/soundcraft.html",
+  "apiUrl": "api/v1/apps/macos/soundcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.21.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/iina",
+      "name": "IINA",
+      "category": "Media",
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
+    },
+    {
+      "id": "macos/filmcraft",
+      "name": "FilmCraft",
+      "category": "Media",
+      "profileUrl": "macos/filmcraft.html",
+      "apiUrl": "api/v1/apps/macos/filmcraft.json"
+    },
+    {
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/soundcraft.html",
+      "apiUrl": "api/v1/apps/windows/soundcraft.json"
+    }
+  ]
+}

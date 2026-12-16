@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/anicraft",
+  "platform": "windows",
+  "icon": "anicraft",
+  "name": "AniCraft",
+  "category": "Graphics",
+  "description": "Animate 2D characters and vector frames with rigging and timeline controls.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/anicraft",
+  "source": "https://github.com/storytold/anicraft",
+  "download": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64.msi",
+  "label": "MSI · x64",
+  "version": "0.3.0",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/anicraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 59047,
+    "sha256": "fccf659e67a5c271a1089b566d95f339af97aa1309b209399c01d1f913e46159"
+  },
+  "preview": "https://getartcraft.com/images/apps/anicraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/anicraft/hero.webp",
+    "https://getartcraft.com/images/apps/anicraft/frames.webp",
+    "https://getartcraft.com/images/apps/anicraft/transform.webp",
+    "https://getartcraft.com/images/apps/anicraft/palette.webp"
+  ],
+  "profileUrl": "windows/anicraft.html",
+  "apiUrl": "api/v1/apps/windows/anicraft.json",
+  "repository": {
+    "host": "github",
+    "stars": 679,
+    "forks": 282,
+    "openIssues": 295,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-14T17:14:25Z",
+    "pushed": "2026-12-16T11:08:24Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.3.0",
+    "latestTag": "v0.3.0",
+    "latestName": "AniCraft v0.3.0",
+    "latestDate": "2026-11-28T08:56:06Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "What's Changed\n* feat(export): animated PNG and animated WebP export (M4) by @tanish2k09 in https://github.com/storytold/anicraft/pull/184\n* feat(timeline): per-layer onion, outline mode, layer height, Layer Properties, frame view (M1) by @tanish2k09 in https://github.com/storytold/anicraft/pull/177\n* feat(shell): Test Movie in its own window, and opening documents on macOS (M8) by @tanish2k09 in https://github.co…",
+    "assets": [
+      {
+        "name": "anicraft-0.3.0-linux-aarch64.AppImage.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.AppImage.asc"
+      },
+      {
+        "name": "anicraft-0.3.0-linux-aarch64.AppImage.zsync.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.AppImage.zsync.asc"
+      },
+      {
+        "name": "anicraft-0.3.0-linux-aarch64.deb.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.deb.asc"
+      },
+      {
+        "name": "anicraft-0.3.0-linux-aarch64.flatpak.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.flatpak.asc"
+      },
+      {
+        "name": "anicraft-0.3.0-linux-aarch64.oci.sig",
+        "size": 384,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.oci.sig"
+      },
+      {
+        "name": "anicraft-0.3.0-linux-aarch64.pkg.tar.zst.sig",
+        "size": 119,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.pkg.tar.zst.sig"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/gimp",
+      "name": "GIMP",
+      "category": "Graphics",
+      "profileUrl": "windows/gimp.html",
+      "apiUrl": "api/v1/apps/windows/gimp.json"
+    },
+    {
+      "id": "windows/krita",
+      "name": "Krita",
+      "category": "Graphics",
+      "profileUrl": "windows/krita.html",
+      "apiUrl": "api/v1/apps/windows/krita.json"
+    },
+    {
+      "id": "windows/inkscape",
+      "name": "Inkscape",
+      "category": "Graphics",
+      "profileUrl": "windows/inkscape.html",
+      "apiUrl": "api/v1/apps/windows/inkscape.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/anicraft.html",
+      "apiUrl": "api/v1/apps/macos/anicraft.json"
+    }
+  ]
+}

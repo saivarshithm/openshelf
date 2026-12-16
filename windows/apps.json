@@ -1,23 +1,5 @@
 [
   {
-    "name": "Firefox",
-    "category": "Browsers",
-    "description": "Browse the web with tracker blocking, extensions and synced tabs.",
-    "website": "https://www.firefox.com/",
-    "source": "https://github.com/mozilla-firefox/firefox",
-    "icon": "firefox",
-    "download": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US",
-    "label": "EXE · x64",
-    "license": "MPL-2.0",
-    "previews": [
-      "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg",
-      "https://www.firefox.com/media/img/firefox/flare/og.4d50d9b1674b.png",
-      "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Light_j5USjiV.width-400.webp",
-      "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Dark.width-400.webp",
-      "https://www.firefox.com/media/cms/images/Mac_-_3_-_Desktop_-_Light.width-400.webp"
-    ]
-  },
-  {
     "name": "VLC media player",
     "category": "Media",
     "description": "Play videos, music and DVDs without hunting for extra codecs.",
@@ -63,18 +45,6 @@
     ]
   },
   {
-    "name": "Blender",
-    "category": "Design & 3D",
-    "description": "Model 3D objects, animate characters and render scenes.",
-    "website": "https://www.blender.org/",
-    "source": "https://github.com/blender/blender",
-    "icon": "blender",
-    "download": "https://www.blender.org/download/",
-    "label": "Get app",
-    "license": "GPL-3.0",
-    "preview": "https://code.blender.org/wp-content/uploads/2018/12/springrg.jpg"
-  },
-  {
     "name": "LibreOffice",
     "category": "Productivity",
     "description": "Write documents, build spreadsheets and create presentations offline.",
@@ -89,22 +59,6 @@
       "https://www.libreoffice.org/media/screenshot_calc.png",
       "https://www.libreoffice.org/media/screenshot_impress.png",
       "https://www.libreoffice.org/media/screenshot_draw.png"
-    ]
-  },
-  {
-    "name": "KeePassXC",
-    "category": "Security",
-    "description": "Keep passwords in an encrypted vault on your own device.",
-    "website": "https://keepassxc.org/",
-    "source": "https://github.com/keepassxreboot/keepassxc",
-    "icon": "keepassxc",
-    "download": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
-    "label": "MSI · x64",
-    "license": "GPL-3.0",
-    "version": "2.8.0",
-    "previews": [
-      "https://keepassxc.org/assets/img/screenshots/thumbs/welcome_screen.png",
-      "https://keepassxc.org//assets/img/anssi-cspn-security-visa.png"
     ]
   },
   {
@@ -379,23 +333,6 @@
       "https://static.mifi.no/media/Pyj2ktQ2cfCZV5Lv/300.jpg",
       "https://static.mifi.no/media/JsdhNV0HgDGbh8kK/300.jpg",
       "https://static.mifi.no/media/dA_qOIvwYnjEOOfT/poster-1000.jpg"
-    ]
-  },
-  {
-    "name": "Brave",
-    "category": "Browsers",
-    "description": "Browse with built-in controls for ads, trackers and site permissions.",
-    "website": "https://brave.com/download/",
-    "source": "https://github.com/brave/brave-browser",
-    "icon": "brave",
-    "download": "https://brave.com/download/",
-    "label": "Get app",
-    "previews": [
-      "https://brave.com/home-assets/images/desktop-brave-allrecipes.png",
-      "https://brave.com/download/images/mobile-screenshot-android.png",
-      "https://brave.com/download/images/mobile-screenshot.png",
-      "https://brave.com/download/images/og-image.png",
-      "https://brave.com/static-assets/images/mobile-plank-download-qr.png"
     ]
   },
   {
@@ -711,5 +648,451 @@
     "label": "Get app",
     "license": "AGPL-3.0",
     "preview": "https://www.zotero.org/static/images/home/screenshot-7.0.png"
+  },
+  {
+    "name": "Arke",
+    "icon": "arke",
+    "category": "Files",
+    "description": "Browse drives and large folders instantly in a non-blocking Rust and GPUI file explorer.",
+    "website": "https://github.com/Koimsurai/Arke",
+    "source": "https://github.com/Koimsurai/Arke",
+    "download": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-setup.exe",
+    "label": "EXE · x64",
+    "version": "0.13.2",
+    "license": "AGPL-3.0",
+    "notes": "Verify SHA-256 checksums on GitHub Releases and use only official Koimsurai/Arke downloads.",
+    "previews": [
+      "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero.webp",
+      "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/split-view.webp",
+      "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/layout-editor.webp",
+      "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/photos.webp",
+      "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/quick-look.webp"
+    ]
+  },
+  {
+    "name": "Flectar Mail",
+    "icon": "flectar",
+    "category": "Communication",
+    "description": "Check email, calendar and contacts in a native Rust and Slint client with minimal memory use.",
+    "website": "https://github.com/flectar/mail",
+    "source": "https://github.com/flectar/mail",
+    "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-x64-setup.exe",
+    "label": "EXE · x64",
+    "version": "0.1.0-beta.1",
+    "license": "AGPL-3.0",
+    "previews": [
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-dark.png",
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-calendar-light.png",
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-tabs-light.png"
+    ]
+  },
+  {
+    "name": "Ollama",
+    "icon": "ollama",
+    "category": "Development",
+    "description": "Download and run open-weight language models locally on your computer.",
+    "website": "https://ollama.com/",
+    "source": "https://github.com/ollama/ollama",
+    "download": "https://ollama.com/download/OllamaSetup.exe",
+    "label": "EXE · x64",
+    "license": "MIT",
+    "previews": [
+      "https://ollama.com/public/home/ready-for-work.png",
+      "https://ollama.com/public/home/usecase-assistants.png",
+      "https://ollama.com/public/og.png"
+    ]
+  },
+  {
+    "name": "ArtCraft Launcher",
+    "icon": "artcraft-launcher",
+    "category": "Utilities",
+    "description": "Install, launch and update open-source creative tools in the ArtCraft suite from one place.",
+    "website": "https://getartcraft.com/apps",
+    "source": "https://github.com/storytold/craft-launcher",
+    "download": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.21.0",
+    "license": "MIT / Apache-2.0",
+    "previews": [
+      "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-grid-dark.png",
+      "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-list-light.png"
+    ]
+  },
+  {
+    "name": "OpenCode",
+    "icon": "opencode",
+    "category": "Development",
+    "description": "Code alongside an open-source AI agent across repositories, terminals and local models.",
+    "website": "https://opencode.ai/product",
+    "source": "https://github.com/anomalyco/opencode",
+    "download": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-win-x64.exe",
+    "label": "EXE · x64",
+    "version": "2.5.1",
+    "license": "MIT",
+    "previews": [
+      "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+      "https://opencode.ai/media/card-loops/terminal.720.3e61828d.webp",
+      "https://opencode.ai/files/site/og/product-7c9ecd8a39.png"
+    ]
+  },
+  {
+    "name": "Jan",
+    "icon": "jan",
+    "category": "Development",
+    "description": "Run local AI models completely offline with an open-source ChatGPT alternative.",
+    "website": "https://jan.ai/",
+    "source": "https://github.com/janhq/jan",
+    "download": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
+    "label": "EXE · x64",
+    "version": "0.8.8",
+    "license": "Apache-2.0",
+    "previews": [
+      "https://jan.ai/_next/static/media/app-jan.fe40673b.png",
+      "https://jan.ai/assets/images/general/og-image.png"
+    ]
+  },
+  {
+    "name": "Bitwarden",
+    "icon": "bitwarden",
+    "category": "Security",
+    "description": "Store and autofill passwords, passkeys and secure notes across encrypted vaults.",
+    "website": "https://bitwarden.com/",
+    "source": "https://github.com/bitwarden/clients",
+    "download": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
+    "label": "EXE · x64",
+    "version": "2026.11.1",
+    "license": "GPL-3.0",
+    "paid": true,
+    "notes": "Core vault and sync features are free and open source under GPL-3.0; optional paid plans add storage and advanced 2FA features.",
+    "previews": [
+      "https://bitwarden.com/assets/6wAtJfOPydtEWbM6GUiFGJ/b8a005a025f238c34735b4f68fc8133d/Frame_1000004801.png?w=508&fm=jpg",
+      "https://bitwarden.com/assets/3WyxzjR9LxPQupg8BA35BU/1dcba6b3fb550687ae8be8a997c72c79/HomepageHero.png?w=1400&fm=jpg",
+      "https://bitwarden.com/assets/5E6gGYpUitLSKQOb49fZNu/25b8cfd69de186d3df930a78771254b5/ET_Five_Workers_at_a_table.webp?w=764&fm=jpg",
+      "https://bitwarden.com/assets/TsxtlqgeHn16E5jGCNvd8/38db557fb9def08f97bd7cc66595f165/home-built-diff-flexible-deployment.png?w=849&fm=jpg",
+      "https://bitwarden.com/assets/zZHHBNSsCohUFcjpY3ALb/07a2c9bdbaeea9150aa75da5a173bce3/home-built-diff-open-source.png?w=849&fm=jpg"
+    ]
+  },
+  {
+    "name": "PhotoCraft",
+    "icon": "photocraft",
+    "category": "Graphics",
+    "description": "Edit raster images with layers, masks, adjustment layers, filters and non-destructive tools.",
+    "website": "https://getartcraft.com/apps/photocraft",
+    "source": "https://github.com/storytold/photocraft",
+    "download": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.24.6",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/photocraft/hero.webp",
+      "https://getartcraft.com/images/apps/photocraft/adjustments.webp",
+      "https://getartcraft.com/images/apps/photocraft/layer-styles.webp",
+      "https://getartcraft.com/images/apps/photocraft/masks.webp"
+    ]
+  },
+  {
+    "name": "VectorCraft",
+    "icon": "vectorcraft",
+    "category": "Graphics",
+    "description": "Create crisp vector illustrations, bezier paths, typography and scalable artwork natively in Rust.",
+    "website": "https://getartcraft.com/apps/vectorcraft",
+    "source": "https://github.com/storytold/vectorcraft",
+    "download": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.25.3",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/vectorcraft/hero.webp",
+      "https://getartcraft.com/images/apps/vectorcraft/perspective.webp",
+      "https://getartcraft.com/images/apps/vectorcraft/bezier.webp",
+      "https://getartcraft.com/images/apps/vectorcraft/ribbons.webp"
+    ]
+  },
+  {
+    "name": "FilmCraft",
+    "icon": "filmcraft",
+    "category": "Media",
+    "description": "Edit timelines, color grade footage, add keyframes and export video natively without bloat.",
+    "website": "https://getartcraft.com/apps/filmcraft",
+    "source": "https://github.com/storytold/filmcraft",
+    "download": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.21.1",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/filmcraft/hero.webp",
+      "https://getartcraft.com/images/apps/filmcraft/color.webp",
+      "https://getartcraft.com/images/apps/filmcraft/keyframes.webp",
+      "https://getartcraft.com/images/apps/filmcraft/export.webp"
+    ]
+  },
+  {
+    "name": "LightCraft",
+    "icon": "lightcraft",
+    "category": "Graphics",
+    "description": "Develop RAW photos with local masking, tone grading and library management.",
+    "website": "https://getartcraft.com/apps/lightcraft",
+    "source": "https://github.com/storytold/lightcraft",
+    "download": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.23.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/lightcraft/hero.webp",
+      "https://getartcraft.com/images/apps/lightcraft/grading.webp",
+      "https://getartcraft.com/images/apps/lightcraft/masking.webp",
+      "https://getartcraft.com/images/apps/lightcraft/library.webp"
+    ]
+  },
+  {
+    "name": "PdfCraft",
+    "icon": "pdfcraft",
+    "category": "Productivity",
+    "description": "Read, inspect, annotate and organize PDF documents with fast native rendering.",
+    "website": "https://getartcraft.com/apps/pdfcraft",
+    "source": "https://github.com/storytold/pdfcraft",
+    "download": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.23.2",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/pdfcraft/hero.webp",
+      "https://getartcraft.com/images/apps/pdfcraft/organize.webp",
+      "https://getartcraft.com/images/apps/pdfcraft/palette.webp",
+      "https://getartcraft.com/images/apps/pdfcraft/twoup.webp"
+    ]
+  },
+  {
+    "name": "EffectCraft",
+    "icon": "effectcraft",
+    "category": "Media",
+    "description": "Build motion graphics, keyframe curves and 3D compositing effects natively.",
+    "website": "https://getartcraft.com/apps/effectcraft",
+    "source": "https://github.com/storytold/effectcraft",
+    "download": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.26.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/effectcraft/hero.webp",
+      "https://getartcraft.com/images/apps/effectcraft/graph-editor.webp",
+      "https://getartcraft.com/images/apps/effectcraft/effects.webp",
+      "https://getartcraft.com/images/apps/effectcraft/3d.webp"
+    ]
+  },
+  {
+    "name": "AniCraft",
+    "icon": "anicraft",
+    "category": "Graphics",
+    "description": "Animate 2D characters and vector frames with rigging and timeline controls.",
+    "website": "https://getartcraft.com/apps/anicraft",
+    "source": "https://github.com/storytold/anicraft",
+    "download": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.3.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/anicraft/hero.webp",
+      "https://getartcraft.com/images/apps/anicraft/frames.webp",
+      "https://getartcraft.com/images/apps/anicraft/transform.webp",
+      "https://getartcraft.com/images/apps/anicraft/palette.webp"
+    ]
+  },
+  {
+    "name": "DesignCraft",
+    "icon": "designcraft",
+    "category": "Design & 3D",
+    "description": "Lay out multi-column publications, magazines, print covers and editorial spreads.",
+    "website": "https://getartcraft.com/apps/designcraft",
+    "source": "https://github.com/storytold/designcraft",
+    "download": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.22.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/designcraft/hero.webp",
+      "https://getartcraft.com/images/apps/designcraft/cover.webp",
+      "https://getartcraft.com/images/apps/designcraft/columns.webp",
+      "https://getartcraft.com/images/apps/designcraft/swatches.webp"
+    ]
+  },
+  {
+    "name": "FigCraft",
+    "icon": "figcraft",
+    "category": "Design & 3D",
+    "description": "Design interfaces, reusable components and interactive UI prototypes.",
+    "website": "https://getartcraft.com/apps/figcraft",
+    "source": "https://github.com/storytold/figcraft",
+    "download": "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.20.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/figcraft/hero.webp",
+      "https://getartcraft.com/images/apps/figcraft/prototype.webp",
+      "https://getartcraft.com/images/apps/figcraft/components.webp",
+      "https://getartcraft.com/images/apps/figcraft/dev-mode.webp"
+    ]
+  },
+  {
+    "name": "TextureCraft",
+    "icon": "texturecraft",
+    "category": "Design & 3D",
+    "description": "Paint PBR 3D textures, bake maps and preview lighting in real time.",
+    "website": "https://getartcraft.com/apps/texturecraft",
+    "source": "https://github.com/storytold/texturecraft",
+    "download": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.7.3",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/texturecraft/hero.webp",
+      "https://getartcraft.com/images/apps/texturecraft/bake.webp",
+      "https://getartcraft.com/images/apps/texturecraft/rendering.webp",
+      "https://getartcraft.com/images/apps/texturecraft/light.webp"
+    ]
+  },
+  {
+    "name": "MaterialCraft",
+    "icon": "materialcraft",
+    "category": "Design & 3D",
+    "description": "Author procedural PBR materials and node graphs for 3D workflows.",
+    "website": "https://getartcraft.com/apps/materialcraft",
+    "source": "https://github.com/storytold/materialcraft",
+    "download": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.5.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/materialcraft/hero.webp",
+      "https://getartcraft.com/images/apps/materialcraft/materials.webp",
+      "https://getartcraft.com/images/apps/materialcraft/new-graph.webp",
+      "https://getartcraft.com/images/apps/materialcraft/wood.webp"
+    ]
+  },
+  {
+    "name": "SoundCraft",
+    "icon": "soundcraft",
+    "category": "Media",
+    "description": "Record, sequence MIDI, mix multitrack audio and automate surround effects.",
+    "website": "https://getartcraft.com/apps/soundcraft",
+    "source": "https://github.com/storytold/soundcraft",
+    "download": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.21.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/soundcraft/hero.webp",
+      "https://getartcraft.com/images/apps/soundcraft/mix.webp",
+      "https://getartcraft.com/images/apps/soundcraft/midi.webp",
+      "https://getartcraft.com/images/apps/soundcraft/automation.webp"
+    ]
+  },
+  {
+    "name": "WordCraft",
+    "icon": "wordcraft",
+    "category": "Productivity",
+    "description": "Write and format long documents with styles, citations and clean page layouts.",
+    "website": "https://getartcraft.com/apps/wordcraft",
+    "source": "https://github.com/storytold/wordcraft",
+    "download": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.21.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/wordcraft/hero.webp",
+      "https://getartcraft.com/images/apps/wordcraft/review.webp",
+      "https://getartcraft.com/images/apps/wordcraft/references.webp",
+      "https://getartcraft.com/images/apps/wordcraft/dark.webp"
+    ]
+  },
+  {
+    "name": "DeckCraft",
+    "icon": "deckcraft",
+    "category": "Productivity",
+    "description": "Build slide decks with master layouts, shape styling and slide-sorter views.",
+    "website": "https://getartcraft.com/apps/deckcraft",
+    "source": "https://github.com/storytold/deckcraft",
+    "download": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.20.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/deckcraft/hero.webp",
+      "https://getartcraft.com/images/apps/deckcraft/slide-sorter.webp",
+      "https://getartcraft.com/images/apps/deckcraft/shape-format.webp",
+      "https://getartcraft.com/images/apps/deckcraft/dark-mode.webp"
+    ]
+  },
+  {
+    "name": "CADCraft",
+    "icon": "cadcraft",
+    "category": "Design & 3D",
+    "description": "Draft 2D/3D CAD parts, mechanical brackets and technical assemblies.",
+    "website": "https://getartcraft.com/apps/cadcraft",
+    "source": "https://github.com/storytold/cadcraft",
+    "download": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.21.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/cadcraft/hero.webp",
+      "https://getartcraft.com/images/apps/cadcraft/layout.webp",
+      "https://getartcraft.com/images/apps/cadcraft/bracket.webp"
+    ]
+  },
+  {
+    "name": "GridCraft",
+    "icon": "gridcraft",
+    "category": "Productivity",
+    "description": "Analyze spreadsheets, pivot tables, formulas and charts in a fast native grid.",
+    "website": "https://getartcraft.com/apps/gridcraft",
+    "source": "https://github.com/storytold/gridcraft",
+    "download": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.20.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/gridcraft/hero.webp",
+      "https://getartcraft.com/images/apps/gridcraft/budget.webp",
+      "https://getartcraft.com/images/apps/gridcraft/pivot.webp",
+      "https://getartcraft.com/images/apps/gridcraft/format-chart.webp"
+    ]
+  },
+  {
+    "name": "Craft Anything",
+    "icon": "craft-anything",
+    "category": "Development",
+    "description": "Create apps, websites and interactive projects inside an open native workbench.",
+    "website": "https://getartcraft.com/apps/craft-anything",
+    "source": "https://github.com/storytold/craft-anything",
+    "download": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-windows-x64.msi",
+    "label": "MSI · x64",
+    "version": "0.7.0",
+    "license": "MIT / Apache-2.0",
+    "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+    "previews": [
+      "https://getartcraft.com/images/apps/craft-anything/workbench.webp",
+      "https://getartcraft.com/images/apps/craft-anything/make.webp",
+      "https://getartcraft.com/images/apps/craft-anything/project-website.webp",
+      "https://getartcraft.com/images/apps/craft-anything/project-game.webp"
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "apps": {
     "windows/7zip": {
       "source": "https://github.com/ip7z/7zip",
@@ -17,63 +17,6 @@
       "topics": [],
       "created": "2022-03-05T12:25:21Z",
       "pushed": "2026-11-07T11:22:53Z",
-      "archived": false,
-      "stale": "2026-12-16T10:49:42.448Z"
-    },
-    "windows/firefox": {
-      "source": "https://github.com/mozilla-firefox/firefox",
-      "website": "https://www.firefox.com/",
-      "download": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US",
-      "stars": 14154,
-      "http": {
-        "website": 200,
-        "download": 200,
-        "source": 200,
-        "preview": 200,
-        "previews": [
-          200,
-          200,
-          200,
-          200,
-          200
-        ]
-      },
-      "forks": 1931,
-      "license": "MPL-2.0",
-      "language": "JavaScript",
-      "topics": [],
-      "created": "2024-07-30T01:51:51Z",
-      "pushed": "2026-12-16T10:48:54Z",
-      "archived": false,
-      "stale": "2026-12-16T10:49:42.448Z"
-    },
-    "windows/blender": {
-      "source": "https://github.com/blender/blender",
-      "website": "https://www.blender.org/",
-      "download": "https://www.blender.org/download/",
-      "stars": 23755,
-      "http": {
-        "website": 403,
-        "download": 403,
-        "source": 200,
-        "preview": 200,
-        "previews": [
-          200
-        ]
-      },
-      "forks": 3908,
-      "license": "GPL-3.0",
-      "language": "C++",
-      "topics": [
-        "3d",
-        "animation",
-        "b3d",
-        "computer-graphics",
-        "modeling",
-        "rendering"
-      ],
-      "created": "2019-10-09T12:47:28Z",
-      "pushed": "2026-12-16T10:15:50Z",
       "archived": false,
       "stale": "2026-12-16T10:49:42.448Z"
     },
@@ -148,44 +91,6 @@
       ],
       "created": "2012-01-29T19:30:36Z",
       "pushed": "2026-12-16T08:51:43Z",
-      "archived": false,
-      "stale": "2026-12-16T10:49:42.448Z"
-    },
-    "windows/keepassxc": {
-      "source": "https://github.com/keepassxreboot/keepassxc",
-      "website": "https://keepassxc.org/",
-      "download": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
-      "stars": 30641,
-      "http": {
-        "website": 200,
-        "download": 200,
-        "source": 200,
-        "preview": 200,
-        "previews": [
-          200,
-          200,
-          200
-        ]
-      },
-      "forks": 2150,
-      "license": "GPL-3.0",
-      "language": "C++",
-      "topics": [
-        "cross-platform",
-        "hacktoberfest",
-        "keepass",
-        "keepassxc",
-        "linux",
-        "macos",
-        "password",
-        "password-manager",
-        "privacy",
-        "security",
-        "windows",
-        "yubikey"
-      ],
-      "created": "2016-02-28T15:52:40Z",
-      "pushed": "2026-12-15T23:25:27Z",
       "archived": false,
       "stale": "2026-12-16T10:49:42.448Z"
     },
@@ -753,40 +658,6 @@
       "pushed": "2026-12-10T22:18:37Z",
       "archived": false,
       "stale": "2026-12-16"
-    },
-    "windows/brave": {
-      "source": "https://github.com/brave/brave-browser",
-      "website": "https://brave.com/download/",
-      "download": "https://brave.com/download/",
-      "stars": 24500,
-      "http": {
-        "website": 200,
-        "download": 200,
-        "source": 200,
-        "preview": 200,
-        "previews": [
-          200,
-          200,
-          200,
-          200,
-          200
-        ]
-      },
-      "forks": 3323,
-      "license": "MPL-2.0",
-      "language": null,
-      "topics": [
-        "brave",
-        "browser",
-        "chromium",
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "created": "2017-11-09T23:44:38Z",
-      "pushed": "2026-12-16T04:57:33Z",
-      "archived": false,
-      "stale": "2026-12-16T10:49:42.448Z"
     },
     "windows/losslesscut": {
       "source": "https://github.com/mifi/lossless-cut",
@@ -2289,11 +2160,66 @@
       "license": "GPL-3.0",
       "stale": "2026-12-16T10:49:42.448Z"
     },
-    "android/fdroid": {
-      "source": "https://gitlab.com/fdroid/fdroidclient",
-      "website": "https://f-droid.org/",
-      "download": "https://f-droid.org/F-Droid.apk",
-      "stars": 2711,
+    "macos/alttab": {
+      "source": "https://github.com/lwouis/alt-tab-macos",
+      "website": "https://alt-tab.app/",
+      "download": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab-11.12.0.zip",
+      "stars": 16657,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 958,
+      "openIssues": 44,
+      "defaultBranch": "master",
+      "license": "GPL-3.0",
+      "language": "Swift",
+      "created": "2019-08-14T13:11:57Z",
+      "pushed": "2026-12-15T08:37:15Z",
+      "topics": [
+        "alt-tab",
+        "alttab",
+        "expose",
+        "macos",
+        "mission-control",
+        "task-switcher",
+        "utility",
+        "window-manager"
+      ],
+      "latestTag": "v11.12.0",
+      "latestDate": "2026-12-15T08:37:27Z",
+      "latestNotes": "Bug Fixes\n* align Get Pro with other menu commands on macOS 26 and later (6d688bd)\n* avoid a delayed first repeat when holding Tab on a busy Mac (7851199)\n* avoid an occasional blank preview when opening the switcher (9337b7b)\n* avoid missing a quick Tab press as the switcher closes (65a3c19)\n* avoid showing a delayed welcome alongside the trial badge (69e3e96)\n* avoid stepping back when holding Shift to open AltT…",
+      "latestAssets": [
+        {
+          "name": "AltTab-11.12.0.zip",
+          "size": 5133301,
+          "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab-11.12.0.zip"
+        },
+        {
+          "name": "AltTab.app.dSYM.zip",
+          "size": 15383624,
+          "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab.app.dSYM.zip"
+        },
+        {
+          "name": "Sparkle.framework.dSYM.zip",
+          "size": 2551640,
+          "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/Sparkle.framework.dSYM.zip"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/ollama": {
+      "source": "https://github.com/ollama/ollama",
+      "website": "https://ollama.com/",
+      "download": "https://ollama.com/download/OllamaSetup.exe",
+      "stars": 190352,
       "http": {
         "website": 200,
         "download": 200,
@@ -2305,25 +2231,1784 @@
           200
         ]
       },
-      "forks": 1168,
       "archived": false,
+      "forks": 19642,
+      "openIssues": 5209,
+      "defaultBranch": "main",
+      "license": "MIT",
+      "language": "Go",
+      "created": "2023-06-26T19:39:32Z",
+      "pushed": "2026-12-16T11:23:09Z",
+      "topics": [
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss",
+        "llama",
+        "llm",
+        "llms",
+        "minimax",
+        "mistral",
+        "muse",
+        "ollama",
+        "qwen"
+      ],
+      "latestTag": "v0.40.22",
+      "latestDate": "2026-12-05T16:41:42Z",
+      "latestNotes": "Conversation paging\r\n\r\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.\r\n\r\nPaging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem…",
+      "latestAssets": [
+        {
+          "name": "ollama-windows-amd64-mlx.zip",
+          "size": 927071906,
+          "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-windows-amd64-mlx.zip"
+        },
+        {
+          "name": "ollama-windows-amd64-rocm.zip",
+          "size": 282148504,
+          "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-windows-amd64-rocm.zip"
+        },
+        {
+          "name": "ollama-windows-amd64.zip",
+          "size": 1770695005,
+          "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-windows-amd64.zip"
+        },
+        {
+          "name": "ollama-windows-arm64.zip",
+          "size": 463763163,
+          "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-windows-arm64.zip"
+        },
+        {
+          "name": "OllamaSetup.exe",
+          "size": 2044830112,
+          "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/OllamaSetup.exe"
+        },
+        {
+          "name": "sha256sum.txt",
+          "size": 1368,
+          "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/sha256sum.txt"
+        }
+      ]
+    },
+    "windows/opencode": {
+      "source": "https://github.com/anomalyco/opencode",
+      "website": "https://opencode.ai/product",
+      "download": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-win-x64.exe",
+      "stars": 233485,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 32064,
+      "openIssues": 4543,
+      "defaultBranch": "dev",
+      "license": "MIT",
+      "language": "Rust",
+      "created": "2025-04-30T20:08:00Z",
+      "pushed": "2026-12-16T13:25:30Z",
+      "topics": [],
+      "latestTag": "v2.5.1",
+      "latestDate": "2026-12-09T20:39:51Z",
+      "latestNotes": "Highlights\n- **Faster desktop tab strip**: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. (#69411)\n- **Model picker follows other clients**: The composer's model and agent pickers update when another client changes the session's model or agent. (#69482)\nCore\nImprovements\n- Report Claude Agent plan limits as quota errors with their reset time…",
+      "latestAssets": [
+        {
+          "name": "opencode-desktop-win-arm64.exe",
+          "size": 264489928,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-win-arm64.exe"
+        },
+        {
+          "name": "opencode-desktop-win-x64.exe",
+          "size": 277937808,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-win-x64.exe"
+        },
+        {
+          "name": "opencode-windows-arm64.zip",
+          "size": 128420133,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-windows-arm64.zip"
+        },
+        {
+          "name": "opencode-windows-x64-baseline.zip",
+          "size": 135743753,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-windows-x64-baseline.zip"
+        },
+        {
+          "name": "opencode-windows-x64.zip",
+          "size": 135743746,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-windows-x64.zip"
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": 2544,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/SHA256SUMS"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/artcraft-launcher": {
+      "source": "https://github.com/storytold/craft-launcher",
+      "website": "https://getartcraft.com/apps",
+      "download": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-x64.msi",
+      "stars": 6098,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 1654,
+      "openIssues": 998,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-10-09T23:21:59Z",
+      "pushed": "2026-12-16T11:07:49Z",
+      "topics": [],
+      "latestTag": "v0.21.0",
+      "latestName": "ArtCraft Launcher v0.21.0",
+      "latestDate": "2026-12-14T20:22:40Z",
+      "latestNotes": "What's Changed\r\n* fix(native): allow ASSETS.md in macOS and Linux nightly archives by @DreamCatchedStudios in https://github.com/storytold/craft-launcher/pull/1745\r\n* feat(catalog): onboard NoteCraft as a community app by @dylanmtaylor in https://github.com/storytold/craft-launcher/pull/1744\r\n* fix(i18n): update NoteCraft tagline translations to match catalog by @dylanmtaylor in https://github.com/storytold/craft-…",
+      "latestAssets": [
+        {
+          "name": "artcraft-launcher-0.21.0-linux-aarch64.AppImage.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.AppImage.asc"
+        },
+        {
+          "name": "artcraft-launcher-0.21.0-linux-aarch64.AppImage.zsync.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.AppImage.zsync.asc"
+        },
+        {
+          "name": "artcraft-launcher-0.21.0-linux-aarch64.deb.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.deb.asc"
+        },
+        {
+          "name": "artcraft-launcher-0.21.0-linux-aarch64.flatpak.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.flatpak.asc"
+        },
+        {
+          "name": "artcraft-launcher-0.21.0-linux-aarch64.oci.sig",
+          "size": 389,
+          "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.oci.sig"
+        },
+        {
+          "name": "artcraft-launcher-0.21.0-linux-aarch64.pkg.tar.zst.sig",
+          "size": 119,
+          "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.pkg.tar.zst.sig"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/arke": {
+      "source": "https://github.com/Koimsurai/Arke",
+      "website": "https://github.com/Koimsurai/Arke",
+      "download": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-setup.exe",
+      "stars": 15893,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 662,
+      "openIssues": 582,
+      "defaultBranch": "main",
+      "license": "AGPL-3.0",
+      "language": "Rust",
+      "created": "2026-11-08T17:57:47Z",
+      "pushed": "2026-12-16T10:48:55Z",
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "latestTag": "v0.13.2",
+      "latestName": "Arke 0.13.2",
+      "latestDate": "2026-12-15T19:10:32Z",
+      "latestNotes": "| | x64 | ARM64 |\n| --- | --- | --- |\n| **Installer** | arke-0.13.2-setup.exe | arke-0.13.2-arm64-setup.exe |\n| **Portable** | arke-0.13.2.exe | arke-0.13.2-arm64.exe |\n(2026-12-15)\nFixes\n- Swiping left or right with two fingers on a precision touchpad goes back and forward again (#1635)\n- Dragging big files from Arke into File Explorer no longer freezes both until the copy is done (#1583)\n- Thumbnails in the phot…",
+      "latestAssets": [
+        {
+          "name": "arke-0.13.2-arm64-setup.exe",
+          "size": 14849380,
+          "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-arm64-setup.exe"
+        },
+        {
+          "name": "arke-0.13.2-arm64-setup.exe.sha256",
+          "size": 94,
+          "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-arm64-setup.exe.sha256"
+        },
+        {
+          "name": "arke-0.13.2-arm64.exe",
+          "size": 46980096,
+          "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-arm64.exe"
+        },
+        {
+          "name": "arke-0.13.2-arm64.exe.sha256",
+          "size": 88,
+          "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-arm64.exe.sha256"
+        },
+        {
+          "name": "arke-0.13.2-setup.exe",
+          "size": 16460184,
+          "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-setup.exe"
+        },
+        {
+          "name": "arke-0.13.2-setup.exe.sha256",
+          "size": 88,
+          "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-setup.exe.sha256"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/bitwarden": {
+      "source": "https://github.com/bitwarden/clients",
+      "website": "https://bitwarden.com/",
+      "download": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
+      "stars": 14449,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 2328,
+      "openIssues": 1671,
+      "defaultBranch": "main",
       "license": "GPL-3.0",
-      "created": "2014-03-18T12:26:22.000Z",
-      "pushed": "2026-12-16T08:54:03.369Z",
+      "language": "TypeScript",
+      "created": "2016-03-09T23:14:01Z",
+      "pushed": "2026-12-16T13:21:37Z",
+      "topics": [
+        "angular",
+        "bitwarden",
+        "browser-extension",
+        "chrome",
+        "cli",
+        "desktop",
+        "electron",
+        "firefox",
+        "javascript",
+        "nodejs",
+        "safari",
+        "typescript",
+        "webextension"
+      ],
+      "latestTag": "web-v2026.11.4",
+      "latestName": "Web v2026.11.4",
+      "latestDate": "2026-12-15T22:42:00Z",
+      "latestNotes": "What's Changed\r\n- Hide the Privileged Controls audit log from provider users\r\n\r\n⚙️ Maintenance\r\n* Cherry-pick web version bump to 2026.11.4 to hotfix-rc-web by @connerbw in https://github.com/bitwarden/clients/pull/25683\r\n🎨 Other\r\n* [PM-48975] Cherry-pick Hide PAM audit log from provider users to hotfix-rc-web by @connerbw in https://github.com/bitwarden/clients/pull/25678\r\n\r\n\r\n**Full Changelog**: https://github.…",
+      "latestAssets": [
+        {
+          "name": "web-2026.11.4-selfhosted-COMMERCIAL.zip",
+          "size": 57674968,
+          "url": "https://github.com/bitwarden/clients/releases/download/web-v2026.11.4/web-2026.11.4-selfhosted-COMMERCIAL.zip"
+        },
+        {
+          "name": "web-2026.11.4-selfhosted-open-source.zip",
+          "size": 54827848,
+          "url": "https://github.com/bitwarden/clients/releases/download/web-v2026.11.4/web-2026.11.4-selfhosted-open-source.zip"
+        }
+      ],
+      "newRelease": true
+    },
+    "windows/photocraft": {
+      "source": "https://github.com/storytold/photocraft",
+      "website": "https://getartcraft.com/apps/photocraft",
+      "download": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi",
+      "stars": 84746,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 14720,
+      "openIssues": 6414,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-09-30T13:37:48Z",
+      "pushed": "2026-12-16T13:29:10Z",
+      "topics": [
+        "art",
+        "image-editing",
+        "image-editing-software",
+        "image-editor",
+        "images",
+        "photo-editing",
+        "rust"
+      ],
+      "latestTag": "v0.24.6",
+      "latestName": "PhotoCraft v0.24.6",
+      "latestDate": "2026-12-10T22:33:27Z",
+      "latestNotes": "What's Changed\r\n* Integration batch integration-photocraft-20261210-35 by @autocraft-bot[bot] in https://github.com/storytold/photocraft/pull/22667\r\n* Skip off-canvas taps in the feather oracle by @yoriswind in https://github.com/storytold/photocraft/pull/21543\r\n* Integration batch integration-photocraft-20261210-40 by @autocraft-bot[bot] in https://github.com/storytold/photocraft/pull/22672\r\n* Sample Shape Burst…",
+      "latestAssets": [
+        {
+          "name": "photocraft-0.24.6-linux-aarch64.AppImage.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage.asc"
+        },
+        {
+          "name": "photocraft-0.24.6-linux-aarch64.AppImage.zsync.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage.zsync.asc"
+        },
+        {
+          "name": "photocraft-0.24.6-linux-aarch64.deb.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.deb.asc"
+        },
+        {
+          "name": "photocraft-0.24.6-linux-aarch64.flatpak.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.flatpak.asc"
+        },
+        {
+          "name": "photocraft-0.24.6-linux-aarch64.oci.sig",
+          "size": 384,
+          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.oci.sig"
+        },
+        {
+          "name": "photocraft-0.24.6-linux-aarch64.pkg.tar.zst.sig",
+          "size": 119,
+          "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.pkg.tar.zst.sig"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/jan": {
+      "source": "https://github.com/janhq/jan",
+      "website": "https://jan.ai/",
+      "download": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
+      "stars": 46686,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 3356,
+      "openIssues": 631,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2023-08-17T02:17:10Z",
+      "pushed": "2026-11-23T07:01:13Z",
+      "topics": [
+        "chatgpt",
+        "gpt",
+        "llamacpp",
+        "llm",
+        "localai",
+        "open-source",
+        "self-hosted",
+        "tauri"
+      ],
+      "latestTag": "v0.8.8",
+      "latestName": "0.8.8",
+      "latestDate": "2026-10-28T03:31:54Z",
+      "latestNotes": "Jan v0.8.8: security fixes, llama.cpp 0.7.0, and Trusted Hosts for the local API\nA security update to v0.8.7. We recommend updating. Your data and settings carry over; a few behaviours change, listed under **What you might notice**.\nSecurity\n- **Links in chat open in your browser.** Links in model replies, tool results, model cards and release notes now always open in your system browser, never inside Jan's window…",
+      "latestAssets": [
+        {
+          "name": "jan-dependency-tarballs-v0.8.8.sha256",
+          "size": 192,
+          "url": "https://github.com/janhq/jan/releases/download/v0.8.8/jan-dependency-tarballs-v0.8.8.sha256"
+        },
+        {
+          "name": "Jan_0.8.8_arm64-setup.exe",
+          "size": 335580368,
+          "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_arm64-setup.exe"
+        },
+        {
+          "name": "Jan_0.8.8_x64-setup.exe",
+          "size": 571697752,
+          "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/flectar": {
+      "source": "https://github.com/flectar/mail",
+      "website": "https://github.com/flectar/mail",
+      "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-x64-setup.exe",
+      "stars": 4934,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 335,
+      "openIssues": 144,
+      "defaultBranch": "main",
+      "license": "AGPL-3.0",
+      "language": "Rust",
+      "created": "2026-09-03T00:12:32Z",
+      "pushed": "2026-12-16T13:08:12Z",
       "topics": [
         "android",
-        "app store",
-        "fdroid",
-        "repository"
+        "caldav",
+        "calendar",
+        "contacts",
+        "cross-platform",
+        "desktop-app",
+        "email",
+        "email-client",
+        "groupware",
+        "imap",
+        "ios",
+        "jmap",
+        "lightweight",
+        "linux",
+        "macos",
+        "mail-client",
+        "rust",
+        "slint",
+        "smtp",
+        "windows"
       ],
-      "latestTag": "1.23.2",
-      "latestDate": "2026-02-18T00:00:00.000Z",
-      "latestNotes": "1.23.2 (2026-02-18)\n* Show banner for https://keepandroidopen.org"
+      "latestTag": "v0.1.0-beta.1",
+      "latestName": "0.1.0-beta.1",
+      "latestDate": "2026-12-03T22:38:06Z",
+      "latestNotes": "Beta 1 is the first beta of Flectar Mail. It brings Flectar Mail Sync to keep your setup the same on every device, tabs and windows for everything you have open, a far more capable composer, rules, search, translation and opt-in AI, new platforms, and fixes for the security issues described below.\nThis release includes 2,173 commits since alpha 7. Here are the changes you'll notice most.\nYour setup on every device…",
+      "latestAssets": [
+        {
+          "name": "flectar-mail-0.1.0-beta.1-windows-arm64-setup.exe",
+          "size": 39155281,
+          "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-arm64-setup.exe"
+        },
+        {
+          "name": "flectar-mail-0.1.0-beta.1-windows-arm64.zip",
+          "size": 59492647,
+          "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-arm64.zip"
+        },
+        {
+          "name": "flectar-mail-0.1.0-beta.1-windows-x64-setup.exe",
+          "size": 43744971,
+          "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-x64-setup.exe"
+        },
+        {
+          "name": "flectar-mail-0.1.0-beta.1-windows-x64.zip",
+          "size": 64044985,
+          "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-x64.zip"
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": 2056,
+          "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/SHA256SUMS"
+        }
+      ],
+      "newRelease": false
     },
-    "android/ankidroid": {
-      "source": "https://github.com/ankidroid/Anki-Android",
-      "website": "https://ankidroid.org/",
-      "download": "https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-full-universal.apk",
+    "windows/vectorcraft": {
+      "source": "https://github.com/storytold/vectorcraft",
+      "website": "https://getartcraft.com/apps/vectorcraft",
+      "download": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-x64.msi",
+      "stars": 12585,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 5872,
+      "openIssues": 1424,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-09-30T13:43:03Z",
+      "pushed": "2026-12-16T13:28:27Z",
+      "topics": [
+        "art",
+        "rust",
+        "rust-lang",
+        "svg",
+        "svg-editor",
+        "vector-graphics"
+      ],
+      "latestTag": "v0.25.3",
+      "latestName": "VectorCraft v0.25.3",
+      "latestDate": "2026-12-07T13:53:05Z",
+      "latestNotes": "What's Changed\r\n* Command Palette: a plural or verb form finds the command by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/8033\r\n* Shapes: double-clicking a live shape's corner widget with a shape tool shows the Transform panel by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/8225\r\n* Pen: choosing the Pen again while a path is being drawn ends that path, as Escape does by @dotCooCoo in…",
+      "latestAssets": [
+        {
+          "name": "release-signing-key.asc",
+          "size": 803,
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/release-signing-key.asc"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 5170,
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/SHA256SUMS.txt"
+        },
+        {
+          "name": "SHA256SUMS.txt.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/SHA256SUMS.txt.asc"
+        },
+        {
+          "name": "vectorcraft-0.25.3-linux-aarch64.AppImage.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.AppImage.asc"
+        },
+        {
+          "name": "vectorcraft-0.25.3-linux-aarch64.AppImage.zsync.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.AppImage.zsync.asc"
+        },
+        {
+          "name": "vectorcraft-0.25.3-linux-aarch64.deb.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.deb.asc"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/filmcraft": {
+      "source": "https://github.com/storytold/filmcraft",
+      "website": "https://getartcraft.com/apps/filmcraft",
+      "download": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64.msi",
+      "stars": 19985,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 7894,
+      "openIssues": 2599,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-09-30T13:41:20Z",
+      "pushed": "2026-12-16T13:27:31Z",
+      "topics": [
+        "art",
+        "rust",
+        "video",
+        "video-editing",
+        "video-editor",
+        "video-processing"
+      ],
+      "latestTag": "v0.21.1",
+      "latestName": "FilmCraft v0.21.1",
+      "latestDate": "2026-12-07T05:12:12Z",
+      "latestNotes": "A patch release on top of v0.21.0 with one fix.\nFixed\n* **Media goes offline when a project file is copied away from it** (#5568). Since v0.21.0, a project file copied to another folder without its media, such as a template duplicated for each video, opened with every clip offline. Projects now also save where each media and proxy file was, and fall back to that location when the path relative to the project finds…",
+      "latestAssets": [
+        {
+          "name": "filmcraft-0.21.1-linux-aarch64.AppImage.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.AppImage.asc"
+        },
+        {
+          "name": "filmcraft-0.21.1-linux-aarch64.AppImage.zsync.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.AppImage.zsync.asc"
+        },
+        {
+          "name": "filmcraft-0.21.1-linux-aarch64.deb.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.deb.asc"
+        },
+        {
+          "name": "filmcraft-0.21.1-linux-aarch64.flatpak.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.flatpak.asc"
+        },
+        {
+          "name": "filmcraft-0.21.1-linux-aarch64.oci.sig",
+          "size": 384,
+          "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.oci.sig"
+        },
+        {
+          "name": "filmcraft-0.21.1-linux-aarch64.pkg.tar.zst.sig",
+          "size": 119,
+          "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.pkg.tar.zst.sig"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/effectcraft": {
+      "source": "https://github.com/storytold/effectcraft",
+      "website": "https://getartcraft.com/apps/effectcraft",
+      "download": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi",
+      "stars": 9894,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 4863,
+      "openIssues": 1635,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-10-01T14:24:46Z",
+      "pushed": "2026-12-16T13:26:09Z",
+      "topics": [
+        "art",
+        "compositing",
+        "compositing-software",
+        "motion-graphics",
+        "rust"
+      ],
+      "latestTag": "v0.26.0",
+      "latestName": "EffectCraft v0.26.0",
+      "latestDate": "2026-11-29T09:09:26Z",
+      "latestNotes": "Highlights\n- More reliable shutdown, GPU recovery, and export cleanup, including fixes for crashes while preview frames are rendering.\n- Smoother long-GOP playback by retaining shared video decoders across frames already in flight.\n- Better preservation of layer property targets and frozen Object Matte data when duplicating or importing projects.\n- Lower memory use for CLI footage caching and scaled text rendering…",
+      "latestAssets": [
+        {
+          "name": "effectcraft-0.26.0-linux-aarch64.AppImage.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.asc"
+        },
+        {
+          "name": "effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc"
+        },
+        {
+          "name": "effectcraft-0.26.0-linux-aarch64.deb.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.deb.asc"
+        },
+        {
+          "name": "effectcraft-0.26.0-linux-aarch64.flatpak.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.flatpak.asc"
+        },
+        {
+          "name": "effectcraft-0.26.0-linux-aarch64.oci.sig",
+          "size": 383,
+          "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.oci.sig"
+        },
+        {
+          "name": "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig",
+          "size": 119,
+          "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/pdfcraft": {
+      "source": "https://github.com/storytold/pdfcraft",
+      "website": "https://getartcraft.com/apps/pdfcraft",
+      "download": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+      "stars": 23573,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 8083,
+      "openIssues": 4414,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-09-30T13:39:37Z",
+      "pushed": "2026-12-16T12:30:37Z",
+      "topics": [
+        "document-processing",
+        "documents",
+        "pdf",
+        "pdf-generation",
+        "pdf-processing",
+        "pdf-tools",
+        "pdf-viewer",
+        "rust"
+      ],
+      "latestTag": "v0.23.2",
+      "latestName": "PdfCraft v0.23.2",
+      "latestDate": "2026-12-02T11:09:44Z",
+      "latestNotes": "PdfCraft 0.23.2 restores Greek and Cyrillic Add Text, keeps form and OCR edits from being lost, and fixes window, scrolling and Web issues reported against 0.23.1.\nViewing, scrolling and the window\n- Press F11 for a full-screen editing workspace that keeps the menu bar, tools and the selected page layout. Ctrl+L still enters presentation mode. Full-screen workspace\n- Click the current All tools tab to bring a clos…",
+      "latestAssets": [
+        {
+          "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.asc"
+        },
+        {
+          "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc"
+        },
+        {
+          "name": "pdfcraft-0.23.2-linux-aarch64.deb.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb.asc"
+        },
+        {
+          "name": "pdfcraft-0.23.2-linux-aarch64.flatpak.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.flatpak.asc"
+        },
+        {
+          "name": "pdfcraft-0.23.2-linux-aarch64.oci.sig",
+          "size": 383,
+          "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.oci.sig"
+        },
+        {
+          "name": "pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig",
+          "size": 119,
+          "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/lightcraft": {
+      "source": "https://github.com/storytold/lightcraft",
+      "website": "https://getartcraft.com/apps/lightcraft",
+      "download": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64.msi",
+      "stars": 17030,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 6361,
+      "openIssues": 1708,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-09-30T14:09:27Z",
+      "pushed": "2026-12-16T13:01:52Z",
+      "topics": [
+        "art",
+        "photography",
+        "raw",
+        "raw-editor",
+        "raw-processing",
+        "rust"
+      ],
+      "latestTag": "v0.23.0",
+      "latestName": "LightCraft v0.23.0",
+      "latestDate": "2026-12-13T22:58:14Z",
+      "latestNotes": "Before you update\n- **Your library is upgraded and older versions can't open it.** Once v0.23.0 has upgraded a library, v0.22.0 and earlier refuse it. The desktop app keeps a copy of the old library files beside the library as a way back, but changes made after the upgrade are not in that copy; the web version keeps none. See Going back to an older version.\n- **The interface has been rebuilt** on the shared Craft…",
+      "latestAssets": [
+        {
+          "name": "lightcraft-0.23.0-linux-aarch64.AppImage.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.AppImage.asc"
+        },
+        {
+          "name": "lightcraft-0.23.0-linux-aarch64.AppImage.zsync.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.AppImage.zsync.asc"
+        },
+        {
+          "name": "lightcraft-0.23.0-linux-aarch64.deb.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.deb.asc"
+        },
+        {
+          "name": "lightcraft-0.23.0-linux-aarch64.flatpak.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.flatpak.asc"
+        },
+        {
+          "name": "lightcraft-0.23.0-linux-aarch64.oci.sig",
+          "size": 388,
+          "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.oci.sig"
+        },
+        {
+          "name": "lightcraft-0.23.0-linux-aarch64.pkg.tar.zst.sig",
+          "size": 119,
+          "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.pkg.tar.zst.sig"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/designcraft": {
+      "source": "https://github.com/storytold/designcraft",
+      "website": "https://getartcraft.com/apps/designcraft",
+      "download": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi",
+      "stars": 5587,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 3737,
+      "openIssues": 1504,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-10-01T13:13:14Z",
+      "pushed": "2026-12-16T12:07:43Z",
+      "topics": [
+        "art",
+        "layout",
+        "print",
+        "rust"
+      ],
+      "latestTag": "v0.22.0",
+      "latestName": "DesignCraft v0.22.0",
+      "latestDate": "2026-11-28T21:18:29Z",
+      "latestNotes": "What's Changed\n* revert: restore scheduled release.yml dry-run on main by @dylanmtaylor in https://github.com/storytold/designcraft/pull/3188\n* packaging(linux): support co-installable nightly packages by @dylanmtaylor in https://github.com/storytold/designcraft/pull/3206\n* Use the shared nightly launcher template by @skylartaylor in https://github.com/storytold/designcraft/pull/3246\n* Damage: editing an anchored…",
+      "latestAssets": [
+        {
+          "name": "designcraft-0.22.0-linux-aarch64.AppImage.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.asc"
+        },
+        {
+          "name": "designcraft-0.22.0-linux-aarch64.AppImage.zsync.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage.zsync.asc"
+        },
+        {
+          "name": "designcraft-0.22.0-linux-aarch64.deb.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.deb.asc"
+        },
+        {
+          "name": "designcraft-0.22.0-linux-aarch64.flatpak.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.flatpak.asc"
+        },
+        {
+          "name": "designcraft-0.22.0-linux-aarch64.oci.sig",
+          "size": 383,
+          "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.oci.sig"
+        },
+        {
+          "name": "designcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig",
+          "size": 119,
+          "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.pkg.tar.zst.sig"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/anicraft": {
+      "source": "https://github.com/storytold/anicraft",
+      "website": "https://getartcraft.com/apps/anicraft",
+      "download": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64.msi",
+      "stars": 679,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 282,
+      "openIssues": 295,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-10-14T17:14:25Z",
+      "pushed": "2026-12-16T11:08:24Z",
+      "topics": [],
+      "latestTag": "v0.3.0",
+      "latestName": "AniCraft v0.3.0",
+      "latestDate": "2026-11-28T08:56:06Z",
+      "latestNotes": "What's Changed\n* feat(export): animated PNG and animated WebP export (M4) by @tanish2k09 in https://github.com/storytold/anicraft/pull/184\n* feat(timeline): per-layer onion, outline mode, layer height, Layer Properties, frame view (M1) by @tanish2k09 in https://github.com/storytold/anicraft/pull/177\n* feat(shell): Test Movie in its own window, and opening documents on macOS (M8) by @tanish2k09 in https://github.co…",
+      "latestAssets": [
+        {
+          "name": "anicraft-0.3.0-linux-aarch64.AppImage.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.AppImage.asc"
+        },
+        {
+          "name": "anicraft-0.3.0-linux-aarch64.AppImage.zsync.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.AppImage.zsync.asc"
+        },
+        {
+          "name": "anicraft-0.3.0-linux-aarch64.deb.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.deb.asc"
+        },
+        {
+          "name": "anicraft-0.3.0-linux-aarch64.flatpak.asc",
+          "size": 228,
+          "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.flatpak.asc"
+        },
+        {
+          "name": "anicraft-0.3.0-linux-aarch64.oci.sig",
+          "size": 384,
+          "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.oci.sig"
+        },
+        {
+          "name": "anicraft-0.3.0-linux-aarch64.pkg.tar.zst.sig",
+          "size": 119,
+          "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.pkg.tar.zst.sig"
+        }
+      ],
+      "newRelease": false
+    },
+    "windows/texturecraft": {
+      "source": "https://github.com/storytold/texturecraft",
+      "website": "https://getartcraft.com/apps/texturecraft",
+      "download": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi",
+      "stars": 905,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 376,
+      "openIssues": 384,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-10-14T18:29:04Z",
+      "pushed": "2026-12-16T11:09:03Z",
+      "topics": []
+    },
+    "windows/wordcraft": {
+      "source": "https://github.com/storytold/wordcraft",
+      "website": "https://getartcraft.com/apps/wordcraft",
+      "download": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64.msi",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "windows/materialcraft": {
+      "source": "https://github.com/storytold/materialcraft",
+      "website": "https://getartcraft.com/apps/materialcraft",
+      "download": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-x64.msi",
+      "stars": 569,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 285,
+      "openIssues": 181,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-11-01T19:10:23Z",
+      "pushed": "2026-12-16T09:03:38Z",
+      "topics": []
+    },
+    "windows/figcraft": {
+      "source": "https://github.com/storytold/figcraft",
+      "website": "https://getartcraft.com/apps/figcraft",
+      "download": "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-windows-x64.msi",
+      "stars": 6062,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "archived": false,
+      "forks": 2127,
+      "openIssues": 310,
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "created": "2026-10-09T16:02:13Z",
+      "pushed": "2026-12-16T13:18:17Z",
+      "topics": [
+        "design",
+        "rust",
+        "tools"
+      ]
+    },
+    "windows/soundcraft": {
+      "source": "https://github.com/storytold/soundcraft",
+      "website": "https://getartcraft.com/apps/soundcraft",
+      "download": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64.msi",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/flectar": {
+      "source": "https://github.com/flectar/mail",
+      "website": "https://github.com/flectar/mail",
+      "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-macos-arm64.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "AGPL-3.0"
+    },
+    "windows/cadcraft": {
+      "source": "https://github.com/storytold/cadcraft",
+      "website": "https://getartcraft.com/apps/cadcraft",
+      "download": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "windows/deckcraft": {
+      "source": "https://github.com/storytold/deckcraft",
+      "website": "https://getartcraft.com/apps/deckcraft",
+      "download": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "windows/gridcraft": {
+      "source": "https://github.com/storytold/gridcraft",
+      "website": "https://getartcraft.com/apps/gridcraft",
+      "download": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64.msi",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/artcraft-launcher": {
+      "source": "https://github.com/storytold/craft-launcher",
+      "website": "https://getartcraft.com/apps",
+      "download": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/opencode": {
+      "source": "https://github.com/anomalyco/opencode",
+      "website": "https://opencode.ai/product",
+      "download": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-mac-arm64.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT"
+    },
+    "windows/craft-anything": {
+      "source": "https://github.com/storytold/craft-anything",
+      "website": "https://getartcraft.com/apps/craft-anything",
+      "download": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-windows-x64.msi",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/jan": {
+      "source": "https://github.com/janhq/jan",
+      "website": "https://jan.ai/",
+      "download": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200
+        ]
+      },
+      "license": "Apache-2.0"
+    },
+    "macos/ollama": {
+      "source": "https://github.com/ollama/ollama",
+      "website": "https://ollama.com/",
+      "download": "https://ollama.com/download/Ollama.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT"
+    },
+    "macos/ghostty": {
+      "source": "https://github.com/ghostty-org/ghostty",
+      "website": "https://ghostty.org/",
+      "download": "https://release.files.ghostty.org/1.4.0/Ghostty.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200
+        ]
+      },
+      "license": "MIT"
+    },
+    "macos/photocraft": {
+      "source": "https://github.com/storytold/photocraft",
+      "website": "https://getartcraft.com/apps/photocraft",
+      "download": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/bitwarden": {
+      "source": "https://github.com/bitwarden/clients",
+      "website": "https://bitwarden.com/",
+      "download": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "GPL-3.0"
+    },
+    "macos/filmcraft": {
+      "source": "https://github.com/storytold/filmcraft",
+      "website": "https://getartcraft.com/apps/filmcraft",
+      "download": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/pdfcraft": {
+      "source": "https://github.com/storytold/pdfcraft",
+      "website": "https://getartcraft.com/apps/pdfcraft",
+      "download": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/lightcraft": {
+      "source": "https://github.com/storytold/lightcraft",
+      "website": "https://getartcraft.com/apps/lightcraft",
+      "download": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/vectorcraft": {
+      "source": "https://github.com/storytold/vectorcraft",
+      "website": "https://getartcraft.com/apps/vectorcraft",
+      "download": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/effectcraft": {
+      "source": "https://github.com/storytold/effectcraft",
+      "website": "https://getartcraft.com/apps/effectcraft",
+      "download": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/anicraft": {
+      "source": "https://github.com/storytold/anicraft",
+      "website": "https://getartcraft.com/apps/anicraft",
+      "download": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/designcraft": {
+      "source": "https://github.com/storytold/designcraft",
+      "website": "https://getartcraft.com/apps/designcraft",
+      "download": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/figcraft": {
+      "source": "https://github.com/storytold/figcraft",
+      "website": "https://getartcraft.com/apps/figcraft",
+      "download": "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/localsend": {
+      "source": "https://github.com/localsend/localsend",
+      "website": "https://localsend.org/",
+      "download": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200
+        ]
+      },
+      "license": "Apache-2.0"
+    },
+    "macos/materialcraft": {
+      "source": "https://github.com/storytold/materialcraft",
+      "website": "https://getartcraft.com/apps/materialcraft",
+      "download": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/texturecraft": {
+      "source": "https://github.com/storytold/texturecraft",
+      "website": "https://getartcraft.com/apps/texturecraft",
+      "download": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/wordcraft": {
+      "source": "https://github.com/storytold/wordcraft",
+      "website": "https://getartcraft.com/apps/wordcraft",
+      "download": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/soundcraft": {
+      "source": "https://github.com/storytold/soundcraft",
+      "website": "https://getartcraft.com/apps/soundcraft",
+      "download": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/deckcraft": {
+      "source": "https://github.com/storytold/deckcraft",
+      "website": "https://getartcraft.com/apps/deckcraft",
+      "download": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/craft-anything": {
+      "source": "https://github.com/storytold/craft-anything",
+      "website": "https://getartcraft.com/apps/craft-anything",
+      "download": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/cadcraft": {
+      "source": "https://github.com/storytold/cadcraft",
+      "website": "https://getartcraft.com/apps/cadcraft",
+      "download": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "macos/gridcraft": {
+      "source": "https://github.com/storytold/gridcraft",
+      "website": "https://getartcraft.com/apps/gridcraft",
+      "download": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT / Apache-2.0"
+    },
+    "ios/opencode": {
+      "source": "https://github.com/anomalyco/opencode",
+      "website": "https://opencode.ai/product",
+      "download": "https://apps.apple.com/us/app/opencode/id6788226734",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT",
+      "latestTag": "1.0.3",
+      "latestDate": "2026-12-15T19:49:13Z",
+      "latestNotes": "- Faster session switching and transcript reuse across open sessions.\n- More reliable dictation with automatic audio recovery and clearer error messages throughout the app.\n- Markdown tables now preserve pipes inside inline code, math, and escaped cells, and Mermaid diagrams recover from common syntax quirks.\n- Crash and layout fixes for iPad, Server Details, pairing recovery, pending requests, file viewing, and C…",
+      "storeRating": 4.5,
+      "storeRatingCount": 34,
+      "storeScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/cf/12/04cf12ca-fdec-27d6-11c7-a8d26cbbc9a5/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/be/67/08be67ef-b6e6-488c-9cb5-bd2190487289/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/ea/ef/c4eaef05-ef5c-61ca-34f0-8a1af47fbefc/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/55/dc/f455dc4c-f655-f965-5d3c-5f7c2d6e8ee3/04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/2e/d4/562ed4e2-4467-bbbe-36ca-b6e2c1279dd1/05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/99/e6/2299e612-40f7-c1b3-3532-fd45161f3e8c/06.png/320x480bb.jpg"
+      ]
+    },
+    "ios/localsend": {
+      "source": "https://github.com/localsend/localsend",
+      "website": "https://localsend.org/",
+      "download": "https://apps.apple.com/app/localsend/id1661733229",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200
+        ]
+      },
+      "license": "Apache-2.0",
+      "latestTag": "1.19.1",
+      "latestDate": "2026-12-12T03:44:07Z",
+      "latestNotes": "Hashtag codes, connection diagnostics, lower memory use during transfers, and security and stability fixes",
+      "storeRating": 4.5,
+      "storeRatingCount": 810,
+      "storeScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/ac/1e/78ac1e88-44ab-2fcf-d1c1-7e395eea448f/7ebb55e4-b9fe-43ad-91a4-747e7bd15f76_receive.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/99/a8/f299a807-a976-cc4d-7b3d-8a10844224c8/3945dfb2-68ad-4bb4-bb4c-33fb3752c290_selecting.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/90/c0/c790c0bb-2610-046d-693f-3bf05b7dea31/9565b4bf-d547-46af-b68a-efe66356586b_selecting-dark.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/d4/73/d5d47317-4a44-bf7c-9bf3-1d844d5d4b27/4f6b114e-a12e-416b-8477-8bd37791653d_sending.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/e6/67/7ee6672b-d351-9486-b831-6ac351d6cd16/78739f1d-c4ee-44ca-87ae-1b14b6b62f44_receive.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/24/67/162467d9-a600-d892-8714-5f067524b383/f5ecccd3-c8f4-49d9-a314-6189d44a2b49_selecting.png/576x768bb.png"
+      ]
+    },
+    "ios/flectar": {
+      "source": "https://github.com/flectar/mail",
+      "website": "https://github.com/flectar/mail",
+      "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "AGPL-3.0"
+    },
+    "android/flectar": {
+      "source": "https://github.com/flectar/mail",
+      "website": "https://github.com/flectar/mail",
+      "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-android-arm64.apk",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "AGPL-3.0"
+    },
+    "ios/bitwarden": {
+      "source": "https://github.com/bitwarden/clients",
+      "website": "https://bitwarden.com/",
+      "download": "https://apps.apple.com/app/bitwarden-password-manager/id1137397744",
       "stars": null,
       "http": {
         "website": 200,
@@ -2339,7 +4024,165 @@
         ]
       },
       "license": "GPL-3.0",
-      "stale": "2026-12-16T10:49:42.448Z"
+      "latestTag": "2026.12.0",
+      "latestDate": "2026-12-11T14:38:23Z",
+      "latestNotes": "- New font and refreshed buttons\n- Improved autofill suggestions above the keyboard\n- Improved account security\n- Fixed a duplicate save prompt after saving a generated password",
+      "storeRating": 4.8,
+      "storeRatingCount": 38282,
+      "storeScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/81/4f/b3814f0f-daec-d0a0-dd7a-44a2345b1cdd/apple-store-mobile-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/9f/45/159f45b7-cd76-7dee-5d3a-934d0760b0f2/apple-store-mobile-2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/62/ba/9362ba31-2f78-6a30-c995-e660e55444d7/apple-store-mobile-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/2b/6a/5b2b6a12-7588-ef6f-c1f0-93149bf7ceaf/apple-store-mobile-4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/4e/98/ae4e9872-48e1-ef7a-bf2e-0a38fd32e274/apple-store-mobile-5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/e6/59/17e65919-d91e-257a-ab84-6f51aeefc325/apple-store-mobile-6.png/320x480bb.jpg"
+      ]
+    },
+    "android/bitwarden": {
+      "source": "https://github.com/bitwarden/clients",
+      "website": "https://bitwarden.com/",
+      "download": "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "GPL-3.0"
+    },
+    "android/opencode": {
+      "source": "https://github.com/anomalyco/opencode",
+      "website": "https://opencode.ai/product",
+      "download": "https://play.google.com/store/apps/details?id=ai.opencode.mobilecode",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "MIT"
+    },
+    "android/localsend": {
+      "source": "https://github.com/localsend/localsend",
+      "website": "https://localsend.org/",
+      "download": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200
+        ]
+      },
+      "license": "Apache-2.0"
+    },
+    "ios/ente": {
+      "source": "https://github.com/ente-io/ente",
+      "website": "https://ente.com/",
+      "download": "https://apps.apple.com/app/ente-photos/id1542026904",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "AGPL-3.0",
+      "latestTag": "1.3.72",
+      "latestDate": "2026-12-14T09:02:26Z",
+      "latestNotes": "• Explore your photos on a redesigned map\n• Picture in picture for videos\n• Improved backup status\n• Bug fixes and performance improvements",
+      "storeRating": 4.7,
+      "storeRatingCount": 304,
+      "storeScreenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/27/03/652703e5-ad0c-ef43-bdc1-2b2801d9871c/34e6b1fd-a5ae-4f94-a652-450b570fc4f0_a1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/a6/47/54a64735-d453-e0eb-5ca8-74e499540612/6f6b3b61-35e1-4fe1-8cd2-4b2ae531912b_a2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/7f/d2/5a7fd251-94b2-e5e5-8f5d-d889cbdc1870/94211009-c45a-441e-bb33-ea7a53350a05_a3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/e5/87/0fe58758-7887-3b98-4499-a6b725a8c1f1/b19bdf6c-598b-4b05-8aa6-fa400257ae2d_a4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/5c/f0/3b5cf052-8f6a-67fb-e46b-6561d982635d/cd5e66f6-4a52-4c02-bc6b-73a797a9be0c_a5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/ee/22/acee2244-0684-d789-2501-787ea2d86c48/368a25aa-7ce9-472c-b8e9-447040431ce0_ios-5.5-6.png/392x696bb.png"
+      ]
+    },
+    "android/organicmaps": {
+      "source": "https://github.com/organicmaps/organicmaps",
+      "website": "https://organicmaps.app/",
+      "download": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "Apache-2.0"
+    },
+    "android/ente": {
+      "source": "https://github.com/ente-io/ente",
+      "website": "https://ente.com/",
+      "download": "https://github.com/ente-io/ente/releases/download/photos-v1.3.72/ente-photos-v1.3.72.apk",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "license": "AGPL-3.0"
+    },
+    "android/breezy": {
+      "source": "https://github.com/breezy-weather/breezy-weather",
+      "website": "https://github.com/breezy-weather/breezy-weather",
+      "download": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.2/breezy-weather-v6.2.2_standard.apk",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "download": 200,
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200,
+          200
+        ]
+      },
+      "license": "LGPL-3.0"
     }
   }
 }

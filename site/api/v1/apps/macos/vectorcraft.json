@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/vectorcraft",
+  "platform": "macos",
+  "icon": "vectorcraft",
+  "name": "VectorCraft",
+  "category": "Graphics",
+  "description": "Create crisp vector illustrations, bezier paths, typography and scalable artwork natively in Rust.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/vectorcraft",
+  "source": "https://github.com/storytold/vectorcraft",
+  "download": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-macos-universal.dmg",
+  "label": "DMG",
+  "version": "0.25.3",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/vectorcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 56885,
+    "sha256": "440a9a0d31ea3e098a6bd2806046ea936005a008742e4cc97c0adba2574a0825"
+  },
+  "preview": "https://getartcraft.com/images/apps/vectorcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/vectorcraft/hero.webp",
+    "https://getartcraft.com/images/apps/vectorcraft/perspective.webp",
+    "https://getartcraft.com/images/apps/vectorcraft/bezier.webp",
+    "https://getartcraft.com/images/apps/vectorcraft/ribbons.webp"
+  ],
+  "profileUrl": "macos/vectorcraft.html",
+  "apiUrl": "api/v1/apps/macos/vectorcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.25.3",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/photocraft",
+      "name": "PhotoCraft",
+      "category": "Graphics",
+      "profileUrl": "macos/photocraft.html",
+      "apiUrl": "api/v1/apps/macos/photocraft.json"
+    },
+    {
+      "id": "macos/lightcraft",
+      "name": "LightCraft",
+      "category": "Graphics",
+      "profileUrl": "macos/lightcraft.html",
+      "apiUrl": "api/v1/apps/macos/lightcraft.json"
+    },
+    {
+      "id": "macos/anicraft",
+      "name": "AniCraft",
+      "category": "Graphics",
+      "profileUrl": "macos/anicraft.html",
+      "apiUrl": "api/v1/apps/macos/anicraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/vectorcraft.html",
+      "apiUrl": "api/v1/apps/windows/vectorcraft.json"
+    }
+  ]
+}

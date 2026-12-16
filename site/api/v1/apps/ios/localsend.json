@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "ios/localsend",
+  "platform": "ios",
+  "icon": "localsend",
+  "name": "LocalSend",
+  "category": "Files",
+  "description": "Send photos and files offline over Wi-Fi between iPhone, Android and desktop devices.",
+  "notes": null,
+  "website": "https://localsend.org/",
+  "source": "https://github.com/localsend/localsend",
+  "download": "https://apps.apple.com/app/localsend/id1661733229",
+  "label": "App Store",
+  "version": null,
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/localsend.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 940,
+    "sha256": "189f97f0f346d64aaa4c28ed9dae200170208a2793b87f501cd1f6fc95bbc087"
+  },
+  "preview": "https://localsend.org/img/screenshot-iphone.webp",
+  "previews": [
+    "https://localsend.org/img/screenshot-iphone.webp",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/ac/1e/78ac1e88-44ab-2fcf-d1c1-7e395eea448f/7ebb55e4-b9fe-43ad-91a4-747e7bd15f76_receive.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/99/a8/f299a807-a976-cc4d-7b3d-8a10844224c8/3945dfb2-68ad-4bb4-bb4c-33fb3752c290_selecting.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/90/c0/c790c0bb-2610-046d-693f-3bf05b7dea31/9565b4bf-d547-46af-b68a-efe66356586b_selecting-dark.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/d4/73/d5d47317-4a44-bf7c-9bf3-1d844d5d4b27/4f6b114e-a12e-416b-8477-8bd37791653d_sending.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/e6/67/7ee6672b-d351-9486-b831-6ac351d6cd16/78739f1d-c4ee-44ca-87ae-1b14b6b62f44_receive.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/24/67/162467d9-a600-d892-8714-5f067524b383/f5ecccd3-c8f4-49d9-a314-6189d44a2b49_selecting.png/576x768bb.png"
+  ],
+  "profileUrl": "ios/localsend.html",
+  "apiUrl": "api/v1/apps/ios/localsend.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": {
+    "rating": 4.5,
+    "ratingCount": 810
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "1.19.1",
+    "latestName": null,
+    "latestDate": "2026-12-12T03:44:07Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "Hashtag codes, connection diagnostics, lower memory use during transfers, and security and stability fixes",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "ios/nextcloud",
+      "name": "Nextcloud",
+      "category": "Files",
+      "profileUrl": "ios/nextcloud.html",
+      "apiUrl": "api/v1/apps/ios/nextcloud.json"
+    },
+    {
+      "id": "ios/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "ios/opengym.html",
+      "apiUrl": "api/v1/apps/ios/opengym.json"
+    },
+    {
+      "id": "ios/netnewswire",
+      "name": "NetNewsWire",
+      "category": "News",
+      "profileUrl": "ios/netnewswire.html",
+      "apiUrl": "api/v1/apps/ios/netnewswire.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/localsend.html",
+      "apiUrl": "api/v1/apps/windows/localsend.json"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/localsend.html",
+      "apiUrl": "api/v1/apps/macos/localsend.json"
+    },
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/localsend.html",
+      "apiUrl": "api/v1/apps/android/localsend.json"
+    }
+  ]
+}

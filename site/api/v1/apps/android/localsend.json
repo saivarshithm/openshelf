@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "android/localsend",
+  "platform": "android",
+  "icon": "localsend",
+  "name": "LocalSend",
+  "category": "Files",
+  "description": "Send photos and files offline over local Wi-Fi between Android, desktop and iPhone.",
+  "notes": null,
+  "website": "https://localsend.org/",
+  "source": "https://github.com/localsend/localsend",
+  "download": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
+  "label": "APK",
+  "version": "1.19.1",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/localsend.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 940,
+    "sha256": "189f97f0f346d64aaa4c28ed9dae200170208a2793b87f501cd1f6fc95bbc087"
+  },
+  "preview": "https://localsend.org/img/screenshot-iphone.webp",
+  "previews": [
+    "https://localsend.org/img/screenshot-iphone.webp"
+  ],
+  "profileUrl": "android/localsend.html",
+  "apiUrl": "api/v1/apps/android/localsend.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.19.1",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json"
+    },
+    {
+      "id": "android/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    },
+    {
+      "id": "android/antennapod",
+      "name": "AntennaPod",
+      "category": "Media",
+      "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/localsend.html",
+      "apiUrl": "api/v1/apps/windows/localsend.json"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/localsend.html",
+      "apiUrl": "api/v1/apps/macos/localsend.json"
+    },
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/localsend.html",
+      "apiUrl": "api/v1/apps/ios/localsend.json"
+    }
+  ]
+}

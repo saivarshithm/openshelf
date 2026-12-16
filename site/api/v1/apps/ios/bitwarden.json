@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "ios/bitwarden",
+  "platform": "ios",
+  "icon": "bitwarden",
+  "name": "Bitwarden",
+  "category": "Security",
+  "description": "Autofill logins, passkeys and encrypted notes securely on iPhone and iPad.",
+  "notes": null,
+  "website": "https://bitwarden.com/",
+  "source": "https://github.com/bitwarden/clients",
+  "download": "https://apps.apple.com/app/bitwarden-password-manager/id1137397744",
+  "label": "App Store",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free",
+    "Paid"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/bitwarden.png",
+  "logo": {
+    "width": 255,
+    "height": 255,
+    "bytes": 3011,
+    "sha256": "f8ac48aee60b407956afb04899fa01f6e94ea59efa87de447e65e90ee2ab4df5"
+  },
+  "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/81/4f/b3814f0f-daec-d0a0-dd7a-44a2345b1cdd/apple-store-mobile-1.png/320x480bb.jpg",
+  "previews": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/81/4f/b3814f0f-daec-d0a0-dd7a-44a2345b1cdd/apple-store-mobile-1.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/9f/45/159f45b7-cd76-7dee-5d3a-934d0760b0f2/apple-store-mobile-2.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/62/ba/9362ba31-2f78-6a30-c995-e660e55444d7/apple-store-mobile-3.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/2b/6a/5b2b6a12-7588-ef6f-c1f0-93149bf7ceaf/apple-store-mobile-4.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/4e/98/ae4e9872-48e1-ef7a-bf2e-0a38fd32e274/apple-store-mobile-5.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/e6/59/17e65919-d91e-257a-ab84-6f51aeefc325/apple-store-mobile-6.png/320x480bb.jpg"
+  ],
+  "profileUrl": "ios/bitwarden.html",
+  "apiUrl": "api/v1/apps/ios/bitwarden.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": {
+    "rating": 4.8,
+    "ratingCount": 38282
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "2026.12.0",
+    "latestName": null,
+    "latestDate": "2026-12-11T14:38:23Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "- New font and refreshed buttons\n- Improved autofill suggestions above the keyboard\n- Improved account security\n- Fixed a duplicate save prompt after saving a generated password",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "ios/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "ios/opengym.html",
+      "apiUrl": "api/v1/apps/ios/opengym.json"
+    },
+    {
+      "id": "ios/netnewswire",
+      "name": "NetNewsWire",
+      "category": "News",
+      "profileUrl": "ios/netnewswire.html",
+      "apiUrl": "api/v1/apps/ios/netnewswire.json"
+    },
+    {
+      "id": "ios/wikipedia",
+      "name": "Wikipedia",
+      "category": "Reference",
+      "profileUrl": "ios/wikipedia.html",
+      "apiUrl": "api/v1/apps/ios/wikipedia.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/bitwarden.html",
+      "apiUrl": "api/v1/apps/windows/bitwarden.json"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/bitwarden.html",
+      "apiUrl": "api/v1/apps/macos/bitwarden.json"
+    },
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/bitwarden.html",
+      "apiUrl": "api/v1/apps/android/bitwarden.json"
+    }
+  ]
+}

@@ -272,7 +272,7 @@ test('SEO, web manifest, favicon, header star badge, and clean footer are presen
   assert.ok(!home.includes('JSON API'))
   assert.ok(!home.includes('Cabin Sketch'))
   assert.ok(read('windows/index.html').includes('Education ('))
-  assert.ok(read('windows/index.html').includes('Browsers ('))
+  assert.ok(read('windows/index.html').includes('Development ('))
   assert.ok(read('windows/index.html').includes('class="quickPill"'))
   assert.ok(read('windows/obs.html').includes('class="topicChip"'))
   assert.ok(read('macos/index.html').includes('Education ('))

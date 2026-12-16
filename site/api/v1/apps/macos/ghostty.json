@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/ghostty",
+  "platform": "macos",
+  "icon": "ghostty",
+  "name": "Ghostty",
+  "category": "Development",
+  "description": "Run a fast, native GPU-accelerated terminal emulator with platform-native macOS UI.",
+  "notes": null,
+  "website": "https://ghostty.org/",
+  "source": "https://github.com/ghostty-org/ghostty",
+  "download": "https://release.files.ghostty.org/1.4.0/Ghostty.dmg",
+  "label": "DMG",
+  "version": "1.4.0",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/ghostty.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 71421,
+    "sha256": "b64b347a66b3a171fcff2d0809d4013d5a1aaa52b51fbc6f22d84e835ca7fcf2"
+  },
+  "preview": "https://ghostty.org/social-share-card.jpg",
+  "previews": [
+    "https://ghostty.org/social-share-card.jpg"
+  ],
+  "profileUrl": "macos/ghostty.html",
+  "apiUrl": "api/v1/apps/macos/ghostty.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.4.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/coteditor",
+      "name": "CotEditor",
+      "category": "Development",
+      "profileUrl": "macos/coteditor.html",
+      "apiUrl": "api/v1/apps/macos/coteditor.json"
+    },
+    {
+      "id": "macos/ollama",
+      "name": "Ollama",
+      "category": "Development",
+      "profileUrl": "macos/ollama.html",
+      "apiUrl": "api/v1/apps/macos/ollama.json"
+    },
+    {
+      "id": "macos/opencode",
+      "name": "OpenCode",
+      "category": "Development",
+      "profileUrl": "macos/opencode.html",
+      "apiUrl": "api/v1/apps/macos/opencode.json"
+    }
+  ],
+  "alsoOn": []
+}

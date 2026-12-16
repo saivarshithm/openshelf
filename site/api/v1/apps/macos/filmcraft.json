@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/filmcraft",
+  "platform": "macos",
+  "icon": "filmcraft",
+  "name": "FilmCraft",
+  "category": "Media",
+  "description": "Edit timelines, color grade footage, add keyframes and export video natively without bloat.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/filmcraft",
+  "source": "https://github.com/storytold/filmcraft",
+  "download": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg",
+  "label": "DMG",
+  "version": "0.21.1",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/filmcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 58560,
+    "sha256": "f07f1390c0467ab7e357f7bc102658caed40ec931e3614b255031c6adf555a2b"
+  },
+  "preview": "https://getartcraft.com/images/apps/filmcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/filmcraft/hero.webp",
+    "https://getartcraft.com/images/apps/filmcraft/color.webp",
+    "https://getartcraft.com/images/apps/filmcraft/keyframes.webp",
+    "https://getartcraft.com/images/apps/filmcraft/export.webp"
+  ],
+  "profileUrl": "macos/filmcraft.html",
+  "apiUrl": "api/v1/apps/macos/filmcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.21.1",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/iina",
+      "name": "IINA",
+      "category": "Media",
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
+    },
+    {
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+    },
+    {
+      "id": "macos/soundcraft",
+      "name": "SoundCraft",
+      "category": "Media",
+      "profileUrl": "macos/soundcraft.html",
+      "apiUrl": "api/v1/apps/macos/soundcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/filmcraft.html",
+      "apiUrl": "api/v1/apps/windows/filmcraft.json"
+    }
+  ]
+}

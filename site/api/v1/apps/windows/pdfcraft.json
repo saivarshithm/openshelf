@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/pdfcraft",
+  "platform": "windows",
+  "icon": "pdfcraft",
+  "name": "PdfCraft",
+  "category": "Productivity",
+  "description": "Read, inspect, annotate and organize PDF documents with fast native rendering.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/pdfcraft",
+  "source": "https://github.com/storytold/pdfcraft",
+  "download": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+  "label": "MSI · x64",
+  "version": "0.23.2",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/pdfcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 52771,
+    "sha256": "47094c09fb77eb35d465eee46445626a4d78c7ef50629cc7d04a602de3e144e9"
+  },
+  "preview": "https://getartcraft.com/images/apps/pdfcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/pdfcraft/hero.webp",
+    "https://getartcraft.com/images/apps/pdfcraft/organize.webp",
+    "https://getartcraft.com/images/apps/pdfcraft/palette.webp",
+    "https://getartcraft.com/images/apps/pdfcraft/twoup.webp"
+  ],
+  "profileUrl": "windows/pdfcraft.html",
+  "apiUrl": "api/v1/apps/windows/pdfcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": 23573,
+    "forks": 8083,
+    "openIssues": 4414,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-09-30T13:39:37Z",
+    "pushed": "2026-12-16T12:30:37Z",
+    "topics": [
+      "document-processing",
+      "documents",
+      "pdf",
+      "pdf-generation",
+      "pdf-processing",
+      "pdf-tools",
+      "pdf-viewer",
+      "rust"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.23.2",
+    "latestTag": "v0.23.2",
+    "latestName": "PdfCraft v0.23.2",
+    "latestDate": "2026-12-02T11:09:44Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "PdfCraft 0.23.2 restores Greek and Cyrillic Add Text, keeps form and OCR edits from being lost, and fixes window, scrolling and Web issues reported against 0.23.1.\nViewing, scrolling and the window\n- Press F11 for a full-screen editing workspace that keeps the menu bar, tools and the selected page layout. Ctrl+L still enters presentation mode. Full-screen workspace\n- Click the current All tools tab to bring a clos…",
+    "assets": [
+      {
+        "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.asc"
+      },
+      {
+        "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc"
+      },
+      {
+        "name": "pdfcraft-0.23.2-linux-aarch64.deb.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb.asc"
+      },
+      {
+        "name": "pdfcraft-0.23.2-linux-aarch64.flatpak.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.flatpak.asc"
+      },
+      {
+        "name": "pdfcraft-0.23.2-linux-aarch64.oci.sig",
+        "size": 383,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.oci.sig"
+      },
+      {
+        "name": "pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig",
+        "size": 119,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/libreoffice",
+      "name": "LibreOffice",
+      "category": "Productivity",
+      "profileUrl": "windows/libreoffice.html",
+      "apiUrl": "api/v1/apps/windows/libreoffice.json"
+    },
+    {
+      "id": "windows/joplin",
+      "name": "Joplin",
+      "category": "Productivity",
+      "profileUrl": "windows/joplin.html",
+      "apiUrl": "api/v1/apps/windows/joplin.json"
+    },
+    {
+      "id": "windows/sumatra",
+      "name": "SumatraPDF",
+      "category": "Productivity",
+      "profileUrl": "windows/sumatra.html",
+      "apiUrl": "api/v1/apps/windows/sumatra.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/pdfcraft.html",
+      "apiUrl": "api/v1/apps/macos/pdfcraft.json"
+    }
+  ]
+}

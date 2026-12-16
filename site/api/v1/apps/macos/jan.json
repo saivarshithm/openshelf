@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/jan",
+  "platform": "macos",
+  "icon": "jan",
+  "name": "Jan",
+  "category": "Development",
+  "description": "Run local AI models completely offline on Apple Silicon and Intel Macs.",
+  "notes": null,
+  "website": "https://jan.ai/",
+  "source": "https://github.com/janhq/jan",
+  "download": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_universal.dmg",
+  "label": "DMG",
+  "version": "0.8.8",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/jan.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 13935,
+    "sha256": "0ae508b3808cfeb17cbc7a6664fe08604a61ae689a91b78568331875cc71d19f"
+  },
+  "preview": "https://jan.ai/_next/static/media/app-jan.fe40673b.png",
+  "previews": [
+    "https://jan.ai/_next/static/media/app-jan.fe40673b.png",
+    "https://jan.ai/assets/images/general/og-image.png"
+  ],
+  "profileUrl": "macos/jan.html",
+  "apiUrl": "api/v1/apps/macos/jan.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.8.8",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/coteditor",
+      "name": "CotEditor",
+      "category": "Development",
+      "profileUrl": "macos/coteditor.html",
+      "apiUrl": "api/v1/apps/macos/coteditor.json"
+    },
+    {
+      "id": "macos/ollama",
+      "name": "Ollama",
+      "category": "Development",
+      "profileUrl": "macos/ollama.html",
+      "apiUrl": "api/v1/apps/macos/ollama.json"
+    },
+    {
+      "id": "macos/opencode",
+      "name": "OpenCode",
+      "category": "Development",
+      "profileUrl": "macos/opencode.html",
+      "apiUrl": "api/v1/apps/macos/opencode.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/jan.html",
+      "apiUrl": "api/v1/apps/windows/jan.json"
+    }
+  ]
+}

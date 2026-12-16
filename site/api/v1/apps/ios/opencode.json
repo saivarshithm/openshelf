@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "ios/opencode",
+  "platform": "ios",
+  "icon": "opencode",
+  "name": "OpenCode",
+  "category": "Development",
+  "description": "Monitor coding sessions, review diffs and message OpenCode agents from iPhone or iPad.",
+  "notes": null,
+  "website": "https://opencode.ai/product",
+  "source": "https://github.com/anomalyco/opencode",
+  "download": "https://apps.apple.com/us/app/opencode/id6788226734",
+  "label": "App Store",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/opencode.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 1541,
+    "sha256": "2f2d5687a641f7fc1c3931072249a5984660375c091064fe8b374e4e43a8656c"
+  },
+  "preview": "https://opencode.ai/media/card-loops/mobile-orb-75.720.b56c68a5.webp",
+  "previews": [
+    "https://opencode.ai/media/card-loops/mobile-orb-75.720.b56c68a5.webp",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/cf/12/04cf12ca-fdec-27d6-11c7-a8d26cbbc9a5/01.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/be/67/08be67ef-b6e6-488c-9cb5-bd2190487289/02.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/ea/ef/c4eaef05-ef5c-61ca-34f0-8a1af47fbefc/03.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/55/dc/f455dc4c-f655-f965-5d3c-5f7c2d6e8ee3/04.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/2e/d4/562ed4e2-4467-bbbe-36ca-b6e2c1279dd1/05.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/99/e6/2299e612-40f7-c1b3-3532-fd45161f3e8c/06.png/320x480bb.jpg"
+  ],
+  "profileUrl": "ios/opencode.html",
+  "apiUrl": "api/v1/apps/ios/opencode.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": {
+    "rating": 4.5,
+    "ratingCount": 34
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "1.0.3",
+    "latestName": null,
+    "latestDate": "2026-12-15T19:49:13Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "- Faster session switching and transcript reuse across open sessions.\n- More reliable dictation with automatic audio recovery and clearer error messages throughout the app.\n- Markdown tables now preserve pipes inside inline code, math, and escaped cells, and Mermaid diagrams recover from common syntax quirks.\n- Crash and layout fixes for iPad, Server Details, pairing recovery, pending requests, file viewing, and C…",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "ios/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "ios/opengym.html",
+      "apiUrl": "api/v1/apps/ios/opengym.json"
+    },
+    {
+      "id": "ios/netnewswire",
+      "name": "NetNewsWire",
+      "category": "News",
+      "profileUrl": "ios/netnewswire.html",
+      "apiUrl": "api/v1/apps/ios/netnewswire.json"
+    },
+    {
+      "id": "ios/wikipedia",
+      "name": "Wikipedia",
+      "category": "Reference",
+      "profileUrl": "ios/wikipedia.html",
+      "apiUrl": "api/v1/apps/ios/wikipedia.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/opencode.html",
+      "apiUrl": "api/v1/apps/windows/opencode.json"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/opencode.html",
+      "apiUrl": "api/v1/apps/macos/opencode.json"
+    },
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/opencode.html",
+      "apiUrl": "api/v1/apps/android/opencode.json"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/flectar",
+  "platform": "macos",
+  "icon": "flectar",
+  "name": "Flectar Mail",
+  "category": "Communication",
+  "description": "Check email, calendar and contacts in a native Rust and Slint client with minimal memory use.",
+  "notes": null,
+  "website": "https://github.com/flectar/mail",
+  "source": "https://github.com/flectar/mail",
+  "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-macos-arm64.dmg",
+  "label": "DMG",
+  "version": "0.1.0-beta.1",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/flectar.png",
+  "logo": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 37817,
+    "sha256": "8c653d655e470ea58f9e11fed5fb2f3d31b46d7cee10a09c7de97629e4da42fb"
+  },
+  "preview": "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+  "previews": [
+    "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+    "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-dark.png",
+    "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-calendar-light.png",
+    "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-tabs-light.png"
+  ],
+  "profileUrl": "macos/flectar.html",
+  "apiUrl": "api/v1/apps/macos/flectar.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.1.0-beta.1",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/iina",
+      "name": "IINA",
+      "category": "Media",
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
+    },
+    {
+      "id": "macos/rectangle",
+      "name": "Rectangle",
+      "category": "Utilities",
+      "profileUrl": "macos/rectangle.html",
+      "apiUrl": "api/v1/apps/macos/rectangle.json"
+    },
+    {
+      "id": "macos/maccy",
+      "name": "Maccy",
+      "category": "Productivity",
+      "profileUrl": "macos/maccy.html",
+      "apiUrl": "api/v1/apps/macos/maccy.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/flectar.html",
+      "apiUrl": "api/v1/apps/windows/flectar.json"
+    },
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/flectar.html",
+      "apiUrl": "api/v1/apps/ios/flectar.json"
+    },
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/flectar.html",
+      "apiUrl": "api/v1/apps/android/flectar.json"
+    }
+  ]
+}

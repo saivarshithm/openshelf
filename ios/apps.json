@@ -118,5 +118,94 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/77/1b/9a771b8e-674a-3883-eccb-dc7ccc1d13ad/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.47.49.png/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/77/43/96774382-a306-785d-ecdf-67496ed379b2/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.48.13.png/320x480bb.jpg"
     ]
+  },
+  {
+    "name": "Flectar Mail",
+    "icon": "flectar",
+    "category": "Communication",
+    "description": "Check email, calendar and contacts in a fast native Rust client for iPhone and iPad.",
+    "website": "https://github.com/flectar/mail",
+    "source": "https://github.com/flectar/mail",
+    "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
+    "label": "IPA",
+    "version": "0.1.0-beta.1",
+    "license": "AGPL-3.0",
+    "previews": [
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-light.png",
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-dark.png",
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-agenda-light.png",
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-agenda-dark.png"
+    ]
+  },
+  {
+    "name": "OpenCode",
+    "icon": "opencode",
+    "category": "Development",
+    "description": "Monitor coding sessions, review diffs and message OpenCode agents from iPhone or iPad.",
+    "website": "https://opencode.ai/product",
+    "source": "https://github.com/anomalyco/opencode",
+    "download": "https://apps.apple.com/us/app/opencode/id6788226734",
+    "label": "App Store",
+    "license": "MIT",
+    "previews": [
+      "https://opencode.ai/media/card-loops/mobile-orb-75.720.b56c68a5.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/cf/12/04cf12ca-fdec-27d6-11c7-a8d26cbbc9a5/01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/be/67/08be67ef-b6e6-488c-9cb5-bd2190487289/02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/ea/ef/c4eaef05-ef5c-61ca-34f0-8a1af47fbefc/03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/55/dc/f455dc4c-f655-f965-5d3c-5f7c2d6e8ee3/04.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "name": "LocalSend",
+    "icon": "localsend",
+    "category": "Files",
+    "description": "Send photos and files offline over Wi-Fi between iPhone, Android and desktop devices.",
+    "website": "https://localsend.org/",
+    "source": "https://github.com/localsend/localsend",
+    "download": "https://apps.apple.com/app/localsend/id1661733229",
+    "label": "App Store",
+    "license": "Apache-2.0",
+    "previews": [
+      "https://localsend.org/img/screenshot-iphone.webp"
+    ]
+  },
+  {
+    "name": "Bitwarden",
+    "icon": "bitwarden",
+    "category": "Security",
+    "description": "Autofill logins, passkeys and encrypted notes securely on iPhone and iPad.",
+    "website": "https://bitwarden.com/",
+    "source": "https://github.com/bitwarden/clients",
+    "download": "https://apps.apple.com/app/bitwarden-password-manager/id1137397744",
+    "label": "App Store",
+    "license": "GPL-3.0",
+    "paid": true,
+    "previews": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/81/4f/b3814f0f-daec-d0a0-dd7a-44a2345b1cdd/apple-store-mobile-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/9f/45/159f45b7-cd76-7dee-5d3a-934d0760b0f2/apple-store-mobile-2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/62/ba/9362ba31-2f78-6a30-c995-e660e55444d7/apple-store-mobile-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/2b/6a/5b2b6a12-7588-ef6f-c1f0-93149bf7ceaf/apple-store-mobile-4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/4e/98/ae4e9872-48e1-ef7a-bf2e-0a38fd32e274/apple-store-mobile-5.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "name": "Ente Photos",
+    "icon": "ente",
+    "category": "Graphics",
+    "description": "Back up and browse end-to-end encrypted photos and albums across iPhone and desktop.",
+    "website": "https://ente.com/",
+    "source": "https://github.com/ente-io/ente",
+    "download": "https://apps.apple.com/app/ente-photos/id1542026904",
+    "label": "App Store",
+    "license": "AGPL-3.0",
+    "paid": true,
+    "notes": "Open-source client and server under AGPL-3.0; free tier includes storage while larger encrypted cloud plans are paid.",
+    "previews": [
+      "https://raw.githubusercontent.com/ente-io/ente/main/.github/assets/photos.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/27/03/652703e5-ad0c-ef43-bdc1-2b2801d9871c/34e6b1fd-a5ae-4f94-a652-450b570fc4f0_a1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/a6/47/54a64735-d453-e0eb-5ca8-74e499540612/6f6b3b61-35e1-4fe1-8cd2-4b2ae531912b_a2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/7f/d2/5a7fd251-94b2-e5e5-8f5d-d889cbdc1870/94211009-c45a-441e-bb33-ea7a53350a05_a3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/e5/87/0fe58758-7887-3b98-4499-a6b725a8c1f1/b19bdf6c-598b-4b05-8aa6-fa400257ae2d_a4.png/392x696bb.png"
+    ]
   }
 ]

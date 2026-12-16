@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/bitwarden",
+  "platform": "windows",
+  "icon": "bitwarden",
+  "name": "Bitwarden",
+  "category": "Security",
+  "description": "Store and autofill passwords, passkeys and secure notes across encrypted vaults.",
+  "notes": "Core vault and sync features are free and open source under GPL-3.0; optional paid plans add storage and advanced 2FA features.",
+  "website": "https://bitwarden.com/",
+  "source": "https://github.com/bitwarden/clients",
+  "download": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
+  "label": "EXE · x64",
+  "version": "2026.11.1",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free",
+    "Paid"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/bitwarden.png",
+  "logo": {
+    "width": 255,
+    "height": 255,
+    "bytes": 3011,
+    "sha256": "f8ac48aee60b407956afb04899fa01f6e94ea59efa87de447e65e90ee2ab4df5"
+  },
+  "preview": "https://bitwarden.com/assets/6wAtJfOPydtEWbM6GUiFGJ/b8a005a025f238c34735b4f68fc8133d/Frame_1000004801.png?w=508&fm=jpg",
+  "previews": [
+    "https://bitwarden.com/assets/6wAtJfOPydtEWbM6GUiFGJ/b8a005a025f238c34735b4f68fc8133d/Frame_1000004801.png?w=508&fm=jpg",
+    "https://bitwarden.com/assets/3WyxzjR9LxPQupg8BA35BU/1dcba6b3fb550687ae8be8a997c72c79/HomepageHero.png?w=1400&fm=jpg",
+    "https://bitwarden.com/assets/5E6gGYpUitLSKQOb49fZNu/25b8cfd69de186d3df930a78771254b5/ET_Five_Workers_at_a_table.webp?w=764&fm=jpg",
+    "https://bitwarden.com/assets/TsxtlqgeHn16E5jGCNvd8/38db557fb9def08f97bd7cc66595f165/home-built-diff-flexible-deployment.png?w=849&fm=jpg",
+    "https://bitwarden.com/assets/zZHHBNSsCohUFcjpY3ALb/07a2c9bdbaeea9150aa75da5a173bce3/home-built-diff-open-source.png?w=849&fm=jpg"
+  ],
+  "profileUrl": "windows/bitwarden.html",
+  "apiUrl": "api/v1/apps/windows/bitwarden.json",
+  "repository": {
+    "host": "github",
+    "stars": 14449,
+    "forks": 2328,
+    "openIssues": 1671,
+    "language": "TypeScript",
+    "defaultBranch": "main",
+    "created": "2016-03-09T23:14:01Z",
+    "pushed": "2026-12-16T13:21:37Z",
+    "topics": [
+      "angular",
+      "bitwarden",
+      "browser-extension",
+      "chrome",
+      "cli",
+      "desktop",
+      "electron",
+      "firefox",
+      "javascript",
+      "nodejs",
+      "safari",
+      "typescript",
+      "webextension"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "2026.11.1",
+    "latestTag": "web-v2026.11.4",
+    "latestName": "Web v2026.11.4",
+    "latestDate": "2026-12-15T22:42:00Z",
+    "assetCount": 2,
+    "updateAvailable": true,
+    "notes": "What's Changed\r\n- Hide the Privileged Controls audit log from provider users\r\n\r\n⚙️ Maintenance\r\n* Cherry-pick web version bump to 2026.11.4 to hotfix-rc-web by @connerbw in https://github.com/bitwarden/clients/pull/25683\r\n🎨 Other\r\n* [PM-48975] Cherry-pick Hide PAM audit log from provider users to hotfix-rc-web by @connerbw in https://github.com/bitwarden/clients/pull/25678\r\n\r\n\r\n**Full Changelog**: https://github.…",
+    "assets": [
+      {
+        "name": "web-2026.11.4-selfhosted-COMMERCIAL.zip",
+        "size": 57674968,
+        "url": "https://github.com/bitwarden/clients/releases/download/web-v2026.11.4/web-2026.11.4-selfhosted-COMMERCIAL.zip"
+      },
+      {
+        "name": "web-2026.11.4-selfhosted-open-source.zip",
+        "size": 54827848,
+        "url": "https://github.com/bitwarden/clients/releases/download/web-v2026.11.4/web-2026.11.4-selfhosted-open-source.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/sharex",
+      "name": "ShareX",
+      "category": "Utilities",
+      "profileUrl": "windows/sharex.html",
+      "apiUrl": "api/v1/apps/windows/sharex.json"
+    },
+    {
+      "id": "windows/zed",
+      "name": "Zed",
+      "category": "Development",
+      "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/bitwarden.html",
+      "apiUrl": "api/v1/apps/macos/bitwarden.json"
+    },
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/bitwarden.html",
+      "apiUrl": "api/v1/apps/ios/bitwarden.json"
+    },
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/bitwarden.html",
+      "apiUrl": "api/v1/apps/android/bitwarden.json"
+    }
+  ]
+}

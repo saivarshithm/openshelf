@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "android/opencode",
+  "platform": "android",
+  "icon": "opencode",
+  "name": "OpenCode",
+  "category": "Development",
+  "description": "Monitor coding sessions, review diffs and message OpenCode agents on Android.",
+  "notes": null,
+  "website": "https://opencode.ai/product",
+  "source": "https://github.com/anomalyco/opencode",
+  "download": "https://play.google.com/store/apps/details?id=ai.opencode.mobilecode",
+  "label": "Google Play",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/opencode.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 1541,
+    "sha256": "2f2d5687a641f7fc1c3931072249a5984660375c091064fe8b374e4e43a8656c"
+  },
+  "preview": "https://opencode.ai/media/card-loops/mobile-orb-75.720.b56c68a5.webp",
+  "previews": [
+    "https://opencode.ai/media/card-loops/mobile-orb-75.720.b56c68a5.webp",
+    "https://opencode.ai/files/site/og/product-7c9ecd8a39.png",
+    "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+    "https://opencode.ai/media/card-loops/terminal.720.3e61828d.webp",
+    "https://opencode.ai/media/card-loops/sdk.720.9465f11e.webp"
+  ],
+  "profileUrl": "android/opencode.html",
+  "apiUrl": "api/v1/apps/android/opencode.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json"
+    },
+    {
+      "id": "android/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    },
+    {
+      "id": "android/antennapod",
+      "name": "AntennaPod",
+      "category": "Media",
+      "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/opencode.html",
+      "apiUrl": "api/v1/apps/windows/opencode.json"
+    },
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/opencode.html",
+      "apiUrl": "api/v1/apps/macos/opencode.json"
+    },
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/opencode.html",
+      "apiUrl": "api/v1/apps/ios/opencode.json"
+    }
+  ]
+}

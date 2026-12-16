@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/wordcraft",
+  "platform": "macos",
+  "icon": "wordcraft",
+  "name": "WordCraft",
+  "category": "Productivity",
+  "description": "Write and format long documents with styles, citations and clean page layouts.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/wordcraft",
+  "source": "https://github.com/storytold/wordcraft",
+  "download": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-macos-universal.dmg",
+  "label": "DMG",
+  "version": "0.21.0",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/wordcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 6388,
+    "sha256": "7c1791408282d01e8c5d0cb1f4080971eaa412c60518694a1cec1e60b23c7406"
+  },
+  "preview": "https://getartcraft.com/images/apps/wordcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/wordcraft/hero.webp",
+    "https://getartcraft.com/images/apps/wordcraft/review.webp",
+    "https://getartcraft.com/images/apps/wordcraft/references.webp",
+    "https://getartcraft.com/images/apps/wordcraft/dark.webp"
+  ],
+  "profileUrl": "macos/wordcraft.html",
+  "apiUrl": "api/v1/apps/macos/wordcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.21.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/maccy",
+      "name": "Maccy",
+      "category": "Productivity",
+      "profileUrl": "macos/maccy.html",
+      "apiUrl": "api/v1/apps/macos/maccy.json"
+    },
+    {
+      "id": "macos/pdfcraft",
+      "name": "PdfCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/pdfcraft.html",
+      "apiUrl": "api/v1/apps/macos/pdfcraft.json"
+    },
+    {
+      "id": "macos/deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/wordcraft.html",
+      "apiUrl": "api/v1/apps/windows/wordcraft.json"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/deckcraft",
+  "platform": "windows",
+  "icon": "deckcraft",
+  "name": "DeckCraft",
+  "category": "Productivity",
+  "description": "Build slide decks with master layouts, shape styling and slide-sorter views.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/deckcraft",
+  "source": "https://github.com/storytold/deckcraft",
+  "download": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
+  "label": "MSI · x64",
+  "version": "0.20.0",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/deckcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 9327,
+    "sha256": "66343901b993332bceadf13277e6a028b80b2fb3a1e215b841c855be731e5130"
+  },
+  "preview": "https://getartcraft.com/images/apps/deckcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/deckcraft/hero.webp",
+    "https://getartcraft.com/images/apps/deckcraft/slide-sorter.webp",
+    "https://getartcraft.com/images/apps/deckcraft/shape-format.webp",
+    "https://getartcraft.com/images/apps/deckcraft/dark-mode.webp"
+  ],
+  "profileUrl": "windows/deckcraft.html",
+  "apiUrl": "api/v1/apps/windows/deckcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.20.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/libreoffice",
+      "name": "LibreOffice",
+      "category": "Productivity",
+      "profileUrl": "windows/libreoffice.html",
+      "apiUrl": "api/v1/apps/windows/libreoffice.json"
+    },
+    {
+      "id": "windows/joplin",
+      "name": "Joplin",
+      "category": "Productivity",
+      "profileUrl": "windows/joplin.html",
+      "apiUrl": "api/v1/apps/windows/joplin.json"
+    },
+    {
+      "id": "windows/sumatra",
+      "name": "SumatraPDF",
+      "category": "Productivity",
+      "profileUrl": "windows/sumatra.html",
+      "apiUrl": "api/v1/apps/windows/sumatra.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json"
+    }
+  ]
+}

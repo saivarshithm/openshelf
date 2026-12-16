@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/photocraft",
+  "platform": "windows",
+  "icon": "photocraft",
+  "name": "PhotoCraft",
+  "category": "Graphics",
+  "description": "Edit raster images with layers, masks, adjustment layers, filters and non-destructive tools.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/photocraft",
+  "source": "https://github.com/storytold/photocraft",
+  "download": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi",
+  "label": "MSI · x64",
+  "version": "0.24.6",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/photocraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 56335,
+    "sha256": "efd02e0b8ea76c59fbc3a9692ddc21faae6064cc9f9492898df1facec3b5b57d"
+  },
+  "preview": "https://getartcraft.com/images/apps/photocraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/photocraft/hero.webp",
+    "https://getartcraft.com/images/apps/photocraft/adjustments.webp",
+    "https://getartcraft.com/images/apps/photocraft/layer-styles.webp",
+    "https://getartcraft.com/images/apps/photocraft/masks.webp"
+  ],
+  "profileUrl": "windows/photocraft.html",
+  "apiUrl": "api/v1/apps/windows/photocraft.json",
+  "repository": {
+    "host": "github",
+    "stars": 84746,
+    "forks": 14720,
+    "openIssues": 6414,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-09-30T13:37:48Z",
+    "pushed": "2026-12-16T13:29:10Z",
+    "topics": [
+      "art",
+      "image-editing",
+      "image-editing-software",
+      "image-editor",
+      "images",
+      "photo-editing",
+      "rust"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.24.6",
+    "latestTag": "v0.24.6",
+    "latestName": "PhotoCraft v0.24.6",
+    "latestDate": "2026-12-10T22:33:27Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "What's Changed\r\n* Integration batch integration-photocraft-20261210-35 by @autocraft-bot[bot] in https://github.com/storytold/photocraft/pull/22667\r\n* Skip off-canvas taps in the feather oracle by @yoriswind in https://github.com/storytold/photocraft/pull/21543\r\n* Integration batch integration-photocraft-20261210-40 by @autocraft-bot[bot] in https://github.com/storytold/photocraft/pull/22672\r\n* Sample Shape Burst…",
+    "assets": [
+      {
+        "name": "photocraft-0.24.6-linux-aarch64.AppImage.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage.asc"
+      },
+      {
+        "name": "photocraft-0.24.6-linux-aarch64.AppImage.zsync.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage.zsync.asc"
+      },
+      {
+        "name": "photocraft-0.24.6-linux-aarch64.deb.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.deb.asc"
+      },
+      {
+        "name": "photocraft-0.24.6-linux-aarch64.flatpak.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.flatpak.asc"
+      },
+      {
+        "name": "photocraft-0.24.6-linux-aarch64.oci.sig",
+        "size": 384,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.oci.sig"
+      },
+      {
+        "name": "photocraft-0.24.6-linux-aarch64.pkg.tar.zst.sig",
+        "size": 119,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.pkg.tar.zst.sig"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/gimp",
+      "name": "GIMP",
+      "category": "Graphics",
+      "profileUrl": "windows/gimp.html",
+      "apiUrl": "api/v1/apps/windows/gimp.json"
+    },
+    {
+      "id": "windows/krita",
+      "name": "Krita",
+      "category": "Graphics",
+      "profileUrl": "windows/krita.html",
+      "apiUrl": "api/v1/apps/windows/krita.json"
+    },
+    {
+      "id": "windows/inkscape",
+      "name": "Inkscape",
+      "category": "Graphics",
+      "profileUrl": "windows/inkscape.html",
+      "apiUrl": "api/v1/apps/windows/inkscape.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/photocraft.html",
+      "apiUrl": "api/v1/apps/macos/photocraft.json"
+    }
+  ]
+}

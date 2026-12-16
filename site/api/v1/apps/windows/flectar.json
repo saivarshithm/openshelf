@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/flectar",
+  "platform": "windows",
+  "icon": "flectar",
+  "name": "Flectar Mail",
+  "category": "Communication",
+  "description": "Check email, calendar and contacts in a native Rust and Slint client with minimal memory use.",
+  "notes": null,
+  "website": "https://github.com/flectar/mail",
+  "source": "https://github.com/flectar/mail",
+  "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-x64-setup.exe",
+  "label": "EXE · x64",
+  "version": "0.1.0-beta.1",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/flectar.png",
+  "logo": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 37817,
+    "sha256": "8c653d655e470ea58f9e11fed5fb2f3d31b46d7cee10a09c7de97629e4da42fb"
+  },
+  "preview": "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+  "previews": [
+    "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+    "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-dark.png",
+    "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-calendar-light.png",
+    "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-tabs-light.png"
+  ],
+  "profileUrl": "windows/flectar.html",
+  "apiUrl": "api/v1/apps/windows/flectar.json",
+  "repository": {
+    "host": "github",
+    "stars": 4934,
+    "forks": 335,
+    "openIssues": 144,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-09-03T00:12:32Z",
+    "pushed": "2026-12-16T13:08:12Z",
+    "topics": [
+      "android",
+      "caldav",
+      "calendar",
+      "contacts",
+      "cross-platform",
+      "desktop-app",
+      "email",
+      "email-client",
+      "groupware",
+      "imap",
+      "ios",
+      "jmap",
+      "lightweight",
+      "linux",
+      "macos",
+      "mail-client",
+      "rust",
+      "slint",
+      "smtp",
+      "windows"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.1.0-beta.1",
+    "latestTag": "v0.1.0-beta.1",
+    "latestName": "0.1.0-beta.1",
+    "latestDate": "2026-12-03T22:38:06Z",
+    "assetCount": 5,
+    "updateAvailable": false,
+    "notes": "Beta 1 is the first beta of Flectar Mail. It brings Flectar Mail Sync to keep your setup the same on every device, tabs and windows for everything you have open, a far more capable composer, rules, search, translation and opt-in AI, new platforms, and fixes for the security issues described below.\nThis release includes 2,173 commits since alpha 7. Here are the changes you'll notice most.\nYour setup on every device…",
+    "assets": [
+      {
+        "name": "flectar-mail-0.1.0-beta.1-windows-arm64-setup.exe",
+        "size": 39155281,
+        "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-arm64-setup.exe"
+      },
+      {
+        "name": "flectar-mail-0.1.0-beta.1-windows-arm64.zip",
+        "size": 59492647,
+        "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-arm64.zip"
+      },
+      {
+        "name": "flectar-mail-0.1.0-beta.1-windows-x64-setup.exe",
+        "size": 43744971,
+        "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-x64-setup.exe"
+      },
+      {
+        "name": "flectar-mail-0.1.0-beta.1-windows-x64.zip",
+        "size": 64044985,
+        "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-x64.zip"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 2056,
+        "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/SHA256SUMS"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/thunderbird",
+      "name": "Thunderbird",
+      "category": "Communication",
+      "profileUrl": "windows/thunderbird.html",
+      "apiUrl": "api/v1/apps/windows/thunderbird.json"
+    },
+    {
+      "id": "windows/element",
+      "name": "Element",
+      "category": "Communication",
+      "profileUrl": "windows/element.html",
+      "apiUrl": "api/v1/apps/windows/element.json"
+    },
+    {
+      "id": "windows/signal",
+      "name": "Signal Desktop",
+      "category": "Communication",
+      "profileUrl": "windows/signal.html",
+      "apiUrl": "api/v1/apps/windows/signal.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/flectar.html",
+      "apiUrl": "api/v1/apps/macos/flectar.json"
+    },
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/flectar.html",
+      "apiUrl": "api/v1/apps/ios/flectar.json"
+    },
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/flectar.html",
+      "apiUrl": "api/v1/apps/android/flectar.json"
+    }
+  ]
+}

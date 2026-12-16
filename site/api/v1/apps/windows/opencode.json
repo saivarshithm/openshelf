@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/opencode",
+  "platform": "windows",
+  "icon": "opencode",
+  "name": "OpenCode",
+  "category": "Development",
+  "description": "Code alongside an open-source AI agent across repositories, terminals and local models.",
+  "notes": null,
+  "website": "https://opencode.ai/product",
+  "source": "https://github.com/anomalyco/opencode",
+  "download": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-win-x64.exe",
+  "label": "EXE · x64",
+  "version": "2.5.1",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/opencode.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 1541,
+    "sha256": "2f2d5687a641f7fc1c3931072249a5984660375c091064fe8b374e4e43a8656c"
+  },
+  "preview": "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+  "previews": [
+    "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+    "https://opencode.ai/media/card-loops/terminal.720.3e61828d.webp",
+    "https://opencode.ai/files/site/og/product-7c9ecd8a39.png"
+  ],
+  "profileUrl": "windows/opencode.html",
+  "apiUrl": "api/v1/apps/windows/opencode.json",
+  "repository": {
+    "host": "github",
+    "stars": 233485,
+    "forks": 32064,
+    "openIssues": 4543,
+    "language": "Rust",
+    "defaultBranch": "dev",
+    "created": "2025-04-30T20:08:00Z",
+    "pushed": "2026-12-16T13:25:30Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "2.5.1",
+    "latestTag": "v2.5.1",
+    "latestName": null,
+    "latestDate": "2026-12-09T20:39:51Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "Highlights\n- **Faster desktop tab strip**: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. (#69411)\n- **Model picker follows other clients**: The composer's model and agent pickers update when another client changes the session's model or agent. (#69482)\nCore\nImprovements\n- Report Claude Agent plan limits as quota errors with their reset time…",
+    "assets": [
+      {
+        "name": "opencode-desktop-win-arm64.exe",
+        "size": 264489928,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-win-arm64.exe"
+      },
+      {
+        "name": "opencode-desktop-win-x64.exe",
+        "size": 277937808,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-win-x64.exe"
+      },
+      {
+        "name": "opencode-windows-arm64.zip",
+        "size": 128420133,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-windows-arm64.zip"
+      },
+      {
+        "name": "opencode-windows-x64-baseline.zip",
+        "size": 135743753,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-windows-x64-baseline.zip"
+      },
+      {
+        "name": "opencode-windows-x64.zip",
+        "size": 135743746,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-windows-x64.zip"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 2544,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/SHA256SUMS"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/zed",
+      "name": "Zed",
+      "category": "Development",
+      "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json"
+    },
+    {
+      "id": "windows/vscodium",
+      "name": "VSCodium",
+      "category": "Development",
+      "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json"
+    },
+    {
+      "id": "windows/notepad",
+      "name": "Notepad++",
+      "category": "Development",
+      "profileUrl": "windows/notepad.html",
+      "apiUrl": "api/v1/apps/windows/notepad.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/opencode.html",
+      "apiUrl": "api/v1/apps/macos/opencode.json"
+    },
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/opencode.html",
+      "apiUrl": "api/v1/apps/ios/opencode.json"
+    },
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/opencode.html",
+      "apiUrl": "api/v1/apps/android/opencode.json"
+    }
+  ]
+}

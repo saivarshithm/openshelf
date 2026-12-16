@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/materialcraft",
+  "platform": "macos",
+  "icon": "materialcraft",
+  "name": "MaterialCraft",
+  "category": "Design & 3D",
+  "description": "Author procedural PBR materials and node graphs for 3D workflows.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/materialcraft",
+  "source": "https://github.com/storytold/materialcraft",
+  "download": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-macos-universal.dmg",
+  "label": "DMG",
+  "version": "0.5.0",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/materialcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 51876,
+    "sha256": "9277652831eddf91d36fb67f8f8926623d0a785f531307ad1090502821b529b9"
+  },
+  "preview": "https://getartcraft.com/images/apps/materialcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/materialcraft/hero.webp",
+    "https://getartcraft.com/images/apps/materialcraft/materials.webp",
+    "https://getartcraft.com/images/apps/materialcraft/new-graph.webp",
+    "https://getartcraft.com/images/apps/materialcraft/wood.webp"
+  ],
+  "profileUrl": "macos/materialcraft.html",
+  "apiUrl": "api/v1/apps/macos/materialcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.5.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/designcraft",
+      "name": "DesignCraft",
+      "category": "Design & 3D",
+      "profileUrl": "macos/designcraft.html",
+      "apiUrl": "api/v1/apps/macos/designcraft.json"
+    },
+    {
+      "id": "macos/figcraft",
+      "name": "FigCraft",
+      "category": "Design & 3D",
+      "profileUrl": "macos/figcraft.html",
+      "apiUrl": "api/v1/apps/macos/figcraft.json"
+    },
+    {
+      "id": "macos/texturecraft",
+      "name": "TextureCraft",
+      "category": "Design & 3D",
+      "profileUrl": "macos/texturecraft.html",
+      "apiUrl": "api/v1/apps/macos/texturecraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/materialcraft.html",
+      "apiUrl": "api/v1/apps/windows/materialcraft.json"
+    }
+  ]
+}

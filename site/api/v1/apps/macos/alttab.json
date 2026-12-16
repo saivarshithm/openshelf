@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/alttab",
+  "platform": "macos",
+  "icon": "alttab",
+  "name": "AltTab",
+  "category": "Utilities",
+  "description": "Windows-style Alt-Tab window switcher with live thumbnails for macOS.",
+  "notes": "Core window switching is free and open source under GPL-3.0; AltTab Pro adds optional paid customization features.",
+  "website": "https://alt-tab.app/",
+  "source": "https://github.com/lwouis/alt-tab-macos",
+  "download": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab-11.12.0.zip",
+  "label": "ZIP",
+  "version": "11.12.0",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free",
+    "Paid"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/alttab.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 11992,
+    "sha256": "1ec9a8a5ed519b7ac4870d4ab5f663d9135411a9e9cbb71c4d53e84159dd7521"
+  },
+  "preview": "https://alt-tab.app/public/share/home.en-e9a47513.jpg",
+  "previews": [
+    "https://alt-tab.app/public/share/home.en-e9a47513.jpg",
+    "https://raw.githubusercontent.com/lwouis/alt-tab-macos/HEAD/docs/frontpage.jpg"
+  ],
+  "profileUrl": "macos/alttab.html",
+  "apiUrl": "api/v1/apps/macos/alttab.json",
+  "repository": {
+    "host": "github",
+    "stars": 16657,
+    "forks": 958,
+    "openIssues": 44,
+    "language": "Swift",
+    "defaultBranch": "master",
+    "created": "2019-08-14T13:11:57Z",
+    "pushed": "2026-12-15T08:37:15Z",
+    "topics": [
+      "alt-tab",
+      "alttab",
+      "expose",
+      "macos",
+      "mission-control",
+      "task-switcher",
+      "utility",
+      "window-manager"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "11.12.0",
+    "latestTag": "v11.12.0",
+    "latestName": null,
+    "latestDate": "2026-12-15T08:37:27Z",
+    "assetCount": 3,
+    "updateAvailable": false,
+    "notes": "Bug Fixes\n* align Get Pro with other menu commands on macOS 26 and later (6d688bd)\n* avoid a delayed first repeat when holding Tab on a busy Mac (7851199)\n* avoid an occasional blank preview when opening the switcher (9337b7b)\n* avoid missing a quick Tab press as the switcher closes (65a3c19)\n* avoid showing a delayed welcome alongside the trial badge (69e3e96)\n* avoid stepping back when holding Shift to open AltT…",
+    "assets": [
+      {
+        "name": "AltTab-11.12.0.zip",
+        "size": 5133301,
+        "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab-11.12.0.zip"
+      },
+      {
+        "name": "AltTab.app.dSYM.zip",
+        "size": 15383624,
+        "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab.app.dSYM.zip"
+      },
+      {
+        "name": "Sparkle.framework.dSYM.zip",
+        "size": 2551640,
+        "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/Sparkle.framework.dSYM.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/rectangle",
+      "name": "Rectangle",
+      "category": "Utilities",
+      "profileUrl": "macos/rectangle.html",
+      "apiUrl": "api/v1/apps/macos/rectangle.json"
+    },
+    {
+      "id": "macos/stats",
+      "name": "Stats",
+      "category": "Utilities",
+      "profileUrl": "macos/stats.html",
+      "apiUrl": "api/v1/apps/macos/stats.json"
+    },
+    {
+      "id": "macos/artcraft-launcher",
+      "name": "ArtCraft Launcher",
+      "category": "Utilities",
+      "profileUrl": "macos/artcraft-launcher.html",
+      "apiUrl": "api/v1/apps/macos/artcraft-launcher.json"
+    }
+  ],
+  "alsoOn": []
+}

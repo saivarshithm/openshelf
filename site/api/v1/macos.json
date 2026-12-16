@@ -2,28 +2,48 @@
   "schemaVersion": 1,
   "platform": "macos",
   "label": "macOS",
-  "checkedAt": "2026-12-16T11:59:28.632Z",
-  "count": 8,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "count": 34,
   "categories": [
     {
-      "name": "Development",
+      "name": "Communication",
       "count": 1
+    },
+    {
+      "name": "Design & 3D",
+      "count": 5
+    },
+    {
+      "name": "Development",
+      "count": 6
     },
     {
       "name": "Education",
       "count": 3
     },
     {
-      "name": "Media",
+      "name": "Files",
       "count": 1
     },
     {
+      "name": "Graphics",
+      "count": 4
+    },
+    {
+      "name": "Media",
+      "count": 4
+    },
+    {
       "name": "Productivity",
+      "count": 5
+    },
+    {
+      "name": "Security",
       "count": 1
     },
     {
       "name": "Utilities",
-      "count": 2
+      "count": 4
     }
   ],
   "apps": [
@@ -645,6 +665,1915 @@
         },
         "mismatch": false,
         "stale": "2026-12-16T10:49:42.448Z",
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/alttab",
+      "platform": "macos",
+      "icon": "alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "description": "Windows-style Alt-Tab window switcher with live thumbnails for macOS.",
+      "notes": "Core window switching is free and open source under GPL-3.0; AltTab Pro adds optional paid customization features.",
+      "website": "https://alt-tab.app/",
+      "source": "https://github.com/lwouis/alt-tab-macos",
+      "download": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab-11.12.0.zip",
+      "label": "ZIP",
+      "version": "11.12.0",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free",
+        "Paid"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/alttab.png",
+      "logo": {
+        "width": 180,
+        "height": 180,
+        "bytes": 11992,
+        "sha256": "1ec9a8a5ed519b7ac4870d4ab5f663d9135411a9e9cbb71c4d53e84159dd7521"
+      },
+      "preview": "https://alt-tab.app/public/share/home.en-e9a47513.jpg",
+      "previews": [
+        "https://alt-tab.app/public/share/home.en-e9a47513.jpg",
+        "https://raw.githubusercontent.com/lwouis/alt-tab-macos/HEAD/docs/frontpage.jpg"
+      ],
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json",
+      "repository": {
+        "host": "github",
+        "stars": 16657,
+        "forks": 958,
+        "openIssues": 44,
+        "language": "Swift",
+        "defaultBranch": "master",
+        "created": "2019-08-14T13:11:57Z",
+        "pushed": "2026-12-15T08:37:15Z",
+        "topics": [
+          "alt-tab",
+          "alttab",
+          "expose",
+          "macos",
+          "mission-control",
+          "task-switcher",
+          "utility",
+          "window-manager"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "11.12.0",
+        "latestTag": "v11.12.0",
+        "latestName": null,
+        "latestDate": "2026-12-15T08:37:27Z",
+        "assetCount": 3,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/flectar",
+      "platform": "macos",
+      "icon": "flectar",
+      "name": "Flectar Mail",
+      "category": "Communication",
+      "description": "Check email, calendar and contacts in a native Rust and Slint client with minimal memory use.",
+      "notes": null,
+      "website": "https://github.com/flectar/mail",
+      "source": "https://github.com/flectar/mail",
+      "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-macos-arm64.dmg",
+      "label": "DMG",
+      "version": "0.1.0-beta.1",
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/flectar.png",
+      "logo": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 37817,
+        "sha256": "8c653d655e470ea58f9e11fed5fb2f3d31b46d7cee10a09c7de97629e4da42fb"
+      },
+      "preview": "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+      "previews": [
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-dark.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-calendar-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-tabs-light.png"
+      ],
+      "profileUrl": "macos/flectar.html",
+      "apiUrl": "api/v1/apps/macos/flectar.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.1.0-beta.1",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/ollama",
+      "platform": "macos",
+      "icon": "ollama",
+      "name": "Ollama",
+      "category": "Development",
+      "description": "Download and run open-weight language models locally on macOS.",
+      "notes": null,
+      "website": "https://ollama.com/",
+      "source": "https://github.com/ollama/ollama",
+      "download": "https://ollama.com/download/Ollama.dmg",
+      "label": "DMG",
+      "version": null,
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/ollama.png",
+      "logo": {
+        "width": 180,
+        "height": 180,
+        "bytes": 5579,
+        "sha256": "8a5d4f0444d756d1d64c6615eb163ecd71fba180bd07c4199e88461c921778d1"
+      },
+      "preview": "https://ollama.com/public/home/ready-for-work.png",
+      "previews": [
+        "https://ollama.com/public/home/ready-for-work.png",
+        "https://ollama.com/public/home/usecase-assistants.png",
+        "https://ollama.com/public/og.png"
+      ],
+      "profileUrl": "macos/ollama.html",
+      "apiUrl": "api/v1/apps/macos/ollama.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/artcraft-launcher",
+      "platform": "macos",
+      "icon": "artcraft-launcher",
+      "name": "ArtCraft Launcher",
+      "category": "Utilities",
+      "description": "Install, launch and update open-source creative tools in the ArtCraft suite from one place.",
+      "notes": null,
+      "website": "https://getartcraft.com/apps",
+      "source": "https://github.com/storytold/craft-launcher",
+      "download": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.21.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/artcraft-launcher.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 4321,
+        "sha256": "2f148a0eeeda241b13d9de0e24dd926515f0d481a90c3f80d85afdeaa38a3593"
+      },
+      "preview": "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-grid-dark.png",
+      "previews": [
+        "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-grid-dark.png",
+        "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-list-light.png"
+      ],
+      "profileUrl": "macos/artcraft-launcher.html",
+      "apiUrl": "api/v1/apps/macos/artcraft-launcher.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.21.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/opencode",
+      "platform": "macos",
+      "icon": "opencode",
+      "name": "OpenCode",
+      "category": "Development",
+      "description": "Code alongside an open-source AI agent across repositories, terminals and local models.",
+      "notes": null,
+      "website": "https://opencode.ai/product",
+      "source": "https://github.com/anomalyco/opencode",
+      "download": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-mac-arm64.dmg",
+      "label": "DMG",
+      "version": "2.5.1",
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/opencode.png",
+      "logo": {
+        "width": 180,
+        "height": 180,
+        "bytes": 1541,
+        "sha256": "2f2d5687a641f7fc1c3931072249a5984660375c091064fe8b374e4e43a8656c"
+      },
+      "preview": "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+      "previews": [
+        "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+        "https://opencode.ai/media/card-loops/terminal.720.3e61828d.webp",
+        "https://opencode.ai/files/site/og/product-7c9ecd8a39.png"
+      ],
+      "profileUrl": "macos/opencode.html",
+      "apiUrl": "api/v1/apps/macos/opencode.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "2.5.1",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/ghostty",
+      "platform": "macos",
+      "icon": "ghostty",
+      "name": "Ghostty",
+      "category": "Development",
+      "description": "Run a fast, native GPU-accelerated terminal emulator with platform-native macOS UI.",
+      "notes": null,
+      "website": "https://ghostty.org/",
+      "source": "https://github.com/ghostty-org/ghostty",
+      "download": "https://release.files.ghostty.org/1.4.0/Ghostty.dmg",
+      "label": "DMG",
+      "version": "1.4.0",
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/ghostty.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 71421,
+        "sha256": "b64b347a66b3a171fcff2d0809d4013d5a1aaa52b51fbc6f22d84e835ca7fcf2"
+      },
+      "preview": "https://ghostty.org/social-share-card.jpg",
+      "previews": [
+        "https://ghostty.org/social-share-card.jpg"
+      ],
+      "profileUrl": "macos/ghostty.html",
+      "apiUrl": "api/v1/apps/macos/ghostty.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "1.4.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/jan",
+      "platform": "macos",
+      "icon": "jan",
+      "name": "Jan",
+      "category": "Development",
+      "description": "Run local AI models completely offline on Apple Silicon and Intel Macs.",
+      "notes": null,
+      "website": "https://jan.ai/",
+      "source": "https://github.com/janhq/jan",
+      "download": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_universal.dmg",
+      "label": "DMG",
+      "version": "0.8.8",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/jan.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 13935,
+        "sha256": "0ae508b3808cfeb17cbc7a6664fe08604a61ae689a91b78568331875cc71d19f"
+      },
+      "preview": "https://jan.ai/_next/static/media/app-jan.fe40673b.png",
+      "previews": [
+        "https://jan.ai/_next/static/media/app-jan.fe40673b.png",
+        "https://jan.ai/assets/images/general/og-image.png"
+      ],
+      "profileUrl": "macos/jan.html",
+      "apiUrl": "api/v1/apps/macos/jan.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.8.8",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/localsend",
+      "platform": "macos",
+      "icon": "localsend",
+      "name": "LocalSend",
+      "category": "Files",
+      "description": "Share files offline over local Wi-Fi between Mac, Windows, iOS and Android.",
+      "notes": null,
+      "website": "https://localsend.org/",
+      "source": "https://github.com/localsend/localsend",
+      "download": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg",
+      "label": "DMG",
+      "version": "1.19.1",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/localsend.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 940,
+        "sha256": "189f97f0f346d64aaa4c28ed9dae200170208a2793b87f501cd1f6fc95bbc087"
+      },
+      "preview": "https://localsend.org/img/screenshot-pc.webp",
+      "previews": [
+        "https://localsend.org/img/screenshot-pc.webp",
+        "https://localsend.org/img/screenshot-iphone.webp"
+      ],
+      "profileUrl": "macos/localsend.html",
+      "apiUrl": "api/v1/apps/macos/localsend.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "1.19.1",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/bitwarden",
+      "platform": "macos",
+      "icon": "bitwarden",
+      "name": "Bitwarden",
+      "category": "Security",
+      "description": "Store and autofill passwords, passkeys and secure notes across encrypted vaults.",
+      "notes": null,
+      "website": "https://bitwarden.com/",
+      "source": "https://github.com/bitwarden/clients",
+      "download": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg",
+      "label": "DMG",
+      "version": "2026.11.1",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free",
+        "Paid"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/bitwarden.png",
+      "logo": {
+        "width": 255,
+        "height": 255,
+        "bytes": 3011,
+        "sha256": "f8ac48aee60b407956afb04899fa01f6e94ea59efa87de447e65e90ee2ab4df5"
+      },
+      "preview": "https://bitwarden.com/assets/6wAtJfOPydtEWbM6GUiFGJ/b8a005a025f238c34735b4f68fc8133d/Frame_1000004801.png?w=508&fm=jpg",
+      "previews": [
+        "https://bitwarden.com/assets/6wAtJfOPydtEWbM6GUiFGJ/b8a005a025f238c34735b4f68fc8133d/Frame_1000004801.png?w=508&fm=jpg",
+        "https://bitwarden.com/assets/3WyxzjR9LxPQupg8BA35BU/1dcba6b3fb550687ae8be8a997c72c79/HomepageHero.png?w=1400&fm=jpg",
+        "https://bitwarden.com/assets/5E6gGYpUitLSKQOb49fZNu/25b8cfd69de186d3df930a78771254b5/ET_Five_Workers_at_a_table.webp?w=764&fm=jpg",
+        "https://bitwarden.com/assets/TsxtlqgeHn16E5jGCNvd8/38db557fb9def08f97bd7cc66595f165/home-built-diff-flexible-deployment.png?w=849&fm=jpg",
+        "https://bitwarden.com/assets/zZHHBNSsCohUFcjpY3ALb/07a2c9bdbaeea9150aa75da5a173bce3/home-built-diff-open-source.png?w=849&fm=jpg"
+      ],
+      "profileUrl": "macos/bitwarden.html",
+      "apiUrl": "api/v1/apps/macos/bitwarden.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "2026.11.1",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/photocraft",
+      "platform": "macos",
+      "icon": "photocraft",
+      "name": "PhotoCraft",
+      "category": "Graphics",
+      "description": "Edit raster images with layers, masks, adjustment layers, filters and non-destructive tools.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/photocraft",
+      "source": "https://github.com/storytold/photocraft",
+      "download": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.24.6",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/photocraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 56335,
+        "sha256": "efd02e0b8ea76c59fbc3a9692ddc21faae6064cc9f9492898df1facec3b5b57d"
+      },
+      "preview": "https://getartcraft.com/images/apps/photocraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/photocraft/hero.webp",
+        "https://getartcraft.com/images/apps/photocraft/adjustments.webp",
+        "https://getartcraft.com/images/apps/photocraft/layer-styles.webp",
+        "https://getartcraft.com/images/apps/photocraft/masks.webp"
+      ],
+      "profileUrl": "macos/photocraft.html",
+      "apiUrl": "api/v1/apps/macos/photocraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.24.6",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/vectorcraft",
+      "platform": "macos",
+      "icon": "vectorcraft",
+      "name": "VectorCraft",
+      "category": "Graphics",
+      "description": "Create crisp vector illustrations, bezier paths, typography and scalable artwork natively in Rust.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/vectorcraft",
+      "source": "https://github.com/storytold/vectorcraft",
+      "download": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.25.3",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/vectorcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 56885,
+        "sha256": "440a9a0d31ea3e098a6bd2806046ea936005a008742e4cc97c0adba2574a0825"
+      },
+      "preview": "https://getartcraft.com/images/apps/vectorcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/vectorcraft/hero.webp",
+        "https://getartcraft.com/images/apps/vectorcraft/perspective.webp",
+        "https://getartcraft.com/images/apps/vectorcraft/bezier.webp",
+        "https://getartcraft.com/images/apps/vectorcraft/ribbons.webp"
+      ],
+      "profileUrl": "macos/vectorcraft.html",
+      "apiUrl": "api/v1/apps/macos/vectorcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.25.3",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/filmcraft",
+      "platform": "macos",
+      "icon": "filmcraft",
+      "name": "FilmCraft",
+      "category": "Media",
+      "description": "Edit timelines, color grade footage, add keyframes and export video natively without bloat.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/filmcraft",
+      "source": "https://github.com/storytold/filmcraft",
+      "download": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.21.1",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/filmcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 58560,
+        "sha256": "f07f1390c0467ab7e357f7bc102658caed40ec931e3614b255031c6adf555a2b"
+      },
+      "preview": "https://getartcraft.com/images/apps/filmcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/filmcraft/hero.webp",
+        "https://getartcraft.com/images/apps/filmcraft/color.webp",
+        "https://getartcraft.com/images/apps/filmcraft/keyframes.webp",
+        "https://getartcraft.com/images/apps/filmcraft/export.webp"
+      ],
+      "profileUrl": "macos/filmcraft.html",
+      "apiUrl": "api/v1/apps/macos/filmcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.21.1",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/lightcraft",
+      "platform": "macos",
+      "icon": "lightcraft",
+      "name": "LightCraft",
+      "category": "Graphics",
+      "description": "Develop RAW photos with local masking, tone grading and library management.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/lightcraft",
+      "source": "https://github.com/storytold/lightcraft",
+      "download": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.23.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/lightcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 55310,
+        "sha256": "57e58898ea1a1012ebafe1472e2438db2f02886a0e022c6abf88bcb71b690fc3"
+      },
+      "preview": "https://getartcraft.com/images/apps/lightcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/lightcraft/hero.webp",
+        "https://getartcraft.com/images/apps/lightcraft/grading.webp",
+        "https://getartcraft.com/images/apps/lightcraft/masking.webp",
+        "https://getartcraft.com/images/apps/lightcraft/library.webp"
+      ],
+      "profileUrl": "macos/lightcraft.html",
+      "apiUrl": "api/v1/apps/macos/lightcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.23.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/pdfcraft",
+      "platform": "macos",
+      "icon": "pdfcraft",
+      "name": "PdfCraft",
+      "category": "Productivity",
+      "description": "Read, inspect, annotate and organize PDF documents with fast native rendering.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/pdfcraft",
+      "source": "https://github.com/storytold/pdfcraft",
+      "download": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.23.2",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/pdfcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 52771,
+        "sha256": "47094c09fb77eb35d465eee46445626a4d78c7ef50629cc7d04a602de3e144e9"
+      },
+      "preview": "https://getartcraft.com/images/apps/pdfcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/pdfcraft/hero.webp",
+        "https://getartcraft.com/images/apps/pdfcraft/organize.webp",
+        "https://getartcraft.com/images/apps/pdfcraft/palette.webp",
+        "https://getartcraft.com/images/apps/pdfcraft/twoup.webp"
+      ],
+      "profileUrl": "macos/pdfcraft.html",
+      "apiUrl": "api/v1/apps/macos/pdfcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.23.2",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/effectcraft",
+      "platform": "macos",
+      "icon": "effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "description": "Build motion graphics, keyframe curves and 3D compositing effects natively.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/effectcraft",
+      "source": "https://github.com/storytold/effectcraft",
+      "download": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.26.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/effectcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 57151,
+        "sha256": "186a1d869a4602ec86cd03f6e5e288ebbd328e0c3d8a17c205329829392f9add"
+      },
+      "preview": "https://getartcraft.com/images/apps/effectcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/effectcraft/hero.webp",
+        "https://getartcraft.com/images/apps/effectcraft/graph-editor.webp",
+        "https://getartcraft.com/images/apps/effectcraft/effects.webp",
+        "https://getartcraft.com/images/apps/effectcraft/3d.webp"
+      ],
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.26.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/anicraft",
+      "platform": "macos",
+      "icon": "anicraft",
+      "name": "AniCraft",
+      "category": "Graphics",
+      "description": "Animate 2D characters and vector frames with rigging and timeline controls.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/anicraft",
+      "source": "https://github.com/storytold/anicraft",
+      "download": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.3.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/anicraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 59047,
+        "sha256": "fccf659e67a5c271a1089b566d95f339af97aa1309b209399c01d1f913e46159"
+      },
+      "preview": "https://getartcraft.com/images/apps/anicraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/anicraft/hero.webp",
+        "https://getartcraft.com/images/apps/anicraft/frames.webp",
+        "https://getartcraft.com/images/apps/anicraft/transform.webp",
+        "https://getartcraft.com/images/apps/anicraft/palette.webp"
+      ],
+      "profileUrl": "macos/anicraft.html",
+      "apiUrl": "api/v1/apps/macos/anicraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.3.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/designcraft",
+      "platform": "macos",
+      "icon": "designcraft",
+      "name": "DesignCraft",
+      "category": "Design & 3D",
+      "description": "Lay out multi-column publications, magazines, print covers and editorial spreads.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/designcraft",
+      "source": "https://github.com/storytold/designcraft",
+      "download": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.22.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/designcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 50154,
+        "sha256": "b8407dae4f43d6f0503ec6c1df619cca34b358d8bb230c6b0d18c992aa5a7f61"
+      },
+      "preview": "https://getartcraft.com/images/apps/designcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/designcraft/hero.webp",
+        "https://getartcraft.com/images/apps/designcraft/cover.webp",
+        "https://getartcraft.com/images/apps/designcraft/columns.webp",
+        "https://getartcraft.com/images/apps/designcraft/swatches.webp"
+      ],
+      "profileUrl": "macos/designcraft.html",
+      "apiUrl": "api/v1/apps/macos/designcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.22.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/figcraft",
+      "platform": "macos",
+      "icon": "figcraft",
+      "name": "FigCraft",
+      "category": "Design & 3D",
+      "description": "Design interfaces, reusable components and interactive UI prototypes.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/figcraft",
+      "source": "https://github.com/storytold/figcraft",
+      "download": "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.20.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/figcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 67882,
+        "sha256": "6969435ac6da662c202e8150bdf54462ce4b37c9e6dd45dc93c3a19ccf15b995"
+      },
+      "preview": "https://getartcraft.com/images/apps/figcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/figcraft/hero.webp",
+        "https://getartcraft.com/images/apps/figcraft/prototype.webp",
+        "https://getartcraft.com/images/apps/figcraft/components.webp",
+        "https://getartcraft.com/images/apps/figcraft/dev-mode.webp"
+      ],
+      "profileUrl": "macos/figcraft.html",
+      "apiUrl": "api/v1/apps/macos/figcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.20.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/texturecraft",
+      "platform": "macos",
+      "icon": "texturecraft",
+      "name": "TextureCraft",
+      "category": "Design & 3D",
+      "description": "Paint PBR 3D textures, bake maps and preview lighting in real time.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/texturecraft",
+      "source": "https://github.com/storytold/texturecraft",
+      "download": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.7.3",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/texturecraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 44982,
+        "sha256": "757f858b26897cb0e9f0c8cd43db9ade9664dd6199bd190d1af406839769c71f"
+      },
+      "preview": "https://getartcraft.com/images/apps/texturecraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/texturecraft/hero.webp",
+        "https://getartcraft.com/images/apps/texturecraft/bake.webp",
+        "https://getartcraft.com/images/apps/texturecraft/rendering.webp",
+        "https://getartcraft.com/images/apps/texturecraft/light.webp"
+      ],
+      "profileUrl": "macos/texturecraft.html",
+      "apiUrl": "api/v1/apps/macos/texturecraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.7.3",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/materialcraft",
+      "platform": "macos",
+      "icon": "materialcraft",
+      "name": "MaterialCraft",
+      "category": "Design & 3D",
+      "description": "Author procedural PBR materials and node graphs for 3D workflows.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/materialcraft",
+      "source": "https://github.com/storytold/materialcraft",
+      "download": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.5.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/materialcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 51876,
+        "sha256": "9277652831eddf91d36fb67f8f8926623d0a785f531307ad1090502821b529b9"
+      },
+      "preview": "https://getartcraft.com/images/apps/materialcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/materialcraft/hero.webp",
+        "https://getartcraft.com/images/apps/materialcraft/materials.webp",
+        "https://getartcraft.com/images/apps/materialcraft/new-graph.webp",
+        "https://getartcraft.com/images/apps/materialcraft/wood.webp"
+      ],
+      "profileUrl": "macos/materialcraft.html",
+      "apiUrl": "api/v1/apps/macos/materialcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.5.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/soundcraft",
+      "platform": "macos",
+      "icon": "soundcraft",
+      "name": "SoundCraft",
+      "category": "Media",
+      "description": "Record, sequence MIDI, mix multitrack audio and automate surround effects.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/soundcraft",
+      "source": "https://github.com/storytold/soundcraft",
+      "download": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.21.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/soundcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 16627,
+        "sha256": "fd6fa6a938fb734990218e23523354762b601c3f06a9b93e77a5efbdae2b0fe6"
+      },
+      "preview": "https://getartcraft.com/images/apps/soundcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/soundcraft/hero.webp",
+        "https://getartcraft.com/images/apps/soundcraft/mix.webp",
+        "https://getartcraft.com/images/apps/soundcraft/midi.webp",
+        "https://getartcraft.com/images/apps/soundcraft/automation.webp"
+      ],
+      "profileUrl": "macos/soundcraft.html",
+      "apiUrl": "api/v1/apps/macos/soundcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.21.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/wordcraft",
+      "platform": "macos",
+      "icon": "wordcraft",
+      "name": "WordCraft",
+      "category": "Productivity",
+      "description": "Write and format long documents with styles, citations and clean page layouts.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/wordcraft",
+      "source": "https://github.com/storytold/wordcraft",
+      "download": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.21.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/wordcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 6388,
+        "sha256": "7c1791408282d01e8c5d0cb1f4080971eaa412c60518694a1cec1e60b23c7406"
+      },
+      "preview": "https://getartcraft.com/images/apps/wordcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/wordcraft/hero.webp",
+        "https://getartcraft.com/images/apps/wordcraft/review.webp",
+        "https://getartcraft.com/images/apps/wordcraft/references.webp",
+        "https://getartcraft.com/images/apps/wordcraft/dark.webp"
+      ],
+      "profileUrl": "macos/wordcraft.html",
+      "apiUrl": "api/v1/apps/macos/wordcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.21.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/deckcraft",
+      "platform": "macos",
+      "icon": "deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "description": "Build slide decks with master layouts, shape styling and slide-sorter views.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/deckcraft",
+      "source": "https://github.com/storytold/deckcraft",
+      "download": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.20.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/deckcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 9327,
+        "sha256": "66343901b993332bceadf13277e6a028b80b2fb3a1e215b841c855be731e5130"
+      },
+      "preview": "https://getartcraft.com/images/apps/deckcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/deckcraft/hero.webp",
+        "https://getartcraft.com/images/apps/deckcraft/slide-sorter.webp",
+        "https://getartcraft.com/images/apps/deckcraft/shape-format.webp",
+        "https://getartcraft.com/images/apps/deckcraft/dark-mode.webp"
+      ],
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.20.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/cadcraft",
+      "platform": "macos",
+      "icon": "cadcraft",
+      "name": "CADCraft",
+      "category": "Design & 3D",
+      "description": "Draft 2D/3D CAD parts, mechanical brackets and technical assemblies.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/cadcraft",
+      "source": "https://github.com/storytold/cadcraft",
+      "download": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.21.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/cadcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 16298,
+        "sha256": "59253da46029952ebb3a24f034d8333fc8ef75042933b7f3f25cb109a97079d1"
+      },
+      "preview": "https://getartcraft.com/images/apps/cadcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/cadcraft/hero.webp",
+        "https://getartcraft.com/images/apps/cadcraft/layout.webp",
+        "https://getartcraft.com/images/apps/cadcraft/bracket.webp"
+      ],
+      "profileUrl": "macos/cadcraft.html",
+      "apiUrl": "api/v1/apps/macos/cadcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.21.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/gridcraft",
+      "platform": "macos",
+      "icon": "gridcraft",
+      "name": "GridCraft",
+      "category": "Productivity",
+      "description": "Analyze spreadsheets, pivot tables, formulas and charts in a fast native grid.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/gridcraft",
+      "source": "https://github.com/storytold/gridcraft",
+      "download": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.20.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/gridcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 9021,
+        "sha256": "3d8cb180ae9ea3691051e8d2309e79baf6f69e0a86276bf50265b5867ff26e41"
+      },
+      "preview": "https://getartcraft.com/images/apps/gridcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/gridcraft/hero.webp",
+        "https://getartcraft.com/images/apps/gridcraft/budget.webp",
+        "https://getartcraft.com/images/apps/gridcraft/pivot.webp",
+        "https://getartcraft.com/images/apps/gridcraft/format-chart.webp"
+      ],
+      "profileUrl": "macos/gridcraft.html",
+      "apiUrl": "api/v1/apps/macos/gridcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.20.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/craft-anything",
+      "platform": "macos",
+      "icon": "craft-anything",
+      "name": "Craft Anything",
+      "category": "Development",
+      "description": "Create apps, websites and interactive projects inside an open native workbench.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/craft-anything",
+      "source": "https://github.com/storytold/craft-anything",
+      "download": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-macos-universal.dmg",
+      "label": "DMG",
+      "version": "0.7.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/craft-anything.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 41035,
+        "sha256": "2e9ac7807d28a03cb95e598c259db6a67217ca28ec52b967fae6a2e4e7710094"
+      },
+      "preview": "https://getartcraft.com/images/apps/craft-anything/workbench.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/craft-anything/workbench.webp",
+        "https://getartcraft.com/images/apps/craft-anything/make.webp",
+        "https://getartcraft.com/images/apps/craft-anything/project-website.webp",
+        "https://getartcraft.com/images/apps/craft-anything/project-game.webp"
+      ],
+      "profileUrl": "macos/craft-anything.html",
+      "apiUrl": "api/v1/apps/macos/craft-anything.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.7.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
         "warnings": []
       }
     }

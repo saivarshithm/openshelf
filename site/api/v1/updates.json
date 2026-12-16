@@ -1,13 +1,23 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "counts": {
-    "outdated": 0,
+    "outdated": 1,
     "broken": 1,
-    "blocked": 3,
+    "blocked": 2,
     "unchecked": 0
   },
-  "outdated": [],
+  "outdated": [
+    {
+      "id": "windows/bitwarden",
+      "name": "Bitwarden",
+      "platform": "windows",
+      "currentVersion": "2026.11.1",
+      "latestTag": "web-v2026.11.4",
+      "latestDate": "2026-12-15T22:42:00Z",
+      "download": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe"
+    }
+  ],
   "broken": [
     {
       "id": "windows/inkscape",
@@ -28,23 +38,6 @@
     }
   ],
   "blocked": [
-    {
-      "id": "windows/blender",
-      "name": "Blender",
-      "platform": "windows",
-      "warnings": [
-        "Publisher blocked automated checks (403)"
-      ],
-      "http": {
-        "website": 403,
-        "download": 403,
-        "source": 200,
-        "preview": 200,
-        "previews": [
-          200
-        ]
-      }
-    },
     {
       "id": "windows/transmission",
       "name": "Transmission",

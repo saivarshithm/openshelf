@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/effectcraft",
+  "platform": "windows",
+  "icon": "effectcraft",
+  "name": "EffectCraft",
+  "category": "Media",
+  "description": "Build motion graphics, keyframe curves and 3D compositing effects natively.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/effectcraft",
+  "source": "https://github.com/storytold/effectcraft",
+  "download": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi",
+  "label": "MSI · x64",
+  "version": "0.26.0",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/effectcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 57151,
+    "sha256": "186a1d869a4602ec86cd03f6e5e288ebbd328e0c3d8a17c205329829392f9add"
+  },
+  "preview": "https://getartcraft.com/images/apps/effectcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/effectcraft/hero.webp",
+    "https://getartcraft.com/images/apps/effectcraft/graph-editor.webp",
+    "https://getartcraft.com/images/apps/effectcraft/effects.webp",
+    "https://getartcraft.com/images/apps/effectcraft/3d.webp"
+  ],
+  "profileUrl": "windows/effectcraft.html",
+  "apiUrl": "api/v1/apps/windows/effectcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": 9894,
+    "forks": 4863,
+    "openIssues": 1635,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-01T14:24:46Z",
+    "pushed": "2026-12-16T13:26:09Z",
+    "topics": [
+      "art",
+      "compositing",
+      "compositing-software",
+      "motion-graphics",
+      "rust"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.26.0",
+    "latestTag": "v0.26.0",
+    "latestName": "EffectCraft v0.26.0",
+    "latestDate": "2026-11-29T09:09:26Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "Highlights\n- More reliable shutdown, GPU recovery, and export cleanup, including fixes for crashes while preview frames are rendering.\n- Smoother long-GOP playback by retaining shared video decoders across frames already in flight.\n- Better preservation of layer property targets and frozen Object Matte data when duplicating or importing projects.\n- Lower memory use for CLI footage caching and scaled text rendering…",
+    "assets": [
+      {
+        "name": "effectcraft-0.26.0-linux-aarch64.AppImage.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.asc"
+      },
+      {
+        "name": "effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc"
+      },
+      {
+        "name": "effectcraft-0.26.0-linux-aarch64.deb.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.deb.asc"
+      },
+      {
+        "name": "effectcraft-0.26.0-linux-aarch64.flatpak.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.flatpak.asc"
+      },
+      {
+        "name": "effectcraft-0.26.0-linux-aarch64.oci.sig",
+        "size": 383,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.oci.sig"
+      },
+      {
+        "name": "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig",
+        "size": 119,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/mpv",
+      "name": "mpv",
+      "category": "Media",
+      "profileUrl": "windows/mpv.html",
+      "apiUrl": "api/v1/apps/windows/mpv.json"
+    },
+    {
+      "id": "windows/vlc",
+      "name": "VLC media player",
+      "category": "Media",
+      "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+    }
+  ]
+}

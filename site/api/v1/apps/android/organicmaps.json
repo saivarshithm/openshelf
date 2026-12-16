@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "android/organicmaps",
+  "platform": "android",
+  "icon": "organicmaps",
+  "name": "Organic Maps",
+  "category": "Travel",
+  "description": "Download detailed offline vector maps for turn-by-turn navigation without tracking.",
+  "notes": null,
+  "website": "https://organicmaps.app/",
+  "source": "https://github.com/organicmaps/organicmaps",
+  "download": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk",
+  "label": "APK",
+  "version": "2026.12.02-5-android",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/organicmaps.png",
+  "logo": {
+    "width": 48,
+    "height": 48,
+    "bytes": 2714,
+    "sha256": "cbfdd63c2d8b73fbeb94f7e6e1b30b67db7ad5443c62cbdc0f48d435011e9e9a"
+  },
+  "preview": "https://organicmaps.app/images/screenshots/hiking.jpg",
+  "previews": [
+    "https://organicmaps.app/images/screenshots/hiking.jpg",
+    "https://organicmaps.app/images/screenshots/prague.jpg",
+    "https://organicmaps.app/images/screenshots/search.jpg",
+    "https://organicmaps.app/images/screenshots/dark.jpg",
+    "https://organicmaps.app/images/privacy/exodus.png"
+  ],
+  "profileUrl": "android/organicmaps.html",
+  "apiUrl": "api/v1/apps/android/organicmaps.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "2026.12.02-5-android",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json"
+    },
+    {
+      "id": "android/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    },
+    {
+      "id": "android/antennapod",
+      "name": "AntennaPod",
+      "category": "Media",
+      "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/organicmaps.html",
+      "apiUrl": "api/v1/apps/ios/organicmaps.json"
+    }
+  ]
+}

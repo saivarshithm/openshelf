@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "ios/ente",
+  "platform": "ios",
+  "icon": "ente",
+  "name": "Ente Photos",
+  "category": "Graphics",
+  "description": "Back up and browse end-to-end encrypted photos and albums across iPhone and desktop.",
+  "notes": "Open-source client and server under AGPL-3.0; free tier includes storage while larger encrypted cloud plans are paid.",
+  "website": "https://ente.com/",
+  "source": "https://github.com/ente-io/ente",
+  "download": "https://apps.apple.com/app/ente-photos/id1542026904",
+  "label": "App Store",
+  "version": null,
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free",
+    "Paid"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/ente.png",
+  "logo": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 18297,
+    "sha256": "28dae52a7b324f0270622c0693608bd1c75f428a95d86fb284eef081034e2c78"
+  },
+  "preview": "https://raw.githubusercontent.com/ente-io/ente/main/.github/assets/photos.png",
+  "previews": [
+    "https://raw.githubusercontent.com/ente-io/ente/main/.github/assets/photos.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/27/03/652703e5-ad0c-ef43-bdc1-2b2801d9871c/34e6b1fd-a5ae-4f94-a652-450b570fc4f0_a1.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/a6/47/54a64735-d453-e0eb-5ca8-74e499540612/6f6b3b61-35e1-4fe1-8cd2-4b2ae531912b_a2.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/7f/d2/5a7fd251-94b2-e5e5-8f5d-d889cbdc1870/94211009-c45a-441e-bb33-ea7a53350a05_a3.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/e5/87/0fe58758-7887-3b98-4499-a6b725a8c1f1/b19bdf6c-598b-4b05-8aa6-fa400257ae2d_a4.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/5c/f0/3b5cf052-8f6a-67fb-e46b-6561d982635d/cd5e66f6-4a52-4c02-bc6b-73a797a9be0c_a5.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/ee/22/acee2244-0684-d789-2501-787ea2d86c48/368a25aa-7ce9-472c-b8e9-447040431ce0_ios-5.5-6.png/392x696bb.png"
+  ],
+  "profileUrl": "ios/ente.html",
+  "apiUrl": "api/v1/apps/ios/ente.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": {
+    "rating": 4.7,
+    "ratingCount": 304
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "1.3.72",
+    "latestName": null,
+    "latestDate": "2026-12-14T09:02:26Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "• Explore your photos on a redesigned map\n• Picture in picture for videos\n• Improved backup status\n• Bug fixes and performance improvements",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "ios/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "ios/opengym.html",
+      "apiUrl": "api/v1/apps/ios/opengym.json"
+    },
+    {
+      "id": "ios/netnewswire",
+      "name": "NetNewsWire",
+      "category": "News",
+      "profileUrl": "ios/netnewswire.html",
+      "apiUrl": "api/v1/apps/ios/netnewswire.json"
+    },
+    {
+      "id": "ios/wikipedia",
+      "name": "Wikipedia",
+      "category": "Reference",
+      "profileUrl": "ios/wikipedia.html",
+      "apiUrl": "api/v1/apps/ios/wikipedia.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/ente.html",
+      "apiUrl": "api/v1/apps/android/ente.json"
+    }
+  ]
+}

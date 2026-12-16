@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/texturecraft",
+  "platform": "macos",
+  "icon": "texturecraft",
+  "name": "TextureCraft",
+  "category": "Design & 3D",
+  "description": "Paint PBR 3D textures, bake maps and preview lighting in real time.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/texturecraft",
+  "source": "https://github.com/storytold/texturecraft",
+  "download": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg",
+  "label": "DMG",
+  "version": "0.7.3",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/texturecraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 44982,
+    "sha256": "757f858b26897cb0e9f0c8cd43db9ade9664dd6199bd190d1af406839769c71f"
+  },
+  "preview": "https://getartcraft.com/images/apps/texturecraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/texturecraft/hero.webp",
+    "https://getartcraft.com/images/apps/texturecraft/bake.webp",
+    "https://getartcraft.com/images/apps/texturecraft/rendering.webp",
+    "https://getartcraft.com/images/apps/texturecraft/light.webp"
+  ],
+  "profileUrl": "macos/texturecraft.html",
+  "apiUrl": "api/v1/apps/macos/texturecraft.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.7.3",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/designcraft",
+      "name": "DesignCraft",
+      "category": "Design & 3D",
+      "profileUrl": "macos/designcraft.html",
+      "apiUrl": "api/v1/apps/macos/designcraft.json"
+    },
+    {
+      "id": "macos/figcraft",
+      "name": "FigCraft",
+      "category": "Design & 3D",
+      "profileUrl": "macos/figcraft.html",
+      "apiUrl": "api/v1/apps/macos/figcraft.json"
+    },
+    {
+      "id": "macos/materialcraft",
+      "name": "MaterialCraft",
+      "category": "Design & 3D",
+      "profileUrl": "macos/materialcraft.html",
+      "apiUrl": "api/v1/apps/macos/materialcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/texturecraft.html",
+      "apiUrl": "api/v1/apps/windows/texturecraft.json"
+    }
+  ]
+}

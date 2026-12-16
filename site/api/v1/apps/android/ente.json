@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "android/ente",
+  "platform": "android",
+  "icon": "ente",
+  "name": "Ente Photos",
+  "category": "Graphics",
+  "description": "Back up and organize end-to-end encrypted photos and albums on Android.",
+  "notes": "Open-source under AGPL-3.0; direct APK release and optional paid encrypted cloud storage plans.",
+  "website": "https://ente.com/",
+  "source": "https://github.com/ente-io/ente",
+  "download": "https://github.com/ente-io/ente/releases/download/photos-v1.3.72/ente-photos-v1.3.72.apk",
+  "label": "APK",
+  "version": "1.3.72",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free",
+    "Paid"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/ente.png",
+  "logo": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 18297,
+    "sha256": "28dae52a7b324f0270622c0693608bd1c75f428a95d86fb284eef081034e2c78"
+  },
+  "preview": "https://raw.githubusercontent.com/ente-io/ente/main/.github/assets/photos.png",
+  "previews": [
+    "https://raw.githubusercontent.com/ente-io/ente/main/.github/assets/photos.png",
+    "https://ente.com/assets/ente-landing/photo-banner.webp",
+    "https://ente.com/assets/ente-landing/locker-banner.webp",
+    "https://ente.com/assets/ente-landing/auth-banner.webp",
+    "https://ente.com/assets/toys/photobook.png"
+  ],
+  "profileUrl": "android/ente.html",
+  "apiUrl": "api/v1/apps/android/ente.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.3.72",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/fossify",
+      "name": "Fossify Gallery",
+      "category": "Graphics",
+      "profileUrl": "android/fossify.html",
+      "apiUrl": "api/v1/apps/android/fossify.json"
+    },
+    {
+      "id": "android/mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json"
+    },
+    {
+      "id": "android/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/ente.html",
+      "apiUrl": "api/v1/apps/ios/ente.json"
+    }
+  ]
+}

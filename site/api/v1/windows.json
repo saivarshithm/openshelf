@@ -2,24 +2,20 @@
   "schemaVersion": 1,
   "platform": "windows",
   "label": "Windows",
-  "checkedAt": "2026-12-16T11:59:28.632Z",
-  "count": 47,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "count": 67,
   "categories": [
     {
-      "name": "Browsers",
-      "count": 2
-    },
-    {
       "name": "Communication",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Design & 3D",
-      "count": 3
+      "count": 7
     },
     {
       "name": "Development",
-      "count": 7
+      "count": 11
     },
     {
       "name": "Education",
@@ -27,15 +23,15 @@
     },
     {
       "name": "Files",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Graphics",
-      "count": 4
+      "count": 8
     },
     {
       "name": "Media",
-      "count": 9
+      "count": 12
     },
     {
       "name": "Networking",
@@ -43,7 +39,7 @@
     },
     {
       "name": "Productivity",
-      "count": 5
+      "count": 9
     },
     {
       "name": "Security",
@@ -51,7 +47,7 @@
     },
     {
       "name": "Utilities",
-      "count": 5
+      "count": 6
     }
   ],
   "apps": [
@@ -539,82 +535,6 @@
       }
     },
     {
-      "id": "windows/firefox",
-      "platform": "windows",
-      "icon": "firefox",
-      "name": "Firefox",
-      "category": "Browsers",
-      "description": "Browse the web with tracker blocking, extensions and synced tabs.",
-      "notes": null,
-      "website": "https://www.firefox.com/",
-      "source": "https://github.com/mozilla-firefox/firefox",
-      "download": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US",
-      "label": "EXE · x64",
-      "version": null,
-      "license": "MPL-2.0",
-      "tags": [
-        "Open Source",
-        "Free"
-      ],
-      "favorite": false,
-      "logoUrl": "icons/firefox.png",
-      "logo": {
-        "width": 128,
-        "height": 128,
-        "bytes": 4872,
-        "sha256": "745b5c9f538e9fff2bfe259b4d0e89d60c9d19ed9f422b4076b8fd0fa3959df5"
-      },
-      "preview": "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg",
-      "previews": [
-        "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg",
-        "https://www.firefox.com/media/img/firefox/flare/og.4d50d9b1674b.png",
-        "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Light_j5USjiV.width-400.webp",
-        "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Dark.width-400.webp",
-        "https://www.firefox.com/media/cms/images/Mac_-_3_-_Desktop_-_Light.width-400.webp"
-      ],
-      "profileUrl": "windows/firefox.html",
-      "apiUrl": "api/v1/apps/windows/firefox.json",
-      "repository": {
-        "host": "github",
-        "stars": 14154,
-        "forks": 1931,
-        "openIssues": null,
-        "language": "JavaScript",
-        "defaultBranch": null,
-        "created": "2024-07-30T01:51:51Z",
-        "pushed": "2026-12-16T10:48:54Z",
-        "topics": [],
-        "archived": false
-      },
-      "store": null,
-      "release": {
-        "currentVersion": null,
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
-        "updateAvailable": false
-      },
-      "status": {
-        "http": {
-          "website": 200,
-          "download": 200,
-          "source": 200,
-          "preview": 200,
-          "previews": [
-            200,
-            200,
-            200,
-            200,
-            200
-          ]
-        },
-        "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
-        "warnings": []
-      }
-    },
-    {
       "id": "windows/vlc",
       "platform": "windows",
       "icon": "vlc",
@@ -754,167 +674,6 @@
           "website": 200,
           "download": 200,
           "source": 200
-        },
-        "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
-        "warnings": []
-      }
-    },
-    {
-      "id": "windows/blender",
-      "platform": "windows",
-      "icon": "blender",
-      "name": "Blender",
-      "category": "Design & 3D",
-      "description": "Model 3D objects, animate characters and render scenes.",
-      "notes": null,
-      "website": "https://www.blender.org/",
-      "source": "https://github.com/blender/blender",
-      "download": "https://www.blender.org/download/",
-      "label": "Get app",
-      "version": null,
-      "license": "GPL-3.0",
-      "tags": [
-        "Open Source",
-        "Free"
-      ],
-      "favorite": false,
-      "logoUrl": "icons/blender.png",
-      "logo": {
-        "width": 128,
-        "height": 128,
-        "bytes": 1406,
-        "sha256": "39b32f2d40451eb40890d79b505c389e8ba63c17be0205d85983fa2e915c4636"
-      },
-      "preview": "https://code.blender.org/wp-content/uploads/2018/12/springrg.jpg",
-      "previews": [
-        "https://code.blender.org/wp-content/uploads/2018/12/springrg.jpg"
-      ],
-      "profileUrl": "windows/blender.html",
-      "apiUrl": "api/v1/apps/windows/blender.json",
-      "repository": {
-        "host": "github",
-        "stars": 23755,
-        "forks": 3908,
-        "openIssues": null,
-        "language": "C++",
-        "defaultBranch": null,
-        "created": "2019-10-09T12:47:28Z",
-        "pushed": "2026-12-16T10:15:50Z",
-        "topics": [
-          "3d",
-          "animation",
-          "b3d",
-          "computer-graphics",
-          "modeling",
-          "rendering"
-        ],
-        "archived": false
-      },
-      "store": null,
-      "release": {
-        "currentVersion": null,
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
-        "updateAvailable": false
-      },
-      "status": {
-        "http": {
-          "website": 403,
-          "download": 403,
-          "source": 200,
-          "preview": 200,
-          "previews": [
-            200
-          ]
-        },
-        "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
-        "warnings": [
-          "Publisher blocked automated checks (403)"
-        ]
-      }
-    },
-    {
-      "id": "windows/keepassxc",
-      "platform": "windows",
-      "icon": "keepassxc",
-      "name": "KeePassXC",
-      "category": "Security",
-      "description": "Keep passwords in an encrypted vault on your own device.",
-      "notes": null,
-      "website": "https://keepassxc.org/",
-      "source": "https://github.com/keepassxreboot/keepassxc",
-      "download": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
-      "label": "MSI · x64",
-      "version": "2.8.0",
-      "license": "GPL-3.0",
-      "tags": [
-        "Open Source",
-        "Free"
-      ],
-      "favorite": false,
-      "logoUrl": "icons/keepassxc.png",
-      "logo": {
-        "width": 128,
-        "height": 128,
-        "bytes": 3697,
-        "sha256": "6454781e6cb313ca437ee59ad7435c9f359605094edeeb5f63a32ccffc725a93"
-      },
-      "preview": "https://keepassxc.org/assets/img/screenshots/thumbs/welcome_screen.png",
-      "previews": [
-        "https://keepassxc.org/assets/img/screenshots/thumbs/welcome_screen.png",
-        "https://keepassxc.org//assets/img/anssi-cspn-security-visa.png"
-      ],
-      "profileUrl": "windows/keepassxc.html",
-      "apiUrl": "api/v1/apps/windows/keepassxc.json",
-      "repository": {
-        "host": "github",
-        "stars": 30641,
-        "forks": 2150,
-        "openIssues": null,
-        "language": "C++",
-        "defaultBranch": null,
-        "created": "2016-02-28T15:52:40Z",
-        "pushed": "2026-12-15T23:25:27Z",
-        "topics": [
-          "cross-platform",
-          "hacktoberfest",
-          "keepass",
-          "keepassxc",
-          "linux",
-          "macos",
-          "password",
-          "password-manager",
-          "privacy",
-          "security",
-          "windows",
-          "yubikey"
-        ],
-        "archived": false
-      },
-      "store": null,
-      "release": {
-        "currentVersion": "2.8.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
-        "updateAvailable": false
-      },
-      "status": {
-        "http": {
-          "website": 200,
-          "download": 200,
-          "source": 200,
-          "preview": 200,
-          "previews": [
-            200,
-            200,
-            200
-          ]
         },
         "mismatch": false,
         "stale": "2026-12-16T10:49:42.448Z",
@@ -2152,89 +1911,6 @@
           "video",
           "video-editor",
           "video-files"
-        ],
-        "archived": false
-      },
-      "store": null,
-      "release": {
-        "currentVersion": null,
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
-        "updateAvailable": false
-      },
-      "status": {
-        "http": {
-          "website": 200,
-          "download": 200,
-          "source": 200,
-          "preview": 200,
-          "previews": [
-            200,
-            200,
-            200,
-            200,
-            200
-          ]
-        },
-        "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
-        "warnings": []
-      }
-    },
-    {
-      "id": "windows/brave",
-      "platform": "windows",
-      "icon": "brave",
-      "name": "Brave",
-      "category": "Browsers",
-      "description": "Browse with built-in controls for ads, trackers and site permissions.",
-      "notes": null,
-      "website": "https://brave.com/download/",
-      "source": "https://github.com/brave/brave-browser",
-      "download": "https://brave.com/download/",
-      "label": "Get app",
-      "version": null,
-      "license": "MPL-2.0",
-      "tags": [
-        "Open Source",
-        "Free"
-      ],
-      "favorite": false,
-      "logoUrl": "icons/brave.png",
-      "logo": {
-        "width": 128,
-        "height": 128,
-        "bytes": 2570,
-        "sha256": "0d4b6720230009245e68dcecc85ff1e28bdb03e7211c14c91334bb6da153aab8"
-      },
-      "preview": "https://brave.com/home-assets/images/desktop-brave-allrecipes.png",
-      "previews": [
-        "https://brave.com/home-assets/images/desktop-brave-allrecipes.png",
-        "https://brave.com/download/images/mobile-screenshot-android.png",
-        "https://brave.com/download/images/mobile-screenshot.png",
-        "https://brave.com/download/images/og-image.png",
-        "https://brave.com/static-assets/images/mobile-plank-download-qr.png"
-      ],
-      "profileUrl": "windows/brave.html",
-      "apiUrl": "api/v1/apps/windows/brave.json",
-      "repository": {
-        "host": "github",
-        "stars": 24500,
-        "forks": 3323,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": "2017-11-09T23:44:38Z",
-        "pushed": "2026-12-16T04:57:33Z",
-        "topics": [
-          "brave",
-          "browser",
-          "chromium",
-          "linux",
-          "macos",
-          "windows"
         ],
         "archived": false
       },
@@ -3758,6 +3434,1892 @@
         },
         "mismatch": false,
         "stale": "2026-12-16T10:49:42.448Z",
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/arke",
+      "platform": "windows",
+      "icon": "arke",
+      "name": "Arke",
+      "category": "Files",
+      "description": "Browse drives and large folders instantly in a non-blocking Rust and GPUI file explorer.",
+      "notes": "Verify SHA-256 checksums on GitHub Releases and use only official Koimsurai/Arke downloads.",
+      "website": "https://github.com/Koimsurai/Arke",
+      "source": "https://github.com/Koimsurai/Arke",
+      "download": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-setup.exe",
+      "label": "EXE · x64",
+      "version": "0.13.2",
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/arke.png",
+      "logo": {
+        "width": 96,
+        "height": 96,
+        "bytes": 5714,
+        "sha256": "375fb084c24ab9453f0f99a33dd20eec7c74aee4fb7448ecb72d9fafb243ee0e"
+      },
+      "preview": "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero.webp",
+      "previews": [
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero.webp",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/split-view.webp",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/layout-editor.webp",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/photos.webp",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/quick-look.webp"
+      ],
+      "profileUrl": "windows/arke.html",
+      "apiUrl": "api/v1/apps/windows/arke.json",
+      "repository": {
+        "host": "github",
+        "stars": 15893,
+        "forks": 662,
+        "openIssues": 582,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-11-08T17:57:47Z",
+        "pushed": "2026-12-16T10:48:55Z",
+        "topics": [
+          "file-explorer",
+          "file-manager",
+          "gpui",
+          "rust",
+          "windows",
+          "windows-11"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.13.2",
+        "latestTag": "v0.13.2",
+        "latestName": "Arke 0.13.2",
+        "latestDate": "2026-12-15T19:10:32Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/flectar",
+      "platform": "windows",
+      "icon": "flectar",
+      "name": "Flectar Mail",
+      "category": "Communication",
+      "description": "Check email, calendar and contacts in a native Rust and Slint client with minimal memory use.",
+      "notes": null,
+      "website": "https://github.com/flectar/mail",
+      "source": "https://github.com/flectar/mail",
+      "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-x64-setup.exe",
+      "label": "EXE · x64",
+      "version": "0.1.0-beta.1",
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/flectar.png",
+      "logo": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 37817,
+        "sha256": "8c653d655e470ea58f9e11fed5fb2f3d31b46d7cee10a09c7de97629e4da42fb"
+      },
+      "preview": "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+      "previews": [
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-dark.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-calendar-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-tabs-light.png"
+      ],
+      "profileUrl": "windows/flectar.html",
+      "apiUrl": "api/v1/apps/windows/flectar.json",
+      "repository": {
+        "host": "github",
+        "stars": 4934,
+        "forks": 335,
+        "openIssues": 144,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-09-03T00:12:32Z",
+        "pushed": "2026-12-16T13:08:12Z",
+        "topics": [
+          "android",
+          "caldav",
+          "calendar",
+          "contacts",
+          "cross-platform",
+          "desktop-app",
+          "email",
+          "email-client",
+          "groupware",
+          "imap",
+          "ios",
+          "jmap",
+          "lightweight",
+          "linux",
+          "macos",
+          "mail-client",
+          "rust",
+          "slint",
+          "smtp",
+          "windows"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.1.0-beta.1",
+        "latestTag": "v0.1.0-beta.1",
+        "latestName": "0.1.0-beta.1",
+        "latestDate": "2026-12-03T22:38:06Z",
+        "assetCount": 5,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/ollama",
+      "platform": "windows",
+      "icon": "ollama",
+      "name": "Ollama",
+      "category": "Development",
+      "description": "Download and run open-weight language models locally on your computer.",
+      "notes": null,
+      "website": "https://ollama.com/",
+      "source": "https://github.com/ollama/ollama",
+      "download": "https://ollama.com/download/OllamaSetup.exe",
+      "label": "EXE · x64",
+      "version": null,
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/ollama.png",
+      "logo": {
+        "width": 180,
+        "height": 180,
+        "bytes": 5579,
+        "sha256": "8a5d4f0444d756d1d64c6615eb163ecd71fba180bd07c4199e88461c921778d1"
+      },
+      "preview": "https://ollama.com/public/home/ready-for-work.png",
+      "previews": [
+        "https://ollama.com/public/home/ready-for-work.png",
+        "https://ollama.com/public/home/usecase-assistants.png",
+        "https://ollama.com/public/og.png"
+      ],
+      "profileUrl": "windows/ollama.html",
+      "apiUrl": "api/v1/apps/windows/ollama.json",
+      "repository": {
+        "host": "github",
+        "stars": 190352,
+        "forks": 19642,
+        "openIssues": 5209,
+        "language": "Go",
+        "defaultBranch": "main",
+        "created": "2023-06-26T19:39:32Z",
+        "pushed": "2026-12-16T11:23:09Z",
+        "topics": [
+          "deepseek",
+          "gemma",
+          "glm",
+          "go",
+          "golang",
+          "gpt-oss",
+          "llama",
+          "llm",
+          "llms",
+          "minimax",
+          "mistral",
+          "muse",
+          "ollama",
+          "qwen"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": null,
+        "latestTag": "v0.40.22",
+        "latestName": null,
+        "latestDate": "2026-12-05T16:41:42Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/artcraft-launcher",
+      "platform": "windows",
+      "icon": "artcraft-launcher",
+      "name": "ArtCraft Launcher",
+      "category": "Utilities",
+      "description": "Install, launch and update open-source creative tools in the ArtCraft suite from one place.",
+      "notes": null,
+      "website": "https://getartcraft.com/apps",
+      "source": "https://github.com/storytold/craft-launcher",
+      "download": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.21.0",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/artcraft-launcher.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 4321,
+        "sha256": "2f148a0eeeda241b13d9de0e24dd926515f0d481a90c3f80d85afdeaa38a3593"
+      },
+      "preview": "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-grid-dark.png",
+      "previews": [
+        "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-grid-dark.png",
+        "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-list-light.png"
+      ],
+      "profileUrl": "windows/artcraft-launcher.html",
+      "apiUrl": "api/v1/apps/windows/artcraft-launcher.json",
+      "repository": {
+        "host": "github",
+        "stars": 6098,
+        "forks": 1654,
+        "openIssues": 998,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-09T23:21:59Z",
+        "pushed": "2026-12-16T11:07:49Z",
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.21.0",
+        "latestTag": "v0.21.0",
+        "latestName": "ArtCraft Launcher v0.21.0",
+        "latestDate": "2026-12-14T20:22:40Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/opencode",
+      "platform": "windows",
+      "icon": "opencode",
+      "name": "OpenCode",
+      "category": "Development",
+      "description": "Code alongside an open-source AI agent across repositories, terminals and local models.",
+      "notes": null,
+      "website": "https://opencode.ai/product",
+      "source": "https://github.com/anomalyco/opencode",
+      "download": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-win-x64.exe",
+      "label": "EXE · x64",
+      "version": "2.5.1",
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/opencode.png",
+      "logo": {
+        "width": 180,
+        "height": 180,
+        "bytes": 1541,
+        "sha256": "2f2d5687a641f7fc1c3931072249a5984660375c091064fe8b374e4e43a8656c"
+      },
+      "preview": "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+      "previews": [
+        "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+        "https://opencode.ai/media/card-loops/terminal.720.3e61828d.webp",
+        "https://opencode.ai/files/site/og/product-7c9ecd8a39.png"
+      ],
+      "profileUrl": "windows/opencode.html",
+      "apiUrl": "api/v1/apps/windows/opencode.json",
+      "repository": {
+        "host": "github",
+        "stars": 233485,
+        "forks": 32064,
+        "openIssues": 4543,
+        "language": "Rust",
+        "defaultBranch": "dev",
+        "created": "2025-04-30T20:08:00Z",
+        "pushed": "2026-12-16T13:25:30Z",
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "2.5.1",
+        "latestTag": "v2.5.1",
+        "latestName": null,
+        "latestDate": "2026-12-09T20:39:51Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/jan",
+      "platform": "windows",
+      "icon": "jan",
+      "name": "Jan",
+      "category": "Development",
+      "description": "Run local AI models completely offline with an open-source ChatGPT alternative.",
+      "notes": null,
+      "website": "https://jan.ai/",
+      "source": "https://github.com/janhq/jan",
+      "download": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
+      "label": "EXE · x64",
+      "version": "0.8.8",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/jan.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 13935,
+        "sha256": "0ae508b3808cfeb17cbc7a6664fe08604a61ae689a91b78568331875cc71d19f"
+      },
+      "preview": "https://jan.ai/_next/static/media/app-jan.fe40673b.png",
+      "previews": [
+        "https://jan.ai/_next/static/media/app-jan.fe40673b.png",
+        "https://jan.ai/assets/images/general/og-image.png"
+      ],
+      "profileUrl": "windows/jan.html",
+      "apiUrl": "api/v1/apps/windows/jan.json",
+      "repository": {
+        "host": "github",
+        "stars": 46686,
+        "forks": 3356,
+        "openIssues": 631,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2023-08-17T02:17:10Z",
+        "pushed": "2026-11-23T07:01:13Z",
+        "topics": [
+          "chatgpt",
+          "gpt",
+          "llamacpp",
+          "llm",
+          "localai",
+          "open-source",
+          "self-hosted",
+          "tauri"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.8.8",
+        "latestTag": "v0.8.8",
+        "latestName": "0.8.8",
+        "latestDate": "2026-10-28T03:31:54Z",
+        "assetCount": 3,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/bitwarden",
+      "platform": "windows",
+      "icon": "bitwarden",
+      "name": "Bitwarden",
+      "category": "Security",
+      "description": "Store and autofill passwords, passkeys and secure notes across encrypted vaults.",
+      "notes": "Core vault and sync features are free and open source under GPL-3.0; optional paid plans add storage and advanced 2FA features.",
+      "website": "https://bitwarden.com/",
+      "source": "https://github.com/bitwarden/clients",
+      "download": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
+      "label": "EXE · x64",
+      "version": "2026.11.1",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free",
+        "Paid"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/bitwarden.png",
+      "logo": {
+        "width": 255,
+        "height": 255,
+        "bytes": 3011,
+        "sha256": "f8ac48aee60b407956afb04899fa01f6e94ea59efa87de447e65e90ee2ab4df5"
+      },
+      "preview": "https://bitwarden.com/assets/6wAtJfOPydtEWbM6GUiFGJ/b8a005a025f238c34735b4f68fc8133d/Frame_1000004801.png?w=508&fm=jpg",
+      "previews": [
+        "https://bitwarden.com/assets/6wAtJfOPydtEWbM6GUiFGJ/b8a005a025f238c34735b4f68fc8133d/Frame_1000004801.png?w=508&fm=jpg",
+        "https://bitwarden.com/assets/3WyxzjR9LxPQupg8BA35BU/1dcba6b3fb550687ae8be8a997c72c79/HomepageHero.png?w=1400&fm=jpg",
+        "https://bitwarden.com/assets/5E6gGYpUitLSKQOb49fZNu/25b8cfd69de186d3df930a78771254b5/ET_Five_Workers_at_a_table.webp?w=764&fm=jpg",
+        "https://bitwarden.com/assets/TsxtlqgeHn16E5jGCNvd8/38db557fb9def08f97bd7cc66595f165/home-built-diff-flexible-deployment.png?w=849&fm=jpg",
+        "https://bitwarden.com/assets/zZHHBNSsCohUFcjpY3ALb/07a2c9bdbaeea9150aa75da5a173bce3/home-built-diff-open-source.png?w=849&fm=jpg"
+      ],
+      "profileUrl": "windows/bitwarden.html",
+      "apiUrl": "api/v1/apps/windows/bitwarden.json",
+      "repository": {
+        "host": "github",
+        "stars": 14449,
+        "forks": 2328,
+        "openIssues": 1671,
+        "language": "TypeScript",
+        "defaultBranch": "main",
+        "created": "2016-03-09T23:14:01Z",
+        "pushed": "2026-12-16T13:21:37Z",
+        "topics": [
+          "angular",
+          "bitwarden",
+          "browser-extension",
+          "chrome",
+          "cli",
+          "desktop",
+          "electron",
+          "firefox",
+          "javascript",
+          "nodejs",
+          "safari",
+          "typescript",
+          "webextension"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "2026.11.1",
+        "latestTag": "web-v2026.11.4",
+        "latestName": "Web v2026.11.4",
+        "latestDate": "2026-12-15T22:42:00Z",
+        "assetCount": 2,
+        "updateAvailable": true
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/photocraft",
+      "platform": "windows",
+      "icon": "photocraft",
+      "name": "PhotoCraft",
+      "category": "Graphics",
+      "description": "Edit raster images with layers, masks, adjustment layers, filters and non-destructive tools.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/photocraft",
+      "source": "https://github.com/storytold/photocraft",
+      "download": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.24.6",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/photocraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 56335,
+        "sha256": "efd02e0b8ea76c59fbc3a9692ddc21faae6064cc9f9492898df1facec3b5b57d"
+      },
+      "preview": "https://getartcraft.com/images/apps/photocraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/photocraft/hero.webp",
+        "https://getartcraft.com/images/apps/photocraft/adjustments.webp",
+        "https://getartcraft.com/images/apps/photocraft/layer-styles.webp",
+        "https://getartcraft.com/images/apps/photocraft/masks.webp"
+      ],
+      "profileUrl": "windows/photocraft.html",
+      "apiUrl": "api/v1/apps/windows/photocraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 84746,
+        "forks": 14720,
+        "openIssues": 6414,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-09-30T13:37:48Z",
+        "pushed": "2026-12-16T13:29:10Z",
+        "topics": [
+          "art",
+          "image-editing",
+          "image-editing-software",
+          "image-editor",
+          "images",
+          "photo-editing",
+          "rust"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.24.6",
+        "latestTag": "v0.24.6",
+        "latestName": "PhotoCraft v0.24.6",
+        "latestDate": "2026-12-10T22:33:27Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/vectorcraft",
+      "platform": "windows",
+      "icon": "vectorcraft",
+      "name": "VectorCraft",
+      "category": "Graphics",
+      "description": "Create crisp vector illustrations, bezier paths, typography and scalable artwork natively in Rust.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/vectorcraft",
+      "source": "https://github.com/storytold/vectorcraft",
+      "download": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.25.3",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/vectorcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 56885,
+        "sha256": "440a9a0d31ea3e098a6bd2806046ea936005a008742e4cc97c0adba2574a0825"
+      },
+      "preview": "https://getartcraft.com/images/apps/vectorcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/vectorcraft/hero.webp",
+        "https://getartcraft.com/images/apps/vectorcraft/perspective.webp",
+        "https://getartcraft.com/images/apps/vectorcraft/bezier.webp",
+        "https://getartcraft.com/images/apps/vectorcraft/ribbons.webp"
+      ],
+      "profileUrl": "windows/vectorcraft.html",
+      "apiUrl": "api/v1/apps/windows/vectorcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 12585,
+        "forks": 5872,
+        "openIssues": 1424,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-09-30T13:43:03Z",
+        "pushed": "2026-12-16T13:28:27Z",
+        "topics": [
+          "art",
+          "rust",
+          "rust-lang",
+          "svg",
+          "svg-editor",
+          "vector-graphics"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.25.3",
+        "latestTag": "v0.25.3",
+        "latestName": "VectorCraft v0.25.3",
+        "latestDate": "2026-12-07T13:53:05Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/filmcraft",
+      "platform": "windows",
+      "icon": "filmcraft",
+      "name": "FilmCraft",
+      "category": "Media",
+      "description": "Edit timelines, color grade footage, add keyframes and export video natively without bloat.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/filmcraft",
+      "source": "https://github.com/storytold/filmcraft",
+      "download": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.21.1",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/filmcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 58560,
+        "sha256": "f07f1390c0467ab7e357f7bc102658caed40ec931e3614b255031c6adf555a2b"
+      },
+      "preview": "https://getartcraft.com/images/apps/filmcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/filmcraft/hero.webp",
+        "https://getartcraft.com/images/apps/filmcraft/color.webp",
+        "https://getartcraft.com/images/apps/filmcraft/keyframes.webp",
+        "https://getartcraft.com/images/apps/filmcraft/export.webp"
+      ],
+      "profileUrl": "windows/filmcraft.html",
+      "apiUrl": "api/v1/apps/windows/filmcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 19985,
+        "forks": 7894,
+        "openIssues": 2599,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-09-30T13:41:20Z",
+        "pushed": "2026-12-16T13:27:31Z",
+        "topics": [
+          "art",
+          "rust",
+          "video",
+          "video-editing",
+          "video-editor",
+          "video-processing"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.21.1",
+        "latestTag": "v0.21.1",
+        "latestName": "FilmCraft v0.21.1",
+        "latestDate": "2026-12-07T05:12:12Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/lightcraft",
+      "platform": "windows",
+      "icon": "lightcraft",
+      "name": "LightCraft",
+      "category": "Graphics",
+      "description": "Develop RAW photos with local masking, tone grading and library management.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/lightcraft",
+      "source": "https://github.com/storytold/lightcraft",
+      "download": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.23.0",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/lightcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 55310,
+        "sha256": "57e58898ea1a1012ebafe1472e2438db2f02886a0e022c6abf88bcb71b690fc3"
+      },
+      "preview": "https://getartcraft.com/images/apps/lightcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/lightcraft/hero.webp",
+        "https://getartcraft.com/images/apps/lightcraft/grading.webp",
+        "https://getartcraft.com/images/apps/lightcraft/masking.webp",
+        "https://getartcraft.com/images/apps/lightcraft/library.webp"
+      ],
+      "profileUrl": "windows/lightcraft.html",
+      "apiUrl": "api/v1/apps/windows/lightcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 17030,
+        "forks": 6361,
+        "openIssues": 1708,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-09-30T14:09:27Z",
+        "pushed": "2026-12-16T13:01:52Z",
+        "topics": [
+          "art",
+          "photography",
+          "raw",
+          "raw-editor",
+          "raw-processing",
+          "rust"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.23.0",
+        "latestTag": "v0.23.0",
+        "latestName": "LightCraft v0.23.0",
+        "latestDate": "2026-12-13T22:58:14Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/pdfcraft",
+      "platform": "windows",
+      "icon": "pdfcraft",
+      "name": "PdfCraft",
+      "category": "Productivity",
+      "description": "Read, inspect, annotate and organize PDF documents with fast native rendering.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/pdfcraft",
+      "source": "https://github.com/storytold/pdfcraft",
+      "download": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.23.2",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/pdfcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 52771,
+        "sha256": "47094c09fb77eb35d465eee46445626a4d78c7ef50629cc7d04a602de3e144e9"
+      },
+      "preview": "https://getartcraft.com/images/apps/pdfcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/pdfcraft/hero.webp",
+        "https://getartcraft.com/images/apps/pdfcraft/organize.webp",
+        "https://getartcraft.com/images/apps/pdfcraft/palette.webp",
+        "https://getartcraft.com/images/apps/pdfcraft/twoup.webp"
+      ],
+      "profileUrl": "windows/pdfcraft.html",
+      "apiUrl": "api/v1/apps/windows/pdfcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 23573,
+        "forks": 8083,
+        "openIssues": 4414,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-09-30T13:39:37Z",
+        "pushed": "2026-12-16T12:30:37Z",
+        "topics": [
+          "document-processing",
+          "documents",
+          "pdf",
+          "pdf-generation",
+          "pdf-processing",
+          "pdf-tools",
+          "pdf-viewer",
+          "rust"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.23.2",
+        "latestTag": "v0.23.2",
+        "latestName": "PdfCraft v0.23.2",
+        "latestDate": "2026-12-02T11:09:44Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/effectcraft",
+      "platform": "windows",
+      "icon": "effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "description": "Build motion graphics, keyframe curves and 3D compositing effects natively.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/effectcraft",
+      "source": "https://github.com/storytold/effectcraft",
+      "download": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.26.0",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/effectcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 57151,
+        "sha256": "186a1d869a4602ec86cd03f6e5e288ebbd328e0c3d8a17c205329829392f9add"
+      },
+      "preview": "https://getartcraft.com/images/apps/effectcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/effectcraft/hero.webp",
+        "https://getartcraft.com/images/apps/effectcraft/graph-editor.webp",
+        "https://getartcraft.com/images/apps/effectcraft/effects.webp",
+        "https://getartcraft.com/images/apps/effectcraft/3d.webp"
+      ],
+      "profileUrl": "windows/effectcraft.html",
+      "apiUrl": "api/v1/apps/windows/effectcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 9894,
+        "forks": 4863,
+        "openIssues": 1635,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-01T14:24:46Z",
+        "pushed": "2026-12-16T13:26:09Z",
+        "topics": [
+          "art",
+          "compositing",
+          "compositing-software",
+          "motion-graphics",
+          "rust"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.26.0",
+        "latestTag": "v0.26.0",
+        "latestName": "EffectCraft v0.26.0",
+        "latestDate": "2026-11-29T09:09:26Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/anicraft",
+      "platform": "windows",
+      "icon": "anicraft",
+      "name": "AniCraft",
+      "category": "Graphics",
+      "description": "Animate 2D characters and vector frames with rigging and timeline controls.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/anicraft",
+      "source": "https://github.com/storytold/anicraft",
+      "download": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/anicraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 59047,
+        "sha256": "fccf659e67a5c271a1089b566d95f339af97aa1309b209399c01d1f913e46159"
+      },
+      "preview": "https://getartcraft.com/images/apps/anicraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/anicraft/hero.webp",
+        "https://getartcraft.com/images/apps/anicraft/frames.webp",
+        "https://getartcraft.com/images/apps/anicraft/transform.webp",
+        "https://getartcraft.com/images/apps/anicraft/palette.webp"
+      ],
+      "profileUrl": "windows/anicraft.html",
+      "apiUrl": "api/v1/apps/windows/anicraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 679,
+        "forks": 282,
+        "openIssues": 295,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-14T17:14:25Z",
+        "pushed": "2026-12-16T11:08:24Z",
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.3.0",
+        "latestTag": "v0.3.0",
+        "latestName": "AniCraft v0.3.0",
+        "latestDate": "2026-11-28T08:56:06Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/designcraft",
+      "platform": "windows",
+      "icon": "designcraft",
+      "name": "DesignCraft",
+      "category": "Design & 3D",
+      "description": "Lay out multi-column publications, magazines, print covers and editorial spreads.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/designcraft",
+      "source": "https://github.com/storytold/designcraft",
+      "download": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.22.0",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/designcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 50154,
+        "sha256": "b8407dae4f43d6f0503ec6c1df619cca34b358d8bb230c6b0d18c992aa5a7f61"
+      },
+      "preview": "https://getartcraft.com/images/apps/designcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/designcraft/hero.webp",
+        "https://getartcraft.com/images/apps/designcraft/cover.webp",
+        "https://getartcraft.com/images/apps/designcraft/columns.webp",
+        "https://getartcraft.com/images/apps/designcraft/swatches.webp"
+      ],
+      "profileUrl": "windows/designcraft.html",
+      "apiUrl": "api/v1/apps/windows/designcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 5587,
+        "forks": 3737,
+        "openIssues": 1504,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-01T13:13:14Z",
+        "pushed": "2026-12-16T12:07:43Z",
+        "topics": [
+          "art",
+          "layout",
+          "print",
+          "rust"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.22.0",
+        "latestTag": "v0.22.0",
+        "latestName": "DesignCraft v0.22.0",
+        "latestDate": "2026-11-28T21:18:29Z",
+        "assetCount": 6,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/figcraft",
+      "platform": "windows",
+      "icon": "figcraft",
+      "name": "FigCraft",
+      "category": "Design & 3D",
+      "description": "Design interfaces, reusable components and interactive UI prototypes.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/figcraft",
+      "source": "https://github.com/storytold/figcraft",
+      "download": "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.20.0",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/figcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 67882,
+        "sha256": "6969435ac6da662c202e8150bdf54462ce4b37c9e6dd45dc93c3a19ccf15b995"
+      },
+      "preview": "https://getartcraft.com/images/apps/figcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/figcraft/hero.webp",
+        "https://getartcraft.com/images/apps/figcraft/prototype.webp",
+        "https://getartcraft.com/images/apps/figcraft/components.webp",
+        "https://getartcraft.com/images/apps/figcraft/dev-mode.webp"
+      ],
+      "profileUrl": "windows/figcraft.html",
+      "apiUrl": "api/v1/apps/windows/figcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 6062,
+        "forks": 2127,
+        "openIssues": 310,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-09T16:02:13Z",
+        "pushed": "2026-12-16T13:18:17Z",
+        "topics": [
+          "design",
+          "rust",
+          "tools"
+        ],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.20.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/texturecraft",
+      "platform": "windows",
+      "icon": "texturecraft",
+      "name": "TextureCraft",
+      "category": "Design & 3D",
+      "description": "Paint PBR 3D textures, bake maps and preview lighting in real time.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/texturecraft",
+      "source": "https://github.com/storytold/texturecraft",
+      "download": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.7.3",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/texturecraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 44982,
+        "sha256": "757f858b26897cb0e9f0c8cd43db9ade9664dd6199bd190d1af406839769c71f"
+      },
+      "preview": "https://getartcraft.com/images/apps/texturecraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/texturecraft/hero.webp",
+        "https://getartcraft.com/images/apps/texturecraft/bake.webp",
+        "https://getartcraft.com/images/apps/texturecraft/rendering.webp",
+        "https://getartcraft.com/images/apps/texturecraft/light.webp"
+      ],
+      "profileUrl": "windows/texturecraft.html",
+      "apiUrl": "api/v1/apps/windows/texturecraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 905,
+        "forks": 376,
+        "openIssues": 384,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-14T18:29:04Z",
+        "pushed": "2026-12-16T11:09:03Z",
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.7.3",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/materialcraft",
+      "platform": "windows",
+      "icon": "materialcraft",
+      "name": "MaterialCraft",
+      "category": "Design & 3D",
+      "description": "Author procedural PBR materials and node graphs for 3D workflows.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/materialcraft",
+      "source": "https://github.com/storytold/materialcraft",
+      "download": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.5.0",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/materialcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 51876,
+        "sha256": "9277652831eddf91d36fb67f8f8926623d0a785f531307ad1090502821b529b9"
+      },
+      "preview": "https://getartcraft.com/images/apps/materialcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/materialcraft/hero.webp",
+        "https://getartcraft.com/images/apps/materialcraft/materials.webp",
+        "https://getartcraft.com/images/apps/materialcraft/new-graph.webp",
+        "https://getartcraft.com/images/apps/materialcraft/wood.webp"
+      ],
+      "profileUrl": "windows/materialcraft.html",
+      "apiUrl": "api/v1/apps/windows/materialcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": 569,
+        "forks": 285,
+        "openIssues": 181,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-11-01T19:10:23Z",
+        "pushed": "2026-12-16T09:03:38Z",
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.5.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/soundcraft",
+      "platform": "windows",
+      "icon": "soundcraft",
+      "name": "SoundCraft",
+      "category": "Media",
+      "description": "Record, sequence MIDI, mix multitrack audio and automate surround effects.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/soundcraft",
+      "source": "https://github.com/storytold/soundcraft",
+      "download": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.21.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/soundcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 16627,
+        "sha256": "fd6fa6a938fb734990218e23523354762b601c3f06a9b93e77a5efbdae2b0fe6"
+      },
+      "preview": "https://getartcraft.com/images/apps/soundcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/soundcraft/hero.webp",
+        "https://getartcraft.com/images/apps/soundcraft/mix.webp",
+        "https://getartcraft.com/images/apps/soundcraft/midi.webp",
+        "https://getartcraft.com/images/apps/soundcraft/automation.webp"
+      ],
+      "profileUrl": "windows/soundcraft.html",
+      "apiUrl": "api/v1/apps/windows/soundcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.21.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/wordcraft",
+      "platform": "windows",
+      "icon": "wordcraft",
+      "name": "WordCraft",
+      "category": "Productivity",
+      "description": "Write and format long documents with styles, citations and clean page layouts.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/wordcraft",
+      "source": "https://github.com/storytold/wordcraft",
+      "download": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.21.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/wordcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 6388,
+        "sha256": "7c1791408282d01e8c5d0cb1f4080971eaa412c60518694a1cec1e60b23c7406"
+      },
+      "preview": "https://getartcraft.com/images/apps/wordcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/wordcraft/hero.webp",
+        "https://getartcraft.com/images/apps/wordcraft/review.webp",
+        "https://getartcraft.com/images/apps/wordcraft/references.webp",
+        "https://getartcraft.com/images/apps/wordcraft/dark.webp"
+      ],
+      "profileUrl": "windows/wordcraft.html",
+      "apiUrl": "api/v1/apps/windows/wordcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.21.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/deckcraft",
+      "platform": "windows",
+      "icon": "deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "description": "Build slide decks with master layouts, shape styling and slide-sorter views.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/deckcraft",
+      "source": "https://github.com/storytold/deckcraft",
+      "download": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.20.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/deckcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 9327,
+        "sha256": "66343901b993332bceadf13277e6a028b80b2fb3a1e215b841c855be731e5130"
+      },
+      "preview": "https://getartcraft.com/images/apps/deckcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/deckcraft/hero.webp",
+        "https://getartcraft.com/images/apps/deckcraft/slide-sorter.webp",
+        "https://getartcraft.com/images/apps/deckcraft/shape-format.webp",
+        "https://getartcraft.com/images/apps/deckcraft/dark-mode.webp"
+      ],
+      "profileUrl": "windows/deckcraft.html",
+      "apiUrl": "api/v1/apps/windows/deckcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.20.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/cadcraft",
+      "platform": "windows",
+      "icon": "cadcraft",
+      "name": "CADCraft",
+      "category": "Design & 3D",
+      "description": "Draft 2D/3D CAD parts, mechanical brackets and technical assemblies.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/cadcraft",
+      "source": "https://github.com/storytold/cadcraft",
+      "download": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.21.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/cadcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 16298,
+        "sha256": "59253da46029952ebb3a24f034d8333fc8ef75042933b7f3f25cb109a97079d1"
+      },
+      "preview": "https://getartcraft.com/images/apps/cadcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/cadcraft/hero.webp",
+        "https://getartcraft.com/images/apps/cadcraft/layout.webp",
+        "https://getartcraft.com/images/apps/cadcraft/bracket.webp"
+      ],
+      "profileUrl": "windows/cadcraft.html",
+      "apiUrl": "api/v1/apps/windows/cadcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.21.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/gridcraft",
+      "platform": "windows",
+      "icon": "gridcraft",
+      "name": "GridCraft",
+      "category": "Productivity",
+      "description": "Analyze spreadsheets, pivot tables, formulas and charts in a fast native grid.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/gridcraft",
+      "source": "https://github.com/storytold/gridcraft",
+      "download": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.20.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/gridcraft.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 9021,
+        "sha256": "3d8cb180ae9ea3691051e8d2309e79baf6f69e0a86276bf50265b5867ff26e41"
+      },
+      "preview": "https://getartcraft.com/images/apps/gridcraft/hero.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/gridcraft/hero.webp",
+        "https://getartcraft.com/images/apps/gridcraft/budget.webp",
+        "https://getartcraft.com/images/apps/gridcraft/pivot.webp",
+        "https://getartcraft.com/images/apps/gridcraft/format-chart.webp"
+      ],
+      "profileUrl": "windows/gridcraft.html",
+      "apiUrl": "api/v1/apps/windows/gridcraft.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.20.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/craft-anything",
+      "platform": "windows",
+      "icon": "craft-anything",
+      "name": "Craft Anything",
+      "category": "Development",
+      "description": "Create apps, websites and interactive projects inside an open native workbench.",
+      "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+      "website": "https://getartcraft.com/apps/craft-anything",
+      "source": "https://github.com/storytold/craft-anything",
+      "download": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-windows-x64.msi",
+      "label": "MSI · x64",
+      "version": "0.7.0",
+      "license": "MIT / Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/craft-anything.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 41035,
+        "sha256": "2e9ac7807d28a03cb95e598c259db6a67217ca28ec52b967fae6a2e4e7710094"
+      },
+      "preview": "https://getartcraft.com/images/apps/craft-anything/workbench.webp",
+      "previews": [
+        "https://getartcraft.com/images/apps/craft-anything/workbench.webp",
+        "https://getartcraft.com/images/apps/craft-anything/make.webp",
+        "https://getartcraft.com/images/apps/craft-anything/project-website.webp",
+        "https://getartcraft.com/images/apps/craft-anything/project-game.webp"
+      ],
+      "profileUrl": "windows/craft-anything.html",
+      "apiUrl": "api/v1/apps/windows/craft-anything.json",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "openIssues": null,
+        "language": null,
+        "defaultBranch": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "store": null,
+      "release": {
+        "currentVersion": "0.7.0",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
+        },
+        "mismatch": false,
+        "stale": null,
         "warnings": []
       }
     }

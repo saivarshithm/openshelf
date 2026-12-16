@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "macos/coteditor",
   "platform": "macos",
   "icon": "coteditor",
@@ -92,25 +92,25 @@
   },
   "related": [
     {
-      "id": "macos/iina",
-      "name": "IINA",
-      "category": "Media",
-      "profileUrl": "macos/iina.html",
-      "apiUrl": "api/v1/apps/macos/iina.json"
+      "id": "macos/ollama",
+      "name": "Ollama",
+      "category": "Development",
+      "profileUrl": "macos/ollama.html",
+      "apiUrl": "api/v1/apps/macos/ollama.json"
     },
     {
-      "id": "macos/rectangle",
-      "name": "Rectangle",
-      "category": "Utilities",
-      "profileUrl": "macos/rectangle.html",
-      "apiUrl": "api/v1/apps/macos/rectangle.json"
+      "id": "macos/opencode",
+      "name": "OpenCode",
+      "category": "Development",
+      "profileUrl": "macos/opencode.html",
+      "apiUrl": "api/v1/apps/macos/opencode.json"
     },
     {
-      "id": "macos/maccy",
-      "name": "Maccy",
-      "category": "Productivity",
-      "profileUrl": "macos/maccy.html",
-      "apiUrl": "api/v1/apps/macos/maccy.json"
+      "id": "macos/ghostty",
+      "name": "Ghostty",
+      "category": "Development",
+      "profileUrl": "macos/ghostty.html",
+      "apiUrl": "api/v1/apps/macos/ghostty.json"
     }
   ],
   "alsoOn": []

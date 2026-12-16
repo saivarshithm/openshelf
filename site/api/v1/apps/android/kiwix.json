@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "android/kiwix",
   "platform": "android",
   "icon": "kiwix",
@@ -71,13 +71,6 @@
   },
   "related": [
     {
-      "id": "android/ankidroid",
-      "name": "AnkiDroid",
-      "category": "Education",
-      "profileUrl": "android/ankidroid.html",
-      "apiUrl": "api/v1/apps/android/ankidroid.json"
-    },
-    {
       "id": "android/mochy",
       "name": "Mochy Music",
       "category": "Media",
@@ -90,6 +83,13 @@
       "category": "Fitness",
       "profileUrl": "android/opengym.html",
       "apiUrl": "api/v1/apps/android/opengym.json"
+    },
+    {
+      "id": "android/antennapod",
+      "name": "AntennaPod",
+      "category": "Media",
+      "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json"
     }
   ],
   "alsoOn": [

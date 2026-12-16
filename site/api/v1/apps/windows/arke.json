@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/arke",
+  "platform": "windows",
+  "icon": "arke",
+  "name": "Arke",
+  "category": "Files",
+  "description": "Browse drives and large folders instantly in a non-blocking Rust and GPUI file explorer.",
+  "notes": "Verify SHA-256 checksums on GitHub Releases and use only official Koimsurai/Arke downloads.",
+  "website": "https://github.com/Koimsurai/Arke",
+  "source": "https://github.com/Koimsurai/Arke",
+  "download": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-setup.exe",
+  "label": "EXE · x64",
+  "version": "0.13.2",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/arke.png",
+  "logo": {
+    "width": 96,
+    "height": 96,
+    "bytes": 5714,
+    "sha256": "375fb084c24ab9453f0f99a33dd20eec7c74aee4fb7448ecb72d9fafb243ee0e"
+  },
+  "preview": "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero.webp",
+  "previews": [
+    "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero.webp",
+    "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/split-view.webp",
+    "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/layout-editor.webp",
+    "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/photos.webp",
+    "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/quick-look.webp"
+  ],
+  "profileUrl": "windows/arke.html",
+  "apiUrl": "api/v1/apps/windows/arke.json",
+  "repository": {
+    "host": "github",
+    "stars": 15893,
+    "forks": 662,
+    "openIssues": 582,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-11-08T17:57:47Z",
+    "pushed": "2026-12-16T10:48:55Z",
+    "topics": [
+      "file-explorer",
+      "file-manager",
+      "gpui",
+      "rust",
+      "windows",
+      "windows-11"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.13.2",
+    "latestTag": "v0.13.2",
+    "latestName": "Arke 0.13.2",
+    "latestDate": "2026-12-15T19:10:32Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "| | x64 | ARM64 |\n| --- | --- | --- |\n| **Installer** | arke-0.13.2-setup.exe | arke-0.13.2-arm64-setup.exe |\n| **Portable** | arke-0.13.2.exe | arke-0.13.2-arm64.exe |\n(2026-12-15)\nFixes\n- Swiping left or right with two fingers on a precision touchpad goes back and forward again (#1635)\n- Dragging big files from Arke into File Explorer no longer freezes both until the copy is done (#1583)\n- Thumbnails in the phot…",
+    "assets": [
+      {
+        "name": "arke-0.13.2-arm64-setup.exe",
+        "size": 14849380,
+        "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-arm64-setup.exe"
+      },
+      {
+        "name": "arke-0.13.2-arm64-setup.exe.sha256",
+        "size": 94,
+        "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-arm64-setup.exe.sha256"
+      },
+      {
+        "name": "arke-0.13.2-arm64.exe",
+        "size": 46980096,
+        "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-arm64.exe"
+      },
+      {
+        "name": "arke-0.13.2-arm64.exe.sha256",
+        "size": 88,
+        "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-arm64.exe.sha256"
+      },
+      {
+        "name": "arke-0.13.2-setup.exe",
+        "size": 16460184,
+        "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-setup.exe"
+      },
+      {
+        "name": "arke-0.13.2-setup.exe.sha256",
+        "size": 88,
+        "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-setup.exe.sha256"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/localsend",
+      "name": "LocalSend",
+      "category": "Files",
+      "profileUrl": "windows/localsend.html",
+      "apiUrl": "api/v1/apps/windows/localsend.json"
+    },
+    {
+      "id": "windows/syncthing",
+      "name": "Syncthing",
+      "category": "Files",
+      "profileUrl": "windows/syncthing.html",
+      "apiUrl": "api/v1/apps/windows/syncthing.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}

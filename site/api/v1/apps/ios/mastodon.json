@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "ios/mastodon",
   "platform": "ios",
   "icon": "mastodon",
@@ -86,6 +86,13 @@
   },
   "related": [
     {
+      "id": "ios/flectar",
+      "name": "Flectar Mail",
+      "category": "Communication",
+      "profileUrl": "ios/flectar.html",
+      "apiUrl": "api/v1/apps/ios/flectar.json"
+    },
+    {
       "id": "ios/opengym",
       "name": "openGym",
       "category": "Fitness",
@@ -98,13 +105,6 @@
       "category": "News",
       "profileUrl": "ios/netnewswire.html",
       "apiUrl": "api/v1/apps/ios/netnewswire.json"
-    },
-    {
-      "id": "ios/wikipedia",
-      "name": "Wikipedia",
-      "category": "Reference",
-      "profileUrl": "ios/wikipedia.html",
-      "apiUrl": "api/v1/apps/ios/wikipedia.json"
     }
   ],
   "alsoOn": []

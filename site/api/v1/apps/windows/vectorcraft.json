@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/vectorcraft",
+  "platform": "windows",
+  "icon": "vectorcraft",
+  "name": "VectorCraft",
+  "category": "Graphics",
+  "description": "Create crisp vector illustrations, bezier paths, typography and scalable artwork natively in Rust.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/vectorcraft",
+  "source": "https://github.com/storytold/vectorcraft",
+  "download": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-x64.msi",
+  "label": "MSI · x64",
+  "version": "0.25.3",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/vectorcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 56885,
+    "sha256": "440a9a0d31ea3e098a6bd2806046ea936005a008742e4cc97c0adba2574a0825"
+  },
+  "preview": "https://getartcraft.com/images/apps/vectorcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/vectorcraft/hero.webp",
+    "https://getartcraft.com/images/apps/vectorcraft/perspective.webp",
+    "https://getartcraft.com/images/apps/vectorcraft/bezier.webp",
+    "https://getartcraft.com/images/apps/vectorcraft/ribbons.webp"
+  ],
+  "profileUrl": "windows/vectorcraft.html",
+  "apiUrl": "api/v1/apps/windows/vectorcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": 12585,
+    "forks": 5872,
+    "openIssues": 1424,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-09-30T13:43:03Z",
+    "pushed": "2026-12-16T13:28:27Z",
+    "topics": [
+      "art",
+      "rust",
+      "rust-lang",
+      "svg",
+      "svg-editor",
+      "vector-graphics"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.25.3",
+    "latestTag": "v0.25.3",
+    "latestName": "VectorCraft v0.25.3",
+    "latestDate": "2026-12-07T13:53:05Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "What's Changed\r\n* Command Palette: a plural or verb form finds the command by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/8033\r\n* Shapes: double-clicking a live shape's corner widget with a shape tool shows the Transform panel by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/8225\r\n* Pen: choosing the Pen again while a path is being drawn ends that path, as Escape does by @dotCooCoo in…",
+    "assets": [
+      {
+        "name": "release-signing-key.asc",
+        "size": 803,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/release-signing-key.asc"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5170,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/SHA256SUMS.txt.asc"
+      },
+      {
+        "name": "vectorcraft-0.25.3-linux-aarch64.AppImage.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.AppImage.asc"
+      },
+      {
+        "name": "vectorcraft-0.25.3-linux-aarch64.AppImage.zsync.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.AppImage.zsync.asc"
+      },
+      {
+        "name": "vectorcraft-0.25.3-linux-aarch64.deb.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.deb.asc"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/gimp",
+      "name": "GIMP",
+      "category": "Graphics",
+      "profileUrl": "windows/gimp.html",
+      "apiUrl": "api/v1/apps/windows/gimp.json"
+    },
+    {
+      "id": "windows/krita",
+      "name": "Krita",
+      "category": "Graphics",
+      "profileUrl": "windows/krita.html",
+      "apiUrl": "api/v1/apps/windows/krita.json"
+    },
+    {
+      "id": "windows/inkscape",
+      "name": "Inkscape",
+      "category": "Graphics",
+      "profileUrl": "windows/inkscape.html",
+      "apiUrl": "api/v1/apps/windows/inkscape.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/vectorcraft.html",
+      "apiUrl": "api/v1/apps/macos/vectorcraft.json"
+    }
+  ]
+}

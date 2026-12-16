@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "ios/organicmaps",
   "platform": "ios",
   "icon": "organicmaps",
@@ -125,5 +125,12 @@
       "apiUrl": "api/v1/apps/ios/wikipedia.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/organicmaps.html",
+      "apiUrl": "api/v1/apps/android/organicmaps.json"
+    }
+  ]
 }

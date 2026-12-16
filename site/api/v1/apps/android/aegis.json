@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "android/aegis",
   "platform": "android",
   "icon": "aegis",
@@ -84,6 +84,13 @@
   },
   "related": [
     {
+      "id": "android/bitwarden",
+      "name": "Bitwarden",
+      "category": "Security",
+      "profileUrl": "android/bitwarden.html",
+      "apiUrl": "api/v1/apps/android/bitwarden.json"
+    },
+    {
       "id": "android/mochy",
       "name": "Mochy Music",
       "category": "Media",
@@ -96,13 +103,6 @@
       "category": "Fitness",
       "profileUrl": "android/opengym.html",
       "apiUrl": "api/v1/apps/android/opengym.json"
-    },
-    {
-      "id": "android/antennapod",
-      "name": "AntennaPod",
-      "category": "Media",
-      "profileUrl": "android/antennapod.html",
-      "apiUrl": "api/v1/apps/android/antennapod.json"
     }
   ],
   "alsoOn": []

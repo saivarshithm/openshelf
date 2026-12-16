@@ -96,40 +96,6 @@
     ]
   },
   {
-    "icon": "fdroid",
-    "name": "F-Droid",
-    "category": "Utilities",
-    "description": "Find free software for Android and manage updates from open-source repositories.",
-    "website": "https://f-droid.org/",
-    "source": "https://gitlab.com/fdroid/fdroidclient",
-    "download": "https://f-droid.org/F-Droid.apk",
-    "label": "APK",
-    "license": "GPL-3.0",
-    "previews": [
-      "https://f-droid.org/repo/org.fdroid.fdroid/en-US/phoneScreenshots/01-latest.png",
-      "https://f-droid.org/assets/phone-frame_kEDoOnDDPLnsqH4lVaEun9wfQgM9ivrhk5OiUWWdKHc=.png"
-    ]
-  },
-  {
-    "icon": "ankidroid",
-    "name": "AnkiDroid",
-    "category": "Education",
-    "description": "Study spaced-repetition flashcard decks on Android and sync with AnkiWeb.",
-    "website": "https://ankidroid.org/",
-    "source": "https://github.com/ankidroid/Anki-Android",
-    "download": "https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-full-universal.apk",
-    "label": "APK",
-    "license": "GPL-3.0",
-    "version": "2.25.3",
-    "previews": [
-      "https://ankidroid.org/img/1-decks.png",
-      "https://ankidroid.org/img/2-navigation_drawer.png",
-      "https://ankidroid.org/img/3-deck_overview.png",
-      "https://ankidroid.org/img/4-reviewer.png",
-      "https://ankidroid.org/img/5-adding.png"
-    ]
-  },
-  {
     "icon": "kiwix",
     "name": "Kiwix",
     "category": "Education",
@@ -141,5 +107,131 @@
     "license": "GPL-3.0",
     "version": "4.0.1",
     "preview": "https://play-lh.googleusercontent.com/jgLmRqmlQpUXrEIxoB98SLpbhacPaKct2pdMlE4Uds9cz8F5ewds24pUPWse2H5CCWfNhRRQY-0yB0pCpnQdSA=s0-br30"
+  },
+  {
+    "name": "Flectar Mail",
+    "icon": "flectar",
+    "category": "Communication",
+    "description": "Check email, calendar and contacts in a fast native Rust client with offline storage.",
+    "website": "https://github.com/flectar/mail",
+    "source": "https://github.com/flectar/mail",
+    "download": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-android-arm64.apk",
+    "label": "APK",
+    "version": "0.1.0-beta.1",
+    "license": "AGPL-3.0",
+    "previews": [
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-light.png",
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-dark.png",
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-agenda-light.png",
+      "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-agenda-dark.png"
+    ]
+  },
+  {
+    "name": "OpenCode",
+    "icon": "opencode",
+    "category": "Development",
+    "description": "Monitor coding sessions, review diffs and message OpenCode agents on Android.",
+    "website": "https://opencode.ai/product",
+    "source": "https://github.com/anomalyco/opencode",
+    "download": "https://play.google.com/store/apps/details?id=ai.opencode.mobilecode",
+    "label": "Google Play",
+    "license": "MIT",
+    "previews": [
+      "https://opencode.ai/media/card-loops/mobile-orb-75.720.b56c68a5.webp",
+      "https://opencode.ai/files/site/og/product-7c9ecd8a39.png",
+      "https://opencode.ai/media/card-loops/desktop.720.b4178eb6.webp",
+      "https://opencode.ai/media/card-loops/terminal.720.3e61828d.webp",
+      "https://opencode.ai/media/card-loops/sdk.720.9465f11e.webp"
+    ]
+  },
+  {
+    "name": "LocalSend",
+    "icon": "localsend",
+    "category": "Files",
+    "description": "Send photos and files offline over local Wi-Fi between Android, desktop and iPhone.",
+    "website": "https://localsend.org/",
+    "source": "https://github.com/localsend/localsend",
+    "download": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
+    "label": "APK",
+    "version": "1.19.1",
+    "license": "Apache-2.0",
+    "previews": [
+      "https://localsend.org/img/screenshot-iphone.webp"
+    ]
+  },
+  {
+    "name": "Bitwarden",
+    "icon": "bitwarden",
+    "category": "Security",
+    "description": "Autofill logins, passkeys and encrypted notes securely on Android.",
+    "website": "https://bitwarden.com/",
+    "source": "https://github.com/bitwarden/clients",
+    "download": "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden",
+    "label": "Google Play",
+    "license": "GPL-3.0",
+    "paid": true,
+    "previews": [
+      "https://bitwarden.com/assets/6wAtJfOPydtEWbM6GUiFGJ/b8a005a025f238c34735b4f68fc8133d/Frame_1000004801.png?w=508&fm=jpg",
+      "https://bitwarden.com/assets/3WyxzjR9LxPQupg8BA35BU/1dcba6b3fb550687ae8be8a997c72c79/HomepageHero.png?w=1400&fm=jpg",
+      "https://bitwarden.com/assets/5E6gGYpUitLSKQOb49fZNu/25b8cfd69de186d3df930a78771254b5/ET_Five_Workers_at_a_table.webp?w=764&fm=jpg",
+      "https://bitwarden.com/assets/TsxtlqgeHn16E5jGCNvd8/38db557fb9def08f97bd7cc66595f165/home-built-diff-flexible-deployment.png?w=849&fm=jpg",
+      "https://bitwarden.com/assets/zZHHBNSsCohUFcjpY3ALb/07a2c9bdbaeea9150aa75da5a173bce3/home-built-diff-open-source.png?w=849&fm=jpg"
+    ]
+  },
+  {
+    "name": "Ente Photos",
+    "icon": "ente",
+    "category": "Graphics",
+    "description": "Back up and organize end-to-end encrypted photos and albums on Android.",
+    "website": "https://ente.com/",
+    "source": "https://github.com/ente-io/ente",
+    "download": "https://github.com/ente-io/ente/releases/download/photos-v1.3.72/ente-photos-v1.3.72.apk",
+    "label": "APK",
+    "version": "1.3.72",
+    "license": "AGPL-3.0",
+    "paid": true,
+    "notes": "Open-source under AGPL-3.0; direct APK release and optional paid encrypted cloud storage plans.",
+    "previews": [
+      "https://raw.githubusercontent.com/ente-io/ente/main/.github/assets/photos.png",
+      "https://ente.com/assets/ente-landing/photo-banner.webp",
+      "https://ente.com/assets/ente-landing/locker-banner.webp",
+      "https://ente.com/assets/ente-landing/auth-banner.webp",
+      "https://ente.com/assets/toys/photobook.png"
+    ]
+  },
+  {
+    "name": "Breezy Weather",
+    "icon": "breezy",
+    "category": "Utilities",
+    "description": "Check forecasts, air quality and widgets in a clean Material Design weather app.",
+    "website": "https://github.com/breezy-weather/breezy-weather",
+    "source": "https://github.com/breezy-weather/breezy-weather",
+    "download": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.2/breezy-weather-v6.2.2_standard.apk",
+    "label": "APK",
+    "version": "6.2.2",
+    "license": "LGPL-3.0",
+    "previews": [
+      "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/en-US/images/phoneScreenshots/01-main-header-light.png",
+      "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/en-US/images/phoneScreenshots/02-main-header-dark.png"
+    ]
+  },
+  {
+    "name": "Organic Maps",
+    "icon": "organicmaps",
+    "category": "Travel",
+    "description": "Download detailed offline vector maps for turn-by-turn navigation without tracking.",
+    "website": "https://organicmaps.app/",
+    "source": "https://github.com/organicmaps/organicmaps",
+    "download": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk",
+    "label": "APK",
+    "version": "2026.12.02-5-android",
+    "license": "Apache-2.0",
+    "previews": [
+      "https://organicmaps.app/images/screenshots/hiking.jpg",
+      "https://organicmaps.app/images/screenshots/prague.jpg",
+      "https://organicmaps.app/images/screenshots/search.jpg",
+      "https://organicmaps.app/images/screenshots/dark.jpg",
+      "https://organicmaps.app/images/privacy/exodus.png"
+    ]
   }
 ]

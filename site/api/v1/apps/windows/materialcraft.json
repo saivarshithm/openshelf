@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/materialcraft",
+  "platform": "windows",
+  "icon": "materialcraft",
+  "name": "MaterialCraft",
+  "category": "Design & 3D",
+  "description": "Author procedural PBR materials and node graphs for 3D workflows.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/materialcraft",
+  "source": "https://github.com/storytold/materialcraft",
+  "download": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-x64.msi",
+  "label": "MSI · x64",
+  "version": "0.5.0",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/materialcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 51876,
+    "sha256": "9277652831eddf91d36fb67f8f8926623d0a785f531307ad1090502821b529b9"
+  },
+  "preview": "https://getartcraft.com/images/apps/materialcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/materialcraft/hero.webp",
+    "https://getartcraft.com/images/apps/materialcraft/materials.webp",
+    "https://getartcraft.com/images/apps/materialcraft/new-graph.webp",
+    "https://getartcraft.com/images/apps/materialcraft/wood.webp"
+  ],
+  "profileUrl": "windows/materialcraft.html",
+  "apiUrl": "api/v1/apps/windows/materialcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": 569,
+    "forks": 285,
+    "openIssues": 181,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-11-01T19:10:23Z",
+    "pushed": "2026-12-16T09:03:38Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.5.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/freecad",
+      "name": "FreeCAD",
+      "category": "Design & 3D",
+      "profileUrl": "windows/freecad.html",
+      "apiUrl": "api/v1/apps/windows/freecad.json"
+    },
+    {
+      "id": "windows/kicad",
+      "name": "KiCad",
+      "category": "Design & 3D",
+      "profileUrl": "windows/kicad.html",
+      "apiUrl": "api/v1/apps/windows/kicad.json"
+    },
+    {
+      "id": "windows/designcraft",
+      "name": "DesignCraft",
+      "category": "Design & 3D",
+      "profileUrl": "windows/designcraft.html",
+      "apiUrl": "api/v1/apps/windows/designcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/materialcraft.html",
+      "apiUrl": "api/v1/apps/macos/materialcraft.json"
+    }
+  ]
+}

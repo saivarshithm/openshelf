@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/ollama",
+  "platform": "windows",
+  "icon": "ollama",
+  "name": "Ollama",
+  "category": "Development",
+  "description": "Download and run open-weight language models locally on your computer.",
+  "notes": null,
+  "website": "https://ollama.com/",
+  "source": "https://github.com/ollama/ollama",
+  "download": "https://ollama.com/download/OllamaSetup.exe",
+  "label": "EXE · x64",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/ollama.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 5579,
+    "sha256": "8a5d4f0444d756d1d64c6615eb163ecd71fba180bd07c4199e88461c921778d1"
+  },
+  "preview": "https://ollama.com/public/home/ready-for-work.png",
+  "previews": [
+    "https://ollama.com/public/home/ready-for-work.png",
+    "https://ollama.com/public/home/usecase-assistants.png",
+    "https://ollama.com/public/og.png"
+  ],
+  "profileUrl": "windows/ollama.html",
+  "apiUrl": "api/v1/apps/windows/ollama.json",
+  "repository": {
+    "host": "github",
+    "stars": 190352,
+    "forks": 19642,
+    "openIssues": 5209,
+    "language": "Go",
+    "defaultBranch": "main",
+    "created": "2023-06-26T19:39:32Z",
+    "pushed": "2026-12-16T11:23:09Z",
+    "topics": [
+      "deepseek",
+      "gemma",
+      "glm",
+      "go",
+      "golang",
+      "gpt-oss",
+      "llama",
+      "llm",
+      "llms",
+      "minimax",
+      "mistral",
+      "muse",
+      "ollama",
+      "qwen"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "v0.40.22",
+    "latestName": null,
+    "latestDate": "2026-12-05T16:41:42Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "Conversation paging\r\n\r\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.\r\n\r\nPaging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem…",
+    "assets": [
+      {
+        "name": "ollama-windows-amd64-mlx.zip",
+        "size": 927071906,
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-windows-amd64-mlx.zip"
+      },
+      {
+        "name": "ollama-windows-amd64-rocm.zip",
+        "size": 282148504,
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-windows-amd64-rocm.zip"
+      },
+      {
+        "name": "ollama-windows-amd64.zip",
+        "size": 1770695005,
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-windows-amd64.zip"
+      },
+      {
+        "name": "ollama-windows-arm64.zip",
+        "size": 463763163,
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/ollama-windows-arm64.zip"
+      },
+      {
+        "name": "OllamaSetup.exe",
+        "size": 2044830112,
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/OllamaSetup.exe"
+      },
+      {
+        "name": "sha256sum.txt",
+        "size": 1368,
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/sha256sum.txt"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/zed",
+      "name": "Zed",
+      "category": "Development",
+      "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json"
+    },
+    {
+      "id": "windows/vscodium",
+      "name": "VSCodium",
+      "category": "Development",
+      "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json"
+    },
+    {
+      "id": "windows/notepad",
+      "name": "Notepad++",
+      "category": "Development",
+      "profileUrl": "windows/notepad.html",
+      "apiUrl": "api/v1/apps/windows/notepad.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/ollama.html",
+      "apiUrl": "api/v1/apps/macos/ollama.json"
+    }
+  ]
+}

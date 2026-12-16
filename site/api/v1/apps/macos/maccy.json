@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "macos/maccy",
   "platform": "macos",
   "icon": "maccy",
@@ -75,25 +75,25 @@
   },
   "related": [
     {
-      "id": "macos/iina",
-      "name": "IINA",
-      "category": "Media",
-      "profileUrl": "macos/iina.html",
-      "apiUrl": "api/v1/apps/macos/iina.json"
+      "id": "macos/pdfcraft",
+      "name": "PdfCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/pdfcraft.html",
+      "apiUrl": "api/v1/apps/macos/pdfcraft.json"
     },
     {
-      "id": "macos/rectangle",
-      "name": "Rectangle",
-      "category": "Utilities",
-      "profileUrl": "macos/rectangle.html",
-      "apiUrl": "api/v1/apps/macos/rectangle.json"
+      "id": "macos/wordcraft",
+      "name": "WordCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/wordcraft.html",
+      "apiUrl": "api/v1/apps/macos/wordcraft.json"
     },
     {
-      "id": "macos/coteditor",
-      "name": "CotEditor",
-      "category": "Development",
-      "profileUrl": "macos/coteditor.html",
-      "apiUrl": "api/v1/apps/macos/coteditor.json"
+      "id": "macos/deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json"
     }
   ],
   "alsoOn": []

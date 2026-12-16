@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/designcraft",
+  "platform": "macos",
+  "icon": "designcraft",
+  "name": "DesignCraft",
+  "category": "Design & 3D",
+  "description": "Lay out multi-column publications, magazines, print covers and editorial spreads.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/designcraft",
+  "source": "https://github.com/storytold/designcraft",
+  "download": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
+  "label": "DMG",
+  "version": "0.22.0",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/designcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 50154,
+    "sha256": "b8407dae4f43d6f0503ec6c1df619cca34b358d8bb230c6b0d18c992aa5a7f61"
+  },
+  "preview": "https://getartcraft.com/images/apps/designcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/designcraft/hero.webp",
+    "https://getartcraft.com/images/apps/designcraft/cover.webp",
+    "https://getartcraft.com/images/apps/designcraft/columns.webp",
+    "https://getartcraft.com/images/apps/designcraft/swatches.webp"
+  ],
+  "profileUrl": "macos/designcraft.html",
+  "apiUrl": "api/v1/apps/macos/designcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.22.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/figcraft",
+      "name": "FigCraft",
+      "category": "Design & 3D",
+      "profileUrl": "macos/figcraft.html",
+      "apiUrl": "api/v1/apps/macos/figcraft.json"
+    },
+    {
+      "id": "macos/texturecraft",
+      "name": "TextureCraft",
+      "category": "Design & 3D",
+      "profileUrl": "macos/texturecraft.html",
+      "apiUrl": "api/v1/apps/macos/texturecraft.json"
+    },
+    {
+      "id": "macos/materialcraft",
+      "name": "MaterialCraft",
+      "category": "Design & 3D",
+      "profileUrl": "macos/materialcraft.html",
+      "apiUrl": "api/v1/apps/macos/materialcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/designcraft.html",
+      "apiUrl": "api/v1/apps/windows/designcraft.json"
+    }
+  ]
+}

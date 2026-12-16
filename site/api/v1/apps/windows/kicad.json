@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "windows/kicad",
   "platform": "windows",
   "icon": "kicad",
@@ -77,13 +77,6 @@
   },
   "related": [
     {
-      "id": "windows/blender",
-      "name": "Blender",
-      "category": "Design & 3D",
-      "profileUrl": "windows/blender.html",
-      "apiUrl": "api/v1/apps/windows/blender.json"
-    },
-    {
       "id": "windows/freecad",
       "name": "FreeCAD",
       "category": "Design & 3D",
@@ -91,11 +84,18 @@
       "apiUrl": "api/v1/apps/windows/freecad.json"
     },
     {
-      "id": "windows/obs",
-      "name": "OBS Studio",
-      "category": "Media",
-      "profileUrl": "windows/obs.html",
-      "apiUrl": "api/v1/apps/windows/obs.json"
+      "id": "windows/designcraft",
+      "name": "DesignCraft",
+      "category": "Design & 3D",
+      "profileUrl": "windows/designcraft.html",
+      "apiUrl": "api/v1/apps/windows/designcraft.json"
+    },
+    {
+      "id": "windows/figcraft",
+      "name": "FigCraft",
+      "category": "Design & 3D",
+      "profileUrl": "windows/figcraft.html",
+      "apiUrl": "api/v1/apps/windows/figcraft.json"
     }
   ],
   "alsoOn": []

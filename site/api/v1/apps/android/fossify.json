@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "android/fossify",
   "platform": "android",
   "icon": "fossify",
@@ -85,6 +85,13 @@
   },
   "related": [
     {
+      "id": "android/ente",
+      "name": "Ente Photos",
+      "category": "Graphics",
+      "profileUrl": "android/ente.html",
+      "apiUrl": "api/v1/apps/android/ente.json"
+    },
+    {
       "id": "android/mochy",
       "name": "Mochy Music",
       "category": "Media",
@@ -97,13 +104,6 @@
       "category": "Fitness",
       "profileUrl": "android/opengym.html",
       "apiUrl": "api/v1/apps/android/opengym.json"
-    },
-    {
-      "id": "android/antennapod",
-      "name": "AntennaPod",
-      "category": "Media",
-      "profileUrl": "android/antennapod.html",
-      "apiUrl": "api/v1/apps/android/antennapod.json"
     }
   ],
   "alsoOn": []

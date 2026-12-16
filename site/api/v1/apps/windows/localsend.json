@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "windows/localsend",
   "platform": "windows",
   "icon": "localsend",
@@ -85,19 +85,38 @@
       "apiUrl": "api/v1/apps/windows/syncthing.json"
     },
     {
+      "id": "windows/arke",
+      "name": "Arke",
+      "category": "Files",
+      "profileUrl": "windows/arke.html",
+      "apiUrl": "api/v1/apps/windows/arke.json"
+    },
+    {
       "id": "windows/obs",
       "name": "OBS Studio",
       "category": "Media",
       "profileUrl": "windows/obs.html",
       "apiUrl": "api/v1/apps/windows/obs.json"
-    },
-    {
-      "id": "windows/sharex",
-      "name": "ShareX",
-      "category": "Utilities",
-      "profileUrl": "windows/sharex.html",
-      "apiUrl": "api/v1/apps/windows/sharex.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/localsend.html",
+      "apiUrl": "api/v1/apps/macos/localsend.json"
+    },
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/localsend.html",
+      "apiUrl": "api/v1/apps/ios/localsend.json"
+    },
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/localsend.html",
+      "apiUrl": "api/v1/apps/android/localsend.json"
+    }
+  ]
 }

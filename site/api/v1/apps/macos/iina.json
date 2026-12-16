@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "macos/iina",
   "platform": "macos",
   "icon": "iina",
@@ -81,25 +81,25 @@
   },
   "related": [
     {
-      "id": "macos/rectangle",
-      "name": "Rectangle",
-      "category": "Utilities",
-      "profileUrl": "macos/rectangle.html",
-      "apiUrl": "api/v1/apps/macos/rectangle.json"
+      "id": "macos/filmcraft",
+      "name": "FilmCraft",
+      "category": "Media",
+      "profileUrl": "macos/filmcraft.html",
+      "apiUrl": "api/v1/apps/macos/filmcraft.json"
     },
     {
-      "id": "macos/maccy",
-      "name": "Maccy",
-      "category": "Productivity",
-      "profileUrl": "macos/maccy.html",
-      "apiUrl": "api/v1/apps/macos/maccy.json"
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
     },
     {
-      "id": "macos/coteditor",
-      "name": "CotEditor",
-      "category": "Development",
-      "profileUrl": "macos/coteditor.html",
-      "apiUrl": "api/v1/apps/macos/coteditor.json"
+      "id": "macos/soundcraft",
+      "name": "SoundCraft",
+      "category": "Media",
+      "profileUrl": "macos/soundcraft.html",
+      "apiUrl": "api/v1/apps/macos/soundcraft.json"
     }
   ],
   "alsoOn": []

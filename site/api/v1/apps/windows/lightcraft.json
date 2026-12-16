@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/lightcraft",
+  "platform": "windows",
+  "icon": "lightcraft",
+  "name": "LightCraft",
+  "category": "Graphics",
+  "description": "Develop RAW photos with local masking, tone grading and library management.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/lightcraft",
+  "source": "https://github.com/storytold/lightcraft",
+  "download": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64.msi",
+  "label": "MSI · x64",
+  "version": "0.23.0",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/lightcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 55310,
+    "sha256": "57e58898ea1a1012ebafe1472e2438db2f02886a0e022c6abf88bcb71b690fc3"
+  },
+  "preview": "https://getartcraft.com/images/apps/lightcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/lightcraft/hero.webp",
+    "https://getartcraft.com/images/apps/lightcraft/grading.webp",
+    "https://getartcraft.com/images/apps/lightcraft/masking.webp",
+    "https://getartcraft.com/images/apps/lightcraft/library.webp"
+  ],
+  "profileUrl": "windows/lightcraft.html",
+  "apiUrl": "api/v1/apps/windows/lightcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": 17030,
+    "forks": 6361,
+    "openIssues": 1708,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-09-30T14:09:27Z",
+    "pushed": "2026-12-16T13:01:52Z",
+    "topics": [
+      "art",
+      "photography",
+      "raw",
+      "raw-editor",
+      "raw-processing",
+      "rust"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.23.0",
+    "latestTag": "v0.23.0",
+    "latestName": "LightCraft v0.23.0",
+    "latestDate": "2026-12-13T22:58:14Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "Before you update\n- **Your library is upgraded and older versions can't open it.** Once v0.23.0 has upgraded a library, v0.22.0 and earlier refuse it. The desktop app keeps a copy of the old library files beside the library as a way back, but changes made after the upgrade are not in that copy; the web version keeps none. See Going back to an older version.\n- **The interface has been rebuilt** on the shared Craft…",
+    "assets": [
+      {
+        "name": "lightcraft-0.23.0-linux-aarch64.AppImage.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.AppImage.asc"
+      },
+      {
+        "name": "lightcraft-0.23.0-linux-aarch64.AppImage.zsync.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.AppImage.zsync.asc"
+      },
+      {
+        "name": "lightcraft-0.23.0-linux-aarch64.deb.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.deb.asc"
+      },
+      {
+        "name": "lightcraft-0.23.0-linux-aarch64.flatpak.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.flatpak.asc"
+      },
+      {
+        "name": "lightcraft-0.23.0-linux-aarch64.oci.sig",
+        "size": 388,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.oci.sig"
+      },
+      {
+        "name": "lightcraft-0.23.0-linux-aarch64.pkg.tar.zst.sig",
+        "size": 119,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.pkg.tar.zst.sig"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/gimp",
+      "name": "GIMP",
+      "category": "Graphics",
+      "profileUrl": "windows/gimp.html",
+      "apiUrl": "api/v1/apps/windows/gimp.json"
+    },
+    {
+      "id": "windows/krita",
+      "name": "Krita",
+      "category": "Graphics",
+      "profileUrl": "windows/krita.html",
+      "apiUrl": "api/v1/apps/windows/krita.json"
+    },
+    {
+      "id": "windows/inkscape",
+      "name": "Inkscape",
+      "category": "Graphics",
+      "profileUrl": "windows/inkscape.html",
+      "apiUrl": "api/v1/apps/windows/inkscape.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/lightcraft.html",
+      "apiUrl": "api/v1/apps/macos/lightcraft.json"
+    }
+  ]
+}

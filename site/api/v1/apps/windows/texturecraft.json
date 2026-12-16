@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/texturecraft",
+  "platform": "windows",
+  "icon": "texturecraft",
+  "name": "TextureCraft",
+  "category": "Design & 3D",
+  "description": "Paint PBR 3D textures, bake maps and preview lighting in real time.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/texturecraft",
+  "source": "https://github.com/storytold/texturecraft",
+  "download": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi",
+  "label": "MSI · x64",
+  "version": "0.7.3",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/texturecraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 44982,
+    "sha256": "757f858b26897cb0e9f0c8cd43db9ade9664dd6199bd190d1af406839769c71f"
+  },
+  "preview": "https://getartcraft.com/images/apps/texturecraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/texturecraft/hero.webp",
+    "https://getartcraft.com/images/apps/texturecraft/bake.webp",
+    "https://getartcraft.com/images/apps/texturecraft/rendering.webp",
+    "https://getartcraft.com/images/apps/texturecraft/light.webp"
+  ],
+  "profileUrl": "windows/texturecraft.html",
+  "apiUrl": "api/v1/apps/windows/texturecraft.json",
+  "repository": {
+    "host": "github",
+    "stars": 905,
+    "forks": 376,
+    "openIssues": 384,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-14T18:29:04Z",
+    "pushed": "2026-12-16T11:09:03Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.7.3",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/freecad",
+      "name": "FreeCAD",
+      "category": "Design & 3D",
+      "profileUrl": "windows/freecad.html",
+      "apiUrl": "api/v1/apps/windows/freecad.json"
+    },
+    {
+      "id": "windows/kicad",
+      "name": "KiCad",
+      "category": "Design & 3D",
+      "profileUrl": "windows/kicad.html",
+      "apiUrl": "api/v1/apps/windows/kicad.json"
+    },
+    {
+      "id": "windows/designcraft",
+      "name": "DesignCraft",
+      "category": "Design & 3D",
+      "profileUrl": "windows/designcraft.html",
+      "apiUrl": "api/v1/apps/windows/designcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/texturecraft.html",
+      "apiUrl": "api/v1/apps/macos/texturecraft.json"
+    }
+  ]
+}

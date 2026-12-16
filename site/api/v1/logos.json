@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
-  "totalLogos": 66,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "totalLogos": 88,
   "missing": [],
   "invalid": [],
   "lowResCount": 11,
@@ -44,6 +44,31 @@
       "lowRes": false
     },
     {
+      "icon": "alttab",
+      "path": "icons/alttab.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 11992,
+      "sha256": "1ec9a8a5ed519b7ac4870d4ab5f663d9135411a9e9cbb71c4d53e84159dd7521",
+      "lowRes": false
+    },
+    {
+      "icon": "anicraft",
+      "path": "icons/anicraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 59047,
+      "sha256": "fccf659e67a5c271a1089b566d95f339af97aa1309b209399c01d1f913e46159",
+      "lowRes": false
+    },
+    {
       "icon": "anki",
       "path": "icons/anki.png",
       "platforms": [
@@ -54,18 +79,6 @@
       "height": 256,
       "bytes": 25405,
       "sha256": "7b71e284900fe5dd9075971625ce94cb63ab6a9f63031bc55271dd2c6228c04c",
-      "lowRes": false
-    },
-    {
-      "icon": "ankidroid",
-      "path": "icons/ankidroid.png",
-      "platforms": [
-        "android"
-      ],
-      "width": 192,
-      "height": 192,
-      "bytes": 17817,
-      "sha256": "17480dea149e85df510ffee49191f76d8e62c6f0ced35407673e9e83a651d8fb",
       "lowRes": false
     },
     {
@@ -81,6 +94,31 @@
       "lowRes": false
     },
     {
+      "icon": "arke",
+      "path": "icons/arke.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 96,
+      "height": 96,
+      "bytes": 5714,
+      "sha256": "375fb084c24ab9453f0f99a33dd20eec7c74aee4fb7448ecb72d9fafb243ee0e",
+      "lowRes": false
+    },
+    {
+      "icon": "artcraft-launcher",
+      "path": "icons/artcraft-launcher.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 4321,
+      "sha256": "2f148a0eeeda241b13d9de0e24dd926515f0d481a90c3f80d85afdeaa38a3593",
+      "lowRes": false
+    },
+    {
       "icon": "audacity",
       "path": "icons/audacity.png",
       "platforms": [
@@ -93,27 +131,43 @@
       "lowRes": false
     },
     {
-      "icon": "blender",
-      "path": "icons/blender.png",
+      "icon": "bitwarden",
+      "path": "icons/bitwarden.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos",
+        "ios",
+        "android"
       ],
-      "width": 128,
-      "height": 128,
-      "bytes": 1406,
-      "sha256": "39b32f2d40451eb40890d79b505c389e8ba63c17be0205d85983fa2e915c4636",
+      "width": 255,
+      "height": 255,
+      "bytes": 3011,
+      "sha256": "f8ac48aee60b407956afb04899fa01f6e94ea59efa87de447e65e90ee2ab4df5",
       "lowRes": false
     },
     {
-      "icon": "brave",
-      "path": "icons/brave.png",
+      "icon": "breezy",
+      "path": "icons/breezy.png",
       "platforms": [
-        "windows"
+        "android"
       ],
-      "width": 128,
-      "height": 128,
-      "bytes": 2570,
-      "sha256": "0d4b6720230009245e68dcecc85ff1e28bdb03e7211c14c91334bb6da153aab8",
+      "width": 512,
+      "height": 512,
+      "bytes": 15451,
+      "sha256": "f6ce8e5a87455186fcfbbc3f7dc697a462c3d5cc3560a1159de5781f5c694e82",
+      "lowRes": false
+    },
+    {
+      "icon": "cadcraft",
+      "path": "icons/cadcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 16298,
+      "sha256": "59253da46029952ebb3a24f034d8333fc8ef75042933b7f3f25cb109a97079d1",
       "lowRes": false
     },
     {
@@ -141,6 +195,19 @@
       "lowRes": true
     },
     {
+      "icon": "craft-anything",
+      "path": "icons/craft-anything.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 41035,
+      "sha256": "2e9ac7807d28a03cb95e598c259db6a67217ca28ec52b967fae6a2e4e7710094",
+      "lowRes": false
+    },
+    {
       "icon": "dbeaver",
       "path": "icons/dbeaver.png",
       "platforms": [
@@ -151,6 +218,32 @@
       "bytes": 1511,
       "sha256": "987507199f92314786a2f8965b91a2385e3e2457ceb6b627e101b557531046b5",
       "lowRes": true
+    },
+    {
+      "icon": "deckcraft",
+      "path": "icons/deckcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 9327,
+      "sha256": "66343901b993332bceadf13277e6a028b80b2fb3a1e215b841c855be731e5130",
+      "lowRes": false
+    },
+    {
+      "icon": "designcraft",
+      "path": "icons/designcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 50154,
+      "sha256": "b8407dae4f43d6f0503ec6c1df619cca34b358d8bb230c6b0d18c992aa5a7f61",
+      "lowRes": false
     },
     {
       "icon": "digikam",
@@ -165,6 +258,19 @@
       "lowRes": true
     },
     {
+      "icon": "effectcraft",
+      "path": "icons/effectcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 57151,
+      "sha256": "186a1d869a4602ec86cd03f6e5e288ebbd328e0c3d8a17c205329829392f9add",
+      "lowRes": false
+    },
+    {
       "icon": "element",
       "path": "icons/element.png",
       "platforms": [
@@ -177,27 +283,42 @@
       "lowRes": false
     },
     {
-      "icon": "fdroid",
-      "path": "icons/fdroid.png",
+      "icon": "ente",
+      "path": "icons/ente.png",
       "platforms": [
+        "ios",
         "android"
       ],
-      "width": 48,
-      "height": 48,
-      "bytes": 2423,
-      "sha256": "63a9b2a7278c7c5929c5977a1e29419eabd89237beb6c00fb9a6b300da2e7473",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 18297,
+      "sha256": "28dae52a7b324f0270622c0693608bd1c75f428a95d86fb284eef081034e2c78",
       "lowRes": false
     },
     {
-      "icon": "firefox",
-      "path": "icons/firefox.png",
+      "icon": "figcraft",
+      "path": "icons/figcraft.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
-      "width": 128,
-      "height": 128,
-      "bytes": 4872,
-      "sha256": "745b5c9f538e9fff2bfe259b4d0e89d60c9d19ed9f422b4076b8fd0fa3959df5",
+      "width": 256,
+      "height": 256,
+      "bytes": 67882,
+      "sha256": "6969435ac6da662c202e8150bdf54462ce4b37c9e6dd45dc93c3a19ccf15b995",
+      "lowRes": false
+    },
+    {
+      "icon": "filmcraft",
+      "path": "icons/filmcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 58560,
+      "sha256": "f07f1390c0467ab7e357f7bc102658caed40ec931e3614b255031c6adf555a2b",
       "lowRes": false
     },
     {
@@ -210,6 +331,21 @@
       "height": 128,
       "bytes": 1702,
       "sha256": "218c4194e86402aaa356f44a31f3583bf7d34d921a95ad6d8743353ae7958ec8",
+      "lowRes": false
+    },
+    {
+      "icon": "flectar",
+      "path": "icons/flectar.png",
+      "platforms": [
+        "windows",
+        "macos",
+        "ios",
+        "android"
+      ],
+      "width": 1024,
+      "height": 1024,
+      "bytes": 37817,
+      "sha256": "8c653d655e470ea58f9e11fed5fb2f3d31b46d7cee10a09c7de97629e4da42fb",
       "lowRes": false
     },
     {
@@ -237,6 +373,18 @@
       "lowRes": false
     },
     {
+      "icon": "ghostty",
+      "path": "icons/ghostty.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 71421,
+      "sha256": "b64b347a66b3a171fcff2d0809d4013d5a1aaa52b51fbc6f22d84e835ca7fcf2",
+      "lowRes": false
+    },
+    {
       "icon": "gimp",
       "path": "icons/gimp.png",
       "platforms": [
@@ -258,6 +406,19 @@
       "height": 128,
       "bytes": 3562,
       "sha256": "9675243029be2fbb2df34e21054c24b19934e2b11c4573f3a210a14b62a18f8a",
+      "lowRes": false
+    },
+    {
+      "icon": "gridcraft",
+      "path": "icons/gridcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 9021,
+      "sha256": "3d8cb180ae9ea3691051e8d2309e79baf6f69e0a86276bf50265b5867ff26e41",
       "lowRes": false
     },
     {
@@ -309,6 +470,19 @@
       "lowRes": false
     },
     {
+      "icon": "jan",
+      "path": "icons/jan.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 13935,
+      "sha256": "0ae508b3808cfeb17cbc7a6664fe08604a61ae689a91b78568331875cc71d19f",
+      "lowRes": false
+    },
+    {
       "icon": "joplin",
       "path": "icons/joplin.png",
       "platforms": [
@@ -318,18 +492,6 @@
       "height": 128,
       "bytes": 13974,
       "sha256": "73a99920dfe68e646f9ba4fedfc2ab55cfdbc6943a6ad90aa27748d678684f7a",
-      "lowRes": false
-    },
-    {
-      "icon": "keepassxc",
-      "path": "icons/keepassxc.png",
-      "platforms": [
-        "windows"
-      ],
-      "width": 128,
-      "height": 128,
-      "bytes": 3697,
-      "sha256": "6454781e6cb313ca437ee59ad7435c9f359605094edeeb5f63a32ccffc725a93",
       "lowRes": false
     },
     {
@@ -395,10 +557,26 @@
       "lowRes": true
     },
     {
+      "icon": "lightcraft",
+      "path": "icons/lightcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 55310,
+      "sha256": "57e58898ea1a1012ebafe1472e2438db2f02886a0e022c6abf88bcb71b690fc3",
+      "lowRes": false
+    },
+    {
       "icon": "localsend",
       "path": "icons/localsend.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos",
+        "ios",
+        "android"
       ],
       "width": 128,
       "height": 128,
@@ -441,6 +619,19 @@
       "bytes": 1591,
       "sha256": "c8869f56104cefffbc0f0b4184761dbc6fc51c538cef2de0871f1bb8475a31f3",
       "lowRes": true
+    },
+    {
+      "icon": "materialcraft",
+      "path": "icons/materialcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 51876,
+      "sha256": "9277652831eddf91d36fb67f8f8926623d0a785f531307ad1090502821b529b9",
+      "lowRes": false
     },
     {
       "icon": "mochy",
@@ -527,6 +718,34 @@
       "lowRes": false
     },
     {
+      "icon": "ollama",
+      "path": "icons/ollama.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 5579,
+      "sha256": "8a5d4f0444d756d1d64c6615eb163ecd71fba180bd07c4199e88461c921778d1",
+      "lowRes": false
+    },
+    {
+      "icon": "opencode",
+      "path": "icons/opencode.png",
+      "platforms": [
+        "windows",
+        "macos",
+        "ios",
+        "android"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 1541,
+      "sha256": "2f2d5687a641f7fc1c3931072249a5984660375c091064fe8b374e4e43a8656c",
+      "lowRes": false
+    },
+    {
       "icon": "opengym",
       "path": "icons/opengym.png",
       "platforms": [
@@ -555,12 +774,39 @@
       "icon": "organicmaps",
       "path": "icons/organicmaps.png",
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "width": 48,
       "height": 48,
       "bytes": 2714,
       "sha256": "cbfdd63c2d8b73fbeb94f7e6e1b30b67db7ad5443c62cbdc0f48d435011e9e9a",
+      "lowRes": false
+    },
+    {
+      "icon": "pdfcraft",
+      "path": "icons/pdfcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 52771,
+      "sha256": "47094c09fb77eb35d465eee46445626a4d78c7ef50629cc7d04a602de3e144e9",
+      "lowRes": false
+    },
+    {
+      "icon": "photocraft",
+      "path": "icons/photocraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 56335,
+      "sha256": "efd02e0b8ea76c59fbc3a9692ddc21faae6064cc9f9492898df1facec3b5b57d",
       "lowRes": false
     },
     {
@@ -648,6 +894,19 @@
       "lowRes": false
     },
     {
+      "icon": "soundcraft",
+      "path": "icons/soundcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 16627,
+      "sha256": "fd6fa6a938fb734990218e23523354762b601c3f06a9b93e77a5efbdae2b0fe6",
+      "lowRes": false
+    },
+    {
       "icon": "standardnotes",
       "path": "icons/standardnotes.png",
       "platforms": [
@@ -708,6 +967,19 @@
       "lowRes": false
     },
     {
+      "icon": "texturecraft",
+      "path": "icons/texturecraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 44982,
+      "sha256": "757f858b26897cb0e9f0c8cd43db9ade9664dd6199bd190d1af406839769c71f",
+      "lowRes": false
+    },
+    {
       "icon": "thunderbird",
       "path": "icons/thunderbird.png",
       "platforms": [
@@ -729,6 +1001,19 @@
       "height": 128,
       "bytes": 3282,
       "sha256": "2d78b658658b8b28701cacabff9e0fe1972d9491603b66b13ca91b95037ab84f",
+      "lowRes": false
+    },
+    {
+      "icon": "vectorcraft",
+      "path": "icons/vectorcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 56885,
+      "sha256": "440a9a0d31ea3e098a6bd2806046ea936005a008742e4cc97c0adba2574a0825",
       "lowRes": false
     },
     {
@@ -778,6 +1063,19 @@
       "bytes": 1882,
       "sha256": "ded474bee4632ad63626e3c6eb08d8b0a993bb98fb0a1439dd592c2583acd0cc",
       "lowRes": true
+    },
+    {
+      "icon": "wordcraft",
+      "path": "icons/wordcraft.png",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 6388,
+      "sha256": "7c1791408282d01e8c5d0cb1f4080971eaa412c60518694a1cec1e60b23c7406",
+      "lowRes": false
     },
     {
       "icon": "zed",

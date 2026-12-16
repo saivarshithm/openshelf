@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "id": "windows/signal",
   "platform": "windows",
   "icon": "signal",
@@ -91,11 +91,11 @@
       "apiUrl": "api/v1/apps/windows/element.json"
     },
     {
-      "id": "windows/obs",
-      "name": "OBS Studio",
-      "category": "Media",
-      "profileUrl": "windows/obs.html",
-      "apiUrl": "api/v1/apps/windows/obs.json"
+      "id": "windows/flectar",
+      "name": "Flectar Mail",
+      "category": "Communication",
+      "profileUrl": "windows/flectar.html",
+      "apiUrl": "api/v1/apps/windows/flectar.json"
     }
   ],
   "alsoOn": []

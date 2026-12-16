@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/pdfcraft",
+  "platform": "macos",
+  "icon": "pdfcraft",
+  "name": "PdfCraft",
+  "category": "Productivity",
+  "description": "Read, inspect, annotate and organize PDF documents with fast native rendering.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/pdfcraft",
+  "source": "https://github.com/storytold/pdfcraft",
+  "download": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg",
+  "label": "DMG",
+  "version": "0.23.2",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/pdfcraft.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 52771,
+    "sha256": "47094c09fb77eb35d465eee46445626a4d78c7ef50629cc7d04a602de3e144e9"
+  },
+  "preview": "https://getartcraft.com/images/apps/pdfcraft/hero.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/pdfcraft/hero.webp",
+    "https://getartcraft.com/images/apps/pdfcraft/organize.webp",
+    "https://getartcraft.com/images/apps/pdfcraft/palette.webp",
+    "https://getartcraft.com/images/apps/pdfcraft/twoup.webp"
+  ],
+  "profileUrl": "macos/pdfcraft.html",
+  "apiUrl": "api/v1/apps/macos/pdfcraft.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.23.2",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/maccy",
+      "name": "Maccy",
+      "category": "Productivity",
+      "profileUrl": "macos/maccy.html",
+      "apiUrl": "api/v1/apps/macos/maccy.json"
+    },
+    {
+      "id": "macos/wordcraft",
+      "name": "WordCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/wordcraft.html",
+      "apiUrl": "api/v1/apps/macos/wordcraft.json"
+    },
+    {
+      "id": "macos/deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/pdfcraft.html",
+      "apiUrl": "api/v1/apps/windows/pdfcraft.json"
+    }
+  ]
+}

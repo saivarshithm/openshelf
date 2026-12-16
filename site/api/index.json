@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "OpenShelf",
   "url": "https://saivarshithm.dev/openshelf/",
-  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "checkedAt": "2026-12-16T13:29:18.447Z",
   "endpoints": {
     "catalog": "api/v1/catalog.json",
     "categories": "api/v1/categories.json",

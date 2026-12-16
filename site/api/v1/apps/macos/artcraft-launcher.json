@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "macos/artcraft-launcher",
+  "platform": "macos",
+  "icon": "artcraft-launcher",
+  "name": "ArtCraft Launcher",
+  "category": "Utilities",
+  "description": "Install, launch and update open-source creative tools in the ArtCraft suite from one place.",
+  "notes": null,
+  "website": "https://getartcraft.com/apps",
+  "source": "https://github.com/storytold/craft-launcher",
+  "download": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-macos-universal.dmg",
+  "label": "DMG",
+  "version": "0.21.0",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/artcraft-launcher.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 4321,
+    "sha256": "2f148a0eeeda241b13d9de0e24dd926515f0d481a90c3f80d85afdeaa38a3593"
+  },
+  "preview": "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-grid-dark.png",
+  "previews": [
+    "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-grid-dark.png",
+    "https://raw.githubusercontent.com/storytold/craft-launcher/main/docs/screenshots/artcraft-launcher-design-list-light.png"
+  ],
+  "profileUrl": "macos/artcraft-launcher.html",
+  "apiUrl": "api/v1/apps/macos/artcraft-launcher.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.21.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/rectangle",
+      "name": "Rectangle",
+      "category": "Utilities",
+      "profileUrl": "macos/rectangle.html",
+      "apiUrl": "api/v1/apps/macos/rectangle.json"
+    },
+    {
+      "id": "macos/stats",
+      "name": "Stats",
+      "category": "Utilities",
+      "profileUrl": "macos/stats.html",
+      "apiUrl": "api/v1/apps/macos/stats.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/artcraft-launcher.html",
+      "apiUrl": "api/v1/apps/windows/artcraft-launcher.json"
+    }
+  ]
+}

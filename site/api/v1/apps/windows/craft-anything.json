@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "id": "windows/craft-anything",
+  "platform": "windows",
+  "icon": "craft-anything",
+  "name": "Craft Anything",
+  "category": "Development",
+  "description": "Create apps, websites and interactive projects inside an open native workbench.",
+  "notes": "App binaries and code are licensed under MIT or Apache-2.0; optional ArtCraft cloud credits are paid separately.",
+  "website": "https://getartcraft.com/apps/craft-anything",
+  "source": "https://github.com/storytold/craft-anything",
+  "download": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-windows-x64.msi",
+  "label": "MSI · x64",
+  "version": "0.7.0",
+  "license": "MIT / Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/craft-anything.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 41035,
+    "sha256": "2e9ac7807d28a03cb95e598c259db6a67217ca28ec52b967fae6a2e4e7710094"
+  },
+  "preview": "https://getartcraft.com/images/apps/craft-anything/workbench.webp",
+  "previews": [
+    "https://getartcraft.com/images/apps/craft-anything/workbench.webp",
+    "https://getartcraft.com/images/apps/craft-anything/make.webp",
+    "https://getartcraft.com/images/apps/craft-anything/project-website.webp",
+    "https://getartcraft.com/images/apps/craft-anything/project-game.webp"
+  ],
+  "profileUrl": "windows/craft-anything.html",
+  "apiUrl": "api/v1/apps/windows/craft-anything.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.7.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/zed",
+      "name": "Zed",
+      "category": "Development",
+      "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json"
+    },
+    {
+      "id": "windows/vscodium",
+      "name": "VSCodium",
+      "category": "Development",
+      "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json"
+    },
+    {
+      "id": "windows/notepad",
+      "name": "Notepad++",
+      "category": "Development",
+      "profileUrl": "windows/notepad.html",
+      "apiUrl": "api/v1/apps/windows/notepad.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/craft-anything.html",
+      "apiUrl": "api/v1/apps/macos/craft-anything.json"
+    }
+  ]
+}
