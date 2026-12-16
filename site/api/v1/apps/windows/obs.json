@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/obs",
+  "platform": "windows",
+  "icon": "obs",
+  "name": "OBS Studio",
+  "category": "Media",
+  "description": "Record your screen or stream live with multiple audio and video sources.",
+  "notes": null,
+  "website": "https://obsproject.com/",
+  "source": "https://github.com/obsproject/obs-studio",
+  "download": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+  "label": "EXE · x64",
+  "version": "33.0.3",
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": true,
+  "logoUrl": "icons/obs.png",
+  "logo": {
+    "width": 96,
+    "height": 96,
+    "bytes": 14348,
+    "sha256": "4f5ccfda11695bfe3a45556387406427de5914c1c41378443899362195b1c7d1"
+  },
+  "preview": "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+  "previews": [
+    "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+    "https://obsproject.com/assets/images/features-new/layouts.png"
+  ],
+  "profileUrl": "windows/obs.html",
+  "apiUrl": "api/v1/apps/windows/obs.json",
+  "repository": {
+    "host": "github",
+    "stars": 81039,
+    "forks": 11598,
+    "openIssues": null,
+    "language": "C",
+    "defaultBranch": null,
+    "created": "2013-10-01T02:40:31Z",
+    "pushed": "2026-12-16T00:43:07Z",
+    "topics": [
+      "c",
+      "c-plus-plus",
+      "directshow",
+      "facebook-live",
+      "ffmpeg",
+      "game-capture",
+      "live-streaming",
+      "screen-capture",
+      "twitch-tv",
+      "video-recording",
+      "youtube-live"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "33.0.3",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/mpv",
+      "name": "mpv",
+      "category": "Media",
+      "profileUrl": "windows/mpv.html",
+      "apiUrl": "api/v1/apps/windows/mpv.json"
+    },
+    {
+      "id": "windows/vlc",
+      "name": "VLC media player",
+      "category": "Media",
+      "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json"
+    },
+    {
+      "id": "windows/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "windows/audacity.html",
+      "apiUrl": "api/v1/apps/windows/audacity.json"
+    }
+  ],
+  "alsoOn": []
+}

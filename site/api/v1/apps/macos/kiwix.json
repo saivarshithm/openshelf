@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "macos/kiwix",
+  "platform": "macos",
+  "icon": "kiwix",
+  "name": "Kiwix",
+  "category": "Education",
+  "description": "Download Wikipedia, textbooks and reference libraries for offline reading.",
+  "notes": null,
+  "website": "https://apple.kiwix.org/",
+  "source": "https://github.com/kiwix/kiwix-apple",
+  "download": "https://apps.apple.com/app/kiwix/id997079563",
+  "label": "App Store",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/kiwix.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1888,
+    "sha256": "4478d59814456d8902fce752a01bed76ec20eb485b459dade64e563e997dd6ce"
+  },
+  "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/4c/db/bd4cdbd2-9aad-f9d5-9920-95a51aa170b8/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.45.57.png/320x480bb.jpg",
+  "previews": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/4c/db/bd4cdbd2-9aad-f9d5-9920-95a51aa170b8/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.45.57.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/b4/10/8fb410a1-ec5b-8ac9-338d-dc5ad7ebf7f9/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.44.32.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/77/1b/9a771b8e-674a-3883-eccb-dc7ccc1d13ad/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.47.49.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/77/43/96774382-a306-785d-ecdf-67496ed379b2/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.48.13.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/6b/3c/e06b3c6b-2bb3-c737-69dc-7254dec31b34/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.46.56.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/8a/ce/ed8ace6d-f2a9-ea5b-8345-462909e05017/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.50.52.png/320x480bb.jpg"
+  ],
+  "profileUrl": "macos/kiwix.html",
+  "apiUrl": "api/v1/apps/macos/kiwix.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": {
+    "rating": 4.2,
+    "ratingCount": 443
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "3.19.0",
+    "latestName": null,
+    "latestDate": "2026-11-22T21:10:57Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "- Updated dependencies\n- Improved content discovery\n- Fix closing active tab on iPad\n- Fix a migration crash\n- Support for iPhone Duo\n- Fix downloads that were cancelled in force quitting the app\n- Fix remaining free-space calculation for downloads\n- Improved visibility of icons in dark mode\n- Localization updates",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/anki",
+      "name": "Anki",
+      "category": "Education",
+      "profileUrl": "macos/anki.html",
+      "apiUrl": "api/v1/apps/macos/anki.json"
+    },
+    {
+      "id": "macos/zotero",
+      "name": "Zotero",
+      "category": "Education",
+      "profileUrl": "macos/zotero.html",
+      "apiUrl": "api/v1/apps/macos/zotero.json"
+    },
+    {
+      "id": "macos/iina",
+      "name": "IINA",
+      "category": "Media",
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/kiwix.html",
+      "apiUrl": "api/v1/apps/ios/kiwix.json"
+    },
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/kiwix.html",
+      "apiUrl": "api/v1/apps/android/kiwix.json"
+    }
+  ]
+}

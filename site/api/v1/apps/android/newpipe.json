@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "android/newpipe",
+  "platform": "android",
+  "icon": "newpipe",
+  "name": "NewPipe",
+  "category": "Media",
+  "description": "Play videos in the background and keep channel subscriptions on your device.",
+  "notes": null,
+  "website": "https://newpipe.net/",
+  "source": "https://github.com/TeamNewPipe/NewPipe",
+  "download": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
+  "label": "APK",
+  "version": "0.29.3",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/newpipe.png",
+  "logo": {
+    "width": 64,
+    "height": 64,
+    "bytes": 2263,
+    "sha256": "1eeb121ff39aa1f03ea4f40fd677d780152c380120730881ea5ca7f0c95d8994"
+  },
+  "preview": "https://raw.githubusercontent.com/TeamNewPipe/NewPipe/dev/fastlane/metadata/android/en-US/images/phoneScreenshots/00.png",
+  "previews": [
+    "https://raw.githubusercontent.com/TeamNewPipe/NewPipe/dev/fastlane/metadata/android/en-US/images/phoneScreenshots/00.png",
+    "https://newpipe.net/img/screenshots/shot_02.png",
+    "https://newpipe.net/img/screenshots/shot_03.png",
+    "https://newpipe.net/img/screenshots/shot_06.png",
+    "https://newpipe.net/img/screenshots/shot_05.png"
+  ],
+  "profileUrl": "android/newpipe.html",
+  "apiUrl": "api/v1/apps/android/newpipe.json",
+  "repository": {
+    "host": "github",
+    "stars": 41458,
+    "forks": 4110,
+    "openIssues": null,
+    "language": "Java",
+    "defaultBranch": null,
+    "created": "2015-09-03T23:39:26Z",
+    "pushed": "2026-12-15T10:43:11Z",
+    "topics": [
+      "4k",
+      "android",
+      "bandcamp",
+      "download-videos",
+      "newpipe",
+      "peertube",
+      "soundcloud",
+      "translation",
+      "video",
+      "watch",
+      "youtube-video"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.29.3",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json"
+    },
+    {
+      "id": "android/antennapod",
+      "name": "AntennaPod",
+      "category": "Media",
+      "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json"
+    },
+    {
+      "id": "android/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    }
+  ],
+  "alsoOn": []
+}

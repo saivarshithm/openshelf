@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/alacritty",
+  "platform": "windows",
+  "icon": "alacritty",
+  "name": "Alacritty",
+  "category": "Development",
+  "description": "Run a command shell in a GPU-accelerated terminal.",
+  "notes": null,
+  "website": "https://alacritty.org/",
+  "source": "https://github.com/alacritty/alacritty",
+  "download": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi",
+  "label": "MSI · x64",
+  "version": "0.17.0",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/alacritty.png",
+  "logo": {
+    "width": 64,
+    "height": 64,
+    "bytes": 3612,
+    "sha256": "60527e638bb4365c2e022ddc4d1296cc870e9ec2c85694dc4bb780cda449e999"
+  },
+  "preview": "https://alacritty.org/alacritty_example.png",
+  "previews": [
+    "https://alacritty.org/alacritty_example.png",
+    "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png"
+  ],
+  "profileUrl": "windows/alacritty.html",
+  "apiUrl": "api/v1/apps/windows/alacritty.json",
+  "repository": {
+    "host": "github",
+    "stars": 66486,
+    "forks": 3737,
+    "openIssues": null,
+    "language": "Rust",
+    "defaultBranch": null,
+    "created": "2016-02-18T05:02:30Z",
+    "pushed": "2026-12-10T19:02:47Z",
+    "topics": [
+      "bsd",
+      "gpu",
+      "linux",
+      "macos",
+      "opengl",
+      "rust",
+      "terminal",
+      "terminal-emulators",
+      "vte",
+      "windows"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.17.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/zed",
+      "name": "Zed",
+      "category": "Development",
+      "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json"
+    },
+    {
+      "id": "windows/vscodium",
+      "name": "VSCodium",
+      "category": "Development",
+      "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json"
+    },
+    {
+      "id": "windows/notepad",
+      "name": "Notepad++",
+      "category": "Development",
+      "profileUrl": "windows/notepad.html",
+      "apiUrl": "api/v1/apps/windows/notepad.json"
+    }
+  ],
+  "alsoOn": []
+}

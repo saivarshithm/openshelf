@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "windows",
   "label": "Windows",
-  "checkedAt": "2026-12-16T10:49:42.448Z",
+  "checkedAt": "2026-12-16T11:59:28.632Z",
   "count": 47,
   "categories": [
     {
@@ -62,6 +62,7 @@
       "name": "OBS Studio",
       "category": "Media",
       "description": "Record your screen or stream live with multiple audio and video sources.",
+      "notes": null,
       "website": "https://obsproject.com/",
       "source": "https://github.com/obsproject/obs-studio",
       "download": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
@@ -81,12 +82,19 @@
         "sha256": "4f5ccfda11695bfe3a45556387406427de5914c1c41378443899362195b1c7d1"
       },
       "preview": "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+      "previews": [
+        "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+        "https://obsproject.com/assets/images/features-new/layouts.png"
+      ],
       "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json",
       "repository": {
         "host": "github",
         "stars": 81039,
         "forks": 11598,
+        "openIssues": null,
         "language": "C",
+        "defaultBranch": null,
         "created": "2013-10-01T02:40:31Z",
         "pushed": "2026-12-16T00:43:07Z",
         "topics": [
@@ -104,10 +112,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "33.0.3",
-        "latestTag": "33.0.3",
-        "latestDate": "2026-11-22T02:06:35Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -115,10 +126,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -129,6 +147,7 @@
       "name": "ShareX",
       "category": "Utilities",
       "description": "Capture screenshots, annotate them and record short GIFs.",
+      "notes": null,
       "website": "https://getsharex.com/",
       "source": "https://github.com/ShareX/ShareX",
       "download": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
@@ -148,12 +167,19 @@
         "sha256": "d3cf84fa09f51767142e2ed9a6335f4a930124009b1d4cae0ce502f3f39d266d"
       },
       "preview": "https://getsharex.com/img/ShareX_Screenshot.png",
+      "previews": [
+        "https://getsharex.com/img/ShareX_Screenshot.png",
+        "https://getsharex.com/img/ShareX_Card_Large.png"
+      ],
       "profileUrl": "windows/sharex.html",
+      "apiUrl": "api/v1/apps/windows/sharex.json",
       "repository": {
         "host": "github",
         "stars": 42307,
         "forks": 4163,
+        "openIssues": null,
         "language": "C#",
+        "defaultBranch": null,
         "created": "2013-10-08T23:32:10Z",
         "pushed": "2026-12-12T06:26:52Z",
         "topics": [
@@ -180,10 +206,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "22.5.0",
-        "latestTag": "v22.5.0",
-        "latestDate": "2026-11-26T18:27:47Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -191,10 +220,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -205,6 +238,7 @@
       "name": "Zed",
       "category": "Development",
       "description": "Edit code with teammates in a shared workspace.",
+      "notes": null,
       "website": "https://zed.dev/download",
       "source": "https://github.com/zed-industries/zed",
       "download": "https://zed.dev/download",
@@ -224,12 +258,20 @@
         "sha256": "383902e9d4b73f63d63fa460f1958b77569d54b3cfec28d6737f100bf95ffbdb"
       },
       "preview": "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png",
+      "previews": [
+        "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png",
+        "https://zed.dev/img/og-download.webp",
+        "https://raw.githubusercontent.com/zed-industries/zed/HEAD/assets/readme/screenshot.png"
+      ],
       "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json",
       "repository": {
         "host": "github",
         "stars": 97004,
         "forks": 12155,
+        "openIssues": null,
         "language": "Rust",
+        "defaultBranch": null,
         "created": "2021-02-20T03:01:06Z",
         "pushed": "2026-12-16T02:51:51Z",
         "topics": [
@@ -240,10 +282,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -251,7 +296,12 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -265,6 +315,7 @@
       "name": "LibreOffice",
       "category": "Productivity",
       "description": "Write documents, build spreadsheets and create presentations offline.",
+      "notes": null,
       "website": "https://www.libreoffice.org/",
       "source": "https://github.com/LibreOffice/core",
       "download": "https://www.libreoffice.org/download/download-libreoffice/",
@@ -284,12 +335,22 @@
         "sha256": "6bae3ab1352d722e5833fae1e33bdcc817d3d1d04eab4cf5aac05d5de4829027"
       },
       "preview": "https://www.libreoffice.org/media/screenshot_writer.png",
+      "previews": [
+        "https://www.libreoffice.org/media/screenshot_writer.png",
+        "https://www.libreoffice.org/media/screenshot_writer_hero.png",
+        "https://www.libreoffice.org/media/screenshot_calc.png",
+        "https://www.libreoffice.org/media/screenshot_impress.png",
+        "https://www.libreoffice.org/media/screenshot_draw.png"
+      ],
       "profileUrl": "windows/libreoffice.html",
+      "apiUrl": "api/v1/apps/windows/libreoffice.json",
       "repository": {
         "host": "github",
         "stars": 4793,
         "forks": 1053,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2013-10-31T15:46:52Z",
         "pushed": "2026-12-16T10:15:23Z",
         "topics": [
@@ -298,10 +359,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -309,10 +373,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -323,6 +394,7 @@
       "name": "mpv",
       "category": "Media",
       "description": "Play videos with custom keyboard shortcuts and subtitle settings.",
+      "notes": null,
       "website": "https://mpv.io/installation/",
       "source": "https://github.com/mpv-player/mpv",
       "download": "https://mpv.io/installation/",
@@ -342,12 +414,18 @@
         "sha256": "a7058267de1657f7654d6e8db8e0f3b673263d7ab1d68dde2ada7c5245852631"
       },
       "preview": "https://mpv.io/images/mpv-screenshot-0935decb.png",
+      "previews": [
+        "https://mpv.io/images/mpv-screenshot-0935decb.png"
+      ],
       "profileUrl": "windows/mpv.html",
+      "apiUrl": "api/v1/apps/windows/mpv.json",
       "repository": {
         "host": "github",
         "stars": 38614,
         "forks": 3751,
+        "openIssues": null,
         "language": "C",
+        "defaultBranch": null,
         "created": "2012-10-13T08:08:44Z",
         "pushed": "2026-12-15T19:00:54Z",
         "topics": [
@@ -361,10 +439,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -372,7 +453,10 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -386,6 +470,7 @@
       "name": "VSCodium",
       "category": "Development",
       "description": "Write and debug code in a community build of the VS Code editor.",
+      "notes": null,
       "website": "https://vscodium.com/",
       "source": "https://github.com/VSCodium/vscodium",
       "download": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
@@ -405,12 +490,18 @@
         "sha256": "8422767d121a2ec3d002c7eec8918183b78db52dc35c8386968a9d2daf26286d"
       },
       "preview": "https://vscodium.com/img/vscodium.png",
+      "previews": [
+        "https://vscodium.com/img/vscodium.png"
+      ],
       "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json",
       "repository": {
         "host": "github",
         "stars": 34530,
         "forks": 1964,
+        "openIssues": null,
         "language": "Shell",
+        "defaultBranch": null,
         "created": "2018-08-13T14:26:58Z",
         "pushed": "2026-12-05T16:36:18Z",
         "topics": [
@@ -422,10 +513,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "1.143.17232",
-        "latestTag": "1.143.17232",
-        "latestDate": "2026-10-28T08:54:31Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -433,10 +527,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -447,6 +545,7 @@
       "name": "Firefox",
       "category": "Browsers",
       "description": "Browse the web with tracker blocking, extensions and synced tabs.",
+      "notes": null,
       "website": "https://www.firefox.com/",
       "source": "https://github.com/mozilla-firefox/firefox",
       "download": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US",
@@ -466,21 +565,34 @@
         "sha256": "745b5c9f538e9fff2bfe259b4d0e89d60c9d19ed9f422b4076b8fd0fa3959df5"
       },
       "preview": "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg",
+      "previews": [
+        "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg",
+        "https://www.firefox.com/media/img/firefox/flare/og.4d50d9b1674b.png",
+        "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Light_j5USjiV.width-400.webp",
+        "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Dark.width-400.webp",
+        "https://www.firefox.com/media/cms/images/Mac_-_3_-_Desktop_-_Light.width-400.webp"
+      ],
       "profileUrl": "windows/firefox.html",
+      "apiUrl": "api/v1/apps/windows/firefox.json",
       "repository": {
         "host": "github",
         "stars": 14154,
         "forks": 1931,
+        "openIssues": null,
         "language": "JavaScript",
+        "defaultBranch": null,
         "created": "2024-07-30T01:51:51Z",
         "pushed": "2026-12-16T10:48:54Z",
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -488,10 +600,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -502,6 +621,7 @@
       "name": "VLC media player",
       "category": "Media",
       "description": "Play videos, music and DVDs without hunting for extra codecs.",
+      "notes": null,
       "website": "https://www.videolan.org/vlc/",
       "source": "https://github.com/videolan/vlc",
       "download": "https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
@@ -521,12 +641,22 @@
         "sha256": "24e829d7fd98b0a6f2a44a3e08bcf2c0c3f44b81fa536309025cd660415fbb78"
       },
       "preview": "https://images.videolan.org/vlc/screenshots/3.0.0/3.0.17-windows11-fitted.jpg",
+      "previews": [
+        "https://images.videolan.org/vlc/screenshots/3.0.0/3.0.17-windows11-fitted.jpg",
+        "https://images.videolan.org/vlc/screenshots/android/playback-medium.jpg",
+        "https://images.videolan.org/images/screenshots/skins.png",
+        "https://images.videolan.org/vlc/screenshots/1.0.0/tm_VLC_Gnome.jpg",
+        "https://images.videolan.org/vlc/screenshots/1.0.0/tm_vlc_101_w7_2.jpg"
+      ],
       "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json",
       "repository": {
         "host": "github",
         "stars": 20854,
         "forks": 6522,
+        "openIssues": null,
         "language": "C",
+        "defaultBranch": null,
         "created": "2012-01-29T19:30:36Z",
         "pushed": "2026-12-16T08:51:43Z",
         "topics": [
@@ -540,10 +670,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "3.0.24",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -551,10 +684,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -565,6 +705,7 @@
       "name": "7-Zip",
       "category": "Utilities",
       "description": "Compress files and unpack ZIP, RAR and 7z archives.",
+      "notes": null,
       "website": "https://www.7-zip.org/",
       "source": "https://github.com/ip7z/7zip",
       "download": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
@@ -584,21 +725,28 @@
         "sha256": "83337e7224788c201b6813e4bc64bd6686b170521afd20fa81213e13d6bf9a6b"
       },
       "preview": null,
+      "previews": [],
       "profileUrl": "windows/7zip.html",
+      "apiUrl": "api/v1/apps/windows/7zip.json",
       "repository": {
         "host": "github",
         "stars": 4826,
         "forks": 543,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2022-03-05T12:25:21Z",
         "pushed": "2026-11-07T11:22:53Z",
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "26.06",
-        "latestTag": "26.06",
-        "latestDate": "2026-11-07T11:45:33Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -608,7 +756,7 @@
           "source": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -619,6 +767,7 @@
       "name": "Blender",
       "category": "Design & 3D",
       "description": "Model 3D objects, animate characters and render scenes.",
+      "notes": null,
       "website": "https://www.blender.org/",
       "source": "https://github.com/blender/blender",
       "download": "https://www.blender.org/download/",
@@ -638,12 +787,18 @@
         "sha256": "39b32f2d40451eb40890d79b505c389e8ba63c17be0205d85983fa2e915c4636"
       },
       "preview": "https://code.blender.org/wp-content/uploads/2018/12/springrg.jpg",
+      "previews": [
+        "https://code.blender.org/wp-content/uploads/2018/12/springrg.jpg"
+      ],
       "profileUrl": "windows/blender.html",
+      "apiUrl": "api/v1/apps/windows/blender.json",
       "repository": {
         "host": "github",
         "stars": 23755,
         "forks": 3908,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2019-10-09T12:47:28Z",
         "pushed": "2026-12-16T10:15:50Z",
         "topics": [
@@ -656,10 +811,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -667,10 +825,13 @@
           "website": 403,
           "download": 403,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": [
           "Publisher blocked automated checks (403)"
         ]
@@ -683,6 +844,7 @@
       "name": "KeePassXC",
       "category": "Security",
       "description": "Keep passwords in an encrypted vault on your own device.",
+      "notes": null,
       "website": "https://keepassxc.org/",
       "source": "https://github.com/keepassxreboot/keepassxc",
       "download": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
@@ -702,12 +864,19 @@
         "sha256": "6454781e6cb313ca437ee59ad7435c9f359605094edeeb5f63a32ccffc725a93"
       },
       "preview": "https://keepassxc.org/assets/img/screenshots/thumbs/welcome_screen.png",
+      "previews": [
+        "https://keepassxc.org/assets/img/screenshots/thumbs/welcome_screen.png",
+        "https://keepassxc.org//assets/img/anssi-cspn-security-visa.png"
+      ],
       "profileUrl": "windows/keepassxc.html",
+      "apiUrl": "api/v1/apps/windows/keepassxc.json",
       "repository": {
         "host": "github",
         "stars": 30641,
         "forks": 2150,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2016-02-28T15:52:40Z",
         "pushed": "2026-12-15T23:25:27Z",
         "topics": [
@@ -726,10 +895,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "2.8.0",
-        "latestTag": "2.8.0",
-        "latestDate": "2026-10-21T21:57:23Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -737,10 +909,15 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -751,6 +928,7 @@
       "name": "GIMP",
       "category": "Graphics",
       "description": "Retouch photos, remove backgrounds and combine images in layers.",
+      "notes": null,
       "website": "https://www.gimp.org/",
       "source": "https://github.com/GNOME/gimp",
       "download": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
@@ -770,21 +948,31 @@
         "sha256": "a23e34d0078e57f1f397750d85ed064779a9d7c0cae4d133555f724a5ad32125"
       },
       "preview": "https://www.gimp.org/release-notes/images/3.0-nde-example.jpg",
+      "previews": [
+        "https://www.gimp.org/release-notes/images/3.0-nde-example.jpg",
+        "https://www.gimp.org/images/frontpage/wilber-big.png"
+      ],
       "profileUrl": "windows/gimp.html",
+      "apiUrl": "api/v1/apps/windows/gimp.json",
       "repository": {
         "host": "github",
         "stars": 6667,
         "forks": 939,
+        "openIssues": null,
         "language": "C",
+        "defaultBranch": null,
         "created": "2012-06-03T13:37:45Z",
         "pushed": "2026-12-16T08:03:57Z",
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "3.2.8",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -792,10 +980,16 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -806,6 +1000,7 @@
       "name": "Notepad++",
       "category": "Development",
       "description": "Edit text and source code with tabs, syntax highlighting and regular expressions.",
+      "notes": null,
       "website": "https://notepad-plus-plus.org/",
       "source": "https://github.com/notepad-plus-plus/notepad-plus-plus",
       "download": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
@@ -824,13 +1019,19 @@
         "bytes": 7954,
         "sha256": "431a96f9e0a7bffd0a65c52dddd4210bbd70a9dcc2fc9211fbe621600543168f"
       },
-      "preview": null,
+      "preview": "https://notepad-plus-plus.org/assets/images/notepad4ever.png",
+      "previews": [
+        "https://notepad-plus-plus.org/assets/images/notepad4ever.png"
+      ],
       "profileUrl": "windows/notepad.html",
+      "apiUrl": "api/v1/apps/windows/notepad.json",
       "repository": {
         "host": "github",
         "stars": 30165,
         "forks": 5478,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2015-03-28T00:05:08Z",
         "pushed": "2026-12-15T03:43:36Z",
         "topics": [
@@ -841,20 +1042,27 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "8.9.9.1",
-        "latestTag": "v8.9.9.1",
-        "latestDate": "2026-11-12T01:22:26Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
           "download": 200,
-          "source": 200
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -865,6 +1073,7 @@
       "name": "LocalSend",
       "category": "Files",
       "description": "Send files between nearby phones and computers over Wi-Fi.",
+      "notes": null,
       "website": "https://localsend.org/",
       "source": "https://github.com/localsend/localsend",
       "download": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
@@ -884,12 +1093,19 @@
         "sha256": "189f97f0f346d64aaa4c28ed9dae200170208a2793b87f501cd1f6fc95bbc087"
       },
       "preview": "https://localsend.org/img/hero-desktop.webp",
+      "previews": [
+        "https://localsend.org/img/hero-desktop.webp",
+        "https://localsend.org/img/hero-mobile.webp"
+      ],
       "profileUrl": "windows/localsend.html",
+      "apiUrl": "api/v1/apps/windows/localsend.json",
       "repository": {
         "host": "github",
         "stars": 104244,
         "forks": 6080,
+        "openIssues": null,
         "language": "Dart",
+        "defaultBranch": null,
         "created": "2022-12-16T00:46:07Z",
         "pushed": "2026-12-14T16:11:33Z",
         "topics": [
@@ -900,10 +1116,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "1.19.1",
-        "latestTag": "v1.19.1",
-        "latestDate": "2026-12-12T13:22:09Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -911,10 +1130,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -925,6 +1148,7 @@
       "name": "Audacity",
       "category": "Media",
       "description": "Record a podcast, trim audio and clean up background noise.",
+      "notes": null,
       "website": "https://www.audacityteam.org/",
       "source": "https://github.com/audacity/audacity",
       "download": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
@@ -944,12 +1168,21 @@
         "sha256": "98204654cea8493ac2fee5f13a9683979a7e6818f47e0d0be3ec5559fa24a176"
       },
       "preview": "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp",
+      "previews": [
+        "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp",
+        "https://www.audacityteam.org/_astro/hero-surface-studio-darkened.Bg6vZ4zE_Z1E7Af.webp",
+        "https://www.audacityteam.org/_astro/release-video-thumb.DjjObcFH.webp",
+        "https://www.audacityteam.org/og-image.png"
+      ],
       "profileUrl": "windows/audacity.html",
+      "apiUrl": "api/v1/apps/windows/audacity.json",
       "repository": {
         "host": "github",
         "stars": 19352,
         "forks": 2786,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2015-03-26T10:46:17Z",
         "pushed": "2026-12-16T09:33:51Z",
         "topics": [
@@ -963,10 +1196,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "4.0.2",
-        "latestTag": "Audacity-4.0.2",
-        "latestDate": "2026-11-02T10:01:34Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -974,10 +1210,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -988,6 +1231,7 @@
       "name": "PowerToys",
       "category": "Utilities",
       "description": "Arrange windows in custom layouts and rename files in batches.",
+      "notes": null,
       "website": "https://learn.microsoft.com/en-us/windows/powertoys/",
       "source": "https://github.com/microsoft/PowerToys",
       "download": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe",
@@ -1007,12 +1251,22 @@
         "sha256": "5c59f98a5710a1dc44124af21e06ce4d83ecb07f18b48f300d7622895aaa8a03"
       },
       "preview": "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/readme/pt-hero.dark.png",
+      "previews": [
+        "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/readme/pt-hero.dark.png",
+        "https://learn.microsoft.com/en-us/windows/powertoys/images/index/header.png",
+        "https://learn.microsoft.com/en-us/windows/powertoys/images/quick-accent/keyboard-accent.png",
+        "https://learn.microsoft.com/en-us/windows/powertoys/images/registry-preview/registrypreview.png",
+        "https://learn.microsoft.com/en-us/windows/powertoys/images/screen-ruler/screen-ruler.png"
+      ],
       "profileUrl": "windows/powertoys.html",
+      "apiUrl": "api/v1/apps/windows/powertoys.json",
       "repository": {
         "host": "github",
         "stars": 142385,
         "forks": 8776,
+        "openIssues": null,
         "language": "C",
+        "defaultBranch": null,
         "created": "2019-05-01T17:44:02Z",
         "pushed": "2026-12-16T08:52:48Z",
         "topics": [
@@ -1031,10 +1285,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "0.102.3290",
-        "latestTag": "v0.102.3290",
-        "latestDate": "2026-12-01T04:59:17Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1042,10 +1299,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1056,6 +1320,7 @@
       "name": "Joplin",
       "category": "Productivity",
       "description": "Organize Markdown notes, to-do lists and attachments in notebooks.",
+      "notes": null,
       "website": "https://joplinapp.org/",
       "source": "https://github.com/laurent22/joplin",
       "download": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe",
@@ -1075,12 +1340,19 @@
         "sha256": "73a99920dfe68e646f9ba4fedfc2ab55cfdbc6943a6ad90aa27748d678684f7a"
       },
       "preview": "https://joplinapp.org/images/home-top-img-2x.png",
+      "previews": [
+        "https://joplinapp.org/images/home-top-img-2x.png",
+        "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png"
+      ],
       "profileUrl": "windows/joplin.html",
+      "apiUrl": "api/v1/apps/windows/joplin.json",
       "repository": {
         "host": "github",
         "stars": 57640,
         "forks": 6546,
+        "openIssues": null,
         "language": "TypeScript",
+        "defaultBranch": null,
         "created": "2017-01-16T21:49:41Z",
         "pushed": "2026-12-15T18:58:07Z",
         "topics": [
@@ -1105,10 +1377,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "3.7.24",
-        "latestTag": "v3.7.24",
-        "latestDate": "2026-11-19T17:20:16Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1116,10 +1391,15 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1130,6 +1410,7 @@
       "name": "Krita",
       "category": "Graphics",
       "description": "Sketch and paint with customizable brushes and drawing tablet support.",
+      "notes": null,
       "website": "https://krita.org/en/",
       "source": "https://github.com/KDE/krita",
       "download": "https://krita.org/en/download/",
@@ -1149,21 +1430,30 @@
         "sha256": "398847476f62a263ab6bd84632d1ab2afbe8b86a2894f063d355a5a15b559792"
       },
       "preview": "https://krita.org/images/pages/application-screenshot.webp",
+      "previews": [
+        "https://krita.org/images/pages/application-screenshot.webp"
+      ],
       "profileUrl": "windows/krita.html",
+      "apiUrl": "api/v1/apps/windows/krita.json",
       "repository": {
         "host": "github",
         "stars": 10963,
         "forks": 955,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2015-10-09T19:24:19Z",
         "pushed": "2026-12-16T02:17:30Z",
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1171,10 +1461,13 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1185,6 +1478,7 @@
       "name": "Thunderbird",
       "category": "Communication",
       "description": "Manage email accounts, calendars and contacts in one place.",
+      "notes": null,
       "website": "https://www.thunderbird.net/",
       "source": "https://searchfox.org/comm-central/source/",
       "download": "https://download.mozilla.org/?product=thunderbird-latest-SSL&os=win64&lang=en-US",
@@ -1204,21 +1498,33 @@
         "sha256": "9e10b755be7a7f7da545e4e177fd7c0f10e6185fc25a14509c3ff49c1ee61c45"
       },
       "preview": "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.webp",
+      "previews": [
+        "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.webp",
+        "https://www.thunderbird.net/media/img/thunderbird/new/screens/laptop-bg.png",
+        "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.png",
+        "https://www.thunderbird.net/media/img/thunderbird/new/screens/calendar-screen.png"
+      ],
       "profileUrl": "windows/thunderbird.html",
+      "apiUrl": "api/v1/apps/windows/thunderbird.json",
       "repository": {
         "host": "other",
         "stars": null,
         "forks": null,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": null,
         "pushed": null,
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1226,7 +1532,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": null,
@@ -1240,6 +1553,7 @@
       "name": "HandBrake",
       "category": "Media",
       "description": "Convert videos to smaller files and add subtitles.",
+      "notes": null,
       "website": "https://handbrake.fr/",
       "source": "https://github.com/HandBrake/HandBrake",
       "download": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
@@ -1259,12 +1573,20 @@
         "sha256": "9cdeb3f66e0c0511e9886c9bb2745c37b6262df023005d4771f1eeefa4dd46e5"
       },
       "preview": "https://handbrake.fr/img/slides/slide1_mac.png",
+      "previews": [
+        "https://handbrake.fr/img/slides/slide1_mac.png",
+        "https://handbrake.fr/img/slides/slide2_mac.png",
+        "https://handbrake.fr/img/slides/slide3_mac.png"
+      ],
       "profileUrl": "windows/handbrake.html",
+      "apiUrl": "api/v1/apps/windows/handbrake.json",
       "repository": {
         "host": "github",
         "stars": 25406,
         "forks": 1791,
+        "openIssues": null,
         "language": "C",
+        "defaultBranch": null,
         "created": "2015-08-22T16:32:28Z",
         "pushed": "2026-12-16T10:47:58Z",
         "topics": [
@@ -1274,10 +1596,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "1.11.2",
-        "latestTag": "1.11.2",
-        "latestDate": "2026-06-07T19:08:25Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1285,10 +1610,15 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1299,6 +1629,7 @@
       "name": "SumatraPDF",
       "category": "Productivity",
       "description": "Read PDFs, ebooks and comics in a lightweight viewer.",
+      "notes": null,
       "website": "https://www.sumatrapdfreader.org/free-pdf-reader",
       "source": "https://github.com/sumatrapdfreader/sumatrapdf",
       "download": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
@@ -1318,12 +1649,22 @@
         "sha256": "a85d38dab2b178fab12d7597ffc85aa5746fc0d3aab8197eb81d0c3683fd566b"
       },
       "preview": "https://files.sumatrapdfreader.org/assets/sumatrapdf/home-page-193b.png",
+      "previews": [
+        "https://files.sumatrapdfreader.org/assets/sumatrapdf/home-page-193b.png",
+        "https://files.sumatrapdfreader.org/assets/sumatrapdf/home-page-thumb-abae.png",
+        "https://files.sumatrapdfreader.org/assets/sumatrapdf/pdf-tabs-bookmarks-thumb-93e3.png",
+        "https://files.sumatrapdfreader.org/assets/sumatrapdf/epub-book-thumb-3ee8.png",
+        "https://files.sumatrapdfreader.org/assets/sumatrapdf/file-menu-thumb-acf8.png"
+      ],
       "profileUrl": "windows/sumatra.html",
+      "apiUrl": "api/v1/apps/windows/sumatra.json",
       "repository": {
         "host": "github",
         "stars": 18254,
         "forks": 2133,
+        "openIssues": null,
         "language": "C",
+        "defaultBranch": null,
         "created": "2012-10-02T06:59:55Z",
         "pushed": "2026-12-14T17:54:04Z",
         "topics": [
@@ -1335,10 +1676,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "3.6.1",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1346,10 +1690,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1360,6 +1711,7 @@
       "name": "qBittorrent",
       "category": "Networking",
       "description": "Download and share torrents with bandwidth limits and scheduling.",
+      "notes": null,
       "website": "https://www.qbittorrent.org/",
       "source": "https://github.com/qbittorrent/qBittorrent",
       "download": "https://www.qbittorrent.org/download",
@@ -1379,12 +1731,20 @@
         "sha256": "f22794e2af98cfc41f4503f61898e5fb32ea0d273b8fe14db0b7c07eda1cafdd"
       },
       "preview": "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+      "previews": [
+        "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+        "https://www.qbittorrent.org/img/qb_banner.webp",
+        "https://www.qbittorrent.org/img/QBt-download-150.webp"
+      ],
       "profileUrl": "windows/qbittorrent.html",
+      "apiUrl": "api/v1/apps/windows/qbittorrent.json",
       "repository": {
         "host": "github",
         "stars": 42768,
         "forks": 5173,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2012-02-04T09:37:46Z",
         "pushed": "2026-12-14T14:27:25Z",
         "topics": [
@@ -1397,10 +1757,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1408,10 +1771,15 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1422,6 +1790,7 @@
       "name": "Inkscape",
       "category": "Graphics",
       "description": "Draw scalable illustrations, icons and diagrams in SVG.",
+      "notes": null,
       "website": "https://inkscape.org/",
       "source": "https://gitlab.com/inkscape/inkscape",
       "download": "https://inkscape.org/release/",
@@ -1441,12 +1810,18 @@
         "sha256": "36a9584e95d928a292494efb6717c4f1ef1a9e096abbec1f55418ea52112c6a4"
       },
       "preview": "https://media.inkscape.org/media/resources/thumb/Outline_Overlay_Preview_6QGNTJ9.png",
+      "previews": [
+        "https://media.inkscape.org/media/resources/thumb/Outline_Overlay_Preview_6QGNTJ9.png"
+      ],
       "profileUrl": "windows/inkscape.html",
+      "apiUrl": "api/v1/apps/windows/inkscape.json",
       "repository": {
         "host": "gitlab",
         "stars": 4035,
         "forks": 2082,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": "2017-06-09T14:16:35.615Z",
         "pushed": "2026-12-16T06:10:30.805Z",
         "topics": [
@@ -1459,23 +1834,29 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "INKSCAPE_1_4",
+        "latestName": null,
+        "latestDate": "2024-10-12T22:00:00.000Z",
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
         "http": {
-          "website": 0,
-          "download": 200,
+          "website": 200,
+          "download": 0,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
         "stale": null,
         "warnings": [
-          "Website unverified"
+          "Download unverified"
         ]
       }
     },
@@ -1486,6 +1867,7 @@
       "name": "digiKam",
       "category": "Graphics",
       "description": "Sort large photo libraries by date, tags and faces.",
+      "notes": null,
       "website": "https://www.digikam.org/",
       "source": "https://invent.kde.org/graphics/digikam",
       "download": "https://www.digikam.org/download/",
@@ -1505,12 +1887,18 @@
         "sha256": "91e33f96d30b153c18a3a010f92776b03e08652b3943029de83497804eaba0aa"
       },
       "preview": "https://www.digikam.org/img/content/main/main.webp",
+      "previews": [
+        "https://www.digikam.org/img/content/main/main.webp"
+      ],
       "profileUrl": "windows/digikam.html",
+      "apiUrl": "api/v1/apps/windows/digikam.json",
       "repository": {
         "host": "gitlab",
         "stars": 33,
         "forks": 145,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": "2019-04-21T09:56:36.188Z",
         "pushed": "2026-12-16T10:04:26.988Z",
         "topics": [
@@ -1518,10 +1906,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1529,7 +1920,10 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
         "stale": null,
@@ -1543,6 +1937,7 @@
       "name": "FreeCAD",
       "category": "Design & 3D",
       "description": "Design precise 3D parts and prepare technical drawings.",
+      "notes": null,
       "website": "https://www.freecad.org/",
       "source": "https://github.com/FreeCAD/FreeCAD",
       "download": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe",
@@ -1562,12 +1957,22 @@
         "sha256": "f5f6e150cb117d12b8da4a5a3e24bc8b34b560fb2e26453a5f64827dfaaf614e"
       },
       "preview": "https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/.github/images/partdesign.jpg",
+      "previews": [
+        "https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/.github/images/partdesign.jpg",
+        "https://www.freecad.org/fc.webp",
+        "https://www.freecad.org/lathe.webp",
+        "https://www.freecad.org/bim.webp",
+        "https://www.freecad.org/sprocket.webp"
+      ],
       "profileUrl": "windows/freecad.html",
+      "apiUrl": "api/v1/apps/windows/freecad.json",
       "repository": {
         "host": "github",
         "stars": 36615,
         "forks": 6608,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2012-09-09T08:25:02Z",
         "pushed": "2026-12-16T00:31:30Z",
         "topics": [
@@ -1590,10 +1995,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "26.3",
-        "latestTag": "26.3",
-        "latestDate": "2026-12-03T15:07:52Z",
+        "latestTag": null,
+        "latestName": null,
+        "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1601,10 +2009,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1615,6 +2030,7 @@
       "name": "Syncthing",
       "category": "Files",
       "description": "Keep folders in sync directly between your devices.",
+      "notes": null,
       "website": "https://syncthing.net/",
       "source": "https://github.com/syncthing/syncthing",
       "download": "https://syncthing.net/downloads/",
@@ -1634,12 +2050,18 @@
         "sha256": "28ea0efc15fd2fa4bbc4416df8152d5ecdc7c41e25fe84ef9469ef25c3032954"
       },
       "preview": "https://docs.syncthing.net/_images/gs1.png",
+      "previews": [
+        "https://docs.syncthing.net/_images/gs1.png"
+      ],
       "profileUrl": "windows/syncthing.html",
+      "apiUrl": "api/v1/apps/windows/syncthing.json",
       "repository": {
         "host": "github",
         "stars": 91750,
         "forks": 5679,
+        "openIssues": null,
         "language": "Go",
+        "defaultBranch": null,
         "created": "2013-11-26T09:48:21Z",
         "pushed": "2026-12-15T01:07:54Z",
         "topics": [
@@ -1650,10 +2072,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1661,10 +2086,13 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1675,6 +2103,7 @@
       "name": "LosslessCut",
       "category": "Media",
       "description": "Trim video clips and join segments without re-encoding the footage.",
+      "notes": null,
       "website": "https://mifi.no/losslesscut/",
       "source": "https://github.com/mifi/lossless-cut",
       "download": "https://mifi.no/losslesscut/",
@@ -1694,12 +2123,22 @@
         "sha256": "1e5a72ed00241bbb3be38c687011ace424666f94fc1c8b91cea244d398419409"
       },
       "preview": "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/poster-1000.jpg",
+      "previews": [
+        "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/poster-1000.jpg",
+        "https://static.mifi.no/media/MbXWWcu1zsMAinf4/1000.jpg",
+        "https://static.mifi.no/media/Pyj2ktQ2cfCZV5Lv/300.jpg",
+        "https://static.mifi.no/media/JsdhNV0HgDGbh8kK/300.jpg",
+        "https://static.mifi.no/media/dA_qOIvwYnjEOOfT/poster-1000.jpg"
+      ],
       "profileUrl": "windows/losslesscut.html",
+      "apiUrl": "api/v1/apps/windows/losslesscut.json",
       "repository": {
         "host": "github",
         "stars": 47146,
         "forks": 2442,
+        "openIssues": null,
         "language": "TypeScript",
+        "defaultBranch": null,
         "created": "2016-10-30T10:49:56Z",
         "pushed": "2026-12-16T09:48:16Z",
         "topics": [
@@ -1716,10 +2155,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1727,10 +2169,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1741,6 +2190,7 @@
       "name": "Brave",
       "category": "Browsers",
       "description": "Browse with built-in controls for ads, trackers and site permissions.",
+      "notes": null,
       "website": "https://brave.com/download/",
       "source": "https://github.com/brave/brave-browser",
       "download": "https://brave.com/download/",
@@ -1760,12 +2210,22 @@
         "sha256": "0d4b6720230009245e68dcecc85ff1e28bdb03e7211c14c91334bb6da153aab8"
       },
       "preview": "https://brave.com/home-assets/images/desktop-brave-allrecipes.png",
+      "previews": [
+        "https://brave.com/home-assets/images/desktop-brave-allrecipes.png",
+        "https://brave.com/download/images/mobile-screenshot-android.png",
+        "https://brave.com/download/images/mobile-screenshot.png",
+        "https://brave.com/download/images/og-image.png",
+        "https://brave.com/static-assets/images/mobile-plank-download-qr.png"
+      ],
       "profileUrl": "windows/brave.html",
+      "apiUrl": "api/v1/apps/windows/brave.json",
       "repository": {
         "host": "github",
         "stars": 24500,
         "forks": 3323,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": "2017-11-09T23:44:38Z",
         "pushed": "2026-12-16T04:57:33Z",
         "topics": [
@@ -1778,10 +2238,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1789,10 +2252,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1803,6 +2273,7 @@
       "name": "Element",
       "category": "Communication",
       "description": "Join Matrix rooms and make group calls from your desktop.",
+      "notes": null,
       "website": "https://element.io/download",
       "source": "https://github.com/element-hq/element-web",
       "download": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe",
@@ -1822,12 +2293,22 @@
         "sha256": "b6a400aa43cce467eed5fba70503bcc2a34f87b918dada5e8c86aea0baedcea8"
       },
       "preview": "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/672265b5ef7ae4699700a4f2_app-desktop-crop.webp",
+      "previews": [
+        "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/672265b5ef7ae4699700a4f2_app-desktop-crop.webp",
+        "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/68ee72d6b3f79f8a8bcf1cb7_element-pro-app.png",
+        "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66321434f6d0130675494cd8_mobile-light.webp",
+        "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66603f672a6ab9f22d544152_cyber-essentials-plus.webp",
+        "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66c31f0d655c34817b90a308_ISOMark_27001-2022.png"
+      ],
       "profileUrl": "windows/element.html",
+      "apiUrl": "api/v1/apps/windows/element.json",
       "repository": {
         "host": "github",
         "stars": 13709,
         "forks": 2867,
+        "openIssues": null,
         "language": "TypeScript",
+        "defaultBranch": null,
         "created": "2015-07-22T05:32:15Z",
         "pushed": "2026-12-16T10:39:38Z",
         "topics": [
@@ -1836,10 +2317,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1847,10 +2331,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -1861,6 +2352,7 @@
       "name": "Signal Desktop",
       "category": "Communication",
       "description": "Link your phone to send private messages and make calls from Windows.",
+      "notes": null,
       "website": "https://signal.org/download/",
       "source": "https://github.com/signalapp/Signal-Desktop",
       "download": "https://signal.org/download/windows/",
@@ -1880,21 +2372,33 @@
         "sha256": "53ee26f9ae0d2d0ffa8c673f62073473871528f3b677b4c3db677f8099346e11"
       },
       "preview": "https://signal.org/assets/images/screenshots/download-desktop-windows.png",
+      "previews": [
+        "https://signal.org/assets/images/screenshots/download-desktop-windows.png",
+        "https://signal.org/assets/images/screenshots/download-mobile.png",
+        "https://signal.org/assets/images/screenshots/download-desktop-mac.png",
+        "https://signal.org/assets/images/og/og-image.png"
+      ],
       "profileUrl": "windows/signal.html",
+      "apiUrl": "api/v1/apps/windows/signal.json",
       "repository": {
         "host": "github",
         "stars": 16797,
         "forks": 3210,
+        "openIssues": null,
         "language": "TypeScript",
+        "defaultBranch": null,
         "created": "2014-02-24T19:53:36Z",
         "pushed": "2026-12-10T22:18:37Z",
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1902,7 +2406,13 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -1916,6 +2426,7 @@
       "name": "DBeaver Community",
       "category": "Development",
       "description": "Explore database tables, write SQL queries and export results.",
+      "notes": null,
       "website": "https://dbeaver.io/download/",
       "source": "https://github.com/dbeaver/dbeaver",
       "download": "https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe",
@@ -1935,12 +2446,19 @@
         "sha256": "987507199f92314786a2f8965b91a2385e3e2457ceb6b627e101b557531046b5"
       },
       "preview": "https://dbeaver.io/product/dbeaver-sql-editor.png",
+      "previews": [
+        "https://dbeaver.io/product/dbeaver-sql-editor.png",
+        "https://dbeaver.io/wp-content/uploads/2015/09/beaver-head.png"
+      ],
       "profileUrl": "windows/dbeaver.html",
+      "apiUrl": "api/v1/apps/windows/dbeaver.json",
       "repository": {
         "host": "github",
         "stars": 52719,
         "forks": 4504,
+        "openIssues": null,
         "language": "Java",
+        "defaultBranch": null,
         "created": "2015-10-21T08:26:28Z",
         "pushed": "2026-12-16T06:32:09Z",
         "topics": [
@@ -1965,10 +2483,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -1976,7 +2497,11 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -1990,6 +2515,7 @@
       "name": "Flameshot",
       "category": "Utilities",
       "description": "Select a screen region and add arrows or blur details before sharing.",
+      "notes": null,
       "website": "https://flameshot.org/",
       "source": "https://github.com/flameshot-org/flameshot",
       "download": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi",
@@ -2009,12 +2535,22 @@
         "sha256": "218c4194e86402aaa356f44a31f3583bf7d34d921a95ad6d8743353ae7958ec8"
       },
       "preview": "https://flameshot.org/img/in-app-screenshot-editing.jpg",
+      "previews": [
+        "https://flameshot.org/img/in-app-screenshot-editing.jpg",
+        "https://flameshot.org/img/flameshot-hero.jpg",
+        "https://flameshot.org/img/customizable-appearance.jpg",
+        "https://flameshot.org/img/simple-and-easy-to-use.jpg",
+        "https://flameshot.org/img/cli.jpg"
+      ],
       "profileUrl": "windows/flameshot.html",
+      "apiUrl": "api/v1/apps/windows/flameshot.json",
       "repository": {
         "host": "github",
         "stars": 31919,
         "forks": 2179,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2017-05-10T19:44:51Z",
         "pushed": "2026-12-14T19:56:05Z",
         "topics": [
@@ -2030,10 +2566,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "15.0.0",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2041,7 +2580,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -2055,6 +2601,7 @@
       "name": "RustDesk",
       "category": "Utilities",
       "description": "Connect to another computer to provide remote support.",
+      "notes": null,
       "website": "https://rustdesk.com/",
       "source": "https://github.com/rustdesk/rustdesk",
       "download": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe",
@@ -2074,12 +2621,22 @@
         "sha256": "a616453569885ec2f1e67ea39e13633d07e9ddb17f78bf5d779d8238990c4b5e"
       },
       "preview": "https://rustdesk.com/main.png",
+      "previews": [
+        "https://rustdesk.com/main.png",
+        "https://rustdesk.com/_astro/unattended-remote-access-wayland-og.BOcMxzVY.webp",
+        "https://rustdesk.com/_astro/rustdesk-vs-screenconnect-og.DvSpcom6.webp",
+        "https://rustdesk.com/_astro/default.BnGe5sEj_Mm9fb.webp",
+        "https://rustdesk.com/remote.jpg"
+      ],
       "profileUrl": "windows/rustdesk.html",
+      "apiUrl": "api/v1/apps/windows/rustdesk.json",
       "repository": {
         "host": "github",
         "stars": 135689,
         "forks": 22341,
+        "openIssues": null,
         "language": "Rust",
+        "defaultBranch": null,
         "created": "2020-09-28T15:36:08Z",
         "pushed": "2026-12-16T07:03:29Z",
         "topics": [
@@ -2105,10 +2662,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "1.5.5",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2116,7 +2676,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -2130,6 +2697,7 @@
       "name": "Standard Notes",
       "category": "Productivity",
       "description": "Keep an encrypted notebook in sync across your devices.",
+      "notes": null,
       "website": "https://standardnotes.com/download",
       "source": "https://github.com/standardnotes/app",
       "download": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win-x64.exe",
@@ -2149,12 +2717,18 @@
         "sha256": "cfe53ea100dc1e470772c1b322414dcf522e7ed1a6fdc0b292add4d31387f6e7"
       },
       "preview": "https://standardnotes.com/static/292c6ba50c69a3ae4f8b1883e7f505f6/1f7f6/vault-wide.jpg",
+      "previews": [
+        "https://standardnotes.com/static/292c6ba50c69a3ae4f8b1883e7f505f6/1f7f6/vault-wide.jpg"
+      ],
       "profileUrl": "windows/standardnotes.html",
+      "apiUrl": "api/v1/apps/windows/standardnotes.json",
       "repository": {
         "host": "github",
         "stars": 6763,
         "forks": 577,
+        "openIssues": null,
         "language": "TypeScript",
+        "defaultBranch": null,
         "created": "2016-12-05T23:31:33Z",
         "pushed": "2026-12-05T04:16:42Z",
         "topics": [
@@ -2169,10 +2743,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "3.203.0",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2180,7 +2757,11 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -2194,6 +2775,7 @@
       "name": "Transmission",
       "category": "Networking",
       "description": "Download torrents and schedule bandwidth limits.",
+      "notes": null,
       "website": "https://transmissionbt.com/download",
       "source": "https://github.com/transmission/transmission",
       "download": "https://transmissionbt.com/download",
@@ -2213,21 +2795,28 @@
         "sha256": "2d78b658658b8b28701cacabff9e0fe1972d9491603b66b13ca91b95037ab84f"
       },
       "preview": null,
+      "previews": [],
       "profileUrl": "windows/transmission.html",
+      "apiUrl": "api/v1/apps/windows/transmission.json",
       "repository": {
         "host": "github",
         "stars": 15563,
         "forks": 1525,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2015-05-05T23:53:02Z",
         "pushed": "2026-12-08T02:57:35Z",
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2250,6 +2839,7 @@
       "name": "calibre",
       "category": "Productivity",
       "description": "Organize an ebook collection, convert formats and send books to a reader.",
+      "notes": null,
       "website": "https://calibre-ebook.com/download_windows",
       "source": "https://github.com/kovidgoyal/calibre",
       "download": "https://calibre-ebook.com/dist/win64",
@@ -2269,12 +2859,19 @@
         "sha256": "5fc00233213a2a2a4037c3da6fe521c7b360bbd6c9b7e9700f67a9c891ff4f65"
       },
       "preview": "https://manual.calibre-ebook.com/_images/search.png",
+      "previews": [
+        "https://manual.calibre-ebook.com/_images/search.png",
+        "https://raw.githubusercontent.com/kovidgoyal/calibre/master/resources/images/lt.png"
+      ],
       "profileUrl": "windows/calibre.html",
+      "apiUrl": "api/v1/apps/windows/calibre.json",
       "repository": {
         "host": "github",
         "stars": 26761,
         "forks": 2804,
+        "openIssues": null,
         "language": "Python",
+        "defaultBranch": null,
         "created": "2013-05-28T10:03:23Z",
         "pushed": "2026-12-15T13:02:36Z",
         "topics": [
@@ -2291,10 +2888,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2302,7 +2902,12 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -2316,6 +2921,7 @@
       "name": "KiCad",
       "category": "Design & 3D",
       "description": "Draw electronic schematics and lay out printed circuit boards.",
+      "notes": null,
       "website": "https://www.kicad.org/download/windows/",
       "source": "https://gitlab.com/kicad/code/kicad",
       "download": "https://kicad-downloads.s3.cern.ch/windows/stable/kicad-10.0.9-x86_64.exe",
@@ -2335,24 +2941,34 @@
         "sha256": "288044ee6e5ab59845109c4f633b804543aa81afe7e5083aaadf4112dfaede6a"
       },
       "preview": "https://www.kicad.org/img/frontpage/kicad_pcbnew_thumb.png",
+      "previews": [
+        "https://www.kicad.org/img/frontpage/kicad_pcbnew_thumb.png",
+        "https://www.kicad.org/img/download/unicamp.png"
+      ],
       "profileUrl": "windows/kicad.html",
+      "apiUrl": "api/v1/apps/windows/kicad.json",
       "repository": {
         "host": "gitlab",
         "stars": 1117,
-        "forks": 1072,
+        "forks": 1071,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": "2019-11-24T04:57:43.034Z",
-        "pushed": "2026-12-16T10:44:57.509Z",
+        "pushed": "2026-12-16T11:50:56.359Z",
         "topics": [
           "C++",
           "kicad"
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "10.0.9",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2360,7 +2976,12 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": null,
@@ -2374,6 +2995,7 @@
       "name": "Insomnia",
       "category": "Development",
       "description": "Build and test API requests in reusable collections.",
+      "notes": null,
       "website": "https://insomnia.rest/download",
       "source": "https://github.com/Kong/insomnia",
       "download": "https://insomnia.rest/download",
@@ -2393,12 +3015,19 @@
         "sha256": "0d2c4ba326f7402406446da659a4db20e462d359ae615745d67db99f860756bb"
       },
       "preview": "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png",
+      "previews": [
+        "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png",
+        "https://insomnia.rest/images/open-graph-insomnia.png"
+      ],
       "profileUrl": "windows/insomnia.html",
+      "apiUrl": "api/v1/apps/windows/insomnia.json",
       "repository": {
         "host": "github",
         "stars": 40227,
         "forks": 2397,
+        "openIssues": null,
         "language": "TypeScript",
+        "defaultBranch": null,
         "created": "2016-04-23T03:54:26Z",
         "pushed": "2026-12-16T08:46:59Z",
         "topics": [
@@ -2415,10 +3044,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2426,7 +3058,11 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -2440,6 +3076,7 @@
       "name": "Kodi",
       "category": "Media",
       "description": "Browse a library of movies, TV shows and music from your couch.",
+      "notes": null,
       "website": "https://kodi.tv/download/windows/",
       "source": "https://github.com/xbmc/xbmc",
       "download": "https://kodi.tv/download/windows/",
@@ -2458,13 +3095,19 @@
         "bytes": 1111,
         "sha256": "1ac3dad3be7ae04ead87cb00a51fd95f4654d38a6d812eb3b6182a66ee5e55be"
       },
-      "preview": null,
+      "preview": "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/banner.png",
+      "previews": [
+        "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/banner.png"
+      ],
       "profileUrl": "windows/kodi.html",
+      "apiUrl": "api/v1/apps/windows/kodi.json",
       "repository": {
         "host": "github",
         "stars": 21629,
         "forks": 6746,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2011-01-03T21:18:51Z",
         "pushed": "2026-12-16T07:11:06Z",
         "topics": [
@@ -2488,17 +3131,24 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 403,
           "download": 403,
-          "source": 200
+          "source": 200,
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -2514,6 +3164,7 @@
       "name": "gPodder",
       "category": "Media",
       "description": "Subscribe to podcasts and download episodes for offline listening.",
+      "notes": null,
       "website": "https://gpodder.github.io/",
       "source": "https://github.com/gpodder/gpodder",
       "download": "https://github.com/gpodder/gpodder/releases/download/3.11.5/windows-gpodder-3.11.5-installer.exe",
@@ -2533,21 +3184,31 @@
         "sha256": "9675243029be2fbb2df34e21054c24b19934e2b11c4573f3a210a14b62a18f8a"
       },
       "preview": "https://gpodder.github.io/assets/screenshot-2022-03-24-crop.png",
+      "previews": [
+        "https://gpodder.github.io/assets/screenshot-2022-03-24-crop.png",
+        "https://gpodder.github.io/gpodder.png"
+      ],
       "profileUrl": "windows/gpodder.html",
+      "apiUrl": "api/v1/apps/windows/gpodder.json",
       "repository": {
         "host": "github",
         "stars": 1459,
         "forks": 225,
+        "openIssues": null,
         "language": "Python",
+        "defaultBranch": null,
         "created": "2011-04-28T20:53:14Z",
         "pushed": "2026-12-15T08:08:41Z",
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "3.11.5",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2555,7 +3216,11 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -2569,6 +3234,7 @@
       "name": "Wireshark",
       "category": "Networking",
       "description": "Inspect network traffic to troubleshoot connection problems.",
+      "notes": null,
       "website": "https://www.wireshark.org/download.html",
       "source": "https://gitlab.com/wireshark/wireshark",
       "download": "https://2.na.dl.wireshark.org/win64/Wireshark-5.0.0-x64.exe",
@@ -2588,14 +3254,22 @@
         "sha256": "ded474bee4632ad63626e3c6eb08d8b0a993bb98fb0a1439dd592c2583acd0cc"
       },
       "preview": "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png",
+      "previews": [
+        "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png",
+        "https://www.wireshark.org/assets/img/og-image.png",
+        "https://www.wireshark.org/_astro/wca.C_vSXqTJ_Z2pt6cI.webp"
+      ],
       "profileUrl": "windows/wireshark.html",
+      "apiUrl": "api/v1/apps/windows/wireshark.json",
       "repository": {
         "host": "gitlab",
         "stars": 1688,
-        "forks": 1899,
+        "forks": 1898,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": "2018-08-10T20:58:07.700Z",
-        "pushed": "2026-12-16T10:32:56.056Z",
+        "pushed": "2026-12-16T11:36:11.162Z",
         "topics": [
           "network analysis",
           "packet capture",
@@ -2606,10 +3280,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "5.0.0",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2617,7 +3294,12 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": null,
@@ -2631,6 +3313,7 @@
       "name": "Alacritty",
       "category": "Development",
       "description": "Run a command shell in a GPU-accelerated terminal.",
+      "notes": null,
       "website": "https://alacritty.org/",
       "source": "https://github.com/alacritty/alacritty",
       "download": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi",
@@ -2650,12 +3333,19 @@
         "sha256": "60527e638bb4365c2e022ddc4d1296cc870e9ec2c85694dc4bb780cda449e999"
       },
       "preview": "https://alacritty.org/alacritty_example.png",
+      "previews": [
+        "https://alacritty.org/alacritty_example.png",
+        "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png"
+      ],
       "profileUrl": "windows/alacritty.html",
+      "apiUrl": "api/v1/apps/windows/alacritty.json",
       "repository": {
         "host": "github",
         "stars": 66486,
         "forks": 3737,
+        "openIssues": null,
         "language": "Rust",
+        "defaultBranch": null,
         "created": "2016-02-18T05:02:30Z",
         "pushed": "2026-12-10T19:02:47Z",
         "topics": [
@@ -2672,10 +3362,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "0.17.0",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2683,7 +3376,11 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -2697,6 +3394,7 @@
       "name": "PowerShell",
       "category": "Development",
       "description": "Automate repetitive Windows tasks with scripts and commands.",
+      "notes": null,
       "website": "https://learn.microsoft.com/powershell/",
       "source": "https://github.com/PowerShell/PowerShell",
       "download": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1.msixbundle",
@@ -2716,12 +3414,20 @@
         "sha256": "1734e52435cf6cdddef2b340039986a8487fdd1ceaed44d1b93b39293e4a9dd4"
       },
       "preview": "https://learn.microsoft.com/en-us/powershell/docs-conceptual/learn/ps101/media/figure1-3.jpg?view=powershell-7.6",
+      "previews": [
+        "https://learn.microsoft.com/en-us/powershell/docs-conceptual/learn/ps101/media/figure1-3.jpg?view=powershell-7.6",
+        "https://learn.microsoft.com/en-us/powershell/media/index/powershellorg.jpg",
+        "https://learn.microsoft.com/en-us/powershell/media/index/psconfeu.jpg"
+      ],
       "profileUrl": "windows/powershell.html",
+      "apiUrl": "api/v1/apps/windows/powershell.json",
       "repository": {
         "host": "github",
         "stars": 56547,
         "forks": 8600,
+        "openIssues": null,
         "language": "C#",
+        "defaultBranch": null,
         "created": "2016-01-13T23:41:35Z",
         "pushed": "2026-12-16T07:32:08Z",
         "topics": [
@@ -2736,10 +3442,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "7.7.1",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2747,7 +3456,13 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -2761,6 +3476,7 @@
       "name": "OpenShot",
       "category": "Media",
       "description": "Arrange video clips, titles and transitions on a timeline.",
+      "notes": null,
       "website": "https://www.openshot.org/download/",
       "source": "https://github.com/OpenShot/openshot-qt",
       "download": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe",
@@ -2780,12 +3496,19 @@
         "sha256": "773cd57097b1b7ceebd6338e5b4be26b64f52c6e714fc19ebd06a4a4d004d836"
       },
       "preview": "https://cdn.openshot.org/images/gallery/color-view-with-lut-720.webp",
+      "previews": [
+        "https://cdn.openshot.org/images/gallery/color-view-with-lut-720.webp",
+        "https://cdn.openshot.org/images/hero/openshot-social-poster.jpg"
+      ],
       "profileUrl": "windows/openshot.html",
+      "apiUrl": "api/v1/apps/windows/openshot.json",
       "repository": {
         "host": "github",
         "stars": 6946,
         "forks": 877,
+        "openIssues": null,
         "language": "Python",
+        "defaultBranch": null,
         "created": "2015-06-01T08:39:27Z",
         "pushed": "2026-12-12T18:51:17Z",
         "topics": [
@@ -2801,10 +3524,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "4.3.0",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2812,7 +3538,11 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -2826,6 +3556,7 @@
       "name": "Anki",
       "category": "Education",
       "description": "Remember facts, languages and exam material with spaced-repetition flashcards.",
+      "notes": null,
       "website": "https://apps.ankiweb.net/",
       "source": "https://github.com/ankitects/anki",
       "download": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi",
@@ -2845,21 +3576,30 @@
         "sha256": "7b71e284900fe5dd9075971625ce94cb63ab6a9f63031bc55271dd2c6228c04c"
       },
       "preview": "https://apps.ankiweb.net/graphics/deck-graphic-light.svg",
+      "previews": [
+        "https://apps.ankiweb.net/graphics/deck-graphic-light.svg"
+      ],
       "profileUrl": "windows/anki.html",
+      "apiUrl": "api/v1/apps/windows/anki.json",
       "repository": {
         "host": "github",
         "stars": null,
         "forks": null,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": null,
         "pushed": null,
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "26.11",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2867,10 +3607,13 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -2881,6 +3624,7 @@
       "name": "Stellarium",
       "category": "Education",
       "description": "Explore stars, constellations and planets in a real-time 3D desktop planetarium.",
+      "notes": null,
       "website": "https://stellarium.org/",
       "source": "https://github.com/Stellarium/stellarium",
       "download": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-win64.exe",
@@ -2900,21 +3644,34 @@
         "sha256": "cea219bd9a50f137c4826d717f4f48871ed04d1503b063670af917e9250ea67a"
       },
       "preview": "https://stellarium.org/img/slideshow/slide-1.jpg",
+      "previews": [
+        "https://stellarium.org/img/slideshow/slide-1.jpg",
+        "https://stellarium.org/img/slideshow/slide-2.jpg",
+        "https://stellarium.org/img/slideshow/slide-3.jpg",
+        "https://stellarium.org/img/slideshow/slide-4.jpg",
+        "https://stellarium.org/img/slideshow/slide-5.jpg"
+      ],
       "profileUrl": "windows/stellarium.html",
+      "apiUrl": "api/v1/apps/windows/stellarium.json",
       "repository": {
         "host": "github",
         "stars": null,
         "forks": null,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": null,
         "pushed": null,
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "26.3",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2922,10 +3679,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -2936,6 +3700,7 @@
       "name": "Zotero",
       "category": "Education",
       "description": "Collect research papers, organize citations and generate bibliographies offline.",
+      "notes": null,
       "website": "https://www.zotero.org/",
       "source": "https://github.com/zotero/zotero",
       "download": "https://www.zotero.org/download/",
@@ -2955,21 +3720,30 @@
         "sha256": "bb5de3785b30de295dba2a171f682d359842c94b826c96cc17930a57b213c905"
       },
       "preview": "https://www.zotero.org/static/images/home/screenshot-7.0.png",
+      "previews": [
+        "https://www.zotero.org/static/images/home/screenshot-7.0.png"
+      ],
       "profileUrl": "windows/zotero.html",
+      "apiUrl": "api/v1/apps/windows/zotero.json",
       "repository": {
         "host": "github",
         "stars": null,
         "forks": null,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": null,
         "pushed": null,
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -2977,10 +3751,13 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     }

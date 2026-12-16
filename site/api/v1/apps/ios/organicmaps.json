@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "ios/organicmaps",
+  "platform": "ios",
+  "icon": "organicmaps",
+  "name": "Organic Maps",
+  "category": "Travel",
+  "description": "Download maps before a trip and get walking, cycling or driving directions offline.",
+  "notes": null,
+  "website": "https://organicmaps.app/",
+  "source": "https://github.com/organicmaps/organicmaps",
+  "download": "https://apps.apple.com/app/id1567437057",
+  "label": "App Store",
+  "version": null,
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/organicmaps.png",
+  "logo": {
+    "width": 48,
+    "height": 48,
+    "bytes": 2714,
+    "sha256": "cbfdd63c2d8b73fbeb94f7e6e1b30b67db7ad5443c62cbdc0f48d435011e9e9a"
+  },
+  "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg",
+  "previews": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/9b/93/be9b93c7-db5d-0ee7-854d-af94e0c4001d/1_APP_IPHONE_67_1_4.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/5f/54/8e5f5412-7ec6-cc13-be14-14ce96c4791a/2_APP_IPHONE_67_2_3.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/f4/41/1ef441bc-4cc2-f2e5-9615-86afc47e367a/3_APP_IPHONE_67_3_3.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/e0/fd/b9e0fd63-d307-cadf-1a64-9b855df8c8a4/4_APP_IPHONE_67_4_3.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/ca/de/77cade0c-8b91-47aa-4cd1-0881917b542b/5_APP_IPHONE_67_5_3.jpg/320x480bb.jpg"
+  ],
+  "profileUrl": "ios/organicmaps.html",
+  "apiUrl": "api/v1/apps/ios/organicmaps.json",
+  "repository": {
+    "host": "github",
+    "stars": 16344,
+    "forks": 1792,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2020-12-27T19:02:26Z",
+    "pushed": "2026-12-16T03:15:41Z",
+    "topics": [
+      "android",
+      "app",
+      "cpp",
+      "cyclists",
+      "hacktoberfest",
+      "hikers",
+      "ios",
+      "java",
+      "maps",
+      "mobile",
+      "mobile-app",
+      "navigation",
+      "objective-c",
+      "offline",
+      "offline-maps",
+      "openstreetmap",
+      "privacy",
+      "routing",
+      "tourists",
+      "travelers"
+    ],
+    "archived": false
+  },
+  "store": {
+    "rating": 4.7,
+    "ratingCount": 4290
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "2026.12.02",
+    "latestName": null,
+    "latestDate": "2026-12-07T15:46:53Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "Tracks & bookmarks\n• NEW! Follow a saved track. Tap “Navigate” and pick your starting point on the map or elevation chart\n• Reverse direction in the planner and see the elevation gain and loss for the section ahead\n• Tap a mapped hiking or cycling route to follow it without saving it first\n• Direction arrows appear only on the selected track or trail\n• Drag along the elevation chart to keep the selected point in v…",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "ios/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "ios/opengym.html",
+      "apiUrl": "api/v1/apps/ios/opengym.json"
+    },
+    {
+      "id": "ios/netnewswire",
+      "name": "NetNewsWire",
+      "category": "News",
+      "profileUrl": "ios/netnewswire.html",
+      "apiUrl": "api/v1/apps/ios/netnewswire.json"
+    },
+    {
+      "id": "ios/wikipedia",
+      "name": "Wikipedia",
+      "category": "Reference",
+      "profileUrl": "ios/wikipedia.html",
+      "apiUrl": "api/v1/apps/ios/wikipedia.json"
+    }
+  ],
+  "alsoOn": []
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "ios/opengym",
+  "platform": "ios",
+  "icon": "opengym",
+  "name": "openGym",
+  "category": "Fitness",
+  "description": "Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.",
+  "notes": null,
+  "website": "https://opengym.ch/",
+  "source": "https://github.com/DuarteSantos8/openGym",
+  "download": "https://apps.apple.com/app/id6822275400",
+  "label": "App Store",
+  "version": null,
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/opengym.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 337,
+    "sha256": "a9f9a4927675688f0fda9d5760d1fba9b8212b43fe83f26c408d844e10986949"
+  },
+  "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/47/17/da47176a-48e9-7c3e-5119-1c820fd8396a/01-circuit-145.png/320x480bb.jpg",
+  "previews": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/47/17/da47176a-48e9-7c3e-5119-1c820fd8396a/01-circuit-145.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/52/6b/f8526ba5-4d52-62df-9025-491516a093a7/02-bands-145.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/1c/a0ae1c5e-64d5-98d0-0d51-7aed4bbf3801/03-coach-145.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/df/fa/17dffac0-4b21-0534-c4c0-ba82183bc7d8/04-routines-145.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/0c/0d/e70c0d28-7347-5865-6f30-ab690873d660/05-share-145.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/73/92/08739238-6d10-4cc6-70d4-e3ded7c98afc/06-library-145.png/320x480bb.jpg"
+  ],
+  "profileUrl": "ios/opengym.html",
+  "apiUrl": "api/v1/apps/ios/opengym.json",
+  "repository": {
+    "host": "github",
+    "stars": 26808,
+    "forks": 3676,
+    "openIssues": null,
+    "language": "JavaScript",
+    "defaultBranch": null,
+    "created": "2026-07-18T20:41:24Z",
+    "pushed": "2026-12-16T04:07:30Z",
+    "topics": [
+      "apple-watch",
+      "bodyweight",
+      "docker",
+      "fitness",
+      "fitness-tracker",
+      "gym",
+      "health",
+      "ios",
+      "mcp",
+      "nodejs",
+      "passkeys",
+      "progressive-web-applications",
+      "pwa",
+      "react",
+      "self-hosted",
+      "self-hosting",
+      "vite",
+      "webauthn",
+      "weightlifting",
+      "workout-tracker"
+    ],
+    "archived": false
+  },
+  "store": {
+    "rating": 5,
+    "ratingCount": 59
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "1.4.7",
+    "latestName": null,
+    "latestDate": "2026-12-14T20:41:14Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "• Training max plans like 5/3/1: a top set, back-off sets and sets to failure, all worked out for you.\n• Workout went off script? At the end, tick what to keep and your routine catches up.\n• One date, several routines. Legs in the morning, a run at night, both on the plan.\n• The new All sets share picture puts every set of your workout on one long image.\n• Forgot to log a workout? Tap any past day and add it there…",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "ios/netnewswire",
+      "name": "NetNewsWire",
+      "category": "News",
+      "profileUrl": "ios/netnewswire.html",
+      "apiUrl": "api/v1/apps/ios/netnewswire.json"
+    },
+    {
+      "id": "ios/wikipedia",
+      "name": "Wikipedia",
+      "category": "Reference",
+      "profileUrl": "ios/wikipedia.html",
+      "apiUrl": "api/v1/apps/ios/wikipedia.json"
+    },
+    {
+      "id": "ios/organicmaps",
+      "name": "Organic Maps",
+      "category": "Travel",
+      "profileUrl": "ios/organicmaps.html",
+      "apiUrl": "api/v1/apps/ios/organicmaps.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "android",
+      "label": "Android",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    }
+  ]
+}

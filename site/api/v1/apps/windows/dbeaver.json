@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/dbeaver",
+  "platform": "windows",
+  "icon": "dbeaver",
+  "name": "DBeaver Community",
+  "category": "Development",
+  "description": "Explore database tables, write SQL queries and export results.",
+  "notes": null,
+  "website": "https://dbeaver.io/download/",
+  "source": "https://github.com/dbeaver/dbeaver",
+  "download": "https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe",
+  "label": "EXE · x64",
+  "version": null,
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/dbeaver.png",
+  "logo": {
+    "width": 32,
+    "height": 32,
+    "bytes": 1511,
+    "sha256": "987507199f92314786a2f8965b91a2385e3e2457ceb6b627e101b557531046b5"
+  },
+  "preview": "https://dbeaver.io/product/dbeaver-sql-editor.png",
+  "previews": [
+    "https://dbeaver.io/product/dbeaver-sql-editor.png",
+    "https://dbeaver.io/wp-content/uploads/2015/09/beaver-head.png"
+  ],
+  "profileUrl": "windows/dbeaver.html",
+  "apiUrl": "api/v1/apps/windows/dbeaver.json",
+  "repository": {
+    "host": "github",
+    "stars": 52719,
+    "forks": 4504,
+    "openIssues": null,
+    "language": "Java",
+    "defaultBranch": null,
+    "created": "2015-10-21T08:26:28Z",
+    "pushed": "2026-12-16T06:32:09Z",
+    "topics": [
+      "ai",
+      "database",
+      "databricks",
+      "db2",
+      "dbeaver",
+      "erd",
+      "gui",
+      "java",
+      "jdbc",
+      "mysql",
+      "nosql",
+      "oracle",
+      "postgresql",
+      "redshift",
+      "snowflake",
+      "sql",
+      "sqlite",
+      "sqlserver"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/zed",
+      "name": "Zed",
+      "category": "Development",
+      "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json"
+    },
+    {
+      "id": "windows/vscodium",
+      "name": "VSCodium",
+      "category": "Development",
+      "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json"
+    },
+    {
+      "id": "windows/notepad",
+      "name": "Notepad++",
+      "category": "Development",
+      "profileUrl": "windows/notepad.html",
+      "apiUrl": "api/v1/apps/windows/notepad.json"
+    }
+  ],
+  "alsoOn": []
+}

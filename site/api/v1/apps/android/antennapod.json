@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "android/antennapod",
+  "platform": "android",
+  "icon": "antennapod",
+  "name": "AntennaPod",
+  "category": "Media",
+  "description": "Queue podcast episodes, adjust playback speed and schedule offline downloads.",
+  "notes": null,
+  "website": "https://antennapod.org/",
+  "source": "https://github.com/AntennaPod/AntennaPod",
+  "download": "https://play.google.com/store/apps/details?id=de.danoeh.antennapod",
+  "label": "Google Play",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/antennapod.png",
+  "logo": {
+    "width": 48,
+    "height": 48,
+    "bytes": 4257,
+    "sha256": "b7b86f10b0d182e293b85973d291263dc1bd68127d2ae912fd67351d8c7dcc19"
+  },
+  "preview": "https://antennapod.org/assets/images/screenshots/en/00.png",
+  "previews": [
+    "https://antennapod.org/assets/images/screenshots/en/00.png",
+    "https://antennapod.org/assets/branding/covers/cover_001.png"
+  ],
+  "profileUrl": "android/antennapod.html",
+  "apiUrl": "api/v1/apps/android/antennapod.json",
+  "repository": {
+    "host": "github",
+    "stars": 8463,
+    "forks": 2020,
+    "openIssues": null,
+    "language": "Java",
+    "defaultBranch": null,
+    "created": "2012-07-31T10:25:08Z",
+    "pushed": "2026-12-14T15:06:28Z",
+    "topics": [
+      "android",
+      "apps",
+      "podcast-manager",
+      "podcasting20"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json"
+    },
+    {
+      "id": "android/newpipe",
+      "name": "NewPipe",
+      "category": "Media",
+      "profileUrl": "android/newpipe.html",
+      "apiUrl": "api/v1/apps/android/newpipe.json"
+    },
+    {
+      "id": "android/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    }
+  ],
+  "alsoOn": []
+}

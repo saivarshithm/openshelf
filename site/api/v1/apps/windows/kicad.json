@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/kicad",
+  "platform": "windows",
+  "icon": "kicad",
+  "name": "KiCad",
+  "category": "Design & 3D",
+  "description": "Draw electronic schematics and lay out printed circuit boards.",
+  "notes": null,
+  "website": "https://www.kicad.org/download/windows/",
+  "source": "https://gitlab.com/kicad/code/kicad",
+  "download": "https://kicad-downloads.s3.cern.ch/windows/stable/kicad-10.0.9-x86_64.exe",
+  "label": "EXE · x64",
+  "version": "10.0.9",
+  "license": "GPL-3.0+",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/kicad.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1527,
+    "sha256": "288044ee6e5ab59845109c4f633b804543aa81afe7e5083aaadf4112dfaede6a"
+  },
+  "preview": "https://www.kicad.org/img/frontpage/kicad_pcbnew_thumb.png",
+  "previews": [
+    "https://www.kicad.org/img/frontpage/kicad_pcbnew_thumb.png",
+    "https://www.kicad.org/img/download/unicamp.png"
+  ],
+  "profileUrl": "windows/kicad.html",
+  "apiUrl": "api/v1/apps/windows/kicad.json",
+  "repository": {
+    "host": "gitlab",
+    "stars": 1117,
+    "forks": 1071,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": "2019-11-24T04:57:43.034Z",
+    "pushed": "2026-12-16T11:50:56.359Z",
+    "topics": [
+      "C++",
+      "kicad"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "10.0.9",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/blender",
+      "name": "Blender",
+      "category": "Design & 3D",
+      "profileUrl": "windows/blender.html",
+      "apiUrl": "api/v1/apps/windows/blender.json"
+    },
+    {
+      "id": "windows/freecad",
+      "name": "FreeCAD",
+      "category": "Design & 3D",
+      "profileUrl": "windows/freecad.html",
+      "apiUrl": "api/v1/apps/windows/freecad.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/transmission",
+  "platform": "windows",
+  "icon": "transmission",
+  "name": "Transmission",
+  "category": "Networking",
+  "description": "Download torrents and schedule bandwidth limits.",
+  "notes": null,
+  "website": "https://transmissionbt.com/download",
+  "source": "https://github.com/transmission/transmission",
+  "download": "https://transmissionbt.com/download",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/transmission.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 3282,
+    "sha256": "2d78b658658b8b28701cacabff9e0fe1972d9491603b66b13ca91b95037ab84f"
+  },
+  "preview": null,
+  "previews": [],
+  "profileUrl": "windows/transmission.html",
+  "apiUrl": "api/v1/apps/windows/transmission.json",
+  "repository": {
+    "host": "github",
+    "stars": 15563,
+    "forks": 1525,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2015-05-05T23:53:02Z",
+    "pushed": "2026-12-08T02:57:35Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 403,
+      "download": 403,
+      "source": 200
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": [
+      "Publisher blocked automated checks (403)"
+    ]
+  },
+  "related": [
+    {
+      "id": "windows/qbittorrent",
+      "name": "qBittorrent",
+      "category": "Networking",
+      "profileUrl": "windows/qbittorrent.html",
+      "apiUrl": "api/v1/apps/windows/qbittorrent.json"
+    },
+    {
+      "id": "windows/wireshark",
+      "name": "Wireshark",
+      "category": "Networking",
+      "profileUrl": "windows/wireshark.html",
+      "apiUrl": "api/v1/apps/windows/wireshark.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}

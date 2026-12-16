@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/zed",
+  "platform": "windows",
+  "icon": "zed",
+  "name": "Zed",
+  "category": "Development",
+  "description": "Edit code with teammates in a shared workspace.",
+  "notes": null,
+  "website": "https://zed.dev/download",
+  "source": "https://github.com/zed-industries/zed",
+  "download": "https://zed.dev/download",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": true,
+  "logoUrl": "icons/zed.png",
+  "logo": {
+    "width": 64,
+    "height": 64,
+    "bytes": 2563,
+    "sha256": "383902e9d4b73f63d63fa460f1958b77569d54b3cfec28d6737f100bf95ffbdb"
+  },
+  "preview": "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png",
+  "previews": [
+    "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png",
+    "https://zed.dev/img/og-download.webp",
+    "https://raw.githubusercontent.com/zed-industries/zed/HEAD/assets/readme/screenshot.png"
+  ],
+  "profileUrl": "windows/zed.html",
+  "apiUrl": "api/v1/apps/windows/zed.json",
+  "repository": {
+    "host": "github",
+    "stars": 97004,
+    "forks": 12155,
+    "openIssues": null,
+    "language": "Rust",
+    "defaultBranch": null,
+    "created": "2021-02-20T03:01:06Z",
+    "pushed": "2026-12-16T02:51:51Z",
+    "topics": [
+      "gpui",
+      "rust-lang",
+      "text-editor",
+      "zed"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/vscodium",
+      "name": "VSCodium",
+      "category": "Development",
+      "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json"
+    },
+    {
+      "id": "windows/notepad",
+      "name": "Notepad++",
+      "category": "Development",
+      "profileUrl": "windows/notepad.html",
+      "apiUrl": "api/v1/apps/windows/notepad.json"
+    },
+    {
+      "id": "windows/dbeaver",
+      "name": "DBeaver Community",
+      "category": "Development",
+      "profileUrl": "windows/dbeaver.html",
+      "apiUrl": "api/v1/apps/windows/dbeaver.json"
+    }
+  ],
+  "alsoOn": []
+}

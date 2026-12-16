@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "ios/mastodon",
+  "platform": "ios",
+  "icon": "mastodon",
+  "name": "Mastodon",
+  "category": "Communication",
+  "description": "Follow people across servers, browse timelines and post photos from your phone.",
+  "notes": null,
+  "website": "https://joinmastodon.org/",
+  "source": "https://github.com/mastodon/mastodon-ios",
+  "download": "https://apps.apple.com/us/app/mastodon/id1571998974",
+  "label": "App Store",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/mastodon.png",
+  "logo": {
+    "width": 32,
+    "height": 32,
+    "bytes": 1591,
+    "sha256": "c8869f56104cefffbc0f0b4184761dbc6fc51c538cef2de0871f1bb8475a31f3"
+  },
+  "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ce/9b/11/ce9b1176-4e57-20aa-ee7e-4db7441a33af/ca26048c-f678-4f6c-a777-a1d9f9d3509c_5.5_inch_iPhone_Slice_0.png/392x696bb.png",
+  "previews": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ce/9b/11/ce9b1176-4e57-20aa-ee7e-4db7441a33af/ca26048c-f678-4f6c-a777-a1d9f9d3509c_5.5_inch_iPhone_Slice_0.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/a8/a1/57/a8a15751-d38f-d686-49e5-ac5ea337e5c6/6209330f-f744-4125-80be-589df2035632_5.5_inch_iPhone_Slice_1.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/9c/08/c1/9c08c1b2-7059-4954-281d-74d00caed844/3dc054de-d1da-4c30-8b61-9f65a8a69c55_5.5_inch_iPhone_Slice_2.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/3c/a2/eb/3ca2eb35-0b4a-7cbf-110a-46f5eb947f26/60302dfd-4af3-481b-9912-48f7fe4b6d20_5.5_inch_iPhone_Slice_3.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/52/98/eb/5298eb75-069f-9827-91f4-805e33799ec8/7eac0262-9f50-4b1c-8afe-5502a8966bce_5.5_inch_iPhone_Slice_4.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/12/ed/07/12ed077a-0f85-b06f-7453-90380f9a999b/51369685-cdae-42ea-87a2-02ea12425721_5.5_inch_iPhone_Slice_5.png/392x696bb.png"
+  ],
+  "profileUrl": "ios/mastodon.html",
+  "apiUrl": "api/v1/apps/ios/mastodon.json",
+  "repository": {
+    "host": "github",
+    "stars": 2287,
+    "forks": 314,
+    "openIssues": null,
+    "language": "Swift",
+    "defaultBranch": null,
+    "created": "2021-01-25T11:01:58Z",
+    "pushed": "2026-12-16T04:20:08Z",
+    "topics": [
+      "ios",
+      "mastodon"
+    ],
+    "archived": false
+  },
+  "store": {
+    "rating": 4.5,
+    "ratingCount": 13476
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "2026.09",
+    "latestName": null,
+    "latestDate": "2026-12-14T12:45:14Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "As 2026 comes to a close, we hope you enjoy this update. You’ll find a button in your profile menu to generate, view, and share your annual Wrapstodon report, should you wish to (requires iOS 26+ and a server that supports Wrapstodon).\nYou’ll also find the ability to create and edit Collections directly in the app, as well as view a list of Collections that include you.\nPlus, plenty of bug fixes and other improvem…",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "ios/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "ios/opengym.html",
+      "apiUrl": "api/v1/apps/ios/opengym.json"
+    },
+    {
+      "id": "ios/netnewswire",
+      "name": "NetNewsWire",
+      "category": "News",
+      "profileUrl": "ios/netnewswire.html",
+      "apiUrl": "api/v1/apps/ios/netnewswire.json"
+    },
+    {
+      "id": "ios/wikipedia",
+      "name": "Wikipedia",
+      "category": "Reference",
+      "profileUrl": "ios/wikipedia.html",
+      "apiUrl": "api/v1/apps/ios/wikipedia.json"
+    }
+  ],
+  "alsoOn": []
+}

@@ -25,34 +25,31 @@ These six apps are featured OpenShelf favorites for Windows. Open a profile for 
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [OBS Studio](https://saivarshithm.dev/openshelf/windows/obs.html) | [ShareX](https://saivarshithm.dev/openshelf/windows/sharex.html) | [Zed](https://saivarshithm.dev/openshelf/windows/zed.html) | [LibreOffice](https://saivarshithm.dev/openshelf/windows/libreoffice.html) | [mpv](https://saivarshithm.dev/openshelf/windows/mpv.html) | [VSCodium](https://saivarshithm.dev/openshelf/windows/vscodium.html) |
 
-## Repository map
-
-- Each platform folder holds its catalog and generated app guide.
-- `src/` holds page templates, the static builder, JSON API exporter (`api.mjs`), logo verifier/fetcher (`logos.mjs`), reviewed app scaffolder (`add-app.mjs`, `parse-issue.mjs`), and scheduled refresh code.
-- `site/` holds the browsable pages, icons, shared assets, and static JSON API (`site/api/v1/`).
-- `data/` holds the offline snapshots. `tests/` covers both builds and automation tools.
-- `docs/` holds policies, badges and maintenance notes.
-
-## JSON API
-
-OpenShelf publishes read-only JSON feeds alongside the website for updates, logos and catalog integrations:
-
-- `api/index.json` — API discovery index
-- `api/v1/catalog.json` — full directory catalog with repository stats, licenses, tags and release info
-- `api/v1/windows.json`, `api/v1/macos.json`, `api/v1/ios.json`, `api/v1/android.json` — per-platform catalogs
-- `api/v1/categories.json` — categories and app counts
-- `api/v1/updates.json` — outdated release alerts, archived repos and link-check status
-- `api/v1/logos.json` — verified PNG logo manifest (dimensions and SHA-256 checksums)
-
 ## Preview
 
 [![OpenShelf homepage with search and four platform drawers](docs/media/openshelf-thumbnail.png)](https://saivarshithm.dev/openshelf/)
 
-Open [index.html](site/index.html) in a browser. The homepage suggests a platform locally. Select an app for its profile, available preview, download and repository details. The four platform links load independent pages. Search and sorting work locally without network access. No account or build step is needed to browse.
+Open [index.html](site/index.html) in a browser. The homepage suggests a platform locally. Select an app for its profile, interactive multi-screenshot gallery, release notes, release files, download and repository details. The four platform links load independent pages. Search and sorting work locally without network access. No account or build step is needed to browse.
 
-## Contribute
+## Contributors
 
-Only people may write and submit issues and pull requests. AI agents and bots may not submit either. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md) before making changes.
+Thanks to the people who build, verify, and maintain OpenShelf. Browse the live [Contributors page](https://saivarshithm.dev/openshelf/contributors.html) or view the [commit history on GitHub](https://github.com/saivarshithm/openshelf/graphs/contributors).
+
+<!--contributors:start-->
+| <a href="https://github.com/saivarshithm"><img src="https://github.com/saivarshithm.png?size=96" width="52" height="52" alt="@saivarshithm"></a> |
+| :---: |
+| [@saivarshithm](https://github.com/saivarshithm) |
+<!--contributors:end-->
+
+### How to contribute
+
+| Action | Where to start |
+| --- | --- |
+| **Suggest a new app** | Open the [app suggestion form](https://github.com/saivarshithm/openshelf/issues/new?template=suggest.md) with the official website, source repo, license, and download link. |
+| **Report a broken or outdated link** | File a [correction report](https://github.com/saivarshithm/openshelf/issues/new?template=broken.md) when an installer, screenshot, or release changes. |
+| **Improve the directory** | Read [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md) before opening a pull request. |
+
+Only people may write and submit issues and pull requests. AI agents and bots may not submit either.
 
 [Deployment and maintenance](docs/MAINTENANCE.md) · [Security](SECURITY.md) · [Privacy](docs/PRIVACY.md) · [Copyright and attribution](docs/COPYRIGHT.md) · [Terms](docs/TERMS.md)
 

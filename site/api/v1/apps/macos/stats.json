@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "macos/stats",
+  "platform": "macos",
+  "icon": "stats",
+  "name": "Stats",
+  "category": "Utilities",
+  "description": "Watch CPU load, memory pressure and battery levels from your menu bar.",
+  "notes": null,
+  "website": "https://mac-stats.com/",
+  "source": "https://github.com/exelban/stats",
+  "download": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg",
+  "label": "DMG",
+  "version": "3.1.4",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/stats.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 62073,
+    "sha256": "fd3cbd9e51614473127f6db34f1f18288234e24aa932841ab96738b0a317a0bf"
+  },
+  "preview": "https://mac-stats.com/img/Stats-1280.webp?v=479dd9f",
+  "previews": [
+    "https://mac-stats.com/img/Stats-1280.webp?v=479dd9f",
+    "https://mac-stats.com/og.png",
+    "https://cdn.mac-stats.com/assets/images/menus.png",
+    "https://mac-stats.com/img/Stats-dark-1280.webp?v=479dd9f",
+    "https://mac-stats.com/img/modules/cpu.webp?v=479dd9f"
+  ],
+  "profileUrl": "macos/stats.html",
+  "apiUrl": "api/v1/apps/macos/stats.json",
+  "repository": {
+    "host": "github",
+    "stars": 44062,
+    "forks": 1702,
+    "openIssues": null,
+    "language": "Swift",
+    "defaultBranch": null,
+    "created": "2019-05-29T19:24:56Z",
+    "pushed": "2026-12-15T18:53:01Z",
+    "topics": [
+      "battery",
+      "bluetooth",
+      "clock",
+      "cpu",
+      "disk",
+      "fans",
+      "gpu",
+      "macos",
+      "menubar",
+      "monitor",
+      "network",
+      "sensors",
+      "stats",
+      "temperature"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.1.4",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/rectangle",
+      "name": "Rectangle",
+      "category": "Utilities",
+      "profileUrl": "macos/rectangle.html",
+      "apiUrl": "api/v1/apps/macos/rectangle.json"
+    },
+    {
+      "id": "macos/iina",
+      "name": "IINA",
+      "category": "Media",
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
+    },
+    {
+      "id": "macos/maccy",
+      "name": "Maccy",
+      "category": "Productivity",
+      "profileUrl": "macos/maccy.html",
+      "apiUrl": "api/v1/apps/macos/maccy.json"
+    }
+  ],
+  "alsoOn": []
+}

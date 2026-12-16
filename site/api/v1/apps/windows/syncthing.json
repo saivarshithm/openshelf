@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/syncthing",
+  "platform": "windows",
+  "icon": "syncthing",
+  "name": "Syncthing",
+  "category": "Files",
+  "description": "Keep folders in sync directly between your devices.",
+  "notes": null,
+  "website": "https://syncthing.net/",
+  "source": "https://github.com/syncthing/syncthing",
+  "download": "https://syncthing.net/downloads/",
+  "label": "Get app",
+  "version": null,
+  "license": "MPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/syncthing.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 4044,
+    "sha256": "28ea0efc15fd2fa4bbc4416df8152d5ecdc7c41e25fe84ef9469ef25c3032954"
+  },
+  "preview": "https://docs.syncthing.net/_images/gs1.png",
+  "previews": [
+    "https://docs.syncthing.net/_images/gs1.png"
+  ],
+  "profileUrl": "windows/syncthing.html",
+  "apiUrl": "api/v1/apps/windows/syncthing.json",
+  "repository": {
+    "host": "github",
+    "stars": 91750,
+    "forks": 5679,
+    "openIssues": null,
+    "language": "Go",
+    "defaultBranch": null,
+    "created": "2013-11-26T09:48:21Z",
+    "pushed": "2026-12-15T01:07:54Z",
+    "topics": [
+      "go",
+      "p2p",
+      "peer-to-peer",
+      "synchronization"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/localsend",
+      "name": "LocalSend",
+      "category": "Files",
+      "profileUrl": "windows/localsend.html",
+      "apiUrl": "api/v1/apps/windows/localsend.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/sharex",
+      "name": "ShareX",
+      "category": "Utilities",
+      "profileUrl": "windows/sharex.html",
+      "apiUrl": "api/v1/apps/windows/sharex.json"
+    }
+  ],
+  "alsoOn": []
+}

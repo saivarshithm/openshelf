@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/vlc",
+  "platform": "windows",
+  "icon": "vlc",
+  "name": "VLC media player",
+  "category": "Media",
+  "description": "Play videos, music and DVDs without hunting for extra codecs.",
+  "notes": null,
+  "website": "https://www.videolan.org/vlc/",
+  "source": "https://github.com/videolan/vlc",
+  "download": "https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
+  "label": "EXE · x64",
+  "version": "3.0.24",
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/vlc.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 3537,
+    "sha256": "24e829d7fd98b0a6f2a44a3e08bcf2c0c3f44b81fa536309025cd660415fbb78"
+  },
+  "preview": "https://images.videolan.org/vlc/screenshots/3.0.0/3.0.17-windows11-fitted.jpg",
+  "previews": [
+    "https://images.videolan.org/vlc/screenshots/3.0.0/3.0.17-windows11-fitted.jpg",
+    "https://images.videolan.org/vlc/screenshots/android/playback-medium.jpg",
+    "https://images.videolan.org/images/screenshots/skins.png",
+    "https://images.videolan.org/vlc/screenshots/1.0.0/tm_VLC_Gnome.jpg",
+    "https://images.videolan.org/vlc/screenshots/1.0.0/tm_vlc_101_w7_2.jpg"
+  ],
+  "profileUrl": "windows/vlc.html",
+  "apiUrl": "api/v1/apps/windows/vlc.json",
+  "repository": {
+    "host": "github",
+    "stars": 20854,
+    "forks": 6522,
+    "openIssues": null,
+    "language": "C",
+    "defaultBranch": null,
+    "created": "2012-01-29T19:30:36Z",
+    "pushed": "2026-12-16T08:51:43Z",
+    "topics": [
+      "c",
+      "framework",
+      "gplv2",
+      "lgpl",
+      "multimedia",
+      "open-source",
+      "vlc"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.0.24",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/mpv",
+      "name": "mpv",
+      "category": "Media",
+      "profileUrl": "windows/mpv.html",
+      "apiUrl": "api/v1/apps/windows/mpv.json"
+    },
+    {
+      "id": "windows/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "windows/audacity.html",
+      "apiUrl": "api/v1/apps/windows/audacity.json"
+    }
+  ],
+  "alsoOn": []
+}

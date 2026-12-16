@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/wireshark",
+  "platform": "windows",
+  "icon": "wireshark",
+  "name": "Wireshark",
+  "category": "Networking",
+  "description": "Inspect network traffic to troubleshoot connection problems.",
+  "notes": null,
+  "website": "https://www.wireshark.org/download.html",
+  "source": "https://gitlab.com/wireshark/wireshark",
+  "download": "https://2.na.dl.wireshark.org/win64/Wireshark-5.0.0-x64.exe",
+  "label": "EXE · x64",
+  "version": "5.0.0",
+  "license": "GPL-2.0+",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/wireshark.png",
+  "logo": {
+    "width": 32,
+    "height": 32,
+    "bytes": 1882,
+    "sha256": "ded474bee4632ad63626e3c6eb08d8b0a993bb98fb0a1439dd592c2583acd0cc"
+  },
+  "preview": "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png",
+  "previews": [
+    "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png",
+    "https://www.wireshark.org/assets/img/og-image.png",
+    "https://www.wireshark.org/_astro/wca.C_vSXqTJ_Z2pt6cI.webp"
+  ],
+  "profileUrl": "windows/wireshark.html",
+  "apiUrl": "api/v1/apps/windows/wireshark.json",
+  "repository": {
+    "host": "gitlab",
+    "stars": 1688,
+    "forks": 1898,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": "2018-08-10T20:58:07.700Z",
+    "pushed": "2026-12-16T11:36:11.162Z",
+    "topics": [
+      "network analysis",
+      "packet capture",
+      "protocol analysis",
+      "stratoshark",
+      "tshark",
+      "wireshark"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "5.0.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/qbittorrent",
+      "name": "qBittorrent",
+      "category": "Networking",
+      "profileUrl": "windows/qbittorrent.html",
+      "apiUrl": "api/v1/apps/windows/qbittorrent.json"
+    },
+    {
+      "id": "windows/transmission",
+      "name": "Transmission",
+      "category": "Networking",
+      "profileUrl": "windows/transmission.html",
+      "apiUrl": "api/v1/apps/windows/transmission.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}

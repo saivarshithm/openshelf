@@ -1,9 +1,39 @@
 // Only run against reviewed data on the default branch. No requests on PR builds.
 import {writeFileSync} from 'node:fs'
 import {pathToFileURL} from 'node:url'
-import {catalogs, github, gitlab, json, isFile} from './catalog.mjs'
+import {catalogs, github, gitlab, json, isFile, previewsList, appStoreId} from './catalog.mjs'
 
 const UA = 'OpenShelf-LinkCheck/1.0 (+https://github.com/saivarshithm/openshelf)'
+
+function summarizeNotes(raw) {
+  if (!raw) return null
+  const clean = String(raw)
+    .replace(/!\[[^\]]*\]\([^)]+\)/g, '')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/<[^>]+>/g, '')
+    .replace(/^#+\s*/gm, '')
+    .replace(/\r?\n{2,}/g, '\n')
+    .trim()
+  if (!clean) return null
+  return clean.length > 420 ? clean.slice(0, 417).trimEnd() + '…' : clean
+}
+
+function platformAssets(assets, os) {
+  if (!Array.isArray(assets)) return []
+  const keep = a => {
+    const n = (a.name || '').toLowerCase()
+    if (/checksums?|sha256|sha512|\.sig$|\.asc$/i.test(n)) return true
+    if (os === 'windows') return /\.(exe|msi|msixbundle|zip)$/i.test(n) && !/(mac|darwin|linux|ubuntu|appimage|dmg|apk|deb|rpm)/i.test(n)
+    if (os === 'macos') return /\.(dmg|pkg|zip)$/i.test(n) && !/(win32|win64|windows|linux|ubuntu|exe|msi|apk|deb|rpm)/i.test(n)
+    if (os === 'android') return /\.apk$/i.test(n)
+    if (os === 'ios') return /\.ipa$/i.test(n)
+    return false
+  }
+  return assets
+    .filter(keep)
+    .slice(0, 6)
+    .map(a => ({name: a.name, size: a.size || 0, url: a.browser_download_url}))
+}
 
 export async function refresh(data,previous,request = fetch) {
 const apps = {}
@@ -34,6 +64,7 @@ async function worker() {
     const old = previous.apps[key]
     const repo = github(app.source)
     const gl = gitlab(app.source)
+    const storeId = appStoreId(app.download)
     const info = {source:app.source,website:app.website,download:app.download,stars:null,http:{}}
     if (repo) {
       const headers = process.env.GITHUB_TOKEN ? {Authorization:'Bearer '+process.env.GITHUB_TOKEN, 'User-Agent':UA} : {'User-Agent':UA}
@@ -45,6 +76,8 @@ async function worker() {
         info.stars = data.stargazers_count
         info.archived = data.archived
         info.forks = data.forks_count
+        if (Number.isSafeInteger(data.open_issues_count)) info.openIssues = data.open_issues_count
+        if (data.default_branch) info.defaultBranch = data.default_branch
         const spdx = data.license?.spdx_id
         info.license = (!spdx || spdx === 'NOASSERTION') ? (app.license || null) : spdx
         info.language = data.language
@@ -53,21 +86,32 @@ async function worker() {
         info.topics = data.topics
       } catch {
         if (old?.source === app.source) {
-          for (const field of ['stars','forks','license','language','topics','created','pushed','archived']) info[field]=old[field]
+          for (const field of ['stars','forks','openIssues','defaultBranch','license','language','topics','created','pushed','archived']) info[field]=old[field]
           info.stale = old.stale || previous.checkedAt
         }
         if (!info.license && app.license) info.license = app.license
       }
-      if (app.download.startsWith(app.source+'/releases/download/')) {
-        try {
-          const latest = await request('https://api.github.com/repos/'+repo+'/releases/latest',{headers,signal:AbortSignal.timeout(10000)})
-          if (latest.ok) {
-            const release = await latest.json()
-            if (release.tag_name) info.latestTag = release.tag_name
-            if (release.published_at) info.latestDate = release.published_at
+      try {
+        const latest = await request('https://api.github.com/repos/'+repo+'/releases/latest',{headers,signal:AbortSignal.timeout(10000)})
+        if (latest.ok) {
+          const release = await latest.json()
+          if (release.tag_name) info.latestTag = release.tag_name
+          if (release.name && release.name !== release.tag_name) info.latestName = release.name
+          if (release.published_at) info.latestDate = release.published_at
+          const notes = summarizeNotes(release.body)
+          if (notes) info.latestNotes = notes
+          const assets = platformAssets(release.assets, app.os)
+          if (assets.length) info.latestAssets = assets
+          if (app.download.startsWith(app.source+'/releases/download/')) {
             info.newRelease = !release.assets?.some(asset=>asset.browser_download_url===app.download)
           }
-        } catch { /* Keep the reviewed download unchanged. */ }
+        }
+      } catch {
+        if (old?.source === app.source) {
+          for (const f of ['latestTag','latestName','latestDate','latestNotes','latestAssets','newRelease']) {
+            if (old[f] !== undefined) info[f] = old[f]
+          }
+        }
       }
     } else if (gl) {
       try {
@@ -82,9 +126,20 @@ async function worker() {
         info.created = data.created_at
         info.pushed = data.last_activity_at
         info.topics = Array.isArray(data.topics) ? data.topics : data.tag_list
+        try {
+          const relRes = await request(apiBase+'/releases?per_page=1',{headers:{'User-Agent':UA},signal:AbortSignal.timeout(8000)})
+          if (relRes.ok) {
+            const rels = await relRes.json()
+            const rel = Array.isArray(rels) ? rels[0] : null
+            if (rel?.tag_name) info.latestTag = rel.tag_name
+            if (rel?.released_at) info.latestDate = rel.released_at
+            const notes = summarizeNotes(rel?.description)
+            if (notes) info.latestNotes = notes
+          }
+        } catch { /* ignore gitlab release error */ }
       } catch {
         if (old?.source === app.source) {
-          for (const field of ['stars','forks','license','language','topics','created','pushed','archived']) info[field]=old[field]
+          for (const field of ['stars','forks','license','language','topics','created','pushed','archived','latestTag','latestDate','latestNotes']) info[field]=old[field]
           info.stale = old.stale || previous.checkedAt
         }
         if (!info.license && app.license) info.license = app.license
@@ -92,14 +147,42 @@ async function worker() {
     } else if (app.license) {
       info.license = app.license
     }
+
+    if (storeId) {
+      try {
+        const storeRes = await request('https://itunes.apple.com/lookup?id='+storeId,{headers:{'User-Agent':UA},signal:AbortSignal.timeout(10000)})
+        if (storeRes.ok) {
+          const storeData = await storeRes.json()
+          const item = storeData.results?.[0]
+          if (item) {
+            if (item.version) info.latestTag = info.latestTag || item.version
+            if (item.currentVersionReleaseDate) info.latestDate = info.latestDate || item.currentVersionReleaseDate
+            if (item.releaseNotes && !info.latestNotes) info.latestNotes = summarizeNotes(item.releaseNotes)
+            if (Number.isFinite(item.averageUserRating)) info.storeRating = Number(item.averageUserRating.toFixed(1))
+            if (Number.isSafeInteger(item.userRatingCount)) info.storeRatingCount = item.userRatingCount
+            const shots = [...new Set([...(item.screenshotUrls || []), ...(item.ipadScreenshotUrls || [])])].filter(u => u.startsWith('https://')).slice(0, 6)
+            if (shots.length) info.storeScreenshots = shots
+          }
+        }
+      } catch {
+        if (old?.storeScreenshots) info.storeScreenshots = old.storeScreenshots
+      }
+    }
+
     for (const key of ['website','download','source']) {
       const result = await check(app[key])
       info.http[key] = result.code
       if (key === 'download' && result.html && isFile(app) && result.code === 200) info.mismatch = true
     }
-    if (app.preview) {
-      const previewResult = await check(app.preview)
-      info.http.preview = previewResult.code
+    const allPreviews = previewsList(app)
+    if (allPreviews.length) {
+      const previewCodes = []
+      for (const pUrl of allPreviews) {
+        const pr = await check(pUrl)
+        previewCodes.push(pr.code)
+      }
+      info.http.preview = previewCodes[0]
+      info.http.previews = previewCodes
     }
     apps[key] = info
   }

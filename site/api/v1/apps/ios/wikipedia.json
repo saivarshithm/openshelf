@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "ios/wikipedia",
+  "platform": "ios",
+  "icon": "wikipedia",
+  "name": "Wikipedia",
+  "category": "Reference",
+  "description": "Save articles to reading lists, switch languages and look up nearby places.",
+  "notes": null,
+  "website": "https://www.wikipedia.org/",
+  "source": "https://github.com/wikimedia/wikipedia-ios",
+  "download": "https://apps.apple.com/app/id324715238",
+  "label": "App Store",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/wikipedia.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1294,
+    "sha256": "f48ec470e852199e1b30c2ba6a753851ef950d4f0a3c45fdcb2fdc650a05fd22"
+  },
+  "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/76/19/5c761999-3337-dccc-7eea-8e956fae3692/5.5in_01.png/392x696bb.png",
+  "previews": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/76/19/5c761999-3337-dccc-7eea-8e956fae3692/5.5in_01.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/02/a4/c802a4f1-998f-f0ca-e058-21d6d1575ccf/5.5in_02.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/3b/04/e33b042c-bcd8-5094-7be6-11918475943e/5.5in_03.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/00/3a/b0003ae4-200c-605f-b6d9-c44821162d5c/5.5in_04.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/3e/6d/9d3e6d5e-ee09-579b-a1dd-4377a7e60031/5.5in_05.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/5b/57/625b5794-6c26-f5cb-5dcf-ea043d6b8d51/5.5in_06.png/392x696bb.png"
+  ],
+  "profileUrl": "ios/wikipedia.html",
+  "apiUrl": "api/v1/apps/ios/wikipedia.json",
+  "repository": {
+    "host": "github",
+    "stars": 3489,
+    "forks": 959,
+    "openIssues": null,
+    "language": "Swift",
+    "defaultBranch": null,
+    "created": "2013-10-25T14:36:56Z",
+    "pushed": "2026-12-15T23:41:41Z",
+    "topics": [
+      "objective-c",
+      "swift",
+      "wikipedia"
+    ],
+    "archived": false
+  },
+  "store": {
+    "rating": 4.3,
+    "ratingCount": 6516
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "2026.12.15",
+    "latestName": null,
+    "latestDate": "2026-12-15T22:32:33Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "Beta testing Semantic Search in Arabic, French and Japanese",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "ios/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "ios/opengym.html",
+      "apiUrl": "api/v1/apps/ios/opengym.json"
+    },
+    {
+      "id": "ios/netnewswire",
+      "name": "NetNewsWire",
+      "category": "News",
+      "profileUrl": "ios/netnewswire.html",
+      "apiUrl": "api/v1/apps/ios/netnewswire.json"
+    },
+    {
+      "id": "ios/organicmaps",
+      "name": "Organic Maps",
+      "category": "Travel",
+      "profileUrl": "ios/organicmaps.html",
+      "apiUrl": "api/v1/apps/ios/organicmaps.json"
+    }
+  ],
+  "alsoOn": []
+}

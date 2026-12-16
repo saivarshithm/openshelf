@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/losslesscut",
+  "platform": "windows",
+  "icon": "losslesscut",
+  "name": "LosslessCut",
+  "category": "Media",
+  "description": "Trim video clips and join segments without re-encoding the footage.",
+  "notes": null,
+  "website": "https://mifi.no/losslesscut/",
+  "source": "https://github.com/mifi/lossless-cut",
+  "download": "https://mifi.no/losslesscut/",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/losslesscut.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 7294,
+    "sha256": "1e5a72ed00241bbb3be38c687011ace424666f94fc1c8b91cea244d398419409"
+  },
+  "preview": "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/poster-1000.jpg",
+  "previews": [
+    "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/poster-1000.jpg",
+    "https://static.mifi.no/media/MbXWWcu1zsMAinf4/1000.jpg",
+    "https://static.mifi.no/media/Pyj2ktQ2cfCZV5Lv/300.jpg",
+    "https://static.mifi.no/media/JsdhNV0HgDGbh8kK/300.jpg",
+    "https://static.mifi.no/media/dA_qOIvwYnjEOOfT/poster-1000.jpg"
+  ],
+  "profileUrl": "windows/losslesscut.html",
+  "apiUrl": "api/v1/apps/windows/losslesscut.json",
+  "repository": {
+    "host": "github",
+    "stars": 47146,
+    "forks": 2442,
+    "openIssues": null,
+    "language": "TypeScript",
+    "defaultBranch": null,
+    "created": "2016-10-30T10:49:56Z",
+    "pushed": "2026-12-16T09:48:16Z",
+    "topics": [
+      "codec",
+      "cut",
+      "editor",
+      "ffmpeg",
+      "lossless",
+      "losslesscut",
+      "player",
+      "video",
+      "video-editor",
+      "video-files"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/mpv",
+      "name": "mpv",
+      "category": "Media",
+      "profileUrl": "windows/mpv.html",
+      "apiUrl": "api/v1/apps/windows/mpv.json"
+    },
+    {
+      "id": "windows/vlc",
+      "name": "VLC media player",
+      "category": "Media",
+      "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json"
+    }
+  ],
+  "alsoOn": []
+}

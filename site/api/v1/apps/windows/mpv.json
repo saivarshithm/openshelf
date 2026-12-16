@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/mpv",
+  "platform": "windows",
+  "icon": "mpv",
+  "name": "mpv",
+  "category": "Media",
+  "description": "Play videos with custom keyboard shortcuts and subtitle settings.",
+  "notes": null,
+  "website": "https://mpv.io/installation/",
+  "source": "https://github.com/mpv-player/mpv",
+  "download": "https://mpv.io/installation/",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-2.0 / LGPL-2.1",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": true,
+  "logoUrl": "icons/mpv.png",
+  "logo": {
+    "width": 32,
+    "height": 32,
+    "bytes": 1802,
+    "sha256": "a7058267de1657f7654d6e8db8e0f3b673263d7ab1d68dde2ada7c5245852631"
+  },
+  "preview": "https://mpv.io/images/mpv-screenshot-0935decb.png",
+  "previews": [
+    "https://mpv.io/images/mpv-screenshot-0935decb.png"
+  ],
+  "profileUrl": "windows/mpv.html",
+  "apiUrl": "api/v1/apps/windows/mpv.json",
+  "repository": {
+    "host": "github",
+    "stars": 38614,
+    "forks": 3751,
+    "openIssues": null,
+    "language": "C",
+    "defaultBranch": null,
+    "created": "2012-10-13T08:08:44Z",
+    "pushed": "2026-12-15T19:00:54Z",
+    "topics": [
+      "audio",
+      "c",
+      "ffmpeg",
+      "mplayer",
+      "mpv",
+      "multimedia",
+      "video"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/vlc",
+      "name": "VLC media player",
+      "category": "Media",
+      "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json"
+    },
+    {
+      "id": "windows/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "windows/audacity.html",
+      "apiUrl": "api/v1/apps/windows/audacity.json"
+    }
+  ],
+  "alsoOn": []
+}

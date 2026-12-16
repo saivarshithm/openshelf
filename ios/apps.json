@@ -8,7 +8,13 @@
     "website": "https://opengym.ch/",
     "download": "https://apps.apple.com/app/id6822275400",
     "label": "App Store",
-    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/47/17/da47176a-48e9-7c3e-5119-1c820fd8396a/01-circuit-145.png/320x480bb.jpg"
+    "previews": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/47/17/da47176a-48e9-7c3e-5119-1c820fd8396a/01-circuit-145.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/52/6b/f8526ba5-4d52-62df-9025-491516a093a7/02-bands-145.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/1c/a0ae1c5e-64d5-98d0-0d51-7aed4bbf3801/03-coach-145.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/df/fa/17dffac0-4b21-0534-c4c0-ba82183bc7d8/04-routines-145.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/0c/0d/e70c0d28-7347-5865-6f30-ab690873d660/05-share-145.png/320x480bb.jpg"
+    ]
   },
   {
     "icon": "netnewswire",
@@ -19,7 +25,13 @@
     "source": "https://github.com/Ranchero-Software/NetNewsWire",
     "download": "https://apps.apple.com/app/id1480640210",
     "label": "App Store",
-    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6a/da/d56ada2f-3563-24ee-83b2-827cc42af926/Max-Feeds-Dark.png/320x480bb.jpg"
+    "previews": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6a/da/d56ada2f-3563-24ee-83b2-827cc42af926/Max-Feeds-Dark.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/dc/45/75dc4514-52c0-d6b3-bfac-2cf29ed9ac6c/Max-Feeds-Light.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/98/86/999886df-53fa-301f-33ba-89f6ac3c9142/Max-Timeline-Dark.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/88/e6/2488e6a8-aca7-ec51-0e1a-b93c427c26e3/Max-Timeline-Light.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/27/d6/f527d6b6-0518-57fe-0913-51b3adddb3d6/Max-Article-Dark.png/320x480bb.jpg"
+    ]
   },
   {
     "icon": "wikipedia",
@@ -30,7 +42,13 @@
     "source": "https://github.com/wikimedia/wikipedia-ios",
     "download": "https://apps.apple.com/app/id324715238",
     "label": "App Store",
-    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/76/19/5c761999-3337-dccc-7eea-8e956fae3692/5.5in_01.png/392x696bb.png"
+    "previews": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/76/19/5c761999-3337-dccc-7eea-8e956fae3692/5.5in_01.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/02/a4/c802a4f1-998f-f0ca-e058-21d6d1575ccf/5.5in_02.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/3b/04/e33b042c-bcd8-5094-7be6-11918475943e/5.5in_03.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/00/3a/b0003ae4-200c-605f-b6d9-c44821162d5c/5.5in_04.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/3e/6d/9d3e6d5e-ee09-579b-a1dd-4377a7e60031/5.5in_05.png/392x696bb.png"
+    ]
   },
   {
     "icon": "organicmaps",
@@ -42,7 +60,13 @@
     "download": "https://apps.apple.com/app/id1567437057",
     "label": "App Store",
     "license": "Apache-2.0",
-    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg"
+    "previews": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/9b/93/be9b93c7-db5d-0ee7-854d-af94e0c4001d/1_APP_IPHONE_67_1_4.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/5f/54/8e5f5412-7ec6-cc13-be14-14ce96c4791a/2_APP_IPHONE_67_2_3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/f4/41/1ef441bc-4cc2-f2e5-9615-86afc47e367a/3_APP_IPHONE_67_3_3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/e0/fd/b9e0fd63-d307-cadf-1a64-9b855df8c8a4/4_APP_IPHONE_67_4_3.jpg/320x480bb.jpg"
+    ]
   },
   {
     "icon": "mastodon",
@@ -53,7 +77,13 @@
     "source": "https://github.com/mastodon/mastodon-ios",
     "download": "https://apps.apple.com/us/app/mastodon/id1571998974",
     "label": "App Store",
-    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ce/9b/11/ce9b1176-4e57-20aa-ee7e-4db7441a33af/ca26048c-f678-4f6c-a777-a1d9f9d3509c_5.5_inch_iPhone_Slice_0.png/392x696bb.png"
+    "previews": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ce/9b/11/ce9b1176-4e57-20aa-ee7e-4db7441a33af/ca26048c-f678-4f6c-a777-a1d9f9d3509c_5.5_inch_iPhone_Slice_0.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/a8/a1/57/a8a15751-d38f-d686-49e5-ac5ea337e5c6/6209330f-f744-4125-80be-589df2035632_5.5_inch_iPhone_Slice_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/9c/08/c1/9c08c1b2-7059-4954-281d-74d00caed844/3dc054de-d1da-4c30-8b61-9f65a8a69c55_5.5_inch_iPhone_Slice_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/3c/a2/eb/3ca2eb35-0b4a-7cbf-110a-46f5eb947f26/60302dfd-4af3-481b-9912-48f7fe4b6d20_5.5_inch_iPhone_Slice_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/52/98/eb/5298eb75-069f-9827-91f4-805e33799ec8/7eac0262-9f50-4b1c-8afe-5502a8966bce_5.5_inch_iPhone_Slice_4.png/392x696bb.png"
+    ]
   },
   {
     "icon": "nextcloud",
@@ -64,7 +94,13 @@
     "source": "https://github.com/nextcloud/ios",
     "download": "https://apps.apple.com/app/id1125420102",
     "label": "App Store",
-    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/e2/d8/d5e2d821-6e53-6374-f9fb-6bacf6af9847/iPhone-cover.png/320x480bb.jpg"
+    "previews": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/e2/d8/d5e2d821-6e53-6374-f9fb-6bacf6af9847/iPhone-cover.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/28/22/ae282219-abf5-7aae-a79c-ab30efd1c12d/Quote.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/50/1f/0a501fcf-a973-aabb-828b-1b92347901e1/iPhone-album.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/ef/97/5bef97dc-6724-8c7a-a06a-18856cc76bfe/iPhone-collab.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/6f/d8/216fd86d-1613-bffe-d33a-32f93dec53db/iPhone-offline.png/320x480bb.jpg"
+    ]
   },
   {
     "icon": "kiwix",
@@ -76,6 +112,11 @@
     "download": "https://apps.apple.com/app/kiwix/id997079563",
     "label": "App Store",
     "license": "GPL-3.0",
-    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/4b/1e/de4b1ee8-4cf7-a450-b096-095e7e7b0f88/Placeholder.mill/1200x630wa.jpg"
+    "previews": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/4c/db/bd4cdbd2-9aad-f9d5-9920-95a51aa170b8/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.45.57.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/b4/10/8fb410a1-ec5b-8ac9-338d-dc5ad7ebf7f9/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.44.32.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/77/1b/9a771b8e-674a-3883-eccb-dc7ccc1d13ad/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.47.49.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/77/43/96774382-a306-785d-ecdf-67496ed379b2/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.48.13.png/320x480bb.jpg"
+    ]
   }
 ]

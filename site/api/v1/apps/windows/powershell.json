@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/powershell",
+  "platform": "windows",
+  "icon": "powershell",
+  "name": "PowerShell",
+  "category": "Development",
+  "description": "Automate repetitive Windows tasks with scripts and commands.",
+  "notes": null,
+  "website": "https://learn.microsoft.com/powershell/",
+  "source": "https://github.com/PowerShell/PowerShell",
+  "download": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1.msixbundle",
+  "label": "MSIX bundle",
+  "version": "7.7.1",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/powershell.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 9494,
+    "sha256": "1734e52435cf6cdddef2b340039986a8487fdd1ceaed44d1b93b39293e4a9dd4"
+  },
+  "preview": "https://learn.microsoft.com/en-us/powershell/docs-conceptual/learn/ps101/media/figure1-3.jpg?view=powershell-7.6",
+  "previews": [
+    "https://learn.microsoft.com/en-us/powershell/docs-conceptual/learn/ps101/media/figure1-3.jpg?view=powershell-7.6",
+    "https://learn.microsoft.com/en-us/powershell/media/index/powershellorg.jpg",
+    "https://learn.microsoft.com/en-us/powershell/media/index/psconfeu.jpg"
+  ],
+  "profileUrl": "windows/powershell.html",
+  "apiUrl": "api/v1/apps/windows/powershell.json",
+  "repository": {
+    "host": "github",
+    "stars": 56547,
+    "forks": 8600,
+    "openIssues": null,
+    "language": "C#",
+    "defaultBranch": null,
+    "created": "2016-01-13T23:41:35Z",
+    "pushed": "2026-12-16T07:32:08Z",
+    "topics": [
+      "command-line",
+      "hacktoberfest",
+      "linux",
+      "macos",
+      "netcore",
+      "powershell",
+      "shell",
+      "windows"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "7.7.1",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/zed",
+      "name": "Zed",
+      "category": "Development",
+      "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json"
+    },
+    {
+      "id": "windows/vscodium",
+      "name": "VSCodium",
+      "category": "Development",
+      "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json"
+    },
+    {
+      "id": "windows/notepad",
+      "name": "Notepad++",
+      "category": "Development",
+      "profileUrl": "windows/notepad.html",
+      "apiUrl": "api/v1/apps/windows/notepad.json"
+    }
+  ],
+  "alsoOn": []
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/signal",
+  "platform": "windows",
+  "icon": "signal",
+  "name": "Signal Desktop",
+  "category": "Communication",
+  "description": "Link your phone to send private messages and make calls from Windows.",
+  "notes": null,
+  "website": "https://signal.org/download/",
+  "source": "https://github.com/signalapp/Signal-Desktop",
+  "download": "https://signal.org/download/windows/",
+  "label": "Get app",
+  "version": null,
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/signal.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1579,
+    "sha256": "53ee26f9ae0d2d0ffa8c673f62073473871528f3b677b4c3db677f8099346e11"
+  },
+  "preview": "https://signal.org/assets/images/screenshots/download-desktop-windows.png",
+  "previews": [
+    "https://signal.org/assets/images/screenshots/download-desktop-windows.png",
+    "https://signal.org/assets/images/screenshots/download-mobile.png",
+    "https://signal.org/assets/images/screenshots/download-desktop-mac.png",
+    "https://signal.org/assets/images/og/og-image.png"
+  ],
+  "profileUrl": "windows/signal.html",
+  "apiUrl": "api/v1/apps/windows/signal.json",
+  "repository": {
+    "host": "github",
+    "stars": 16797,
+    "forks": 3210,
+    "openIssues": null,
+    "language": "TypeScript",
+    "defaultBranch": null,
+    "created": "2014-02-24T19:53:36Z",
+    "pushed": "2026-12-10T22:18:37Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/thunderbird",
+      "name": "Thunderbird",
+      "category": "Communication",
+      "profileUrl": "windows/thunderbird.html",
+      "apiUrl": "api/v1/apps/windows/thunderbird.json"
+    },
+    {
+      "id": "windows/element",
+      "name": "Element",
+      "category": "Communication",
+      "profileUrl": "windows/element.html",
+      "apiUrl": "api/v1/apps/windows/element.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}

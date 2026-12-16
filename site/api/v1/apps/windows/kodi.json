@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/kodi",
+  "platform": "windows",
+  "icon": "kodi",
+  "name": "Kodi",
+  "category": "Media",
+  "description": "Browse a library of movies, TV shows and music from your couch.",
+  "notes": null,
+  "website": "https://kodi.tv/download/windows/",
+  "source": "https://github.com/xbmc/xbmc",
+  "download": "https://kodi.tv/download/windows/",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/kodi.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1111,
+    "sha256": "1ac3dad3be7ae04ead87cb00a51fd95f4654d38a6d812eb3b6182a66ee5e55be"
+  },
+  "preview": "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/banner.png",
+  "previews": [
+    "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/banner.png"
+  ],
+  "profileUrl": "windows/kodi.html",
+  "apiUrl": "api/v1/apps/windows/kodi.json",
+  "repository": {
+    "host": "github",
+    "stars": 21629,
+    "forks": 6746,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2011-01-03T21:18:51Z",
+    "pushed": "2026-12-16T07:11:06Z",
+    "topics": [
+      "android",
+      "c-plus-plus",
+      "entertainment-hub",
+      "hacktoberfest",
+      "home-theater",
+      "ios",
+      "kodi",
+      "linux",
+      "macos",
+      "media-center",
+      "media-player",
+      "multimedia",
+      "python",
+      "windows-desktop",
+      "windows-uwp",
+      "xbmc",
+      "xml"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 403,
+      "download": 403,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": [
+      "Publisher blocked automated checks (403)"
+    ]
+  },
+  "related": [
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/mpv",
+      "name": "mpv",
+      "category": "Media",
+      "profileUrl": "windows/mpv.html",
+      "apiUrl": "api/v1/apps/windows/mpv.json"
+    },
+    {
+      "id": "windows/vlc",
+      "name": "VLC media player",
+      "category": "Media",
+      "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json"
+    }
+  ],
+  "alsoOn": []
+}

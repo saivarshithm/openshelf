@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/audacity",
+  "platform": "windows",
+  "icon": "audacity",
+  "name": "Audacity",
+  "category": "Media",
+  "description": "Record a podcast, trim audio and clean up background noise.",
+  "notes": null,
+  "website": "https://www.audacityteam.org/",
+  "source": "https://github.com/audacity/audacity",
+  "download": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
+  "label": "MSI · x64",
+  "version": "4.0.2",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/audacity.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1908,
+    "sha256": "98204654cea8493ac2fee5f13a9683979a7e6818f47e0d0be3ec5559fa24a176"
+  },
+  "preview": "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp",
+  "previews": [
+    "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp",
+    "https://www.audacityteam.org/_astro/hero-surface-studio-darkened.Bg6vZ4zE_Z1E7Af.webp",
+    "https://www.audacityteam.org/_astro/release-video-thumb.DjjObcFH.webp",
+    "https://www.audacityteam.org/og-image.png"
+  ],
+  "profileUrl": "windows/audacity.html",
+  "apiUrl": "api/v1/apps/windows/audacity.json",
+  "repository": {
+    "host": "github",
+    "stars": 19352,
+    "forks": 2786,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2015-03-26T10:46:17Z",
+    "pushed": "2026-12-16T09:33:51Z",
+    "topics": [
+      "audio",
+      "cross-platform",
+      "editor",
+      "gplv2",
+      "qt-application",
+      "qt-qml",
+      "wxwidgets-applications"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "4.0.2",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/mpv",
+      "name": "mpv",
+      "category": "Media",
+      "profileUrl": "windows/mpv.html",
+      "apiUrl": "api/v1/apps/windows/mpv.json"
+    },
+    {
+      "id": "windows/vlc",
+      "name": "VLC media player",
+      "category": "Media",
+      "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json"
+    }
+  ],
+  "alsoOn": []
+}

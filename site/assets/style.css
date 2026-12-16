@@ -1322,24 +1322,209 @@ article .notice, .notice {
   overflow-wrap: anywhere;
 }
 
-.preview {
+.gallery {
   margin: 0 0 28px;
 }
 
-.preview > a {
-  display: block;
+.gallery:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+.galStage {
+  position: relative;
   background: var(--surface-soft);
   border: 1px solid var(--line);
   border-radius: 12px;
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
 }
 
-.preview img {
+.galMain {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
+  padding: 12px;
+}
+
+.galHero {
+  width: auto;
+  max-width: 100%;
   height: auto;
-  max-height: 520px;
+  max-height: 460px;
+  object-fit: contain;
   display: block;
-  margin-inline: auto;
+  border-radius: 6px;
+}
+
+.galNav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font: 600 22px/1 var(--sans);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: opacity 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.galNav:hover {
+  opacity: 1;
+  border-color: var(--ink);
+}
+
+.galPrev { left: 10px; }
+.galNext { right: 10px; }
+
+.galThumbs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 10px 2px 4px;
+  scrollbar-width: thin;
+}
+
+.galThumb {
+  flex: 0 0 auto;
+  width: 96px;
+  height: 62px;
+  padding: 2px;
+  border-radius: 8px;
+  border: 1.5px solid var(--line);
+  background: var(--surface-soft);
+  cursor: pointer;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.15s ease, opacity 0.15s ease;
+  opacity: 0.72;
+}
+
+.galThumb:hover,
+.galThumb[aria-pressed="true"] {
+  border-color: var(--ink);
+  opacity: 1;
+}
+
+.galThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+  display: block;
+}
+
+.galMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  color: var(--text);
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.galCount {
+  font-family: var(--mono);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.galOpen {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.galOpen svg {
+  width: 13px;
+  height: 13px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+}
+
+.relBadge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font: 600 12px/1.3 var(--mono);
+  vertical-align: middle;
+}
+
+.releaseNotes {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  font-size: 14px;
+  line-height: 1.55;
+  white-space: pre-line;
+  margin-bottom: 24px !important;
+}
+
+.assetsBox {
+  margin-top: 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  padding: 12px 16px;
+}
+
+.assetsBox summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.assetList {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.assetList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.assetList li:last-child {
+  border-bottom: 0;
+}
+
+.assetList a {
+  overflow-wrap: anywhere;
+  font-family: var(--mono);
+}
+
+.assetList span {
+  flex-shrink: 0;
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 12px;
 }
 
 figcaption {
@@ -1791,6 +1976,24 @@ textarea {
   }
   .overview .buttons a {
     flex: 1 1 auto;
+  }
+  .galMain {
+    padding: 8px;
+  }
+  .galHero {
+    max-height: 320px;
+  }
+  .galNav {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+  .galThumb {
+    width: 78px;
+    height: 52px;
+  }
+  .galOpen {
+    margin-left: 0;
   }
   footer {
     flex-direction: column;

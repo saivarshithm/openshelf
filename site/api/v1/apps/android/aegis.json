@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "android/aegis",
+  "platform": "android",
+  "icon": "aegis",
+  "name": "Aegis",
+  "category": "Security",
+  "description": "Generate two-factor login codes and export encrypted backups of your accounts.",
+  "notes": null,
+  "website": "https://getaegis.app/",
+  "source": "https://github.com/beemdevelopment/Aegis",
+  "download": "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis",
+  "label": "Google Play",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/aegis.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1913,
+    "sha256": "b165f8693a0fa238a7f811d4ffe2041ef397fc27c5ace14d424d03b18bc6563e"
+  },
+  "preview": "https://raw.githubusercontent.com/beemdevelopment/Aegis/master/metadata/en-US/images/phoneScreenshots/screenshot1.png",
+  "previews": [
+    "https://raw.githubusercontent.com/beemdevelopment/Aegis/master/metadata/en-US/images/phoneScreenshots/screenshot1.png",
+    "https://getaegis.app/assets/static/hero.7C782sEM.png"
+  ],
+  "profileUrl": "android/aegis.html",
+  "apiUrl": "api/v1/apps/android/aegis.json",
+  "repository": {
+    "host": "github",
+    "stars": 13828,
+    "forks": 646,
+    "openIssues": null,
+    "language": "Java",
+    "defaultBranch": null,
+    "created": "2016-08-15T19:10:31Z",
+    "pushed": "2026-11-27T12:25:54Z",
+    "topics": [
+      "2fa",
+      "android",
+      "authenticator",
+      "encryption",
+      "fingerprint",
+      "hotp",
+      "otp",
+      "secure",
+      "totp"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json"
+    },
+    {
+      "id": "android/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    },
+    {
+      "id": "android/antennapod",
+      "name": "AntennaPod",
+      "category": "Media",
+      "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json"
+    }
+  ],
+  "alsoOn": []
+}

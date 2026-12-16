@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/gpodder",
+  "platform": "windows",
+  "icon": "gpodder",
+  "name": "gPodder",
+  "category": "Media",
+  "description": "Subscribe to podcasts and download episodes for offline listening.",
+  "notes": null,
+  "website": "https://gpodder.github.io/",
+  "source": "https://github.com/gpodder/gpodder",
+  "download": "https://github.com/gpodder/gpodder/releases/download/3.11.5/windows-gpodder-3.11.5-installer.exe",
+  "label": "EXE",
+  "version": "3.11.5",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/gpodder.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 3562,
+    "sha256": "9675243029be2fbb2df34e21054c24b19934e2b11c4573f3a210a14b62a18f8a"
+  },
+  "preview": "https://gpodder.github.io/assets/screenshot-2022-03-24-crop.png",
+  "previews": [
+    "https://gpodder.github.io/assets/screenshot-2022-03-24-crop.png",
+    "https://gpodder.github.io/gpodder.png"
+  ],
+  "profileUrl": "windows/gpodder.html",
+  "apiUrl": "api/v1/apps/windows/gpodder.json",
+  "repository": {
+    "host": "github",
+    "stars": 1459,
+    "forks": 225,
+    "openIssues": null,
+    "language": "Python",
+    "defaultBranch": null,
+    "created": "2011-04-28T20:53:14Z",
+    "pushed": "2026-12-15T08:08:41Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.11.5",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/mpv",
+      "name": "mpv",
+      "category": "Media",
+      "profileUrl": "windows/mpv.html",
+      "apiUrl": "api/v1/apps/windows/mpv.json"
+    },
+    {
+      "id": "windows/vlc",
+      "name": "VLC media player",
+      "category": "Media",
+      "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json"
+    }
+  ],
+  "alsoOn": []
+}

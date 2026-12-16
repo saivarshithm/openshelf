@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/standardnotes",
+  "platform": "windows",
+  "icon": "standardnotes",
+  "name": "Standard Notes",
+  "category": "Productivity",
+  "description": "Keep an encrypted notebook in sync across your devices.",
+  "notes": null,
+  "website": "https://standardnotes.com/download",
+  "source": "https://github.com/standardnotes/app",
+  "download": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win-x64.exe",
+  "label": "EXE · x64",
+  "version": "3.203.0",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/standardnotes.png",
+  "logo": {
+    "width": 75,
+    "height": 75,
+    "bytes": 1677,
+    "sha256": "cfe53ea100dc1e470772c1b322414dcf522e7ed1a6fdc0b292add4d31387f6e7"
+  },
+  "preview": "https://standardnotes.com/static/292c6ba50c69a3ae4f8b1883e7f505f6/1f7f6/vault-wide.jpg",
+  "previews": [
+    "https://standardnotes.com/static/292c6ba50c69a3ae4f8b1883e7f505f6/1f7f6/vault-wide.jpg"
+  ],
+  "profileUrl": "windows/standardnotes.html",
+  "apiUrl": "api/v1/apps/windows/standardnotes.json",
+  "repository": {
+    "host": "github",
+    "stars": 6763,
+    "forks": 577,
+    "openIssues": null,
+    "language": "TypeScript",
+    "defaultBranch": null,
+    "created": "2016-12-05T23:31:33Z",
+    "pushed": "2026-12-05T04:16:42Z",
+    "topics": [
+      "encrypted",
+      "evernote",
+      "markdown",
+      "note-taking",
+      "notes",
+      "privacy",
+      "secure",
+      "snippets"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.203.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/libreoffice",
+      "name": "LibreOffice",
+      "category": "Productivity",
+      "profileUrl": "windows/libreoffice.html",
+      "apiUrl": "api/v1/apps/windows/libreoffice.json"
+    },
+    {
+      "id": "windows/joplin",
+      "name": "Joplin",
+      "category": "Productivity",
+      "profileUrl": "windows/joplin.html",
+      "apiUrl": "api/v1/apps/windows/joplin.json"
+    },
+    {
+      "id": "windows/sumatra",
+      "name": "SumatraPDF",
+      "category": "Productivity",
+      "profileUrl": "windows/sumatra.html",
+      "apiUrl": "api/v1/apps/windows/sumatra.json"
+    }
+  ],
+  "alsoOn": []
+}

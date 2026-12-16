@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "label": "iOS",
-  "checkedAt": "2026-12-16T10:49:42.448Z",
+  "checkedAt": "2026-12-16T11:59:28.632Z",
   "count": 7,
   "categories": [
     {
@@ -42,6 +42,7 @@
       "name": "openGym",
       "category": "Fitness",
       "description": "Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.",
+      "notes": null,
       "website": "https://opengym.ch/",
       "source": "https://github.com/DuarteSantos8/openGym",
       "download": "https://apps.apple.com/app/id6822275400",
@@ -61,12 +62,23 @@
         "sha256": "a9f9a4927675688f0fda9d5760d1fba9b8212b43fe83f26c408d844e10986949"
       },
       "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/47/17/da47176a-48e9-7c3e-5119-1c820fd8396a/01-circuit-145.png/320x480bb.jpg",
+      "previews": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/47/17/da47176a-48e9-7c3e-5119-1c820fd8396a/01-circuit-145.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/52/6b/f8526ba5-4d52-62df-9025-491516a093a7/02-bands-145.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/1c/a0ae1c5e-64d5-98d0-0d51-7aed4bbf3801/03-coach-145.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/df/fa/17dffac0-4b21-0534-c4c0-ba82183bc7d8/04-routines-145.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/0c/0d/e70c0d28-7347-5865-6f30-ab690873d660/05-share-145.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/73/92/08739238-6d10-4cc6-70d4-e3ded7c98afc/06-library-145.png/320x480bb.jpg"
+      ],
       "profileUrl": "ios/opengym.html",
+      "apiUrl": "api/v1/apps/ios/opengym.json",
       "repository": {
         "host": "github",
         "stars": 26808,
         "forks": 3676,
+        "openIssues": null,
         "language": "JavaScript",
+        "defaultBranch": null,
         "created": "2026-07-18T20:41:24Z",
         "pushed": "2026-12-16T04:07:30Z",
         "topics": [
@@ -93,10 +105,16 @@
         ],
         "archived": false
       },
+      "store": {
+        "rating": 5,
+        "ratingCount": 59
+      },
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "1.4.7",
+        "latestName": null,
+        "latestDate": "2026-12-14T20:41:14Z",
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -104,7 +122,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -118,6 +143,7 @@
       "name": "NetNewsWire",
       "category": "News",
       "description": "Follow RSS feeds, save stories and read downloaded articles offline on iPhone or iPad.",
+      "notes": null,
       "website": "https://netnewswire.com/",
       "source": "https://github.com/Ranchero-Software/NetNewsWire",
       "download": "https://apps.apple.com/app/id1480640210",
@@ -137,12 +163,23 @@
         "sha256": "3578bc4fa7bc278d8b840b7fc862352af66ae30005efe0298f165b0f7a72d86c"
       },
       "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6a/da/d56ada2f-3563-24ee-83b2-827cc42af926/Max-Feeds-Dark.png/320x480bb.jpg",
+      "previews": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6a/da/d56ada2f-3563-24ee-83b2-827cc42af926/Max-Feeds-Dark.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/dc/45/75dc4514-52c0-d6b3-bfac-2cf29ed9ac6c/Max-Feeds-Light.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/98/86/999886df-53fa-301f-33ba-89f6ac3c9142/Max-Timeline-Dark.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/88/e6/2488e6a8-aca7-ec51-0e1a-b93c427c26e3/Max-Timeline-Light.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/27/d6/f527d6b6-0518-57fe-0913-51b3adddb3d6/Max-Article-Dark.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/5a/2f/455a2f1e-b1b4-00a2-17ce-f1a9c63ec075/Max-Article-Light.png/320x480bb.jpg"
+      ],
       "profileUrl": "ios/netnewswire.html",
+      "apiUrl": "api/v1/apps/ios/netnewswire.json",
       "repository": {
         "host": "github",
         "stars": 10619,
         "forks": 803,
+        "openIssues": null,
         "language": "Swift",
+        "defaultBranch": null,
         "created": "2017-05-21T17:59:23Z",
         "pushed": "2026-12-16T04:25:30Z",
         "topics": [
@@ -156,10 +193,16 @@
         ],
         "archived": false
       },
+      "store": {
+        "rating": 4.7,
+        "ratingCount": 906
+      },
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "7.3.1",
+        "latestName": null,
+        "latestDate": "2026-11-23T20:33:02Z",
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -167,7 +210,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -181,6 +231,7 @@
       "name": "Wikipedia",
       "category": "Reference",
       "description": "Save articles to reading lists, switch languages and look up nearby places.",
+      "notes": null,
       "website": "https://www.wikipedia.org/",
       "source": "https://github.com/wikimedia/wikipedia-ios",
       "download": "https://apps.apple.com/app/id324715238",
@@ -200,12 +251,23 @@
         "sha256": "f48ec470e852199e1b30c2ba6a753851ef950d4f0a3c45fdcb2fdc650a05fd22"
       },
       "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/76/19/5c761999-3337-dccc-7eea-8e956fae3692/5.5in_01.png/392x696bb.png",
+      "previews": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/76/19/5c761999-3337-dccc-7eea-8e956fae3692/5.5in_01.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/02/a4/c802a4f1-998f-f0ca-e058-21d6d1575ccf/5.5in_02.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/3b/04/e33b042c-bcd8-5094-7be6-11918475943e/5.5in_03.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/00/3a/b0003ae4-200c-605f-b6d9-c44821162d5c/5.5in_04.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/3e/6d/9d3e6d5e-ee09-579b-a1dd-4377a7e60031/5.5in_05.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/5b/57/625b5794-6c26-f5cb-5dcf-ea043d6b8d51/5.5in_06.png/392x696bb.png"
+      ],
       "profileUrl": "ios/wikipedia.html",
+      "apiUrl": "api/v1/apps/ios/wikipedia.json",
       "repository": {
         "host": "github",
         "stars": 3489,
         "forks": 959,
+        "openIssues": null,
         "language": "Swift",
+        "defaultBranch": null,
         "created": "2013-10-25T14:36:56Z",
         "pushed": "2026-12-15T23:41:41Z",
         "topics": [
@@ -215,10 +277,16 @@
         ],
         "archived": false
       },
+      "store": {
+        "rating": 4.3,
+        "ratingCount": 6516
+      },
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "2026.12.15",
+        "latestName": null,
+        "latestDate": "2026-12-15T22:32:33Z",
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -226,7 +294,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -240,6 +315,7 @@
       "name": "Organic Maps",
       "category": "Travel",
       "description": "Download maps before a trip and get walking, cycling or driving directions offline.",
+      "notes": null,
       "website": "https://organicmaps.app/",
       "source": "https://github.com/organicmaps/organicmaps",
       "download": "https://apps.apple.com/app/id1567437057",
@@ -259,12 +335,23 @@
         "sha256": "cbfdd63c2d8b73fbeb94f7e6e1b30b67db7ad5443c62cbdc0f48d435011e9e9a"
       },
       "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg",
+      "previews": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/9b/93/be9b93c7-db5d-0ee7-854d-af94e0c4001d/1_APP_IPHONE_67_1_4.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/5f/54/8e5f5412-7ec6-cc13-be14-14ce96c4791a/2_APP_IPHONE_67_2_3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/f4/41/1ef441bc-4cc2-f2e5-9615-86afc47e367a/3_APP_IPHONE_67_3_3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/e0/fd/b9e0fd63-d307-cadf-1a64-9b855df8c8a4/4_APP_IPHONE_67_4_3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/ca/de/77cade0c-8b91-47aa-4cd1-0881917b542b/5_APP_IPHONE_67_5_3.jpg/320x480bb.jpg"
+      ],
       "profileUrl": "ios/organicmaps.html",
+      "apiUrl": "api/v1/apps/ios/organicmaps.json",
       "repository": {
         "host": "github",
         "stars": 16344,
         "forks": 1792,
+        "openIssues": null,
         "language": "C++",
+        "defaultBranch": null,
         "created": "2020-12-27T19:02:26Z",
         "pushed": "2026-12-16T03:15:41Z",
         "topics": [
@@ -291,10 +378,16 @@
         ],
         "archived": false
       },
+      "store": {
+        "rating": 4.7,
+        "ratingCount": 4290
+      },
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "2026.12.02",
+        "latestName": null,
+        "latestDate": "2026-12-07T15:46:53Z",
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -302,7 +395,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -316,6 +416,7 @@
       "name": "Mastodon",
       "category": "Communication",
       "description": "Follow people across servers, browse timelines and post photos from your phone.",
+      "notes": null,
       "website": "https://joinmastodon.org/",
       "source": "https://github.com/mastodon/mastodon-ios",
       "download": "https://apps.apple.com/us/app/mastodon/id1571998974",
@@ -335,12 +436,23 @@
         "sha256": "c8869f56104cefffbc0f0b4184761dbc6fc51c538cef2de0871f1bb8475a31f3"
       },
       "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ce/9b/11/ce9b1176-4e57-20aa-ee7e-4db7441a33af/ca26048c-f678-4f6c-a777-a1d9f9d3509c_5.5_inch_iPhone_Slice_0.png/392x696bb.png",
+      "previews": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ce/9b/11/ce9b1176-4e57-20aa-ee7e-4db7441a33af/ca26048c-f678-4f6c-a777-a1d9f9d3509c_5.5_inch_iPhone_Slice_0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/a8/a1/57/a8a15751-d38f-d686-49e5-ac5ea337e5c6/6209330f-f744-4125-80be-589df2035632_5.5_inch_iPhone_Slice_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/9c/08/c1/9c08c1b2-7059-4954-281d-74d00caed844/3dc054de-d1da-4c30-8b61-9f65a8a69c55_5.5_inch_iPhone_Slice_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/3c/a2/eb/3ca2eb35-0b4a-7cbf-110a-46f5eb947f26/60302dfd-4af3-481b-9912-48f7fe4b6d20_5.5_inch_iPhone_Slice_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/52/98/eb/5298eb75-069f-9827-91f4-805e33799ec8/7eac0262-9f50-4b1c-8afe-5502a8966bce_5.5_inch_iPhone_Slice_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/12/ed/07/12ed077a-0f85-b06f-7453-90380f9a999b/51369685-cdae-42ea-87a2-02ea12425721_5.5_inch_iPhone_Slice_5.png/392x696bb.png"
+      ],
       "profileUrl": "ios/mastodon.html",
+      "apiUrl": "api/v1/apps/ios/mastodon.json",
       "repository": {
         "host": "github",
         "stars": 2287,
         "forks": 314,
+        "openIssues": null,
         "language": "Swift",
+        "defaultBranch": null,
         "created": "2021-01-25T11:01:58Z",
         "pushed": "2026-12-16T04:20:08Z",
         "topics": [
@@ -349,10 +461,16 @@
         ],
         "archived": false
       },
+      "store": {
+        "rating": 4.5,
+        "ratingCount": 13476
+      },
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "2026.09",
+        "latestName": null,
+        "latestDate": "2026-12-14T12:45:14Z",
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -360,7 +478,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -374,6 +499,7 @@
       "name": "Nextcloud",
       "category": "Files",
       "description": "Back up camera photos and browse files on your own Nextcloud server.",
+      "notes": null,
       "website": "https://nextcloud.com/",
       "source": "https://github.com/nextcloud/ios",
       "download": "https://apps.apple.com/app/id1125420102",
@@ -393,12 +519,23 @@
         "sha256": "98fb45595eaf2dd02e931f788307103a7bcf1a36ee9e40b4a1353b00b08e27cb"
       },
       "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/e2/d8/d5e2d821-6e53-6374-f9fb-6bacf6af9847/iPhone-cover.png/320x480bb.jpg",
+      "previews": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/e2/d8/d5e2d821-6e53-6374-f9fb-6bacf6af9847/iPhone-cover.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/28/22/ae282219-abf5-7aae-a79c-ab30efd1c12d/Quote.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/50/1f/0a501fcf-a973-aabb-828b-1b92347901e1/iPhone-album.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/ef/97/5bef97dc-6724-8c7a-a06a-18856cc76bfe/iPhone-collab.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/6f/d8/216fd86d-1613-bffe-d33a-32f93dec53db/iPhone-offline.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/c1/20/f3c1207f-daf7-e447-ab8c-1af790c62672/iPhone-search.png/320x480bb.jpg"
+      ],
       "profileUrl": "ios/nextcloud.html",
+      "apiUrl": "api/v1/apps/ios/nextcloud.json",
       "repository": {
         "host": "github",
         "stars": 2585,
         "forks": 1060,
+        "openIssues": null,
         "language": "Swift",
+        "defaultBranch": null,
         "created": "2016-12-01T11:50:14Z",
         "pushed": "2026-12-16T08:21:28Z",
         "topics": [
@@ -409,10 +546,16 @@
         ],
         "archived": false
       },
+      "store": {
+        "rating": 4.7,
+        "ratingCount": 10383
+      },
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "35.3.1",
+        "latestName": null,
+        "latestDate": "2026-12-10T22:44:57Z",
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -420,7 +563,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -434,6 +584,7 @@
       "name": "Kiwix",
       "category": "Education",
       "description": "Read Wikipedia, medical references and study guides offline on iPhone and iPad.",
+      "notes": null,
       "website": "https://apple.kiwix.org/",
       "source": "https://github.com/kiwix/kiwix-apple",
       "download": "https://apps.apple.com/app/kiwix/id997079563",
@@ -452,22 +603,39 @@
         "bytes": 1888,
         "sha256": "4478d59814456d8902fce752a01bed76ec20eb485b459dade64e563e997dd6ce"
       },
-      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/4b/1e/de4b1ee8-4cf7-a450-b096-095e7e7b0f88/Placeholder.mill/1200x630wa.jpg",
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/4c/db/bd4cdbd2-9aad-f9d5-9920-95a51aa170b8/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.45.57.png/320x480bb.jpg",
+      "previews": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/4c/db/bd4cdbd2-9aad-f9d5-9920-95a51aa170b8/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.45.57.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/b4/10/8fb410a1-ec5b-8ac9-338d-dc5ad7ebf7f9/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.44.32.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/77/1b/9a771b8e-674a-3883-eccb-dc7ccc1d13ad/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.47.49.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/77/43/96774382-a306-785d-ecdf-67496ed379b2/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.48.13.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/6b/3c/e06b3c6b-2bb3-c737-69dc-7254dec31b34/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.46.56.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/8a/ce/ed8ace6d-f2a9-ea5b-8345-462909e05017/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.50.52.png/320x480bb.jpg"
+      ],
       "profileUrl": "ios/kiwix.html",
+      "apiUrl": "api/v1/apps/ios/kiwix.json",
       "repository": {
         "host": "github",
         "stars": null,
         "forks": null,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": null,
         "pushed": null,
         "topics": [],
         "archived": false
       },
+      "store": {
+        "rating": 4.2,
+        "ratingCount": 443
+      },
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "3.19.0",
+        "latestName": null,
+        "latestDate": "2026-11-22T21:10:57Z",
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -475,10 +643,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     }

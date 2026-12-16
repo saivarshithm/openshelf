@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/sumatra",
+  "platform": "windows",
+  "icon": "sumatra",
+  "name": "SumatraPDF",
+  "category": "Productivity",
+  "description": "Read PDFs, ebooks and comics in a lightweight viewer.",
+  "notes": null,
+  "website": "https://www.sumatrapdfreader.org/free-pdf-reader",
+  "source": "https://github.com/sumatrapdfreader/sumatrapdf",
+  "download": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
+  "label": "EXE · x64",
+  "version": "3.6.1",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/sumatra.png",
+  "logo": {
+    "width": 48,
+    "height": 48,
+    "bytes": 3072,
+    "sha256": "a85d38dab2b178fab12d7597ffc85aa5746fc0d3aab8197eb81d0c3683fd566b"
+  },
+  "preview": "https://files.sumatrapdfreader.org/assets/sumatrapdf/home-page-193b.png",
+  "previews": [
+    "https://files.sumatrapdfreader.org/assets/sumatrapdf/home-page-193b.png",
+    "https://files.sumatrapdfreader.org/assets/sumatrapdf/home-page-thumb-abae.png",
+    "https://files.sumatrapdfreader.org/assets/sumatrapdf/pdf-tabs-bookmarks-thumb-93e3.png",
+    "https://files.sumatrapdfreader.org/assets/sumatrapdf/epub-book-thumb-3ee8.png",
+    "https://files.sumatrapdfreader.org/assets/sumatrapdf/file-menu-thumb-acf8.png"
+  ],
+  "profileUrl": "windows/sumatra.html",
+  "apiUrl": "api/v1/apps/windows/sumatra.json",
+  "repository": {
+    "host": "github",
+    "stars": 18254,
+    "forks": 2133,
+    "openIssues": null,
+    "language": "C",
+    "defaultBranch": null,
+    "created": "2012-10-02T06:59:55Z",
+    "pushed": "2026-12-14T17:54:04Z",
+    "topics": [
+      "c",
+      "c-plus-plus",
+      "pdf",
+      "pdf-viewer",
+      "win32"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.6.1",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/libreoffice",
+      "name": "LibreOffice",
+      "category": "Productivity",
+      "profileUrl": "windows/libreoffice.html",
+      "apiUrl": "api/v1/apps/windows/libreoffice.json"
+    },
+    {
+      "id": "windows/joplin",
+      "name": "Joplin",
+      "category": "Productivity",
+      "profileUrl": "windows/joplin.html",
+      "apiUrl": "api/v1/apps/windows/joplin.json"
+    },
+    {
+      "id": "windows/standardnotes",
+      "name": "Standard Notes",
+      "category": "Productivity",
+      "profileUrl": "windows/standardnotes.html",
+      "apiUrl": "api/v1/apps/windows/standardnotes.json"
+    }
+  ],
+  "alsoOn": []
+}

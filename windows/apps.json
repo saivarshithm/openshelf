@@ -9,7 +9,13 @@
     "download": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US",
     "label": "EXE · x64",
     "license": "MPL-2.0",
-    "preview": "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg"
+    "previews": [
+      "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg",
+      "https://www.firefox.com/media/img/firefox/flare/og.4d50d9b1674b.png",
+      "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Light_j5USjiV.width-400.webp",
+      "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Dark.width-400.webp",
+      "https://www.firefox.com/media/cms/images/Mac_-_3_-_Desktop_-_Light.width-400.webp"
+    ]
   },
   {
     "name": "VLC media player",
@@ -21,7 +27,13 @@
     "download": "https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
     "label": "EXE · x64",
     "version": "3.0.24",
-    "preview": "https://images.videolan.org/vlc/screenshots/3.0.0/3.0.17-windows11-fitted.jpg"
+    "previews": [
+      "https://images.videolan.org/vlc/screenshots/3.0.0/3.0.17-windows11-fitted.jpg",
+      "https://images.videolan.org/vlc/screenshots/android/playback-medium.jpg",
+      "https://images.videolan.org/images/screenshots/skins.png",
+      "https://images.videolan.org/vlc/screenshots/1.0.0/tm_VLC_Gnome.jpg",
+      "https://images.videolan.org/vlc/screenshots/1.0.0/tm_vlc_101_w7_2.jpg"
+    ]
   },
   {
     "name": "7-Zip",
@@ -45,7 +57,10 @@
     "download": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
     "label": "EXE · x64",
     "version": "33.0.3",
-    "preview": "https://obsproject.com/assets/images/features-new/hero_32_1_1.png"
+    "previews": [
+      "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+      "https://obsproject.com/assets/images/features-new/layouts.png"
+    ]
   },
   {
     "name": "Blender",
@@ -68,7 +83,13 @@
     "icon": "libreoffice",
     "download": "https://www.libreoffice.org/download/download-libreoffice/",
     "label": "Get app",
-    "preview": "https://www.libreoffice.org/media/screenshot_writer.png"
+    "previews": [
+      "https://www.libreoffice.org/media/screenshot_writer.png",
+      "https://www.libreoffice.org/media/screenshot_writer_hero.png",
+      "https://www.libreoffice.org/media/screenshot_calc.png",
+      "https://www.libreoffice.org/media/screenshot_impress.png",
+      "https://www.libreoffice.org/media/screenshot_draw.png"
+    ]
   },
   {
     "name": "KeePassXC",
@@ -81,7 +102,10 @@
     "label": "MSI · x64",
     "license": "GPL-3.0",
     "version": "2.8.0",
-    "preview": "https://keepassxc.org/assets/img/screenshots/thumbs/welcome_screen.png"
+    "previews": [
+      "https://keepassxc.org/assets/img/screenshots/thumbs/welcome_screen.png",
+      "https://keepassxc.org//assets/img/anssi-cspn-security-visa.png"
+    ]
   },
   {
     "name": "GIMP",
@@ -94,7 +118,10 @@
     "label": "EXE",
     "license": "GPL-3.0",
     "version": "3.2.8",
-    "preview": "https://www.gimp.org/release-notes/images/3.0-nde-example.jpg"
+    "previews": [
+      "https://www.gimp.org/release-notes/images/3.0-nde-example.jpg",
+      "https://www.gimp.org/images/frontpage/wilber-big.png"
+    ]
   },
   {
     "name": "ShareX",
@@ -106,7 +133,10 @@
     "download": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
     "label": "EXE · x64",
     "version": "22.5.0",
-    "preview": "https://getsharex.com/img/ShareX_Screenshot.png"
+    "previews": [
+      "https://getsharex.com/img/ShareX_Screenshot.png",
+      "https://getsharex.com/img/ShareX_Card_Large.png"
+    ]
   },
   {
     "name": "Notepad++",
@@ -118,7 +148,10 @@
     "download": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
     "label": "EXE · x64",
     "license": "GPL-3.0",
-    "version": "8.9.9.1"
+    "version": "8.9.9.1",
+    "previews": [
+      "https://notepad-plus-plus.org/assets/images/notepad4ever.png"
+    ]
   },
   {
     "name": "LocalSend",
@@ -130,7 +163,10 @@
     "download": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
     "label": "EXE · x64",
     "version": "1.19.1",
-    "preview": "https://localsend.org/img/hero-desktop.webp"
+    "previews": [
+      "https://localsend.org/img/hero-desktop.webp",
+      "https://localsend.org/img/hero-mobile.webp"
+    ]
   },
   {
     "name": "Audacity",
@@ -143,7 +179,12 @@
     "label": "MSI · x64",
     "license": "GPL-3.0",
     "version": "4.0.2",
-    "preview": "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp"
+    "previews": [
+      "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp",
+      "https://www.audacityteam.org/_astro/hero-surface-studio-darkened.Bg6vZ4zE_Z1E7Af.webp",
+      "https://www.audacityteam.org/_astro/release-video-thumb.DjjObcFH.webp",
+      "https://www.audacityteam.org/og-image.png"
+    ]
   },
   {
     "name": "PowerToys",
@@ -155,7 +196,13 @@
     "download": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe",
     "label": "EXE · x64",
     "version": "0.102.3290",
-    "preview": "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/readme/pt-hero.dark.png"
+    "previews": [
+      "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/readme/pt-hero.dark.png",
+      "https://learn.microsoft.com/en-us/windows/powertoys/images/index/header.png",
+      "https://learn.microsoft.com/en-us/windows/powertoys/images/quick-accent/keyboard-accent.png",
+      "https://learn.microsoft.com/en-us/windows/powertoys/images/registry-preview/registrypreview.png",
+      "https://learn.microsoft.com/en-us/windows/powertoys/images/screen-ruler/screen-ruler.png"
+    ]
   },
   {
     "name": "Joplin",
@@ -168,7 +215,10 @@
     "label": "EXE · x64",
     "license": "AGPL-3.0",
     "version": "3.7.24",
-    "preview": "https://joplinapp.org/images/home-top-img-2x.png"
+    "previews": [
+      "https://joplinapp.org/images/home-top-img-2x.png",
+      "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png"
+    ]
   },
   {
     "name": "Krita",
@@ -191,7 +241,12 @@
     "download": "https://download.mozilla.org/?product=thunderbird-latest-SSL&os=win64&lang=en-US",
     "label": "EXE · x64",
     "license": "MPL-2.0",
-    "preview": "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.webp"
+    "previews": [
+      "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.webp",
+      "https://www.thunderbird.net/media/img/thunderbird/new/screens/laptop-bg.png",
+      "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.png",
+      "https://www.thunderbird.net/media/img/thunderbird/new/screens/calendar-screen.png"
+    ]
   },
   {
     "name": "HandBrake",
@@ -204,7 +259,11 @@
     "label": "EXE · x64",
     "license": "GPL-2.0",
     "version": "1.11.2",
-    "preview": "https://handbrake.fr/img/slides/slide1_mac.png"
+    "previews": [
+      "https://handbrake.fr/img/slides/slide1_mac.png",
+      "https://handbrake.fr/img/slides/slide2_mac.png",
+      "https://handbrake.fr/img/slides/slide3_mac.png"
+    ]
   },
   {
     "name": "SumatraPDF",
@@ -216,7 +275,13 @@
     "download": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
     "label": "EXE · x64",
     "version": "3.6.1",
-    "preview": "https://files.sumatrapdfreader.org/assets/sumatrapdf/home-page-193b.png"
+    "previews": [
+      "https://files.sumatrapdfreader.org/assets/sumatrapdf/home-page-193b.png",
+      "https://files.sumatrapdfreader.org/assets/sumatrapdf/home-page-thumb-abae.png",
+      "https://files.sumatrapdfreader.org/assets/sumatrapdf/pdf-tabs-bookmarks-thumb-93e3.png",
+      "https://files.sumatrapdfreader.org/assets/sumatrapdf/epub-book-thumb-3ee8.png",
+      "https://files.sumatrapdfreader.org/assets/sumatrapdf/file-menu-thumb-acf8.png"
+    ]
   },
   {
     "name": "qBittorrent",
@@ -228,7 +293,11 @@
     "download": "https://www.qbittorrent.org/download",
     "label": "Get app",
     "license": "GPL-2.0",
-    "preview": "https://www.qbittorrent.org/img/screenshots/linux/1.webp"
+    "previews": [
+      "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+      "https://www.qbittorrent.org/img/qb_banner.webp",
+      "https://www.qbittorrent.org/img/QBt-download-150.webp"
+    ]
   },
   {
     "name": "Inkscape",
@@ -264,7 +333,13 @@
     "download": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe",
     "label": "EXE · x64",
     "version": "26.3",
-    "preview": "https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/.github/images/partdesign.jpg"
+    "previews": [
+      "https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/.github/images/partdesign.jpg",
+      "https://www.freecad.org/fc.webp",
+      "https://www.freecad.org/lathe.webp",
+      "https://www.freecad.org/bim.webp",
+      "https://www.freecad.org/sprocket.webp"
+    ]
   },
   {
     "name": "VSCodium",
@@ -298,7 +373,13 @@
     "icon": "losslesscut",
     "download": "https://mifi.no/losslesscut/",
     "label": "Get app",
-    "preview": "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/poster-1000.jpg"
+    "previews": [
+      "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/poster-1000.jpg",
+      "https://static.mifi.no/media/MbXWWcu1zsMAinf4/1000.jpg",
+      "https://static.mifi.no/media/Pyj2ktQ2cfCZV5Lv/300.jpg",
+      "https://static.mifi.no/media/JsdhNV0HgDGbh8kK/300.jpg",
+      "https://static.mifi.no/media/dA_qOIvwYnjEOOfT/poster-1000.jpg"
+    ]
   },
   {
     "name": "Brave",
@@ -309,7 +390,13 @@
     "icon": "brave",
     "download": "https://brave.com/download/",
     "label": "Get app",
-    "preview": "https://brave.com/home-assets/images/desktop-brave-allrecipes.png"
+    "previews": [
+      "https://brave.com/home-assets/images/desktop-brave-allrecipes.png",
+      "https://brave.com/download/images/mobile-screenshot-android.png",
+      "https://brave.com/download/images/mobile-screenshot.png",
+      "https://brave.com/download/images/og-image.png",
+      "https://brave.com/static-assets/images/mobile-plank-download-qr.png"
+    ]
   },
   {
     "name": "Element",
@@ -320,7 +407,13 @@
     "icon": "element",
     "download": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe",
     "label": "EXE · x64",
-    "preview": "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/672265b5ef7ae4699700a4f2_app-desktop-crop.webp"
+    "previews": [
+      "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/672265b5ef7ae4699700a4f2_app-desktop-crop.webp",
+      "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/68ee72d6b3f79f8a8bcf1cb7_element-pro-app.png",
+      "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66321434f6d0130675494cd8_mobile-light.webp",
+      "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66603f672a6ab9f22d544152_cyber-essentials-plus.webp",
+      "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66c31f0d655c34817b90a308_ISOMark_27001-2022.png"
+    ]
   },
   {
     "name": "Signal Desktop",
@@ -331,7 +424,12 @@
     "icon": "signal",
     "download": "https://signal.org/download/windows/",
     "label": "Get app",
-    "preview": "https://signal.org/assets/images/screenshots/download-desktop-windows.png"
+    "previews": [
+      "https://signal.org/assets/images/screenshots/download-desktop-windows.png",
+      "https://signal.org/assets/images/screenshots/download-mobile.png",
+      "https://signal.org/assets/images/screenshots/download-desktop-mac.png",
+      "https://signal.org/assets/images/og/og-image.png"
+    ]
   },
   {
     "name": "DBeaver Community",
@@ -342,7 +440,10 @@
     "icon": "dbeaver",
     "download": "https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe",
     "label": "EXE · x64",
-    "preview": "https://dbeaver.io/product/dbeaver-sql-editor.png"
+    "previews": [
+      "https://dbeaver.io/product/dbeaver-sql-editor.png",
+      "https://dbeaver.io/wp-content/uploads/2015/09/beaver-head.png"
+    ]
   },
   {
     "name": "Zed",
@@ -354,7 +455,11 @@
     "download": "https://zed.dev/download",
     "label": "Get app",
     "license": "GPL-3.0",
-    "preview": "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png"
+    "previews": [
+      "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png",
+      "https://zed.dev/img/og-download.webp",
+      "https://raw.githubusercontent.com/zed-industries/zed/HEAD/assets/readme/screenshot.png"
+    ]
   },
   {
     "name": "Flameshot",
@@ -366,7 +471,13 @@
     "download": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi",
     "label": "MSI · x64",
     "version": "15.0.0",
-    "preview": "https://flameshot.org/img/in-app-screenshot-editing.jpg"
+    "previews": [
+      "https://flameshot.org/img/in-app-screenshot-editing.jpg",
+      "https://flameshot.org/img/flameshot-hero.jpg",
+      "https://flameshot.org/img/customizable-appearance.jpg",
+      "https://flameshot.org/img/simple-and-easy-to-use.jpg",
+      "https://flameshot.org/img/cli.jpg"
+    ]
   },
   {
     "name": "RustDesk",
@@ -378,7 +489,13 @@
     "download": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe",
     "label": "EXE · x64",
     "version": "1.5.5",
-    "preview": "https://rustdesk.com/main.png"
+    "previews": [
+      "https://rustdesk.com/main.png",
+      "https://rustdesk.com/_astro/unattended-remote-access-wayland-og.BOcMxzVY.webp",
+      "https://rustdesk.com/_astro/rustdesk-vs-screenconnect-og.DvSpcom6.webp",
+      "https://rustdesk.com/_astro/default.BnGe5sEj_Mm9fb.webp",
+      "https://rustdesk.com/remote.jpg"
+    ]
   },
   {
     "name": "Standard Notes",
@@ -412,7 +529,10 @@
     "icon": "calibre",
     "download": "https://calibre-ebook.com/dist/win64",
     "label": "MSI · x64",
-    "preview": "https://manual.calibre-ebook.com/_images/search.png"
+    "previews": [
+      "https://manual.calibre-ebook.com/_images/search.png",
+      "https://raw.githubusercontent.com/kovidgoyal/calibre/master/resources/images/lt.png"
+    ]
   },
   {
     "name": "mpv",
@@ -437,7 +557,10 @@
     "label": "EXE · x64",
     "license": "GPL-3.0",
     "version": "10.0.9",
-    "preview": "https://www.kicad.org/img/frontpage/kicad_pcbnew_thumb.png"
+    "previews": [
+      "https://www.kicad.org/img/frontpage/kicad_pcbnew_thumb.png",
+      "https://www.kicad.org/img/download/unicamp.png"
+    ]
   },
   {
     "name": "Insomnia",
@@ -448,7 +571,10 @@
     "icon": "insomnia",
     "download": "https://insomnia.rest/download",
     "label": "Get app",
-    "preview": "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png"
+    "previews": [
+      "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png",
+      "https://insomnia.rest/images/open-graph-insomnia.png"
+    ]
   },
   {
     "name": "Kodi",
@@ -458,7 +584,10 @@
     "source": "https://github.com/xbmc/xbmc",
     "icon": "kodi",
     "download": "https://kodi.tv/download/windows/",
-    "label": "Get app"
+    "label": "Get app",
+    "previews": [
+      "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/banner.png"
+    ]
   },
   {
     "name": "gPodder",
@@ -470,7 +599,10 @@
     "download": "https://github.com/gpodder/gpodder/releases/download/3.11.5/windows-gpodder-3.11.5-installer.exe",
     "label": "EXE",
     "version": "3.11.5",
-    "preview": "https://gpodder.github.io/assets/screenshot-2022-03-24-crop.png"
+    "previews": [
+      "https://gpodder.github.io/assets/screenshot-2022-03-24-crop.png",
+      "https://gpodder.github.io/gpodder.png"
+    ]
   },
   {
     "name": "Wireshark",
@@ -483,7 +615,11 @@
     "label": "EXE · x64",
     "license": "GPL-2.0",
     "version": "5.0.0",
-    "preview": "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png"
+    "previews": [
+      "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png",
+      "https://www.wireshark.org/assets/img/og-image.png",
+      "https://www.wireshark.org/_astro/wca.C_vSXqTJ_Z2pt6cI.webp"
+    ]
   },
   {
     "name": "Alacritty",
@@ -495,7 +631,10 @@
     "download": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi",
     "label": "MSI · x64",
     "version": "0.17.0",
-    "preview": "https://alacritty.org/alacritty_example.png"
+    "previews": [
+      "https://alacritty.org/alacritty_example.png",
+      "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png"
+    ]
   },
   {
     "name": "PowerShell",
@@ -507,7 +646,11 @@
     "download": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1.msixbundle",
     "label": "MSIX bundle",
     "version": "7.7.1",
-    "preview": "https://learn.microsoft.com/en-us/powershell/docs-conceptual/learn/ps101/media/figure1-3.jpg?view=powershell-7.6"
+    "previews": [
+      "https://learn.microsoft.com/en-us/powershell/docs-conceptual/learn/ps101/media/figure1-3.jpg?view=powershell-7.6",
+      "https://learn.microsoft.com/en-us/powershell/media/index/powershellorg.jpg",
+      "https://learn.microsoft.com/en-us/powershell/media/index/psconfeu.jpg"
+    ]
   },
   {
     "name": "OpenShot",
@@ -520,7 +663,10 @@
     "label": "EXE · x64",
     "license": "GPL-3.0",
     "version": "4.3.0",
-    "preview": "https://cdn.openshot.org/images/gallery/color-view-with-lut-720.webp"
+    "previews": [
+      "https://cdn.openshot.org/images/gallery/color-view-with-lut-720.webp",
+      "https://cdn.openshot.org/images/hero/openshot-social-poster.jpg"
+    ]
   },
   {
     "icon": "anki",
@@ -546,7 +692,13 @@
     "label": "EXE · x64",
     "license": "GPL-2.0",
     "version": "26.3",
-    "preview": "https://stellarium.org/img/slideshow/slide-1.jpg"
+    "previews": [
+      "https://stellarium.org/img/slideshow/slide-1.jpg",
+      "https://stellarium.org/img/slideshow/slide-2.jpg",
+      "https://stellarium.org/img/slideshow/slide-3.jpg",
+      "https://stellarium.org/img/slideshow/slide-4.jpg",
+      "https://stellarium.org/img/slideshow/slide-5.jpg"
+    ]
   },
   {
     "icon": "zotero",

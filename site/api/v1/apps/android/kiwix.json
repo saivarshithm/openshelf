@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "android/kiwix",
+  "platform": "android",
+  "icon": "kiwix",
+  "name": "Kiwix",
+  "category": "Education",
+  "description": "Read Wikipedia, Project Gutenberg books and educational archives offline on Android.",
+  "notes": null,
+  "website": "https://android.kiwix.org/",
+  "source": "https://github.com/kiwix/kiwix-android",
+  "download": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-universal-standalone.apk",
+  "label": "APK",
+  "version": "4.0.1",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/kiwix.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1888,
+    "sha256": "4478d59814456d8902fce752a01bed76ec20eb485b459dade64e563e997dd6ce"
+  },
+  "preview": "https://play-lh.googleusercontent.com/jgLmRqmlQpUXrEIxoB98SLpbhacPaKct2pdMlE4Uds9cz8F5ewds24pUPWse2H5CCWfNhRRQY-0yB0pCpnQdSA=s0-br30",
+  "previews": [
+    "https://play-lh.googleusercontent.com/jgLmRqmlQpUXrEIxoB98SLpbhacPaKct2pdMlE4Uds9cz8F5ewds24pUPWse2H5CCWfNhRRQY-0yB0pCpnQdSA=s0-br30"
+  ],
+  "profileUrl": "android/kiwix.html",
+  "apiUrl": "api/v1/apps/android/kiwix.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "4.0.1",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/ankidroid",
+      "name": "AnkiDroid",
+      "category": "Education",
+      "profileUrl": "android/ankidroid.html",
+      "apiUrl": "api/v1/apps/android/ankidroid.json"
+    },
+    {
+      "id": "android/mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json"
+    },
+    {
+      "id": "android/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/kiwix.html",
+      "apiUrl": "api/v1/apps/macos/kiwix.json"
+    },
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/kiwix.html",
+      "apiUrl": "api/v1/apps/ios/kiwix.json"
+    }
+  ]
+}

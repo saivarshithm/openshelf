@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/calibre",
+  "platform": "windows",
+  "icon": "calibre",
+  "name": "calibre",
+  "category": "Productivity",
+  "description": "Organize an ebook collection, convert formats and send books to a reader.",
+  "notes": null,
+  "website": "https://calibre-ebook.com/download_windows",
+  "source": "https://github.com/kovidgoyal/calibre",
+  "download": "https://calibre-ebook.com/dist/win64",
+  "label": "MSI · x64",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/calibre.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 2629,
+    "sha256": "5fc00233213a2a2a4037c3da6fe521c7b360bbd6c9b7e9700f67a9c891ff4f65"
+  },
+  "preview": "https://manual.calibre-ebook.com/_images/search.png",
+  "previews": [
+    "https://manual.calibre-ebook.com/_images/search.png",
+    "https://raw.githubusercontent.com/kovidgoyal/calibre/master/resources/images/lt.png"
+  ],
+  "profileUrl": "windows/calibre.html",
+  "apiUrl": "api/v1/apps/windows/calibre.json",
+  "repository": {
+    "host": "github",
+    "stars": 26761,
+    "forks": 2804,
+    "openIssues": null,
+    "language": "Python",
+    "defaultBranch": null,
+    "created": "2013-05-28T10:03:23Z",
+    "pushed": "2026-12-15T13:02:36Z",
+    "topics": [
+      "calibre",
+      "ebook",
+      "ebook-formats",
+      "ebook-manager",
+      "ebook-reader",
+      "ebooks",
+      "epub",
+      "epub-generation",
+      "kindle",
+      "python"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/libreoffice",
+      "name": "LibreOffice",
+      "category": "Productivity",
+      "profileUrl": "windows/libreoffice.html",
+      "apiUrl": "api/v1/apps/windows/libreoffice.json"
+    },
+    {
+      "id": "windows/joplin",
+      "name": "Joplin",
+      "category": "Productivity",
+      "profileUrl": "windows/joplin.html",
+      "apiUrl": "api/v1/apps/windows/joplin.json"
+    },
+    {
+      "id": "windows/sumatra",
+      "name": "SumatraPDF",
+      "category": "Productivity",
+      "profileUrl": "windows/sumatra.html",
+      "apiUrl": "api/v1/apps/windows/sumatra.json"
+    }
+  ],
+  "alsoOn": []
+}

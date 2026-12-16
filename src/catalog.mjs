@@ -2,12 +2,30 @@ import {readFileSync, existsSync} from 'node:fs'
 
 export const platforms = {windows:'Windows', macos:'macOS', ios:'iOS', android:'Android'}
 export const json = file => JSON.parse(readFileSync(file, 'utf8'))
+export function previewsList(app) {
+  const list = []
+  if (Array.isArray(app.previews)) list.push(...app.previews)
+  if (app.preview && !list.includes(app.preview)) list.unshift(app.preview)
+  return list
+}
 export function validate(apps, os) {
   const seen = new Set()
   if (!Array.isArray(apps) || !apps.length) throw Error('Empty directory '+os)
   for (const app of apps) {
     if (app.preview && (!/^https:\/\//.test(app.preview) || !URL.canParse(app.preview) ||
       new URL(app.preview).username || new URL(app.preview).password)) throw Error('Invalid preview for '+app.name)
+    if (app.previews !== undefined) {
+      if (!Array.isArray(app.previews) || !app.previews.length) throw Error('Invalid previews array for '+app.name)
+      const uniq = new Set()
+      for (const p of app.previews) {
+        if (typeof p !== 'string' || !/^https:\/\//.test(p) || !URL.canParse(p) ||
+          new URL(p).username || new URL(p).password || uniq.has(p))
+          throw Error('Invalid preview item for '+app.name)
+        uniq.add(p)
+      }
+    }
+    if (app.notes !== undefined && (typeof app.notes !== 'string' || !app.notes.trim() || /[<>|\r\n\[\]"]/.test(app.notes)))
+      throw Error('Invalid notes for '+app.name)
     if (app.license !== undefined && (typeof app.license !== 'string' || !app.license.trim() || /[<>|\r\n\[\]"]/.test(app.license)))
       throw Error('Invalid license for '+app.name)
     for (const flag of ['openSource','free','paid']) {
@@ -52,6 +70,7 @@ export const featured = os => os === 'windows'
 export const favorite = (os,app) => os === 'windows' && picks.includes(app.icon)
 export const isFile = app => !['App Store','Google Play','Get app'].includes(app.label)
 export const github = source => /^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)$/.exec(source)?.[1]
+export const appStoreId = url => /^https:\/\/apps\.apple\.com\/.*\/id(\d+)/i.exec(url)?.[1] || null
 export const gitlab = source => {
   const m = /^https:\/\/(gitlab\.com|invent\.kde\.org)\/(.+?)\/?$/.exec(source)
   return m ? {host: m[1], project: m[2]} : null

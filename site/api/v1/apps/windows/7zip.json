@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/7zip",
+  "platform": "windows",
+  "icon": "7zip",
+  "name": "7-Zip",
+  "category": "Utilities",
+  "description": "Compress files and unpack ZIP, RAR and 7z archives.",
+  "notes": null,
+  "website": "https://www.7-zip.org/",
+  "source": "https://github.com/ip7z/7zip",
+  "download": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
+  "label": "EXE · x64",
+  "version": "26.06",
+  "license": "LGPL-2.1",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/7zip.png",
+  "logo": {
+    "width": 16,
+    "height": 16,
+    "bytes": 157,
+    "sha256": "83337e7224788c201b6813e4bc64bd6686b170521afd20fa81213e13d6bf9a6b"
+  },
+  "preview": null,
+  "previews": [],
+  "profileUrl": "windows/7zip.html",
+  "apiUrl": "api/v1/apps/windows/7zip.json",
+  "repository": {
+    "host": "github",
+    "stars": 4826,
+    "forks": 543,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2022-03-05T12:25:21Z",
+    "pushed": "2026-11-07T11:22:53Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "26.06",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/sharex",
+      "name": "ShareX",
+      "category": "Utilities",
+      "profileUrl": "windows/sharex.html",
+      "apiUrl": "api/v1/apps/windows/sharex.json"
+    },
+    {
+      "id": "windows/powertoys",
+      "name": "PowerToys",
+      "category": "Utilities",
+      "profileUrl": "windows/powertoys.html",
+      "apiUrl": "api/v1/apps/windows/powertoys.json"
+    },
+    {
+      "id": "windows/flameshot",
+      "name": "Flameshot",
+      "category": "Utilities",
+      "profileUrl": "windows/flameshot.html",
+      "apiUrl": "api/v1/apps/windows/flameshot.json"
+    }
+  ],
+  "alsoOn": []
+}

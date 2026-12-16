@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/rustdesk",
+  "platform": "windows",
+  "icon": "rustdesk",
+  "name": "RustDesk",
+  "category": "Utilities",
+  "description": "Connect to another computer to provide remote support.",
+  "notes": null,
+  "website": "https://rustdesk.com/",
+  "source": "https://github.com/rustdesk/rustdesk",
+  "download": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe",
+  "label": "EXE · x64",
+  "version": "1.5.5",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/rustdesk.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 6062,
+    "sha256": "a616453569885ec2f1e67ea39e13633d07e9ddb17f78bf5d779d8238990c4b5e"
+  },
+  "preview": "https://rustdesk.com/main.png",
+  "previews": [
+    "https://rustdesk.com/main.png",
+    "https://rustdesk.com/_astro/unattended-remote-access-wayland-og.BOcMxzVY.webp",
+    "https://rustdesk.com/_astro/rustdesk-vs-screenconnect-og.DvSpcom6.webp",
+    "https://rustdesk.com/_astro/default.BnGe5sEj_Mm9fb.webp",
+    "https://rustdesk.com/remote.jpg"
+  ],
+  "profileUrl": "windows/rustdesk.html",
+  "apiUrl": "api/v1/apps/windows/rustdesk.json",
+  "repository": {
+    "host": "github",
+    "stars": 135689,
+    "forks": 22341,
+    "openIssues": null,
+    "language": "Rust",
+    "defaultBranch": null,
+    "created": "2020-09-28T15:36:08Z",
+    "pushed": "2026-12-16T07:03:29Z",
+    "topics": [
+      "android",
+      "anydesk",
+      "dart",
+      "flatpak",
+      "flutter",
+      "flutter-apps",
+      "ios",
+      "linux",
+      "macos",
+      "p2p",
+      "rdp",
+      "remote-control",
+      "remote-desktop",
+      "rust",
+      "rust-lang",
+      "teamviewer",
+      "vnc",
+      "wayland",
+      "windows"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.5.5",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/sharex",
+      "name": "ShareX",
+      "category": "Utilities",
+      "profileUrl": "windows/sharex.html",
+      "apiUrl": "api/v1/apps/windows/sharex.json"
+    },
+    {
+      "id": "windows/7zip",
+      "name": "7-Zip",
+      "category": "Utilities",
+      "profileUrl": "windows/7zip.html",
+      "apiUrl": "api/v1/apps/windows/7zip.json"
+    },
+    {
+      "id": "windows/powertoys",
+      "name": "PowerToys",
+      "category": "Utilities",
+      "profileUrl": "windows/powertoys.html",
+      "apiUrl": "api/v1/apps/windows/powertoys.json"
+    }
+  ],
+  "alsoOn": []
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/sharex",
+  "platform": "windows",
+  "icon": "sharex",
+  "name": "ShareX",
+  "category": "Utilities",
+  "description": "Capture screenshots, annotate them and record short GIFs.",
+  "notes": null,
+  "website": "https://getsharex.com/",
+  "source": "https://github.com/ShareX/ShareX",
+  "download": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
+  "label": "EXE · x64",
+  "version": "22.5.0",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": true,
+  "logoUrl": "icons/sharex.png",
+  "logo": {
+    "width": 48,
+    "height": 48,
+    "bytes": 3185,
+    "sha256": "d3cf84fa09f51767142e2ed9a6335f4a930124009b1d4cae0ce502f3f39d266d"
+  },
+  "preview": "https://getsharex.com/img/ShareX_Screenshot.png",
+  "previews": [
+    "https://getsharex.com/img/ShareX_Screenshot.png",
+    "https://getsharex.com/img/ShareX_Card_Large.png"
+  ],
+  "profileUrl": "windows/sharex.html",
+  "apiUrl": "api/v1/apps/windows/sharex.json",
+  "repository": {
+    "host": "github",
+    "stars": 42307,
+    "forks": 4163,
+    "openIssues": null,
+    "language": "C#",
+    "defaultBranch": null,
+    "created": "2013-10-08T23:32:10Z",
+    "pushed": "2026-12-12T06:26:52Z",
+    "topics": [
+      "avalonia",
+      "capture",
+      "color-picker",
+      "csharp",
+      "dropbox",
+      "file-sharing",
+      "file-upload",
+      "ftp",
+      "gif",
+      "gif-recorder",
+      "image-annotation",
+      "ocr",
+      "productivity",
+      "region-capture",
+      "screen-capture",
+      "screen-recorder",
+      "screenshot",
+      "share",
+      "sharex",
+      "url-shortener"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "22.5.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/7zip",
+      "name": "7-Zip",
+      "category": "Utilities",
+      "profileUrl": "windows/7zip.html",
+      "apiUrl": "api/v1/apps/windows/7zip.json"
+    },
+    {
+      "id": "windows/powertoys",
+      "name": "PowerToys",
+      "category": "Utilities",
+      "profileUrl": "windows/powertoys.html",
+      "apiUrl": "api/v1/apps/windows/powertoys.json"
+    },
+    {
+      "id": "windows/flameshot",
+      "name": "Flameshot",
+      "category": "Utilities",
+      "profileUrl": "windows/flameshot.html",
+      "apiUrl": "api/v1/apps/windows/flameshot.json"
+    }
+  ],
+  "alsoOn": []
+}

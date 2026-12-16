@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/inkscape",
+  "platform": "windows",
+  "icon": "inkscape",
+  "name": "Inkscape",
+  "category": "Graphics",
+  "description": "Draw scalable illustrations, icons and diagrams in SVG.",
+  "notes": null,
+  "website": "https://inkscape.org/",
+  "source": "https://gitlab.com/inkscape/inkscape",
+  "download": "https://inkscape.org/release/",
+  "label": "Get app",
+  "version": null,
+  "license": "OTHER",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/inkscape.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 4040,
+    "sha256": "36a9584e95d928a292494efb6717c4f1ef1a9e096abbec1f55418ea52112c6a4"
+  },
+  "preview": "https://media.inkscape.org/media/resources/thumb/Outline_Overlay_Preview_6QGNTJ9.png",
+  "previews": [
+    "https://media.inkscape.org/media/resources/thumb/Outline_Overlay_Preview_6QGNTJ9.png"
+  ],
+  "profileUrl": "windows/inkscape.html",
+  "apiUrl": "api/v1/apps/windows/inkscape.json",
+  "repository": {
+    "host": "gitlab",
+    "stars": 4035,
+    "forks": 2082,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": "2017-06-09T14:16:35.615Z",
+    "pushed": "2026-12-16T06:10:30.805Z",
+    "topics": [
+      "C++",
+      "GTK4",
+      "gtkmm",
+      "hacktoberfest",
+      "svg",
+      "vectorgraphics"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "INKSCAPE_1_4",
+    "latestName": null,
+    "latestDate": "2024-10-12T22:00:00.000Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "Release highlights\n- **Filter Gallery**: it has never been so easy to find the best filter for your needs! This new dialog features previews, categories and search.\n- **Modular grids & improved axonometric grids**: set the grid angle by ratio for isometric designs and use modular grids to plan layouts and make icons!\n- **Swatches dialog and palette file handling improved**: quick access to dialog layout controls,…",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 0,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": [
+      "Download unverified"
+    ]
+  },
+  "related": [
+    {
+      "id": "windows/gimp",
+      "name": "GIMP",
+      "category": "Graphics",
+      "profileUrl": "windows/gimp.html",
+      "apiUrl": "api/v1/apps/windows/gimp.json"
+    },
+    {
+      "id": "windows/krita",
+      "name": "Krita",
+      "category": "Graphics",
+      "profileUrl": "windows/krita.html",
+      "apiUrl": "api/v1/apps/windows/krita.json"
+    },
+    {
+      "id": "windows/digikam",
+      "name": "digiKam",
+      "category": "Graphics",
+      "profileUrl": "windows/digikam.html",
+      "apiUrl": "api/v1/apps/windows/digikam.json"
+    }
+  ],
+  "alsoOn": []
+}

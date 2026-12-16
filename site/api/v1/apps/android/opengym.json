@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "android/opengym",
+  "platform": "android",
+  "icon": "opengym",
+  "name": "openGym",
+  "category": "Fitness",
+  "description": "Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.",
+  "notes": null,
+  "website": "https://opengym.ch/",
+  "source": "https://github.com/DuarteSantos8/openGym",
+  "download": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-1.4.7.apk",
+  "label": "APK",
+  "version": "1.4.7",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/opengym.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 337,
+    "sha256": "a9f9a4927675688f0fda9d5760d1fba9b8212b43fe83f26c408d844e10986949"
+  },
+  "preview": "https://opengym.ch/img/home-v2.png",
+  "previews": [
+    "https://opengym.ch/img/home-v2.png",
+    "https://opengym.ch/img/workout-v2.png",
+    "https://opengym.ch/img/stats-v2.png",
+    "https://opengym.ch/img/plan-v2.png",
+    "https://opengym.ch/img/social-v2.jpg"
+  ],
+  "profileUrl": "android/opengym.html",
+  "apiUrl": "api/v1/apps/android/opengym.json",
+  "repository": {
+    "host": "github",
+    "stars": 26808,
+    "forks": 3676,
+    "openIssues": null,
+    "language": "JavaScript",
+    "defaultBranch": null,
+    "created": "2026-07-18T20:41:24Z",
+    "pushed": "2026-12-16T04:07:30Z",
+    "topics": [
+      "apple-watch",
+      "bodyweight",
+      "docker",
+      "fitness",
+      "fitness-tracker",
+      "gym",
+      "health",
+      "ios",
+      "mcp",
+      "nodejs",
+      "passkeys",
+      "progressive-web-applications",
+      "pwa",
+      "react",
+      "self-hosted",
+      "self-hosting",
+      "vite",
+      "webauthn",
+      "weightlifting",
+      "workout-tracker"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.4.7",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json"
+    },
+    {
+      "id": "android/antennapod",
+      "name": "AntennaPod",
+      "category": "Media",
+      "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json"
+    },
+    {
+      "id": "android/aegis",
+      "name": "Aegis",
+      "category": "Security",
+      "profileUrl": "android/aegis.html",
+      "apiUrl": "api/v1/apps/android/aegis.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/opengym.html",
+      "apiUrl": "api/v1/apps/ios/opengym.json"
+    }
+  ]
+}

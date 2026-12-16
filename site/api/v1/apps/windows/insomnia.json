@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/insomnia",
+  "platform": "windows",
+  "icon": "insomnia",
+  "name": "Insomnia",
+  "category": "Development",
+  "description": "Build and test API requests in reusable collections.",
+  "notes": null,
+  "website": "https://insomnia.rest/download",
+  "source": "https://github.com/Kong/insomnia",
+  "download": "https://insomnia.rest/download",
+  "label": "Get app",
+  "version": null,
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/insomnia.png",
+  "logo": {
+    "width": 48,
+    "height": 48,
+    "bytes": 2202,
+    "sha256": "0d2c4ba326f7402406446da659a4db20e462d359ae615745d67db99f860756bb"
+  },
+  "preview": "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png",
+  "previews": [
+    "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png",
+    "https://insomnia.rest/images/open-graph-insomnia.png"
+  ],
+  "profileUrl": "windows/insomnia.html",
+  "apiUrl": "api/v1/apps/windows/insomnia.json",
+  "repository": {
+    "host": "github",
+    "stars": 40227,
+    "forks": 2397,
+    "openIssues": null,
+    "language": "TypeScript",
+    "defaultBranch": null,
+    "created": "2016-04-23T03:54:26Z",
+    "pushed": "2026-12-16T08:46:59Z",
+    "topics": [
+      "api",
+      "api-client",
+      "api-design",
+      "curl",
+      "electron-app",
+      "graphql",
+      "grpc",
+      "http-client",
+      "rest-api",
+      "websockets"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/zed",
+      "name": "Zed",
+      "category": "Development",
+      "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json"
+    },
+    {
+      "id": "windows/vscodium",
+      "name": "VSCodium",
+      "category": "Development",
+      "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json"
+    },
+    {
+      "id": "windows/notepad",
+      "name": "Notepad++",
+      "category": "Development",
+      "profileUrl": "windows/notepad.html",
+      "apiUrl": "api/v1/apps/windows/notepad.json"
+    }
+  ],
+  "alsoOn": []
+}

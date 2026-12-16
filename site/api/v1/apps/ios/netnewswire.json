@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "ios/netnewswire",
+  "platform": "ios",
+  "icon": "netnewswire",
+  "name": "NetNewsWire",
+  "category": "News",
+  "description": "Follow RSS feeds, save stories and read downloaded articles offline on iPhone or iPad.",
+  "notes": null,
+  "website": "https://netnewswire.com/",
+  "source": "https://github.com/Ranchero-Software/NetNewsWire",
+  "download": "https://apps.apple.com/app/id1480640210",
+  "label": "App Store",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/netnewswire.png",
+  "logo": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 698468,
+    "sha256": "3578bc4fa7bc278d8b840b7fc862352af66ae30005efe0298f165b0f7a72d86c"
+  },
+  "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6a/da/d56ada2f-3563-24ee-83b2-827cc42af926/Max-Feeds-Dark.png/320x480bb.jpg",
+  "previews": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6a/da/d56ada2f-3563-24ee-83b2-827cc42af926/Max-Feeds-Dark.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/dc/45/75dc4514-52c0-d6b3-bfac-2cf29ed9ac6c/Max-Feeds-Light.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/98/86/999886df-53fa-301f-33ba-89f6ac3c9142/Max-Timeline-Dark.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/88/e6/2488e6a8-aca7-ec51-0e1a-b93c427c26e3/Max-Timeline-Light.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/27/d6/f527d6b6-0518-57fe-0913-51b3adddb3d6/Max-Article-Dark.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/5a/2f/455a2f1e-b1b4-00a2-17ce-f1a9c63ec075/Max-Article-Light.png/320x480bb.jpg"
+  ],
+  "profileUrl": "ios/netnewswire.html",
+  "apiUrl": "api/v1/apps/ios/netnewswire.json",
+  "repository": {
+    "host": "github",
+    "stars": 10619,
+    "forks": 803,
+    "openIssues": null,
+    "language": "Swift",
+    "defaultBranch": null,
+    "created": "2017-05-21T17:59:23Z",
+    "pushed": "2026-12-16T04:25:30Z",
+    "topics": [
+      "feed-reader",
+      "ios",
+      "json-feed",
+      "macos",
+      "rss",
+      "rss-feed-reader",
+      "rss-reader"
+    ],
+    "archived": false
+  },
+  "store": {
+    "rating": 4.7,
+    "ratingCount": 906
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "7.3.1",
+    "latestName": null,
+    "latestDate": "2026-11-23T20:33:02Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "NetNewsWire 7.3.1 improves iPhone Duo support and fixes a bug importing themes while on the settings screen.",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "ios/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "ios/opengym.html",
+      "apiUrl": "api/v1/apps/ios/opengym.json"
+    },
+    {
+      "id": "ios/wikipedia",
+      "name": "Wikipedia",
+      "category": "Reference",
+      "profileUrl": "ios/wikipedia.html",
+      "apiUrl": "api/v1/apps/ios/wikipedia.json"
+    },
+    {
+      "id": "ios/organicmaps",
+      "name": "Organic Maps",
+      "category": "Travel",
+      "profileUrl": "ios/organicmaps.html",
+      "apiUrl": "api/v1/apps/ios/organicmaps.json"
+    }
+  ],
+  "alsoOn": []
+}

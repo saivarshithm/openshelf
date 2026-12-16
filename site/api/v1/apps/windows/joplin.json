@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/joplin",
+  "platform": "windows",
+  "icon": "joplin",
+  "name": "Joplin",
+  "category": "Productivity",
+  "description": "Organize Markdown notes, to-do lists and attachments in notebooks.",
+  "notes": null,
+  "website": "https://joplinapp.org/",
+  "source": "https://github.com/laurent22/joplin",
+  "download": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe",
+  "label": "EXE · x64",
+  "version": "3.7.24",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/joplin.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 13974,
+    "sha256": "73a99920dfe68e646f9ba4fedfc2ab55cfdbc6943a6ad90aa27748d678684f7a"
+  },
+  "preview": "https://joplinapp.org/images/home-top-img-2x.png",
+  "previews": [
+    "https://joplinapp.org/images/home-top-img-2x.png",
+    "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png"
+  ],
+  "profileUrl": "windows/joplin.html",
+  "apiUrl": "api/v1/apps/windows/joplin.json",
+  "repository": {
+    "host": "github",
+    "stars": 57640,
+    "forks": 6546,
+    "openIssues": null,
+    "language": "TypeScript",
+    "defaultBranch": null,
+    "created": "2017-01-16T21:49:41Z",
+    "pushed": "2026-12-15T18:58:07Z",
+    "topics": [
+      "android",
+      "dropbox",
+      "electron",
+      "enex-files",
+      "evernote",
+      "javascript",
+      "joplin",
+      "nextcloud",
+      "nodejs",
+      "note-taking",
+      "notesnook",
+      "obsidian",
+      "onedrive",
+      "react-native",
+      "standardnotes",
+      "synchronisation",
+      "web-clipper",
+      "webdav"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.7.24",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/libreoffice",
+      "name": "LibreOffice",
+      "category": "Productivity",
+      "profileUrl": "windows/libreoffice.html",
+      "apiUrl": "api/v1/apps/windows/libreoffice.json"
+    },
+    {
+      "id": "windows/sumatra",
+      "name": "SumatraPDF",
+      "category": "Productivity",
+      "profileUrl": "windows/sumatra.html",
+      "apiUrl": "api/v1/apps/windows/sumatra.json"
+    },
+    {
+      "id": "windows/standardnotes",
+      "name": "Standard Notes",
+      "category": "Productivity",
+      "profileUrl": "windows/standardnotes.html",
+      "apiUrl": "api/v1/apps/windows/standardnotes.json"
+    }
+  ],
+  "alsoOn": []
+}

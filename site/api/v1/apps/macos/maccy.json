@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "macos/maccy",
+  "platform": "macos",
+  "icon": "maccy",
+  "name": "Maccy",
+  "category": "Productivity",
+  "description": "Search your clipboard history and paste earlier copies without leaving the keyboard.",
+  "notes": null,
+  "website": "https://maccy.app/",
+  "source": "https://github.com/p0deje/Maccy",
+  "download": "https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip",
+  "label": "ZIP",
+  "version": "2.8.0",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/maccy.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 39457,
+    "sha256": "4b82c48761c3c5bdc0b0b4df0fad3a95f0fc62a3775d5ec5764c6198f9da0a3c"
+  },
+  "preview": "https://maccy.app/img/maccy/Instructions.png",
+  "previews": [
+    "https://maccy.app/img/maccy/Instructions.png"
+  ],
+  "profileUrl": "macos/maccy.html",
+  "apiUrl": "api/v1/apps/macos/maccy.json",
+  "repository": {
+    "host": "github",
+    "stars": 22712,
+    "forks": 1349,
+    "openIssues": null,
+    "language": "Swift",
+    "defaultBranch": null,
+    "created": "2018-01-31T05:01:53Z",
+    "pushed": "2026-12-06T15:50:16Z",
+    "topics": [
+      "clipboard-manager",
+      "maccy",
+      "macos"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "2.8.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/iina",
+      "name": "IINA",
+      "category": "Media",
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
+    },
+    {
+      "id": "macos/rectangle",
+      "name": "Rectangle",
+      "category": "Utilities",
+      "profileUrl": "macos/rectangle.html",
+      "apiUrl": "api/v1/apps/macos/rectangle.json"
+    },
+    {
+      "id": "macos/coteditor",
+      "name": "CotEditor",
+      "category": "Development",
+      "profileUrl": "macos/coteditor.html",
+      "apiUrl": "api/v1/apps/macos/coteditor.json"
+    }
+  ],
+  "alsoOn": []
+}

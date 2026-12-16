@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/openshot",
+  "platform": "windows",
+  "icon": "openshot",
+  "name": "OpenShot",
+  "category": "Media",
+  "description": "Arrange video clips, titles and transitions on a timeline.",
+  "notes": null,
+  "website": "https://www.openshot.org/download/",
+  "source": "https://github.com/OpenShot/openshot-qt",
+  "download": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe",
+  "label": "EXE · x64",
+  "version": "4.3.0",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/openshot.png",
+  "logo": {
+    "width": 64,
+    "height": 56,
+    "bytes": 6205,
+    "sha256": "773cd57097b1b7ceebd6338e5b4be26b64f52c6e714fc19ebd06a4a4d004d836"
+  },
+  "preview": "https://cdn.openshot.org/images/gallery/color-view-with-lut-720.webp",
+  "previews": [
+    "https://cdn.openshot.org/images/gallery/color-view-with-lut-720.webp",
+    "https://cdn.openshot.org/images/hero/openshot-social-poster.jpg"
+  ],
+  "profileUrl": "windows/openshot.html",
+  "apiUrl": "api/v1/apps/windows/openshot.json",
+  "repository": {
+    "host": "github",
+    "stars": 6946,
+    "forks": 877,
+    "openIssues": null,
+    "language": "Python",
+    "defaultBranch": null,
+    "created": "2015-06-01T08:39:27Z",
+    "pushed": "2026-12-12T18:51:17Z",
+    "topics": [
+      "c-plus-plus",
+      "ffmpeg",
+      "gplv3",
+      "openshot",
+      "python",
+      "qt5",
+      "video",
+      "video-editing",
+      "video-production"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "4.3.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/mpv",
+      "name": "mpv",
+      "category": "Media",
+      "profileUrl": "windows/mpv.html",
+      "apiUrl": "api/v1/apps/windows/mpv.json"
+    },
+    {
+      "id": "windows/vlc",
+      "name": "VLC media player",
+      "category": "Media",
+      "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json"
+    }
+  ],
+  "alsoOn": []
+}

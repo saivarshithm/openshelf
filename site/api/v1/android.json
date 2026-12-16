@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "android",
   "label": "Android",
-  "checkedAt": "2026-12-16T10:49:42.448Z",
+  "checkedAt": "2026-12-16T11:59:28.632Z",
   "count": 9,
   "categories": [
     {
@@ -38,6 +38,7 @@
       "name": "Mochy Music",
       "category": "Media",
       "description": "Play music, customize the player and organize playlists with the universal Android build.",
+      "notes": null,
       "website": "https://mochy.app/",
       "source": "https://github.com/realidkroo/Mochy-Music",
       "download": "https://github.com/realidkroo/Mochy-Music/releases/download/mochy-10.3.1/app-universal-foss-release.apk",
@@ -57,12 +58,19 @@
         "sha256": "eb6f603a4316833ec82fb83712bc9fcb6c108d4aa4daa4da0b916b89faac73f5"
       },
       "preview": "https://raw.githubusercontent.com/realidkroo/Mochy-Music/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "previews": [
+        "https://raw.githubusercontent.com/realidkroo/Mochy-Music/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+        "https://mochy.app/images/og.jpg"
+      ],
       "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json",
       "repository": {
         "host": "github",
         "stars": 8112,
         "forks": 286,
+        "openIssues": null,
         "language": "Kotlin",
+        "defaultBranch": null,
         "created": "2026-06-15T12:13:15Z",
         "pushed": "2026-12-16T05:34:28Z",
         "topics": [
@@ -74,10 +82,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "10.3.1",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -85,7 +96,11 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -99,6 +114,7 @@
       "name": "openGym",
       "category": "Fitness",
       "description": "Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.",
+      "notes": null,
       "website": "https://opengym.ch/",
       "source": "https://github.com/DuarteSantos8/openGym",
       "download": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-1.4.7.apk",
@@ -118,12 +134,22 @@
         "sha256": "a9f9a4927675688f0fda9d5760d1fba9b8212b43fe83f26c408d844e10986949"
       },
       "preview": "https://opengym.ch/img/home-v2.png",
+      "previews": [
+        "https://opengym.ch/img/home-v2.png",
+        "https://opengym.ch/img/workout-v2.png",
+        "https://opengym.ch/img/stats-v2.png",
+        "https://opengym.ch/img/plan-v2.png",
+        "https://opengym.ch/img/social-v2.jpg"
+      ],
       "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json",
       "repository": {
         "host": "github",
         "stars": 26808,
         "forks": 3676,
+        "openIssues": null,
         "language": "JavaScript",
+        "defaultBranch": null,
         "created": "2026-07-18T20:41:24Z",
         "pushed": "2026-12-16T04:07:30Z",
         "topics": [
@@ -150,10 +176,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "1.4.7",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -161,7 +190,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -175,6 +211,7 @@
       "name": "AntennaPod",
       "category": "Media",
       "description": "Queue podcast episodes, adjust playback speed and schedule offline downloads.",
+      "notes": null,
       "website": "https://antennapod.org/",
       "source": "https://github.com/AntennaPod/AntennaPod",
       "download": "https://play.google.com/store/apps/details?id=de.danoeh.antennapod",
@@ -194,12 +231,19 @@
         "sha256": "b7b86f10b0d182e293b85973d291263dc1bd68127d2ae912fd67351d8c7dcc19"
       },
       "preview": "https://antennapod.org/assets/images/screenshots/en/00.png",
+      "previews": [
+        "https://antennapod.org/assets/images/screenshots/en/00.png",
+        "https://antennapod.org/assets/branding/covers/cover_001.png"
+      ],
       "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json",
       "repository": {
         "host": "github",
         "stars": 8463,
         "forks": 2020,
+        "openIssues": null,
         "language": "Java",
+        "defaultBranch": null,
         "created": "2012-07-31T10:25:08Z",
         "pushed": "2026-12-14T15:06:28Z",
         "topics": [
@@ -210,10 +254,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -221,7 +268,11 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -235,6 +286,7 @@
       "name": "Aegis",
       "category": "Security",
       "description": "Generate two-factor login codes and export encrypted backups of your accounts.",
+      "notes": null,
       "website": "https://getaegis.app/",
       "source": "https://github.com/beemdevelopment/Aegis",
       "download": "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis",
@@ -254,12 +306,19 @@
         "sha256": "b165f8693a0fa238a7f811d4ffe2041ef397fc27c5ace14d424d03b18bc6563e"
       },
       "preview": "https://raw.githubusercontent.com/beemdevelopment/Aegis/master/metadata/en-US/images/phoneScreenshots/screenshot1.png",
+      "previews": [
+        "https://raw.githubusercontent.com/beemdevelopment/Aegis/master/metadata/en-US/images/phoneScreenshots/screenshot1.png",
+        "https://getaegis.app/assets/static/hero.7C782sEM.png"
+      ],
       "profileUrl": "android/aegis.html",
+      "apiUrl": "api/v1/apps/android/aegis.json",
       "repository": {
         "host": "github",
         "stars": 13828,
         "forks": 646,
+        "openIssues": null,
         "language": "Java",
+        "defaultBranch": null,
         "created": "2016-08-15T19:10:31Z",
         "pushed": "2026-11-27T12:25:54Z",
         "topics": [
@@ -275,10 +334,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -286,7 +348,12 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -300,6 +367,7 @@
       "name": "NewPipe",
       "category": "Media",
       "description": "Play videos in the background and keep channel subscriptions on your device.",
+      "notes": null,
       "website": "https://newpipe.net/",
       "source": "https://github.com/TeamNewPipe/NewPipe",
       "download": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
@@ -319,12 +387,22 @@
         "sha256": "1eeb121ff39aa1f03ea4f40fd677d780152c380120730881ea5ca7f0c95d8994"
       },
       "preview": "https://raw.githubusercontent.com/TeamNewPipe/NewPipe/dev/fastlane/metadata/android/en-US/images/phoneScreenshots/00.png",
+      "previews": [
+        "https://raw.githubusercontent.com/TeamNewPipe/NewPipe/dev/fastlane/metadata/android/en-US/images/phoneScreenshots/00.png",
+        "https://newpipe.net/img/screenshots/shot_02.png",
+        "https://newpipe.net/img/screenshots/shot_03.png",
+        "https://newpipe.net/img/screenshots/shot_06.png",
+        "https://newpipe.net/img/screenshots/shot_05.png"
+      ],
       "profileUrl": "android/newpipe.html",
+      "apiUrl": "api/v1/apps/android/newpipe.json",
       "repository": {
         "host": "github",
         "stars": 41458,
         "forks": 4110,
+        "openIssues": null,
         "language": "Java",
+        "defaultBranch": null,
         "created": "2015-09-03T23:39:26Z",
         "pushed": "2026-12-15T10:43:11Z",
         "topics": [
@@ -342,10 +420,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "0.29.3",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -353,7 +434,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -367,6 +455,7 @@
       "name": "Fossify Gallery",
       "category": "Graphics",
       "description": "Organize photo folders, crop images and hide albums from the main view.",
+      "notes": null,
       "website": "https://www.fossify.org/",
       "source": "https://github.com/FossifyOrg/Gallery",
       "download": "https://play.google.com/store/apps/details?id=org.fossify.gallery",
@@ -386,12 +475,22 @@
         "sha256": "03c40d054a5283e86ce066f5248e35184e8f681009ca479d20af37354edc75e9"
       },
       "preview": "https://www.fossify.org/assets/apps/gallery/screenshot-1.webp",
+      "previews": [
+        "https://www.fossify.org/assets/apps/gallery/screenshot-1.webp",
+        "https://www.fossify.org/assets/apps/messages/screenshot-1.webp",
+        "https://www.fossify.org/assets/apps/calendar/screenshot-1.webp",
+        "https://www.fossify.org/assets/apps/gallery/screenshot-2.webp",
+        "https://www.fossify.org/assets/apps/gallery/screenshot-3.webp"
+      ],
       "profileUrl": "android/fossify.html",
+      "apiUrl": "api/v1/apps/android/fossify.json",
       "repository": {
         "host": "github",
         "stars": 4028,
         "forks": 361,
+        "openIssues": null,
         "language": "Kotlin",
+        "defaultBranch": null,
         "created": "2022-06-12T10:39:25Z",
         "pushed": "2026-12-15T00:23:26Z",
         "topics": [
@@ -403,10 +502,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -414,7 +516,14 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": "2026-12-16",
@@ -428,6 +537,7 @@
       "name": "F-Droid",
       "category": "Utilities",
       "description": "Find free software for Android and manage updates from open-source repositories.",
+      "notes": null,
       "website": "https://f-droid.org/",
       "source": "https://gitlab.com/fdroid/fdroidclient",
       "download": "https://f-droid.org/F-Droid.apk",
@@ -447,12 +557,19 @@
         "sha256": "63a9b2a7278c7c5929c5977a1e29419eabd89237beb6c00fb9a6b300da2e7473"
       },
       "preview": "https://f-droid.org/repo/org.fdroid.fdroid/en-US/phoneScreenshots/01-latest.png",
+      "previews": [
+        "https://f-droid.org/repo/org.fdroid.fdroid/en-US/phoneScreenshots/01-latest.png",
+        "https://f-droid.org/assets/phone-frame_kEDoOnDDPLnsqH4lVaEun9wfQgM9ivrhk5OiUWWdKHc=.png"
+      ],
       "profileUrl": "android/fdroid.html",
+      "apiUrl": "api/v1/apps/android/fdroid.json",
       "repository": {
         "host": "gitlab",
         "stars": 2711,
-        "forks": 1169,
+        "forks": 1168,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": "2014-03-18T12:26:22.000Z",
         "pushed": "2026-12-16T08:54:03.369Z",
         "topics": [
@@ -463,10 +580,13 @@
         ],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "1.23.2",
+        "latestName": null,
+        "latestDate": "2026-02-18T00:00:00.000Z",
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -474,7 +594,12 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
         "stale": null,
@@ -488,6 +613,7 @@
       "name": "AnkiDroid",
       "category": "Education",
       "description": "Study spaced-repetition flashcard decks on Android and sync with AnkiWeb.",
+      "notes": null,
       "website": "https://ankidroid.org/",
       "source": "https://github.com/ankidroid/Anki-Android",
       "download": "https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-full-universal.apk",
@@ -507,21 +633,34 @@
         "sha256": "17480dea149e85df510ffee49191f76d8e62c6f0ced35407673e9e83a651d8fb"
       },
       "preview": "https://ankidroid.org/img/1-decks.png",
+      "previews": [
+        "https://ankidroid.org/img/1-decks.png",
+        "https://ankidroid.org/img/2-navigation_drawer.png",
+        "https://ankidroid.org/img/3-deck_overview.png",
+        "https://ankidroid.org/img/4-reviewer.png",
+        "https://ankidroid.org/img/5-adding.png"
+      ],
       "profileUrl": "android/ankidroid.html",
+      "apiUrl": "api/v1/apps/android/ankidroid.json",
       "repository": {
         "host": "github",
         "stars": null,
         "forks": null,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": null,
         "pushed": null,
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "2.25.3",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -529,10 +668,17 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200,
+            200,
+            200,
+            200,
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     },
@@ -543,6 +689,7 @@
       "name": "Kiwix",
       "category": "Education",
       "description": "Read Wikipedia, Project Gutenberg books and educational archives offline on Android.",
+      "notes": null,
       "website": "https://android.kiwix.org/",
       "source": "https://github.com/kiwix/kiwix-android",
       "download": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-universal-standalone.apk",
@@ -562,21 +709,30 @@
         "sha256": "4478d59814456d8902fce752a01bed76ec20eb485b459dade64e563e997dd6ce"
       },
       "preview": "https://play-lh.googleusercontent.com/jgLmRqmlQpUXrEIxoB98SLpbhacPaKct2pdMlE4Uds9cz8F5ewds24pUPWse2H5CCWfNhRRQY-0yB0pCpnQdSA=s0-br30",
+      "previews": [
+        "https://play-lh.googleusercontent.com/jgLmRqmlQpUXrEIxoB98SLpbhacPaKct2pdMlE4Uds9cz8F5ewds24pUPWse2H5CCWfNhRRQY-0yB0pCpnQdSA=s0-br30"
+      ],
       "profileUrl": "android/kiwix.html",
+      "apiUrl": "api/v1/apps/android/kiwix.json",
       "repository": {
         "host": "github",
         "stars": null,
         "forks": null,
+        "openIssues": null,
         "language": null,
+        "defaultBranch": null,
         "created": null,
         "pushed": null,
         "topics": [],
         "archived": false
       },
+      "store": null,
       "release": {
         "currentVersion": "4.0.1",
         "latestTag": null,
+        "latestName": null,
         "latestDate": null,
+        "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
@@ -584,10 +740,13 @@
           "website": 200,
           "download": 200,
           "source": 200,
-          "preview": 200
+          "preview": 200,
+          "previews": [
+            200
+          ]
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16T10:49:42.448Z",
         "warnings": []
       }
     }

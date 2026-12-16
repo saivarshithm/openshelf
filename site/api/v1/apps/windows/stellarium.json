@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/stellarium",
+  "platform": "windows",
+  "icon": "stellarium",
+  "name": "Stellarium",
+  "category": "Education",
+  "description": "Explore stars, constellations and planets in a real-time 3D desktop planetarium.",
+  "notes": null,
+  "website": "https://stellarium.org/",
+  "source": "https://github.com/Stellarium/stellarium",
+  "download": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-win64.exe",
+  "label": "EXE · x64",
+  "version": "26.3",
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/stellarium.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 14635,
+    "sha256": "cea219bd9a50f137c4826d717f4f48871ed04d1503b063670af917e9250ea67a"
+  },
+  "preview": "https://stellarium.org/img/slideshow/slide-1.jpg",
+  "previews": [
+    "https://stellarium.org/img/slideshow/slide-1.jpg",
+    "https://stellarium.org/img/slideshow/slide-2.jpg",
+    "https://stellarium.org/img/slideshow/slide-3.jpg",
+    "https://stellarium.org/img/slideshow/slide-4.jpg",
+    "https://stellarium.org/img/slideshow/slide-5.jpg"
+  ],
+  "profileUrl": "windows/stellarium.html",
+  "apiUrl": "api/v1/apps/windows/stellarium.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "26.3",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/anki",
+      "name": "Anki",
+      "category": "Education",
+      "profileUrl": "windows/anki.html",
+      "apiUrl": "api/v1/apps/windows/anki.json"
+    },
+    {
+      "id": "windows/zotero",
+      "name": "Zotero",
+      "category": "Education",
+      "profileUrl": "windows/zotero.html",
+      "apiUrl": "api/v1/apps/windows/zotero.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}

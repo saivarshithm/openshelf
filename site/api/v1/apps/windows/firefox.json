@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/firefox",
+  "platform": "windows",
+  "icon": "firefox",
+  "name": "Firefox",
+  "category": "Browsers",
+  "description": "Browse the web with tracker blocking, extensions and synced tabs.",
+  "notes": null,
+  "website": "https://www.firefox.com/",
+  "source": "https://github.com/mozilla-firefox/firefox",
+  "download": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US",
+  "label": "EXE · x64",
+  "version": null,
+  "license": "MPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/firefox.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 4872,
+    "sha256": "745b5c9f538e9fff2bfe259b4d0e89d60c9d19ed9f422b4076b8fd0fa3959df5"
+  },
+  "preview": "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg",
+  "previews": [
+    "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg",
+    "https://www.firefox.com/media/img/firefox/flare/og.4d50d9b1674b.png",
+    "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Light_j5USjiV.width-400.webp",
+    "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Dark.width-400.webp",
+    "https://www.firefox.com/media/cms/images/Mac_-_3_-_Desktop_-_Light.width-400.webp"
+  ],
+  "profileUrl": "windows/firefox.html",
+  "apiUrl": "api/v1/apps/windows/firefox.json",
+  "repository": {
+    "host": "github",
+    "stars": 14154,
+    "forks": 1931,
+    "openIssues": null,
+    "language": "JavaScript",
+    "defaultBranch": null,
+    "created": "2024-07-30T01:51:51Z",
+    "pushed": "2026-12-16T10:48:54Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/brave",
+      "name": "Brave",
+      "category": "Browsers",
+      "profileUrl": "windows/brave.html",
+      "apiUrl": "api/v1/apps/windows/brave.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/sharex",
+      "name": "ShareX",
+      "category": "Utilities",
+      "profileUrl": "windows/sharex.html",
+      "apiUrl": "api/v1/apps/windows/sharex.json"
+    }
+  ],
+  "alsoOn": []
+}

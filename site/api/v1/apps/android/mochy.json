@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "android/mochy",
+  "platform": "android",
+  "icon": "mochy",
+  "name": "Mochy Music",
+  "category": "Media",
+  "description": "Play music, customize the player and organize playlists with the universal Android build.",
+  "notes": null,
+  "website": "https://mochy.app/",
+  "source": "https://github.com/realidkroo/Mochy-Music",
+  "download": "https://github.com/realidkroo/Mochy-Music/releases/download/mochy-10.3.1/app-universal-foss-release.apk",
+  "label": "APK",
+  "version": "10.3.1",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/mochy.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1337,
+    "sha256": "eb6f603a4316833ec82fb83712bc9fcb6c108d4aa4daa4da0b916b89faac73f5"
+  },
+  "preview": "https://raw.githubusercontent.com/realidkroo/Mochy-Music/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+  "previews": [
+    "https://raw.githubusercontent.com/realidkroo/Mochy-Music/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+    "https://mochy.app/images/og.jpg"
+  ],
+  "profileUrl": "android/mochy.html",
+  "apiUrl": "api/v1/apps/android/mochy.json",
+  "repository": {
+    "host": "github",
+    "stars": 8112,
+    "forks": 286,
+    "openIssues": null,
+    "language": "Kotlin",
+    "defaultBranch": null,
+    "created": "2026-06-15T12:13:15Z",
+    "pushed": "2026-12-16T05:34:28Z",
+    "topics": [
+      "music",
+      "music-player",
+      "player",
+      "player-video",
+      "players"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "10.3.1",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/antennapod",
+      "name": "AntennaPod",
+      "category": "Media",
+      "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json"
+    },
+    {
+      "id": "android/newpipe",
+      "name": "NewPipe",
+      "category": "Media",
+      "profileUrl": "android/newpipe.html",
+      "apiUrl": "api/v1/apps/android/newpipe.json"
+    },
+    {
+      "id": "android/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    }
+  ],
+  "alsoOn": []
+}

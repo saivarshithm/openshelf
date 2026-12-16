@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "macos/coteditor",
+  "platform": "macos",
+  "icon": "coteditor",
+  "name": "CotEditor",
+  "category": "Development",
+  "description": "Edit plain text and code with syntax highlighting and encoding controls.",
+  "notes": null,
+  "website": "https://coteditor.com/",
+  "source": "https://github.com/coteditor/CotEditor",
+  "download": "https://apps.apple.com/us/app/coteditor/id1024640650",
+  "label": "App Store",
+  "version": null,
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/coteditor.png",
+  "logo": {
+    "width": 32,
+    "height": 32,
+    "bytes": 1879,
+    "sha256": "0fca42d32cb7040a9093f90f7c37e9c721e3a3423d3c40eb378c136115e969f1"
+  },
+  "preview": "https://raw.githubusercontent.com/coteditor/CotEditor/main/screenshot@2x.png",
+  "previews": [
+    "https://raw.githubusercontent.com/coteditor/CotEditor/main/screenshot@2x.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/ad/b7/10adb73c-09f5-1c02-0b5e-0dc412ad0624/01_Editor.png/800x500bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/2b/9e/3b2b9e87-1a0f-c4ab-c613-d5e97e4cad4c/02_Features.png/800x500bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/69/bf/9169bffd-d786-af46-a24f-64480d22a028/03_Settings.png/800x500bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/58/89/bf5889de-538b-f4db-bd3d-6fcc45e0a505/04_Dark.png/800x500bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/dd/b8/8cddb8ef-8a55-558b-c990-228df6e3bd48/05_VerticalOrientation.png/800x500bb.jpg"
+  ],
+  "profileUrl": "macos/coteditor.html",
+  "apiUrl": "api/v1/apps/macos/coteditor.json",
+  "repository": {
+    "host": "github",
+    "stars": 8791,
+    "forks": 556,
+    "openIssues": null,
+    "language": "Swift",
+    "defaultBranch": null,
+    "created": "2013-04-05T14:51:28Z",
+    "pushed": "2026-12-15T14:21:26Z",
+    "topics": [
+      "cocoa",
+      "coteditor",
+      "editor",
+      "mac-app",
+      "macos",
+      "macos-app",
+      "swift",
+      "texteditor"
+    ],
+    "archived": false
+  },
+  "store": {
+    "rating": 0,
+    "ratingCount": 0
+  },
+  "release": {
+    "currentVersion": null,
+    "latestTag": "7.2.1",
+    "latestName": null,
+    "latestDate": "2026-12-09T16:00:45Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "New Features\n- Add the AsciiDoc, WebVTT, and SRT syntaxes.\nImprovements\n- Accept rmate connections on the IPv6 loopback address (::1) in addition to 127.0.0.1.\n- Improve VoiceOver support.\n- Update tree-sitter-scala to 0.26.14.\nFixes\n- Fix an issue in the file browser where the app could crash when a file or folder was added to a subfolder while filtering.\n- Fix an issue where the replacement result in the Find wi…",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/iina",
+      "name": "IINA",
+      "category": "Media",
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
+    },
+    {
+      "id": "macos/rectangle",
+      "name": "Rectangle",
+      "category": "Utilities",
+      "profileUrl": "macos/rectangle.html",
+      "apiUrl": "api/v1/apps/macos/rectangle.json"
+    },
+    {
+      "id": "macos/maccy",
+      "name": "Maccy",
+      "category": "Productivity",
+      "profileUrl": "macos/maccy.html",
+      "apiUrl": "api/v1/apps/macos/maccy.json"
+    }
+  ],
+  "alsoOn": []
+}

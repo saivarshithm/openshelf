@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "macos/anki",
+  "platform": "macos",
+  "icon": "anki",
+  "name": "Anki",
+  "category": "Education",
+  "description": "Remember facts, languages and exam material with spaced-repetition flashcards.",
+  "notes": null,
+  "website": "https://apps.ankiweb.net/",
+  "source": "https://github.com/ankitects/anki",
+  "download": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg",
+  "label": "DMG",
+  "version": "26.11",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/anki.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 25405,
+    "sha256": "7b71e284900fe5dd9075971625ce94cb63ab6a9f63031bc55271dd2c6228c04c"
+  },
+  "preview": "https://apps.ankiweb.net/graphics/deck-graphic-light.svg",
+  "previews": [
+    "https://apps.ankiweb.net/graphics/deck-graphic-light.svg"
+  ],
+  "profileUrl": "macos/anki.html",
+  "apiUrl": "api/v1/apps/macos/anki.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "26.11",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/zotero",
+      "name": "Zotero",
+      "category": "Education",
+      "profileUrl": "macos/zotero.html",
+      "apiUrl": "api/v1/apps/macos/zotero.json"
+    },
+    {
+      "id": "macos/kiwix",
+      "name": "Kiwix",
+      "category": "Education",
+      "profileUrl": "macos/kiwix.html",
+      "apiUrl": "api/v1/apps/macos/kiwix.json"
+    },
+    {
+      "id": "macos/iina",
+      "name": "IINA",
+      "category": "Media",
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/anki.html",
+      "apiUrl": "api/v1/apps/windows/anki.json"
+    }
+  ]
+}

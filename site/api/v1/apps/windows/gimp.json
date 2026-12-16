@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/gimp",
+  "platform": "windows",
+  "icon": "gimp",
+  "name": "GIMP",
+  "category": "Graphics",
+  "description": "Retouch photos, remove backgrounds and combine images in layers.",
+  "notes": null,
+  "website": "https://www.gimp.org/",
+  "source": "https://github.com/GNOME/gimp",
+  "download": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
+  "label": "EXE",
+  "version": "3.2.8",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/gimp.png",
+  "logo": {
+    "width": 32,
+    "height": 32,
+    "bytes": 1591,
+    "sha256": "a23e34d0078e57f1f397750d85ed064779a9d7c0cae4d133555f724a5ad32125"
+  },
+  "preview": "https://www.gimp.org/release-notes/images/3.0-nde-example.jpg",
+  "previews": [
+    "https://www.gimp.org/release-notes/images/3.0-nde-example.jpg",
+    "https://www.gimp.org/images/frontpage/wilber-big.png"
+  ],
+  "profileUrl": "windows/gimp.html",
+  "apiUrl": "api/v1/apps/windows/gimp.json",
+  "repository": {
+    "host": "github",
+    "stars": 6667,
+    "forks": 939,
+    "openIssues": null,
+    "language": "C",
+    "defaultBranch": null,
+    "created": "2012-06-03T13:37:45Z",
+    "pushed": "2026-12-16T08:03:57Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.2.8",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/krita",
+      "name": "Krita",
+      "category": "Graphics",
+      "profileUrl": "windows/krita.html",
+      "apiUrl": "api/v1/apps/windows/krita.json"
+    },
+    {
+      "id": "windows/inkscape",
+      "name": "Inkscape",
+      "category": "Graphics",
+      "profileUrl": "windows/inkscape.html",
+      "apiUrl": "api/v1/apps/windows/inkscape.json"
+    },
+    {
+      "id": "windows/digikam",
+      "name": "digiKam",
+      "category": "Graphics",
+      "profileUrl": "windows/digikam.html",
+      "apiUrl": "api/v1/apps/windows/digikam.json"
+    }
+  ],
+  "alsoOn": []
+}

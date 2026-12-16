@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "android/fossify",
+  "platform": "android",
+  "icon": "fossify",
+  "name": "Fossify Gallery",
+  "category": "Graphics",
+  "description": "Organize photo folders, crop images and hide albums from the main view.",
+  "notes": null,
+  "website": "https://www.fossify.org/",
+  "source": "https://github.com/FossifyOrg/Gallery",
+  "download": "https://play.google.com/store/apps/details?id=org.fossify.gallery",
+  "label": "Google Play",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/fossify.png",
+  "logo": {
+    "width": 48,
+    "height": 48,
+    "bytes": 4068,
+    "sha256": "03c40d054a5283e86ce066f5248e35184e8f681009ca479d20af37354edc75e9"
+  },
+  "preview": "https://www.fossify.org/assets/apps/gallery/screenshot-1.webp",
+  "previews": [
+    "https://www.fossify.org/assets/apps/gallery/screenshot-1.webp",
+    "https://www.fossify.org/assets/apps/messages/screenshot-1.webp",
+    "https://www.fossify.org/assets/apps/calendar/screenshot-1.webp",
+    "https://www.fossify.org/assets/apps/gallery/screenshot-2.webp",
+    "https://www.fossify.org/assets/apps/gallery/screenshot-3.webp"
+  ],
+  "profileUrl": "android/fossify.html",
+  "apiUrl": "api/v1/apps/android/fossify.json",
+  "repository": {
+    "host": "github",
+    "stars": 4028,
+    "forks": 361,
+    "openIssues": null,
+    "language": "Kotlin",
+    "defaultBranch": null,
+    "created": "2022-06-12T10:39:25Z",
+    "pushed": "2026-12-15T00:23:26Z",
+    "topics": [
+      "android",
+      "foss",
+      "gallery",
+      "kotlin",
+      "open-source"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "android/mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "profileUrl": "android/mochy.html",
+      "apiUrl": "api/v1/apps/android/mochy.json"
+    },
+    {
+      "id": "android/opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "profileUrl": "android/opengym.html",
+      "apiUrl": "api/v1/apps/android/opengym.json"
+    },
+    {
+      "id": "android/antennapod",
+      "name": "AntennaPod",
+      "category": "Media",
+      "profileUrl": "android/antennapod.html",
+      "apiUrl": "api/v1/apps/android/antennapod.json"
+    }
+  ],
+  "alsoOn": []
+}

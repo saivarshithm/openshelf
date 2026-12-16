@@ -1,7 +1,7 @@
 import {home,profile} from './pages.mjs'
 import {writeApiFiles} from './api.mjs'
 import {readFileSync, writeFileSync, mkdirSync, cpSync} from 'node:fs'
-import {platforms, catalogs, json, warnings, isFile, github, blockedDownload, favorite, featured, appTags} from './catalog.mjs'
+import {platforms, catalogs, json, warnings, isFile, github, blockedDownload, favorite, featured, appTags, previewsList} from './catalog.mjs'
 
 const read = file => readFileSync(file,'utf8')
 const template = read('src/templates/template.html')
@@ -77,7 +77,10 @@ for (const [os,platform] of entries) {
   const apps = [...new Set([...featured(os),...catalogs[os]])]
   const categories = [...new Set(apps.map(a=>a.category))].sort()
   mkdirSync(out+os,{recursive:true})
-  for (const app of apps) render(os+'/'+app.icon+'.html',app.name+' for '+platform,profile(app,os,snapshot),os,app.description,app.preview||'')
+  for (const app of apps) {
+    const heroPreview = previewsList(app)[0] || snapshot.apps[os + '/' + app.icon]?.storeScreenshots?.[0] || ''
+    render(os+'/'+app.icon+'.html',app.name+' for '+platform,profile(app,os,snapshot),os,app.description,heroPreview)
+  }
   {
     const path = os+'/index.html'
     const base = '../'
@@ -121,11 +124,26 @@ for (const [os,platform] of entries) {
     writeFileSync(os+'/README.md',md.trimEnd()+'\n')
   }
 }
-const profiles = json('data/contributors.json').map(login=>{
+const logins = json('data/contributors.json')
+const profiles = logins.map(login=>{
   if (!/^[a-z\d-]{1,39}$/i.test(login)) throw Error('Invalid contributor login')
   return `<li><a href="https://github.com/${login}"><img width="60" height="60" loading="eager" alt="" src="https://github.com/${login}.png?size=120">@${login} ${icon('external')}</a></li>`
 })
 render('contributors.html','Contributors',read('src/templates/people.html').replace('<!--authors-->',profiles.join('')))
+if (!publish) {
+  const readme = read('README.md')
+  const rows = []
+  for (let i = 0; i < logins.length; i += 6) {
+    const chunk = logins.slice(i, i + 6)
+    rows.push(
+      '| ' + chunk.map(l => `<a href="https://github.com/${l}"><img src="https://github.com/${l}.png?size=96" width="52" height="52" alt="@${l}"></a>`).join(' | ') + ' |',
+      '| ' + chunk.map(() => ':---:').join(' | ') + ' |',
+      '| ' + chunk.map(l => `[@${l}](https://github.com/${l})`).join(' | ') + ' |'
+    )
+  }
+  const updated = readme.replace(/<!--contributors:start-->[\s\S]*?<!--contributors:end-->/, `<!--contributors:start-->\n${rows.join('\n')}\n<!--contributors:end-->`)
+  if (updated !== readme) writeFileSync('README.md', updated)
+}
 render('404.html','Page not found',`<section class="document notFound"><h1>Page not found</h1><p>That shelf or app entry could not be found. Browse one of the platform directories below or return to the homepage.</p><div class="buttons"><a class="primary" href="index.html">Back to OpenShelf</a>${entries.map(([id,label])=>`<a class="outline" href="${id}/index.html">${icon(id)}${label}</a>`).join('')}</div></section>`)
 for(const page of ['terms','privacy','copyright']) {
   const [title,...text] = read('docs/'+page.toUpperCase()+'.md').trim().split(/\r?\n\r?\n/)

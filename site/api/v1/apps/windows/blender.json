@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/blender",
+  "platform": "windows",
+  "icon": "blender",
+  "name": "Blender",
+  "category": "Design & 3D",
+  "description": "Model 3D objects, animate characters and render scenes.",
+  "notes": null,
+  "website": "https://www.blender.org/",
+  "source": "https://github.com/blender/blender",
+  "download": "https://www.blender.org/download/",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/blender.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1406,
+    "sha256": "39b32f2d40451eb40890d79b505c389e8ba63c17be0205d85983fa2e915c4636"
+  },
+  "preview": "https://code.blender.org/wp-content/uploads/2018/12/springrg.jpg",
+  "previews": [
+    "https://code.blender.org/wp-content/uploads/2018/12/springrg.jpg"
+  ],
+  "profileUrl": "windows/blender.html",
+  "apiUrl": "api/v1/apps/windows/blender.json",
+  "repository": {
+    "host": "github",
+    "stars": 23755,
+    "forks": 3908,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2019-10-09T12:47:28Z",
+    "pushed": "2026-12-16T10:15:50Z",
+    "topics": [
+      "3d",
+      "animation",
+      "b3d",
+      "computer-graphics",
+      "modeling",
+      "rendering"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 403,
+      "download": 403,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": [
+      "Publisher blocked automated checks (403)"
+    ]
+  },
+  "related": [
+    {
+      "id": "windows/freecad",
+      "name": "FreeCAD",
+      "category": "Design & 3D",
+      "profileUrl": "windows/freecad.html",
+      "apiUrl": "api/v1/apps/windows/freecad.json"
+    },
+    {
+      "id": "windows/kicad",
+      "name": "KiCad",
+      "category": "Design & 3D",
+      "profileUrl": "windows/kicad.html",
+      "apiUrl": "api/v1/apps/windows/kicad.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}

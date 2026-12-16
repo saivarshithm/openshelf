@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "macos/rectangle",
+  "platform": "macos",
+  "icon": "rectangle",
+  "name": "Rectangle",
+  "category": "Utilities",
+  "description": "Snap windows to halves, thirds or corners using keyboard shortcuts or drag targets.",
+  "notes": null,
+  "website": "https://rectangleapp.com/",
+  "source": "https://github.com/rxhanson/Rectangle",
+  "download": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
+  "label": "DMG",
+  "version": "2.0.6",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/rectangle.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 2891,
+    "sha256": "54650726bc73b704f4d49ddffcbaf47adab042e2729f65baa2565f95b91b879d"
+  },
+  "preview": "https://rectangleapp.com/assets/images/shortcutScreenshot.jpg",
+  "previews": [
+    "https://rectangleapp.com/assets/images/shortcutScreenshot.jpg",
+    "https://rectangleapp.com/assets/images/multitouch128.png",
+    "https://rectangleapp.com/pro/assets/images/mac512pts1x.png",
+    "https://rectangleapp.com/assets/images/snapAreaScreenshot.jpg"
+  ],
+  "profileUrl": "macos/rectangle.html",
+  "apiUrl": "api/v1/apps/macos/rectangle.json",
+  "repository": {
+    "host": "github",
+    "stars": 30517,
+    "forks": 1068,
+    "openIssues": null,
+    "language": "Swift",
+    "defaultBranch": null,
+    "created": "2019-06-21T21:34:53Z",
+    "pushed": "2026-12-16T04:53:17Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "2.0.6",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/stats",
+      "name": "Stats",
+      "category": "Utilities",
+      "profileUrl": "macos/stats.html",
+      "apiUrl": "api/v1/apps/macos/stats.json"
+    },
+    {
+      "id": "macos/iina",
+      "name": "IINA",
+      "category": "Media",
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
+    },
+    {
+      "id": "macos/maccy",
+      "name": "Maccy",
+      "category": "Productivity",
+      "profileUrl": "macos/maccy.html",
+      "apiUrl": "api/v1/apps/macos/maccy.json"
+    }
+  ],
+  "alsoOn": []
+}

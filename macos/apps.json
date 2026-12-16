@@ -9,7 +9,10 @@
     "download": "https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg",
     "label": "DMG",
     "version": "1.5.2",
-    "preview": "https://iina.io/img/screenshot.png"
+    "previews": [
+      "https://iina.io/img/screenshot.png",
+      "https://iina.io/img/ui2.png"
+    ]
   },
   {
     "icon": "rectangle",
@@ -22,7 +25,12 @@
     "label": "DMG",
     "license": "MIT",
     "version": "2.0.6",
-    "preview": "https://rectangleapp.com/assets/images/shortcutScreenshot.jpg"
+    "previews": [
+      "https://rectangleapp.com/assets/images/shortcutScreenshot.jpg",
+      "https://rectangleapp.com/assets/images/multitouch128.png",
+      "https://rectangleapp.com/pro/assets/images/mac512pts1x.png",
+      "https://rectangleapp.com/assets/images/snapAreaScreenshot.jpg"
+    ]
   },
   {
     "icon": "maccy",
@@ -46,7 +54,13 @@
     "download": "https://apps.apple.com/us/app/coteditor/id1024640650",
     "label": "App Store",
     "license": "Apache-2.0",
-    "preview": "https://raw.githubusercontent.com/coteditor/CotEditor/main/screenshot@2x.png"
+    "previews": [
+      "https://raw.githubusercontent.com/coteditor/CotEditor/main/screenshot@2x.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/ad/b7/10adb73c-09f5-1c02-0b5e-0dc412ad0624/01_Editor.png/800x500bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/2b/9e/3b2b9e87-1a0f-c4ab-c613-d5e97e4cad4c/02_Features.png/800x500bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/69/bf/9169bffd-d786-af46-a24f-64480d22a028/03_Settings.png/800x500bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/58/89/bf5889de-538b-f4db-bd3d-6fcc45e0a505/04_Dark.png/800x500bb.jpg"
+    ]
   },
   {
     "icon": "stats",
@@ -58,7 +72,13 @@
     "download": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg",
     "label": "DMG",
     "version": "3.1.4",
-    "preview": "https://mac-stats.com/img/Stats-1280.webp?v=479dd9f"
+    "previews": [
+      "https://mac-stats.com/img/Stats-1280.webp?v=479dd9f",
+      "https://mac-stats.com/og.png",
+      "https://cdn.mac-stats.com/assets/images/menus.png",
+      "https://mac-stats.com/img/Stats-dark-1280.webp?v=479dd9f",
+      "https://mac-stats.com/img/modules/cpu.webp?v=479dd9f"
+    ]
   },
   {
     "icon": "anki",
@@ -95,6 +115,11 @@
     "download": "https://apps.apple.com/app/kiwix/id997079563",
     "label": "App Store",
     "license": "GPL-3.0",
-    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/4b/1e/de4b1ee8-4cf7-a450-b096-095e7e7b0f88/Placeholder.mill/1200x630wa.jpg"
+    "previews": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/4c/db/bd4cdbd2-9aad-f9d5-9920-95a51aa170b8/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.45.57.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/b4/10/8fb410a1-ec5b-8ac9-338d-dc5ad7ebf7f9/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.44.32.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/77/1b/9a771b8e-674a-3883-eccb-dc7ccc1d13ad/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.47.49.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/77/43/96774382-a306-785d-ecdf-67496ed379b2/Screenshot_iPhone_18_Pro_Max_21-11-2026_at_23.48.13.png/320x480bb.jpg"
+    ]
   }
 ]

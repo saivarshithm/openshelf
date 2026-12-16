@@ -1,11 +1,15 @@
 import {mkdirSync, writeFileSync} from 'node:fs'
-import {appTags, catalogs, favorite, featured, github, gitlab, platforms, warnings} from './catalog.mjs'
+import {appTags, catalogs, favorite, featured, github, gitlab, platforms, previewsList, warnings} from './catalog.mjs'
 import {verifyAllLogos} from './logos.mjs'
 
 const SITE_URL = 'https://saivarshithm.dev/openshelf/'
 
 function writeJson(path, data) {
   writeFileSync(path, JSON.stringify(data, null, 2) + '\n')
+}
+
+function mergedPreviews(app, snap) {
+  return [...new Set([...previewsList(app), ...(Array.isArray(snap?.storeScreenshots) ? snap.storeScreenshots : [])])]
 }
 
 export function buildApiData(snapshot, iconsDir = 'site/icons') {
@@ -15,6 +19,7 @@ export function buildApiData(snapshot, iconsDir = 'site/icons') {
   const categoriesMap = new Map()
   const allApps = []
   const byPlatform = {}
+  const byApp = {}
   const updates = {outdated: [], broken: [], blocked: [], unchecked: []}
 
   for (const [os, label] of Object.entries(platforms)) {
@@ -36,6 +41,8 @@ export function buildApiData(snapshot, iconsDir = 'site/icons') {
       catEntry.count += 1
       catEntry.platforms[os] = (catEntry.platforms[os] || 0) + 1
 
+      const previews = mergedPreviews(app, snap)
+      const assets = Array.isArray(snap?.latestAssets) ? snap.latestAssets : []
       const entry = {
         id: key,
         platform: os,
@@ -43,6 +50,7 @@ export function buildApiData(snapshot, iconsDir = 'site/icons') {
         name: app.name,
         category: app.category,
         description: app.description,
+        notes: app.notes || null,
         website: app.website,
         source: app.source,
         download: app.download,
@@ -53,22 +61,32 @@ export function buildApiData(snapshot, iconsDir = 'site/icons') {
         favorite: favorite(os, app),
         logoUrl: `icons/${app.icon}.png`,
         logo: logo ? {width: logo.width, height: logo.height, bytes: logo.bytes, sha256: logo.sha256} : null,
-        preview: app.preview || null,
+        preview: previews[0] || null,
+        previews,
         profileUrl: `${os}/${app.icon}.html`,
+        apiUrl: `api/v1/apps/${os}/${app.icon}.json`,
         repository: {
           host: hostType,
           stars: Number.isSafeInteger(snap?.stars) ? snap.stars : null,
           forks: Number.isSafeInteger(snap?.forks) ? snap.forks : null,
+          openIssues: Number.isSafeInteger(snap?.openIssues) ? snap.openIssues : null,
           language: snap?.language || null,
+          defaultBranch: snap?.defaultBranch || null,
           created: snap?.created || null,
           pushed: snap?.pushed || null,
           topics: Array.isArray(snap?.topics) ? snap.topics : [],
           archived: Boolean(snap?.archived)
         },
+        store: snap?.storeRating != null ? {
+          rating: snap.storeRating,
+          ratingCount: Number.isSafeInteger(snap?.storeRatingCount) ? snap.storeRatingCount : 0
+        } : null,
         release: {
           currentVersion: app.version || null,
           latestTag: snap?.latestTag || null,
+          latestName: snap?.latestName || null,
           latestDate: snap?.latestDate || null,
+          assetCount: assets.length,
           updateAvailable: Boolean(snap?.newRelease)
         },
         status: {
@@ -77,6 +95,28 @@ export function buildApiData(snapshot, iconsDir = 'site/icons') {
           stale: snap?.stale || null,
           warnings: issues
         }
+      }
+
+      const related = apps
+        .filter(a => a !== app)
+        .sort((a, b) => Number(b.category === app.category) - Number(a.category === app.category))
+        .slice(0, 3)
+        .map(a => ({id: `${os}/${a.icon}`, name: a.name, category: a.category, profileUrl: `${os}/${a.icon}.html`, apiUrl: `api/v1/apps/${os}/${a.icon}.json`}))
+      const alsoOn = Object.entries(catalogs)
+        .filter(([otherOs, list]) => otherOs !== os && list.some(a => a.icon === app.icon || a.source === app.source))
+        .map(([otherOs]) => ({platform: otherOs, label: platforms[otherOs], profileUrl: `${otherOs}/${app.icon}.html`, apiUrl: `api/v1/apps/${otherOs}/${app.icon}.json`}))
+
+      byApp[key] = {
+        schemaVersion: 1,
+        checkedAt: snapshot.checkedAt,
+        ...entry,
+        release: {
+          ...entry.release,
+          notes: snap?.latestNotes || null,
+          assets
+        },
+        related,
+        alsoOn
       }
 
       platformApps.push(entry)
@@ -164,11 +204,12 @@ export function buildApiData(snapshot, iconsDir = 'site/icons') {
       categories: 'api/v1/categories.json',
       updates: 'api/v1/updates.json',
       logos: 'api/v1/logos.json',
+      appPattern: 'api/v1/apps/{platform}/{icon}.json',
       platforms: Object.fromEntries(Object.keys(platforms).map(os => [os, `api/v1/${os}.json`]))
     }
   }
 
-  return {index, catalog, categories, updatesFeed, logosFeed, byPlatform}
+  return {index, catalog, categories, updatesFeed, logosFeed, byPlatform, byApp}
 }
 
 export function writeApiFiles(outDir, snapshot, iconsDir = 'site/icons') {
@@ -182,6 +223,12 @@ export function writeApiFiles(outDir, snapshot, iconsDir = 'site/icons') {
   writeJson(`${v1}logos.json`, data.logosFeed)
   for (const [os, payload] of Object.entries(data.byPlatform)) {
     writeJson(`${v1}${os}.json`, payload)
+  }
+  for (const os of Object.keys(platforms)) {
+    mkdirSync(`${v1}apps/${os}`, {recursive: true})
+  }
+  for (const [key, payload] of Object.entries(data.byApp)) {
+    writeJson(`${v1}apps/${key}.json`, payload)
   }
   return data
 }

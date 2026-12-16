@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/notepad",
+  "platform": "windows",
+  "icon": "notepad",
+  "name": "Notepad++",
+  "category": "Development",
+  "description": "Edit text and source code with tabs, syntax highlighting and regular expressions.",
+  "notes": null,
+  "website": "https://notepad-plus-plus.org/",
+  "source": "https://github.com/notepad-plus-plus/notepad-plus-plus",
+  "download": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
+  "label": "EXE · x64",
+  "version": "8.9.9.1",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/notepad.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 7954,
+    "sha256": "431a96f9e0a7bffd0a65c52dddd4210bbd70a9dcc2fc9211fbe621600543168f"
+  },
+  "preview": "https://notepad-plus-plus.org/assets/images/notepad4ever.png",
+  "previews": [
+    "https://notepad-plus-plus.org/assets/images/notepad4ever.png"
+  ],
+  "profileUrl": "windows/notepad.html",
+  "apiUrl": "api/v1/apps/windows/notepad.json",
+  "repository": {
+    "host": "github",
+    "stars": 30165,
+    "forks": 5478,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2015-03-28T00:05:08Z",
+    "pushed": "2026-12-15T03:43:36Z",
+    "topics": [
+      "editor",
+      "notepad",
+      "notepad-official",
+      "windows"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "8.9.9.1",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/zed",
+      "name": "Zed",
+      "category": "Development",
+      "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json"
+    },
+    {
+      "id": "windows/vscodium",
+      "name": "VSCodium",
+      "category": "Development",
+      "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json"
+    },
+    {
+      "id": "windows/dbeaver",
+      "name": "DBeaver Community",
+      "category": "Development",
+      "profileUrl": "windows/dbeaver.html",
+      "apiUrl": "api/v1/apps/windows/dbeaver.json"
+    }
+  ],
+  "alsoOn": []
+}

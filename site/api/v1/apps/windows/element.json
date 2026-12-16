@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/element",
+  "platform": "windows",
+  "icon": "element",
+  "name": "Element",
+  "category": "Communication",
+  "description": "Join Matrix rooms and make group calls from your desktop.",
+  "notes": null,
+  "website": "https://element.io/download",
+  "source": "https://github.com/element-hq/element-web",
+  "download": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe",
+  "label": "EXE · x64",
+  "version": null,
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/element.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1271,
+    "sha256": "b6a400aa43cce467eed5fba70503bcc2a34f87b918dada5e8c86aea0baedcea8"
+  },
+  "preview": "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/672265b5ef7ae4699700a4f2_app-desktop-crop.webp",
+  "previews": [
+    "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/672265b5ef7ae4699700a4f2_app-desktop-crop.webp",
+    "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/68ee72d6b3f79f8a8bcf1cb7_element-pro-app.png",
+    "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66321434f6d0130675494cd8_mobile-light.webp",
+    "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66603f672a6ab9f22d544152_cyber-essentials-plus.webp",
+    "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66c31f0d655c34817b90a308_ISOMark_27001-2022.png"
+  ],
+  "profileUrl": "windows/element.html",
+  "apiUrl": "api/v1/apps/windows/element.json",
+  "repository": {
+    "host": "github",
+    "stars": 13709,
+    "forks": 2867,
+    "openIssues": null,
+    "language": "TypeScript",
+    "defaultBranch": null,
+    "created": "2015-07-22T05:32:15Z",
+    "pushed": "2026-12-16T10:39:38Z",
+    "topics": [
+      "hacktoberfest",
+      "matrix"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/thunderbird",
+      "name": "Thunderbird",
+      "category": "Communication",
+      "profileUrl": "windows/thunderbird.html",
+      "apiUrl": "api/v1/apps/windows/thunderbird.json"
+    },
+    {
+      "id": "windows/signal",
+      "name": "Signal Desktop",
+      "category": "Communication",
+      "profileUrl": "windows/signal.html",
+      "apiUrl": "api/v1/apps/windows/signal.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}

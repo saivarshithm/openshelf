@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "macos/iina",
+  "platform": "macos",
+  "icon": "iina",
+  "name": "IINA",
+  "category": "Media",
+  "description": "Play local videos and network streams with trackpad gestures and picture-in-picture.",
+  "notes": null,
+  "website": "https://iina.io/",
+  "source": "https://github.com/iina/iina",
+  "download": "https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg",
+  "label": "DMG",
+  "version": "1.5.2",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/iina.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 12557,
+    "sha256": "bffe0df81a95caaa122202584a4ffaa5d0e4fa716f67d968f13032512b5cac22"
+  },
+  "preview": "https://iina.io/img/screenshot.png",
+  "previews": [
+    "https://iina.io/img/screenshot.png",
+    "https://iina.io/img/ui2.png"
+  ],
+  "profileUrl": "macos/iina.html",
+  "apiUrl": "api/v1/apps/macos/iina.json",
+  "repository": {
+    "host": "github",
+    "stars": 47555,
+    "forks": 3030,
+    "openIssues": null,
+    "language": "Swift",
+    "defaultBranch": null,
+    "created": "2016-12-19T07:18:45Z",
+    "pushed": "2026-12-15T15:44:38Z",
+    "topics": [
+      "hacktoberfest",
+      "macos",
+      "mpv",
+      "swift",
+      "video",
+      "video-player"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.5.2",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/rectangle",
+      "name": "Rectangle",
+      "category": "Utilities",
+      "profileUrl": "macos/rectangle.html",
+      "apiUrl": "api/v1/apps/macos/rectangle.json"
+    },
+    {
+      "id": "macos/maccy",
+      "name": "Maccy",
+      "category": "Productivity",
+      "profileUrl": "macos/maccy.html",
+      "apiUrl": "api/v1/apps/macos/maccy.json"
+    },
+    {
+      "id": "macos/coteditor",
+      "name": "CotEditor",
+      "category": "Development",
+      "profileUrl": "macos/coteditor.html",
+      "apiUrl": "api/v1/apps/macos/coteditor.json"
+    }
+  ],
+  "alsoOn": []
+}

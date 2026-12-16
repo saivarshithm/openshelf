@@ -9,7 +9,10 @@
     "download": "https://github.com/realidkroo/Mochy-Music/releases/download/mochy-10.3.1/app-universal-foss-release.apk",
     "label": "APK",
     "version": "10.3.1",
-    "preview": "https://raw.githubusercontent.com/realidkroo/Mochy-Music/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"
+    "previews": [
+      "https://raw.githubusercontent.com/realidkroo/Mochy-Music/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://mochy.app/images/og.jpg"
+    ]
   },
   {
     "icon": "opengym",
@@ -21,7 +24,13 @@
     "download": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-1.4.7.apk",
     "label": "APK",
     "version": "1.4.7",
-    "preview": "https://opengym.ch/img/home-v2.png"
+    "previews": [
+      "https://opengym.ch/img/home-v2.png",
+      "https://opengym.ch/img/workout-v2.png",
+      "https://opengym.ch/img/stats-v2.png",
+      "https://opengym.ch/img/plan-v2.png",
+      "https://opengym.ch/img/social-v2.jpg"
+    ]
   },
   {
     "icon": "antennapod",
@@ -32,7 +41,10 @@
     "source": "https://github.com/AntennaPod/AntennaPod",
     "download": "https://play.google.com/store/apps/details?id=de.danoeh.antennapod",
     "label": "Google Play",
-    "preview": "https://antennapod.org/assets/images/screenshots/en/00.png"
+    "previews": [
+      "https://antennapod.org/assets/images/screenshots/en/00.png",
+      "https://antennapod.org/assets/branding/covers/cover_001.png"
+    ]
   },
   {
     "icon": "aegis",
@@ -43,7 +55,10 @@
     "source": "https://github.com/beemdevelopment/Aegis",
     "download": "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis",
     "label": "Google Play",
-    "preview": "https://raw.githubusercontent.com/beemdevelopment/Aegis/master/metadata/en-US/images/phoneScreenshots/screenshot1.png"
+    "previews": [
+      "https://raw.githubusercontent.com/beemdevelopment/Aegis/master/metadata/en-US/images/phoneScreenshots/screenshot1.png",
+      "https://getaegis.app/assets/static/hero.7C782sEM.png"
+    ]
   },
   {
     "icon": "newpipe",
@@ -55,7 +70,13 @@
     "download": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
     "label": "APK",
     "version": "0.29.3",
-    "preview": "https://raw.githubusercontent.com/TeamNewPipe/NewPipe/dev/fastlane/metadata/android/en-US/images/phoneScreenshots/00.png"
+    "previews": [
+      "https://raw.githubusercontent.com/TeamNewPipe/NewPipe/dev/fastlane/metadata/android/en-US/images/phoneScreenshots/00.png",
+      "https://newpipe.net/img/screenshots/shot_02.png",
+      "https://newpipe.net/img/screenshots/shot_03.png",
+      "https://newpipe.net/img/screenshots/shot_06.png",
+      "https://newpipe.net/img/screenshots/shot_05.png"
+    ]
   },
   {
     "icon": "fossify",
@@ -66,7 +87,13 @@
     "source": "https://github.com/FossifyOrg/Gallery",
     "download": "https://play.google.com/store/apps/details?id=org.fossify.gallery",
     "label": "Google Play",
-    "preview": "https://www.fossify.org/assets/apps/gallery/screenshot-1.webp"
+    "previews": [
+      "https://www.fossify.org/assets/apps/gallery/screenshot-1.webp",
+      "https://www.fossify.org/assets/apps/messages/screenshot-1.webp",
+      "https://www.fossify.org/assets/apps/calendar/screenshot-1.webp",
+      "https://www.fossify.org/assets/apps/gallery/screenshot-2.webp",
+      "https://www.fossify.org/assets/apps/gallery/screenshot-3.webp"
+    ]
   },
   {
     "icon": "fdroid",
@@ -78,7 +105,10 @@
     "download": "https://f-droid.org/F-Droid.apk",
     "label": "APK",
     "license": "GPL-3.0",
-    "preview": "https://f-droid.org/repo/org.fdroid.fdroid/en-US/phoneScreenshots/01-latest.png"
+    "previews": [
+      "https://f-droid.org/repo/org.fdroid.fdroid/en-US/phoneScreenshots/01-latest.png",
+      "https://f-droid.org/assets/phone-frame_kEDoOnDDPLnsqH4lVaEun9wfQgM9ivrhk5OiUWWdKHc=.png"
+    ]
   },
   {
     "icon": "ankidroid",
@@ -91,7 +121,13 @@
     "label": "APK",
     "license": "GPL-3.0",
     "version": "2.25.3",
-    "preview": "https://ankidroid.org/img/1-decks.png"
+    "previews": [
+      "https://ankidroid.org/img/1-decks.png",
+      "https://ankidroid.org/img/2-navigation_drawer.png",
+      "https://ankidroid.org/img/3-deck_overview.png",
+      "https://ankidroid.org/img/4-reviewer.png",
+      "https://ankidroid.org/img/5-adding.png"
+    ]
   },
   {
     "icon": "kiwix",

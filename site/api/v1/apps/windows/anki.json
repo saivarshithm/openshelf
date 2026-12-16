@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/anki",
+  "platform": "windows",
+  "icon": "anki",
+  "name": "Anki",
+  "category": "Education",
+  "description": "Remember facts, languages and exam material with spaced-repetition flashcards.",
+  "notes": null,
+  "website": "https://apps.ankiweb.net/",
+  "source": "https://github.com/ankitects/anki",
+  "download": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi",
+  "label": "MSI · x64",
+  "version": "26.11",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/anki.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 25405,
+    "sha256": "7b71e284900fe5dd9075971625ce94cb63ab6a9f63031bc55271dd2c6228c04c"
+  },
+  "preview": "https://apps.ankiweb.net/graphics/deck-graphic-light.svg",
+  "previews": [
+    "https://apps.ankiweb.net/graphics/deck-graphic-light.svg"
+  ],
+  "profileUrl": "windows/anki.html",
+  "apiUrl": "api/v1/apps/windows/anki.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "26.11",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/stellarium",
+      "name": "Stellarium",
+      "category": "Education",
+      "profileUrl": "windows/stellarium.html",
+      "apiUrl": "api/v1/apps/windows/stellarium.json"
+    },
+    {
+      "id": "windows/zotero",
+      "name": "Zotero",
+      "category": "Education",
+      "profileUrl": "windows/zotero.html",
+      "apiUrl": "api/v1/apps/windows/zotero.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/anki.html",
+      "apiUrl": "api/v1/apps/macos/anki.json"
+    }
+  ]
+}

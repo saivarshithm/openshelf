@@ -3,6 +3,7 @@ import {execFileSync} from 'node:child_process'
 import {pathToFileURL} from 'node:url'
 import {github, gitlab, platforms, validate} from './catalog.mjs'
 import {fetchLogo} from './logos.mjs'
+import {discoverPreviews} from './previews.mjs'
 import {parseIssueBody} from './parse-issue.mjs'
 
 const UA = 'OpenShelf-AppAdder/1.0 (+https://github.com/saivarshithm/openshelf)'
@@ -123,9 +124,15 @@ export async function addApp(rawInput, opts = {}) {
   }
   if (enriched.license) entry.license = enriched.license
   if (enriched.version) entry.version = enriched.version
-  if (enriched.preview) entry.preview = enriched.preview
+  if (Array.isArray(enriched.previews) && enriched.previews.length) entry.previews = enriched.previews
+  else if (enriched.preview) entry.previews = [enriched.preview]
   if (enriched.paid) entry.paid = true
   if (enriched.free === false) entry.free = false
+
+  if (!entry.previews && !dryRun) {
+    const discovered = await discoverPreviews(entry, os, request)
+    if (discovered.length) entry.previews = discovered
+  }
 
   const iconPath = `site/icons/${entry.icon}.png`
   let logoResult = null

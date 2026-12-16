@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/handbrake",
+  "platform": "windows",
+  "icon": "handbrake",
+  "name": "HandBrake",
+  "category": "Media",
+  "description": "Convert videos to smaller files and add subtitles.",
+  "notes": null,
+  "website": "https://handbrake.fr/",
+  "source": "https://github.com/HandBrake/HandBrake",
+  "download": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
+  "label": "EXE · x64",
+  "version": "1.11.2",
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/handbrake.png",
+  "logo": {
+    "width": 32,
+    "height": 32,
+    "bytes": 3114,
+    "sha256": "9cdeb3f66e0c0511e9886c9bb2745c37b6262df023005d4771f1eeefa4dd46e5"
+  },
+  "preview": "https://handbrake.fr/img/slides/slide1_mac.png",
+  "previews": [
+    "https://handbrake.fr/img/slides/slide1_mac.png",
+    "https://handbrake.fr/img/slides/slide2_mac.png",
+    "https://handbrake.fr/img/slides/slide3_mac.png"
+  ],
+  "profileUrl": "windows/handbrake.html",
+  "apiUrl": "api/v1/apps/windows/handbrake.json",
+  "repository": {
+    "host": "github",
+    "stars": 25406,
+    "forks": 1791,
+    "openIssues": null,
+    "language": "C",
+    "defaultBranch": null,
+    "created": "2015-08-22T16:32:28Z",
+    "pushed": "2026-12-16T10:47:58Z",
+    "topics": [
+      "gplv2",
+      "multi-platform",
+      "video-transcoding"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.11.2",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/mpv",
+      "name": "mpv",
+      "category": "Media",
+      "profileUrl": "windows/mpv.html",
+      "apiUrl": "api/v1/apps/windows/mpv.json"
+    },
+    {
+      "id": "windows/vlc",
+      "name": "VLC media player",
+      "category": "Media",
+      "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json"
+    }
+  ],
+  "alsoOn": []
+}

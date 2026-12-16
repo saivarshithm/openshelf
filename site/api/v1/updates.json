@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T10:49:42.448Z",
+  "checkedAt": "2026-12-16T11:59:28.632Z",
   "counts": {
     "outdated": 0,
     "broken": 1,
@@ -14,13 +14,16 @@
       "name": "Inkscape",
       "platform": "windows",
       "warnings": [
-        "Website unverified"
+        "Download unverified"
       ],
       "http": {
-        "website": 0,
-        "download": 200,
+        "website": 200,
+        "download": 0,
         "source": 200,
-        "preview": 200
+        "preview": 200,
+        "previews": [
+          200
+        ]
       }
     }
   ],
@@ -36,7 +39,10 @@
         "website": 403,
         "download": 403,
         "source": 200,
-        "preview": 200
+        "preview": 200,
+        "previews": [
+          200
+        ]
       }
     },
     {
@@ -62,7 +68,11 @@
       "http": {
         "website": 403,
         "download": 403,
-        "source": 200
+        "source": 200,
+        "preview": 200,
+        "previews": [
+          200
+        ]
       }
     }
   ],

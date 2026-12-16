@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/powertoys",
+  "platform": "windows",
+  "icon": "powertoys",
+  "name": "PowerToys",
+  "category": "Utilities",
+  "description": "Arrange windows in custom layouts and rename files in batches.",
+  "notes": null,
+  "website": "https://learn.microsoft.com/en-us/windows/powertoys/",
+  "source": "https://github.com/microsoft/PowerToys",
+  "download": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe",
+  "label": "EXE · x64",
+  "version": "0.102.3290",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/powertoys.png",
+  "logo": {
+    "width": 144,
+    "height": 144,
+    "bytes": 3852,
+    "sha256": "5c59f98a5710a1dc44124af21e06ce4d83ecb07f18b48f300d7622895aaa8a03"
+  },
+  "preview": "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/readme/pt-hero.dark.png",
+  "previews": [
+    "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/readme/pt-hero.dark.png",
+    "https://learn.microsoft.com/en-us/windows/powertoys/images/index/header.png",
+    "https://learn.microsoft.com/en-us/windows/powertoys/images/quick-accent/keyboard-accent.png",
+    "https://learn.microsoft.com/en-us/windows/powertoys/images/registry-preview/registrypreview.png",
+    "https://learn.microsoft.com/en-us/windows/powertoys/images/screen-ruler/screen-ruler.png"
+  ],
+  "profileUrl": "windows/powertoys.html",
+  "apiUrl": "api/v1/apps/windows/powertoys.json",
+  "repository": {
+    "host": "github",
+    "stars": 142385,
+    "forks": 8776,
+    "openIssues": null,
+    "language": "C",
+    "defaultBranch": null,
+    "created": "2019-05-01T17:44:02Z",
+    "pushed": "2026-12-16T08:52:48Z",
+    "topics": [
+      "advanced-paste",
+      "color-picker",
+      "command-palette",
+      "desktop",
+      "fancyzones",
+      "keyboard-manager",
+      "microsoft-powertoys",
+      "powerrename",
+      "powertoys",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.102.3290",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/sharex",
+      "name": "ShareX",
+      "category": "Utilities",
+      "profileUrl": "windows/sharex.html",
+      "apiUrl": "api/v1/apps/windows/sharex.json"
+    },
+    {
+      "id": "windows/7zip",
+      "name": "7-Zip",
+      "category": "Utilities",
+      "profileUrl": "windows/7zip.html",
+      "apiUrl": "api/v1/apps/windows/7zip.json"
+    },
+    {
+      "id": "windows/flameshot",
+      "name": "Flameshot",
+      "category": "Utilities",
+      "profileUrl": "windows/flameshot.html",
+      "apiUrl": "api/v1/apps/windows/flameshot.json"
+    }
+  ],
+  "alsoOn": []
+}

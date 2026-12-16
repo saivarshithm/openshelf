@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/qbittorrent",
+  "platform": "windows",
+  "icon": "qbittorrent",
+  "name": "qBittorrent",
+  "category": "Networking",
+  "description": "Download and share torrents with bandwidth limits and scheduling.",
+  "notes": null,
+  "website": "https://www.qbittorrent.org/",
+  "source": "https://github.com/qbittorrent/qBittorrent",
+  "download": "https://www.qbittorrent.org/download",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/qbittorrent.png",
+  "logo": {
+    "width": 64,
+    "height": 64,
+    "bytes": 5092,
+    "sha256": "f22794e2af98cfc41f4503f61898e5fb32ea0d273b8fe14db0b7c07eda1cafdd"
+  },
+  "preview": "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+  "previews": [
+    "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+    "https://www.qbittorrent.org/img/qb_banner.webp",
+    "https://www.qbittorrent.org/img/QBt-download-150.webp"
+  ],
+  "profileUrl": "windows/qbittorrent.html",
+  "apiUrl": "api/v1/apps/windows/qbittorrent.json",
+  "repository": {
+    "host": "github",
+    "stars": 42768,
+    "forks": 5173,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2012-02-04T09:37:46Z",
+    "pushed": "2026-12-14T14:27:25Z",
+    "topics": [
+      "bittorrent",
+      "bittorrent-client",
+      "c-plus-plus",
+      "crossplatform",
+      "torrent",
+      "torrent-client"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/transmission",
+      "name": "Transmission",
+      "category": "Networking",
+      "profileUrl": "windows/transmission.html",
+      "apiUrl": "api/v1/apps/windows/transmission.json"
+    },
+    {
+      "id": "windows/wireshark",
+      "name": "Wireshark",
+      "category": "Networking",
+      "profileUrl": "windows/wireshark.html",
+      "apiUrl": "api/v1/apps/windows/wireshark.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}

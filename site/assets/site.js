@@ -325,16 +325,70 @@ if ($('#share')) {
     } catch { window.prompt('Copy this app link',location.href) }
   }
 }
-const preview = $('.preview img')
-if (preview) {
-  const fallback = () => {
-    $('.preview').replaceChildren(Object.assign(document.createElement('a'),{
-      textContent:'Preview unavailable. Visit the publisher website.',
-      href:$('.overview .outline:last-child').href
-    }))
+const gallery = $('.gallery')
+if (gallery) {
+  const heroImg = $('.galHero', gallery)
+  const mainLink = $('.galMain', gallery)
+  const openLink = $('.galOpen', gallery)
+  const hostEl = $('.galHost', gallery)
+  const countEl = $('.galCount', gallery)
+  const prevBtn = $('.galPrev', gallery)
+  const nextBtn = $('.galNext', gallery)
+  const thumbBtns = [...gallery.querySelectorAll('.galThumb')]
+  let items = thumbBtns.length ? thumbBtns.map((btn, i) => ({url: btn.dataset.src, btn, i})) : heroImg ? [{url: heroImg.src, btn: null, i: 0}] : []
+  let active = 0
+
+  function renderSlide(idx) {
+    if (!items.length || !heroImg) {
+      gallery.replaceChildren(Object.assign(document.createElement('a'), {
+        textContent: 'Preview unavailable. Visit the publisher website.',
+        href: $('.overview .outline:last-child').href
+      }))
+      return
+    }
+    active = ((idx % items.length) + items.length) % items.length
+    const cur = items[active]
+    heroImg.src = cur.url
+    heroImg.alt = `${document.title.split(' for ')[0]} screenshot ${active + 1} of ${items.length}`
+    if (mainLink) mainLink.href = cur.url
+    if (openLink) openLink.href = cur.url
+    if (hostEl) {
+      try { hostEl.textContent = 'Source: ' + new URL(cur.url).hostname } catch {}
+    }
+    if (countEl) countEl.textContent = `${active + 1} / ${items.length}`
+    thumbBtns.forEach(b => b.setAttribute('aria-pressed', String(b === cur.btn)))
+    cur.btn?.scrollIntoView?.({block: 'nearest', inline: 'nearest'})
+    const multi = items.length > 1
+    if (prevBtn) prevBtn.hidden = !multi
+    if (nextBtn) nextBtn.hidden = !multi
+    if (countEl) countEl.hidden = !multi
   }
-  preview.onerror = fallback
-  if (preview.complete && !preview.naturalWidth) fallback()
+
+  function dropUrl(badUrl) {
+    const removed = items.filter(it => it.url === badUrl)
+    removed.forEach(it => it.btn?.remove())
+    items = items.filter(it => it.url !== badUrl)
+    renderSlide(active >= items.length ? 0 : active)
+  }
+
+  thumbBtns.forEach(btn => {
+    btn.onclick = () => {
+      const idx = items.findIndex(it => it.btn === btn)
+      if (idx !== -1) renderSlide(idx)
+    }
+    const tImg = $('img', btn)
+    if (tImg) tImg.onerror = () => dropUrl(btn.dataset.src)
+  })
+  if (prevBtn) prevBtn.onclick = () => renderSlide(active - 1)
+  if (nextBtn) nextBtn.onclick = () => renderSlide(active + 1)
+  gallery.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); renderSlide(active - 1) }
+    if (e.key === 'ArrowRight') { e.preventDefault(); renderSlide(active + 1) }
+  })
+  if (heroImg) {
+    heroImg.onerror = () => dropUrl(heroImg.src)
+    if (heroImg.complete && !heroImg.naturalWidth) dropUrl(heroImg.src)
+  }
 }
 
 document.querySelectorAll('#profiles img').forEach(image=>{

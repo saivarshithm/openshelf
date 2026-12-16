@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/krita",
+  "platform": "windows",
+  "icon": "krita",
+  "name": "Krita",
+  "category": "Graphics",
+  "description": "Sketch and paint with customizable brushes and drawing tablet support.",
+  "notes": null,
+  "website": "https://krita.org/en/",
+  "source": "https://github.com/KDE/krita",
+  "download": "https://krita.org/en/download/",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/krita.png",
+  "logo": {
+    "width": 114,
+    "height": 117,
+    "bytes": 9180,
+    "sha256": "398847476f62a263ab6bd84632d1ab2afbe8b86a2894f063d355a5a15b559792"
+  },
+  "preview": "https://krita.org/images/pages/application-screenshot.webp",
+  "previews": [
+    "https://krita.org/images/pages/application-screenshot.webp"
+  ],
+  "profileUrl": "windows/krita.html",
+  "apiUrl": "api/v1/apps/windows/krita.json",
+  "repository": {
+    "host": "github",
+    "stars": 10963,
+    "forks": 955,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2015-10-09T19:24:19Z",
+    "pushed": "2026-12-16T02:17:30Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/gimp",
+      "name": "GIMP",
+      "category": "Graphics",
+      "profileUrl": "windows/gimp.html",
+      "apiUrl": "api/v1/apps/windows/gimp.json"
+    },
+    {
+      "id": "windows/inkscape",
+      "name": "Inkscape",
+      "category": "Graphics",
+      "profileUrl": "windows/inkscape.html",
+      "apiUrl": "api/v1/apps/windows/inkscape.json"
+    },
+    {
+      "id": "windows/digikam",
+      "name": "digiKam",
+      "category": "Graphics",
+      "profileUrl": "windows/digikam.html",
+      "apiUrl": "api/v1/apps/windows/digikam.json"
+    }
+  ],
+  "alsoOn": []
+}

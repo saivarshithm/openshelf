@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/thunderbird",
+  "platform": "windows",
+  "icon": "thunderbird",
+  "name": "Thunderbird",
+  "category": "Communication",
+  "description": "Manage email accounts, calendars and contacts in one place.",
+  "notes": null,
+  "website": "https://www.thunderbird.net/",
+  "source": "https://searchfox.org/comm-central/source/",
+  "download": "https://download.mozilla.org/?product=thunderbird-latest-SSL&os=win64&lang=en-US",
+  "label": "EXE · x64",
+  "version": null,
+  "license": "MPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/thunderbird.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 3281,
+    "sha256": "9e10b755be7a7f7da545e4e177fd7c0f10e6185fc25a14509c3ff49c1ee61c45"
+  },
+  "preview": "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.webp",
+  "previews": [
+    "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.webp",
+    "https://www.thunderbird.net/media/img/thunderbird/new/screens/laptop-bg.png",
+    "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.png",
+    "https://www.thunderbird.net/media/img/thunderbird/new/screens/calendar-screen.png"
+  ],
+  "profileUrl": "windows/thunderbird.html",
+  "apiUrl": "api/v1/apps/windows/thunderbird.json",
+  "repository": {
+    "host": "other",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/element",
+      "name": "Element",
+      "category": "Communication",
+      "profileUrl": "windows/element.html",
+      "apiUrl": "api/v1/apps/windows/element.json"
+    },
+    {
+      "id": "windows/signal",
+      "name": "Signal Desktop",
+      "category": "Communication",
+      "profileUrl": "windows/signal.html",
+      "apiUrl": "api/v1/apps/windows/signal.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}

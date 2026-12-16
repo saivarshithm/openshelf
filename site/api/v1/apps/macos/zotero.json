@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "macos/zotero",
+  "platform": "macos",
+  "icon": "zotero",
+  "name": "Zotero",
+  "category": "Education",
+  "description": "Collect research papers, organize citations and generate bibliographies offline.",
+  "notes": null,
+  "website": "https://www.zotero.org/",
+  "source": "https://github.com/zotero/zotero",
+  "download": "https://www.zotero.org/download/",
+  "label": "Get app",
+  "version": null,
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/zotero.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 4915,
+    "sha256": "bb5de3785b30de295dba2a171f682d359842c94b826c96cc17930a57b213c905"
+  },
+  "preview": "https://www.zotero.org/static/images/home/screenshot-7.0.png",
+  "previews": [
+    "https://www.zotero.org/static/images/home/screenshot-7.0.png"
+  ],
+  "profileUrl": "macos/zotero.html",
+  "apiUrl": "api/v1/apps/macos/zotero.json",
+  "repository": {
+    "host": "github",
+    "stars": null,
+    "forks": null,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": null,
+    "pushed": null,
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/anki",
+      "name": "Anki",
+      "category": "Education",
+      "profileUrl": "macos/anki.html",
+      "apiUrl": "api/v1/apps/macos/anki.json"
+    },
+    {
+      "id": "macos/kiwix",
+      "name": "Kiwix",
+      "category": "Education",
+      "profileUrl": "macos/kiwix.html",
+      "apiUrl": "api/v1/apps/macos/kiwix.json"
+    },
+    {
+      "id": "macos/iina",
+      "name": "IINA",
+      "category": "Media",
+      "profileUrl": "macos/iina.html",
+      "apiUrl": "api/v1/apps/macos/iina.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/zotero.html",
+      "apiUrl": "api/v1/apps/windows/zotero.json"
+    }
+  ]
+}

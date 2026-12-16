@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/libreoffice",
+  "platform": "windows",
+  "icon": "libreoffice",
+  "name": "LibreOffice",
+  "category": "Productivity",
+  "description": "Write documents, build spreadsheets and create presentations offline.",
+  "notes": null,
+  "website": "https://www.libreoffice.org/",
+  "source": "https://github.com/LibreOffice/core",
+  "download": "https://www.libreoffice.org/download/download-libreoffice/",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": true,
+  "logoUrl": "icons/libreoffice.png",
+  "logo": {
+    "width": 32,
+    "height": 32,
+    "bytes": 547,
+    "sha256": "6bae3ab1352d722e5833fae1e33bdcc817d3d1d04eab4cf5aac05d5de4829027"
+  },
+  "preview": "https://www.libreoffice.org/media/screenshot_writer.png",
+  "previews": [
+    "https://www.libreoffice.org/media/screenshot_writer.png",
+    "https://www.libreoffice.org/media/screenshot_writer_hero.png",
+    "https://www.libreoffice.org/media/screenshot_calc.png",
+    "https://www.libreoffice.org/media/screenshot_impress.png",
+    "https://www.libreoffice.org/media/screenshot_draw.png"
+  ],
+  "profileUrl": "windows/libreoffice.html",
+  "apiUrl": "api/v1/apps/windows/libreoffice.json",
+  "repository": {
+    "host": "github",
+    "stars": 4793,
+    "forks": 1053,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2013-10-31T15:46:52Z",
+    "pushed": "2026-12-16T10:15:23Z",
+    "topics": [
+      "libreoffice",
+      "tdf"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/joplin",
+      "name": "Joplin",
+      "category": "Productivity",
+      "profileUrl": "windows/joplin.html",
+      "apiUrl": "api/v1/apps/windows/joplin.json"
+    },
+    {
+      "id": "windows/sumatra",
+      "name": "SumatraPDF",
+      "category": "Productivity",
+      "profileUrl": "windows/sumatra.html",
+      "apiUrl": "api/v1/apps/windows/sumatra.json"
+    },
+    {
+      "id": "windows/standardnotes",
+      "name": "Standard Notes",
+      "category": "Productivity",
+      "profileUrl": "windows/standardnotes.html",
+      "apiUrl": "api/v1/apps/windows/standardnotes.json"
+    }
+  ],
+  "alsoOn": []
+}

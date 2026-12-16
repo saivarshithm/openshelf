@@ -2,9 +2,10 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync, existsSync} from 'node:fs'
 import {resolve,dirname} from 'node:path'
-import {catalogs,validate,warnings,blockedDownload,appTags} from '../src/catalog.mjs'
+import {catalogs,validate,warnings,blockedDownload,appTags,previewsList,appStoreId} from '../src/catalog.mjs'
 import {refresh} from '../src/refresh.mjs'
 import {inspectPngBuffer, extractPngLinks, verifyAllLogos, fetchLogo} from '../src/logos.mjs'
+import {extractPreviewCandidates, isValidPreviewImage, discoverPreviews} from '../src/previews.mjs'
 import {parseIssueBody} from '../src/parse-issue.mjs'
 import {inferLabel, pickReleaseAsset, enrichFromSource} from '../src/add-app.mjs'
 
@@ -13,9 +14,14 @@ const read = file => readFileSync(root+file,'utf8')
 const app = catalogs.windows[0]
 test('contributors are available without a client-side API request',()=>{
   const page = read('contributors.html')
+  const readme = readFileSync('README.md','utf8')
+  assert.ok(!readme.includes('## Repository map'))
+  assert.ok(!readme.includes('## JSON API'))
+  assert.ok(readme.includes('## Contributors'))
   for(const login of JSON.parse(readFileSync('data/contributors.json','utf8'))) {
     assert.ok(page.includes('href="https://github.com/'+login+'"'))
     assert.ok(page.includes('@'+login))
+    assert.ok(readme.includes('@'+login))
   }
   assert.ok(!page.includes('loadPeople'))
   assert.ok(page.includes('class="peopleLink" aria-current="page"'))
@@ -124,6 +130,7 @@ test('static JSON API files exist and reflect catalog, updates and logos',()=>{
   const logosApi = JSON.parse(read('api/v1/logos.json'))
   const categoriesApi = JSON.parse(read('api/v1/categories.json'))
   assert.equal(apiIndex.schemaVersion, 1)
+  assert.equal(apiIndex.endpoints.appPattern, 'api/v1/apps/{platform}/{icon}.json')
   assert.equal(catalogApi.totalApps, Object.values(catalogs).reduce((n, list)=>n+list.length, 0))
   assert.ok(Array.isArray(updatesApi.outdated) && Array.isArray(updatesApi.broken))
   assert.equal(logosApi.missing.length, 0)
@@ -133,7 +140,80 @@ test('static JSON API files exist and reflect catalog, updates and logos',()=>{
     const plat = JSON.parse(read(`api/v1/${os}.json`))
     assert.equal(plat.count, catalogs[os].length)
     assert.equal(plat.apps.length, catalogs[os].length)
+    for (const entry of plat.apps) {
+      assert.ok(Array.isArray(entry.previews))
+      const appDetail = JSON.parse(read(entry.apiUrl))
+      assert.equal(appDetail.id, entry.id)
+      assert.ok(Array.isArray(appDetail.release.assets))
+      assert.ok(Array.isArray(appDetail.related))
+    }
   }
+})
+test('preview discovery filters sponsor/icon noise, validates images, and gathers App Store screenshots',async()=>{
+  assert.equal(appStoreId('https://apps.apple.com/app/kiwix/id997079563'), '997079563')
+  const html = `
+    <meta property="og:image" content="https://example.org/images/hero-shot.png">
+    <img src="/assets/screenshot-main.png" alt="Main workspace">
+    <img src="/contribute/sponsor-lockup.png" alt="Sponsor">
+    <img src="/img/app-icon.png" alt="App icon">
+  `
+  const found = extractPreviewCandidates(html, 'https://example.org/')
+  assert.ok(found.includes('https://example.org/assets/screenshot-main.png'))
+  assert.ok(found.includes('https://example.org/images/hero-shot.png'))
+  assert.ok(!found.some(u => u.includes('sponsor-lockup') || u.includes('app-icon')))
+  const validHead = async () => new Response(null, {status: 200, headers: {'content-type': 'image/png', 'content-length': '25000'}})
+  assert.equal(await isValidPreviewImage('https://example.org/shot.png', validHead), true)
+  const tinyHead = async () => new Response(null, {status: 200, headers: {'content-type': 'image/png', 'content-length': '512'}})
+  assert.equal(await isValidPreviewImage('https://example.org/tiny.png', tinyHead), false)
+  const iosSample = catalogs.ios[0]
+  const discovered = await discoverPreviews({...iosSample, preview: undefined, previews: undefined}, 'ios', async url => {
+    if (url.startsWith('https://itunes.apple.com/lookup')) {
+      return new Response(JSON.stringify({results: [{screenshotUrls: ['https://is1-ssl.mzstatic.com/shot1.png', 'https://is1-ssl.mzstatic.com/shot2.png']}]}), {status: 200})
+    }
+    if (url === iosSample.website) return new Response('', {status: 404})
+    return new Response(null, {status: 200, headers: {'content-type': 'image/png', 'content-length': '42000'}})
+  })
+  assert.deepEqual(discovered, ['https://is1-ssl.mzstatic.com/shot1.png', 'https://is1-ssl.mzstatic.com/shot2.png'])
+})
+test('refresh captures release notes, official assets, open issues and multi-screenshot profile gallery',async()=>{
+  const ghApp = catalogs.windows.find(a=>a.icon==='obs')
+  const snap = await refresh({windows:[ghApp]}, {checkedAt:'2026-10-01', apps:{}}, async url => {
+    if (url.endsWith('/repos/obsproject/obs-studio')) {
+      return new Response(JSON.stringify({
+        stargazers_count: 99,
+        forks_count: 10,
+        open_issues_count: 42,
+        default_branch: 'master',
+        language: 'C',
+        created_at: '2013-01-01T00:00:00Z',
+        pushed_at: '2026-12-01T00:00:00Z',
+        topics: ['video'],
+        license: {spdx_id: 'GPL-2.0'}
+      }), {status: 200})
+    }
+    if (url.endsWith('/releases/latest')) {
+      return new Response(JSON.stringify({
+        tag_name: '33.1.0',
+        name: 'OBS Studio 33.1.0',
+        published_at: '2026-12-10T00:00:00Z',
+        body: '## Highlights\n- Improved encoder stability',
+        assets: [{name: 'OBS-Studio-33.1.0-Windows-x64-Installer.exe', browser_download_url: 'https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64-Installer.exe', size: 134217728, download_count: 5000}]
+      }), {status: 200})
+    }
+    return new Response(null, {status: 200})
+  })
+  const entry = snap.apps['windows/obs']
+  assert.equal(entry.openIssues, 42)
+  assert.equal(entry.defaultBranch, 'master')
+  assert.equal(entry.latestTag, '33.1.0')
+  assert.match(entry.latestNotes, /Improved encoder stability/)
+  assert.equal(entry.latestAssets.length, 1)
+  assert.ok(previewsList(ghApp).length >= 2)
+  const obsHtml = read('windows/obs.html')
+  assert.ok(obsHtml.includes('class="gallery"'))
+  assert.ok(obsHtml.includes('class="galThumbs"'))
+  assert.ok(obsHtml.includes('data-api="../api/v1/apps/windows/obs.json"'))
+  assert.ok(read('ios/kiwix.html').includes('class="releaseNotes"'))
 })
 test('logo verifier and PNG link extractor validate headers and extract highest size',async()=>{
   const report = verifyAllLogos(catalogs, root+'icons')

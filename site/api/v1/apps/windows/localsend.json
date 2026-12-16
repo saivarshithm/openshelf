@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/localsend",
+  "platform": "windows",
+  "icon": "localsend",
+  "name": "LocalSend",
+  "category": "Files",
+  "description": "Send files between nearby phones and computers over Wi-Fi.",
+  "notes": null,
+  "website": "https://localsend.org/",
+  "source": "https://github.com/localsend/localsend",
+  "download": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
+  "label": "EXE · x64",
+  "version": "1.19.1",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/localsend.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 940,
+    "sha256": "189f97f0f346d64aaa4c28ed9dae200170208a2793b87f501cd1f6fc95bbc087"
+  },
+  "preview": "https://localsend.org/img/hero-desktop.webp",
+  "previews": [
+    "https://localsend.org/img/hero-desktop.webp",
+    "https://localsend.org/img/hero-mobile.webp"
+  ],
+  "profileUrl": "windows/localsend.html",
+  "apiUrl": "api/v1/apps/windows/localsend.json",
+  "repository": {
+    "host": "github",
+    "stars": 104244,
+    "forks": 6080,
+    "openIssues": null,
+    "language": "Dart",
+    "defaultBranch": null,
+    "created": "2022-12-16T00:46:07Z",
+    "pushed": "2026-12-14T16:11:33Z",
+    "topics": [
+      "dart",
+      "file-sharing",
+      "flutter",
+      "flutter-apps"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.19.1",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/syncthing",
+      "name": "Syncthing",
+      "category": "Files",
+      "profileUrl": "windows/syncthing.html",
+      "apiUrl": "api/v1/apps/windows/syncthing.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    },
+    {
+      "id": "windows/sharex",
+      "name": "ShareX",
+      "category": "Utilities",
+      "profileUrl": "windows/sharex.html",
+      "apiUrl": "api/v1/apps/windows/sharex.json"
+    }
+  ],
+  "alsoOn": []
+}

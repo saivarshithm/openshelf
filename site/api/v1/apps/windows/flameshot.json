@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/flameshot",
+  "platform": "windows",
+  "icon": "flameshot",
+  "name": "Flameshot",
+  "category": "Utilities",
+  "description": "Select a screen region and add arrows or blur details before sharing.",
+  "notes": null,
+  "website": "https://flameshot.org/",
+  "source": "https://github.com/flameshot-org/flameshot",
+  "download": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi",
+  "label": "MSI · x64",
+  "version": "15.0.0",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/flameshot.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1702,
+    "sha256": "218c4194e86402aaa356f44a31f3583bf7d34d921a95ad6d8743353ae7958ec8"
+  },
+  "preview": "https://flameshot.org/img/in-app-screenshot-editing.jpg",
+  "previews": [
+    "https://flameshot.org/img/in-app-screenshot-editing.jpg",
+    "https://flameshot.org/img/flameshot-hero.jpg",
+    "https://flameshot.org/img/customizable-appearance.jpg",
+    "https://flameshot.org/img/simple-and-easy-to-use.jpg",
+    "https://flameshot.org/img/cli.jpg"
+  ],
+  "profileUrl": "windows/flameshot.html",
+  "apiUrl": "api/v1/apps/windows/flameshot.json",
+  "repository": {
+    "host": "github",
+    "stars": 31919,
+    "forks": 2179,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2017-05-10T19:44:51Z",
+    "pushed": "2026-12-14T19:56:05Z",
+    "topics": [
+      "capture",
+      "cross-platform",
+      "free-software",
+      "gnu-linux",
+      "gui",
+      "hacktoberfest",
+      "image-editing",
+      "qt",
+      "screenshot"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "15.0.0",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/sharex",
+      "name": "ShareX",
+      "category": "Utilities",
+      "profileUrl": "windows/sharex.html",
+      "apiUrl": "api/v1/apps/windows/sharex.json"
+    },
+    {
+      "id": "windows/7zip",
+      "name": "7-Zip",
+      "category": "Utilities",
+      "profileUrl": "windows/7zip.html",
+      "apiUrl": "api/v1/apps/windows/7zip.json"
+    },
+    {
+      "id": "windows/powertoys",
+      "name": "PowerToys",
+      "category": "Utilities",
+      "profileUrl": "windows/powertoys.html",
+      "apiUrl": "api/v1/apps/windows/powertoys.json"
+    }
+  ],
+  "alsoOn": []
+}

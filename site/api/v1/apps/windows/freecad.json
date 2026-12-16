@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T11:59:28.632Z",
+  "id": "windows/freecad",
+  "platform": "windows",
+  "icon": "freecad",
+  "name": "FreeCAD",
+  "category": "Design & 3D",
+  "description": "Design precise 3D parts and prepare technical drawings.",
+  "notes": null,
+  "website": "https://www.freecad.org/",
+  "source": "https://github.com/FreeCAD/FreeCAD",
+  "download": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe",
+  "label": "EXE · x64",
+  "version": "26.3",
+  "license": "LGPL-2.1",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "favorite": false,
+  "logoUrl": "icons/freecad.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1063,
+    "sha256": "f5f6e150cb117d12b8da4a5a3e24bc8b34b560fb2e26453a5f64827dfaaf614e"
+  },
+  "preview": "https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/.github/images/partdesign.jpg",
+  "previews": [
+    "https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/.github/images/partdesign.jpg",
+    "https://www.freecad.org/fc.webp",
+    "https://www.freecad.org/lathe.webp",
+    "https://www.freecad.org/bim.webp",
+    "https://www.freecad.org/sprocket.webp"
+  ],
+  "profileUrl": "windows/freecad.html",
+  "apiUrl": "api/v1/apps/windows/freecad.json",
+  "repository": {
+    "host": "github",
+    "stars": 36615,
+    "forks": 6608,
+    "openIssues": null,
+    "language": "C++",
+    "defaultBranch": null,
+    "created": "2012-09-09T08:25:02Z",
+    "pushed": "2026-12-16T00:31:30Z",
+    "topics": [
+      "3d",
+      "3d-printing",
+      "architecture",
+      "bim",
+      "cad",
+      "cam",
+      "civil-engineering",
+      "coin",
+      "engineering",
+      "fem",
+      "freecad",
+      "linux",
+      "macos",
+      "mechanical-engineering",
+      "opencascade",
+      "windows"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "26.3",
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": "2026-12-16T10:49:42.448Z",
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "windows/blender",
+      "name": "Blender",
+      "category": "Design & 3D",
+      "profileUrl": "windows/blender.html",
+      "apiUrl": "api/v1/apps/windows/blender.json"
+    },
+    {
+      "id": "windows/kicad",
+      "name": "KiCad",
+      "category": "Design & 3D",
+      "profileUrl": "windows/kicad.html",
+      "apiUrl": "api/v1/apps/windows/kicad.json"
+    },
+    {
+      "id": "windows/obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ],
+  "alsoOn": []
+}
