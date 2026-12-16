@@ -1,0 +1,61 @@
+[
+  {
+    "icon": "iina",
+    "name": "IINA",
+    "category": "Media",
+    "description": "Play local videos and network streams with trackpad gestures and picture-in-picture.",
+    "website": "https://iina.io/",
+    "source": "https://github.com/iina/iina",
+    "download": "https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg",
+    "label": "DMG",
+    "version": "1.5.2",
+    "preview": "https://iina.io/img/screenshot.png"
+  },
+  {
+    "icon": "rectangle",
+    "name": "Rectangle",
+    "category": "Utilities",
+    "description": "Snap windows to halves, thirds or corners using keyboard shortcuts or drag targets.",
+    "website": "https://rectangleapp.com/",
+    "source": "https://github.com/rxhanson/Rectangle",
+    "download": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
+    "label": "DMG",
+    "version": "2.0.6",
+    "preview": "https://rectangleapp.com/assets/images/shortcutScreenshot.jpg"
+  },
+  {
+    "icon": "maccy",
+    "name": "Maccy",
+    "category": "Productivity",
+    "description": "Search your clipboard history and paste earlier copies without leaving the keyboard.",
+    "website": "https://maccy.app/",
+    "source": "https://github.com/p0deje/Maccy",
+    "download": "https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip",
+    "label": "ZIP",
+    "version": "2.8.0",
+    "preview": "https://maccy.app/img/maccy/Instructions.png"
+  },
+  {
+    "icon": "coteditor",
+    "name": "CotEditor",
+    "category": "Development",
+    "description": "Edit plain text and code with syntax highlighting and encoding controls.",
+    "website": "https://coteditor.com/",
+    "source": "https://github.com/coteditor/CotEditor",
+    "download": "https://apps.apple.com/us/app/coteditor/id1024640650",
+    "label": "App Store",
+    "preview": "https://raw.githubusercontent.com/coteditor/CotEditor/main/screenshot@2x.png"
+  },
+  {
+    "icon": "stats",
+    "name": "Stats",
+    "category": "Utilities",
+    "description": "Watch CPU load, memory pressure and battery levels from your menu bar.",
+    "website": "https://mac-stats.com/",
+    "source": "https://github.com/exelban/stats",
+    "download": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg",
+    "label": "DMG",
+    "version": "3.1.4",
+    "preview": "https://mac-stats.com/img/Stats-1280.webp?v=479dd9f"
+  }
+]

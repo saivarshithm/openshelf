@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" fill="#fff" stroke="#111" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#111" stroke="none"/></pattern>
+<pattern id="keys" width="11" height="9" patternUnits="userSpaceOnUse"><path d="M1 1h7v5H1z" stroke-width="1.5"/></pattern>
+<path id="star" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12Z"/>
+</defs>
+<ellipse cx="166" cy="218" rx="144" ry="12" fill="url(#dots)" stroke="none"/>
+<path d="M205 183C265 183 310 163 311 187S268 189 268 210M101 195C41 202 36 186 64 177L90 171" fill="none"/>
+<path d="M86 163l39-19h128v38l-38 16H86z" fill="#ddd"/>
+<path d="M215 163l38-19v38l-38 16z" fill="url(#dots)"/>
+<rect x="86" y="163" width="129" height="35" rx="3"/>
+<path d="M161 176h42m-12 11h11M98 175v10m6-10v10m6-10v10m6-10v10"/>
+<path d="M109 159v-12h101l18-8v13l-20 7z" fill="#ddd"/>
+<path d="M87 42l33-14h104l23 11q5 2 5 9v78q0 6-6 9l-36 14z" fill="#eee"/>
+<path d="M214 44l29-7 8 6v87l-38 18z" fill="url(#dots)" stroke="none"/>
+<rect x="82" y="41" width="134" height="109" rx="9"/>
+<path d="M226 59v27m6-29v27m6-29v27m6-29v27"/>
+<rect x="93" y="51" width="112" height="81" rx="12" fill="#ddd"/>
+<path d="M108 58Q148 54 191 58Q198 59 198 68V115Q198 124 187 124Q147 127 110 124Q100 124 100 114V68Q100 59 108 58Z" fill="#111"/>
+<g stroke="#fff" stroke-width="5"><path d="M136 78v10m25-10v10M131 99q16 23 35 0" fill="none"/></g>
+<path d="M99 140h11m82 0h7" stroke-width="4"/>
+<path d="M67 198h134l9 21v6H49v-7z" fill="#ddd"/>
+<path d="M67 197h134l9 22H49z"/>
+<path d="M143 211h41" stroke-width="5"/>
+<path transform="matrix(1 0 -.48 1 103 0)" d="M62 199h124v16H62z" fill="url(#keys)" stroke="none"/>
+<path d="M103 210h47v5h-47z" stroke-width="1.6"/>
+<path d="M247 216l11-12q6-6 18-1 9 5 8 14-2 9-24 8-17 0-13-9z"/>
+<path d="M255 207q18-2 19 15m-5-20-6 6"/>
+<use href="#star" x="46" y="71"/><use href="#star" x="293" y="114"/><use href="#star" transform="translate(270 24) scale(.6)"/>
+<path d="M39 128h10m-5-5v10m253-69h10m-5-5v10M62 31l-8-10m18 4-2-11m-16 28-12-4"/>
+</svg>

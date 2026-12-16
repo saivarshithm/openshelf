@@ -1,0 +1,1557 @@
+{
+  "checkedAt": "2026-12-16",
+  "apps": {
+    "android/mochy": {
+      "source": "https://github.com/realidkroo/Mochy-Music",
+      "stars": 8112,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/realidkroo/Mochy-Music/releases/download/mochy-10.3.1/app-universal-foss-release.apk",
+      "website": "https://mochy.app/",
+      "archived": false,
+      "created": "2026-06-15T12:13:15Z",
+      "forks": 286,
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-16T05:34:28Z",
+      "topics": [
+        "music",
+        "music-player",
+        "player",
+        "player-video",
+        "players"
+      ]
+    },
+    "android/opengym": {
+      "source": "https://github.com/DuarteSantos8/openGym",
+      "stars": 26808,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-1.4.7.apk",
+      "website": "https://opengym.ch/",
+      "archived": false,
+      "created": "2026-07-18T20:41:24Z",
+      "forks": 3676,
+      "language": "JavaScript",
+      "license": "AGPL-3.0",
+      "pushed": "2026-12-16T04:07:30Z",
+      "topics": [
+        "apple-watch",
+        "bodyweight",
+        "docker",
+        "fitness",
+        "fitness-tracker",
+        "gym",
+        "health",
+        "ios",
+        "mcp",
+        "nodejs",
+        "passkeys",
+        "progressive-web-applications",
+        "pwa",
+        "react",
+        "self-hosted",
+        "self-hosting",
+        "vite",
+        "webauthn",
+        "weightlifting",
+        "workout-tracker"
+      ]
+    },
+    "ios/opengym": {
+      "source": "https://github.com/DuarteSantos8/openGym",
+      "stars": 26808,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://apps.apple.com/app/id6822275400",
+      "website": "https://opengym.ch/",
+      "archived": false,
+      "created": "2026-07-18T20:41:24Z",
+      "forks": 3676,
+      "language": "JavaScript",
+      "license": "AGPL-3.0",
+      "pushed": "2026-12-16T04:07:30Z",
+      "topics": [
+        "apple-watch",
+        "bodyweight",
+        "docker",
+        "fitness",
+        "fitness-tracker",
+        "gym",
+        "health",
+        "ios",
+        "mcp",
+        "nodejs",
+        "passkeys",
+        "progressive-web-applications",
+        "pwa",
+        "react",
+        "self-hosted",
+        "self-hosting",
+        "vite",
+        "webauthn",
+        "weightlifting",
+        "workout-tracker"
+      ]
+    },
+    "windows/firefox": {
+      "source": "https://github.com/mozilla-firefox/firefox",
+      "stars": 14149,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US",
+      "website": "https://www.firefox.com/",
+      "archived": false,
+      "created": "2024-07-30T01:51:51Z",
+      "forks": 1931,
+      "language": "JavaScript",
+      "license": null,
+      "pushed": "2026-12-16T08:44:05Z",
+      "topics": []
+    },
+    "windows/vlc": {
+      "source": "https://github.com/videolan/vlc",
+      "stars": 20854,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
+      "website": "https://www.videolan.org/vlc/",
+      "archived": false,
+      "created": "2012-01-29T19:30:36Z",
+      "forks": 6522,
+      "language": "C",
+      "license": "GPL-2.0",
+      "pushed": "2026-12-16T08:51:43Z",
+      "topics": [
+        "c",
+        "framework",
+        "gplv2",
+        "lgpl",
+        "multimedia",
+        "open-source",
+        "vlc"
+      ]
+    },
+    "windows/7zip": {
+      "source": "https://github.com/ip7z/7zip",
+      "stars": 4826,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
+      "website": "https://www.7-zip.org/",
+      "archived": false,
+      "created": "2022-03-05T12:25:21Z",
+      "forks": 543,
+      "language": "C++",
+      "license": null,
+      "pushed": "2026-11-07T11:22:53Z",
+      "topics": []
+    },
+    "windows/obs": {
+      "source": "https://github.com/obsproject/obs-studio",
+      "stars": 81036,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+      "website": "https://obsproject.com/",
+      "archived": false,
+      "created": "2013-10-01T02:40:31Z",
+      "forks": 11597,
+      "language": "C",
+      "license": "GPL-2.0",
+      "pushed": "2026-12-16T00:43:07Z",
+      "topics": [
+        "c",
+        "c-plus-plus",
+        "directshow",
+        "facebook-live",
+        "ffmpeg",
+        "game-capture",
+        "live-streaming",
+        "screen-capture",
+        "twitch-tv",
+        "video-recording",
+        "youtube-live"
+      ]
+    },
+    "windows/blender": {
+      "source": "https://github.com/blender/blender",
+      "stars": 23749,
+      "http": {
+        "website": 403,
+        "source": 200,
+        "download": 403
+      },
+      "download": "https://www.blender.org/download/",
+      "website": "https://www.blender.org/",
+      "archived": false,
+      "created": "2019-10-09T12:47:28Z",
+      "forks": 3904,
+      "language": "C++",
+      "license": null,
+      "pushed": "2026-12-16T08:35:50Z",
+      "topics": [
+        "3d",
+        "animation",
+        "b3d",
+        "computer-graphics",
+        "modeling",
+        "rendering"
+      ]
+    },
+    "windows/libreoffice": {
+      "source": "https://github.com/LibreOffice/core",
+      "stars": 4793,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://www.libreoffice.org/download/download-libreoffice/",
+      "website": "https://www.libreoffice.org/",
+      "archived": false,
+      "created": "2013-10-31T15:46:52Z",
+      "forks": 1053,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-16T08:38:07Z",
+      "topics": [
+        "libreoffice",
+        "tdf"
+      ]
+    },
+    "windows/keepassxc": {
+      "source": "https://github.com/keepassxreboot/keepassxc",
+      "stars": 30639,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
+      "website": "https://keepassxc.org/",
+      "archived": false,
+      "created": "2016-02-28T15:52:40Z",
+      "forks": 2151,
+      "language": "C++",
+      "license": null,
+      "pushed": "2026-12-15T23:25:27Z",
+      "topics": [
+        "cross-platform",
+        "hacktoberfest",
+        "keepass",
+        "keepassxc",
+        "linux",
+        "macos",
+        "password",
+        "password-manager",
+        "privacy",
+        "security",
+        "windows",
+        "yubikey"
+      ]
+    },
+    "windows/gimp": {
+      "source": "https://github.com/GNOME/gimp",
+      "stars": 6666,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
+      "website": "https://www.gimp.org/",
+      "archived": false,
+      "created": "2012-06-03T13:37:45Z",
+      "forks": 938,
+      "language": "C",
+      "license": null,
+      "pushed": "2026-12-16T08:03:57Z",
+      "topics": []
+    },
+    "windows/sharex": {
+      "source": "https://github.com/ShareX/ShareX",
+      "stars": 42304,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
+      "website": "https://getsharex.com/",
+      "archived": false,
+      "created": "2013-10-08T23:32:10Z",
+      "forks": 4163,
+      "language": "C#",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-12T06:26:52Z",
+      "topics": [
+        "avalonia",
+        "capture",
+        "color-picker",
+        "csharp",
+        "dropbox",
+        "file-sharing",
+        "file-upload",
+        "ftp",
+        "gif",
+        "gif-recorder",
+        "image-annotation",
+        "ocr",
+        "productivity",
+        "region-capture",
+        "screen-capture",
+        "screen-recorder",
+        "screenshot",
+        "share",
+        "sharex",
+        "url-shortener"
+      ]
+    },
+    "windows/notepad": {
+      "source": "https://github.com/notepad-plus-plus/notepad-plus-plus",
+      "stars": 30164,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
+      "website": "https://notepad-plus-plus.org/",
+      "archived": false,
+      "created": "2015-03-28T00:05:08Z",
+      "forks": 5480,
+      "language": "C++",
+      "license": null,
+      "pushed": "2026-12-15T03:43:36Z",
+      "topics": [
+        "editor",
+        "notepad",
+        "notepad-official",
+        "windows"
+      ]
+    },
+    "windows/localsend": {
+      "source": "https://github.com/localsend/localsend",
+      "stars": 104224,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
+      "website": "https://localsend.org/",
+      "archived": false,
+      "created": "2022-12-16T00:46:07Z",
+      "forks": 6080,
+      "language": "Dart",
+      "license": "Apache-2.0",
+      "pushed": "2026-12-14T16:11:33Z",
+      "topics": [
+        "dart",
+        "file-sharing",
+        "flutter",
+        "flutter-apps"
+      ]
+    },
+    "windows/audacity": {
+      "source": "https://github.com/audacity/audacity",
+      "stars": 19352,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
+      "website": "https://www.audacityteam.org/",
+      "archived": false,
+      "created": "2015-03-26T10:46:17Z",
+      "forks": 2786,
+      "language": "C++",
+      "license": null,
+      "pushed": "2026-12-16T08:33:17Z",
+      "topics": [
+        "audio",
+        "cross-platform",
+        "editor",
+        "gplv2",
+        "qt-application",
+        "qt-qml",
+        "wxwidgets-applications"
+      ]
+    },
+    "windows/powertoys": {
+      "source": "https://github.com/microsoft/PowerToys",
+      "stars": 142371,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe",
+      "website": "https://learn.microsoft.com/en-us/windows/powertoys/",
+      "archived": false,
+      "created": "2019-05-01T17:44:02Z",
+      "forks": 8775,
+      "language": "C",
+      "license": "MIT",
+      "pushed": "2026-12-16T08:52:48Z",
+      "topics": [
+        "advanced-paste",
+        "color-picker",
+        "command-palette",
+        "desktop",
+        "fancyzones",
+        "keyboard-manager",
+        "microsoft-powertoys",
+        "powerrename",
+        "powertoys",
+        "windows",
+        "windows-10",
+        "windows-11"
+      ]
+    },
+    "windows/joplin": {
+      "source": "https://github.com/laurent22/joplin",
+      "stars": 57640,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe",
+      "website": "https://joplinapp.org/",
+      "archived": false,
+      "created": "2017-01-16T21:49:41Z",
+      "forks": 6544,
+      "language": "TypeScript",
+      "license": null,
+      "pushed": "2026-12-15T18:58:07Z",
+      "topics": [
+        "android",
+        "dropbox",
+        "electron",
+        "enex-files",
+        "evernote",
+        "javascript",
+        "joplin",
+        "nextcloud",
+        "nodejs",
+        "note-taking",
+        "notesnook",
+        "obsidian",
+        "onedrive",
+        "react-native",
+        "standardnotes",
+        "synchronisation",
+        "web-clipper",
+        "webdav"
+      ]
+    },
+    "windows/krita": {
+      "source": "https://github.com/KDE/krita",
+      "stars": 10959,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://krita.org/en/download/",
+      "website": "https://krita.org/en/",
+      "archived": false,
+      "created": "2015-10-09T19:24:19Z",
+      "forks": 955,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-16T02:17:30Z",
+      "topics": []
+    },
+    "windows/thunderbird": {
+      "source": "https://searchfox.org/comm-central/source/",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://download.mozilla.org/?product=thunderbird-latest-SSL&os=win64&lang=en-US",
+      "website": "https://www.thunderbird.net/"
+    },
+    "windows/handbrake": {
+      "source": "https://github.com/HandBrake/HandBrake",
+      "stars": 25405,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
+      "website": "https://handbrake.fr/",
+      "archived": false,
+      "created": "2015-08-22T16:32:28Z",
+      "forks": 1791,
+      "language": "C",
+      "license": null,
+      "pushed": "2026-12-16T07:44:15Z",
+      "topics": [
+        "gplv2",
+        "multi-platform",
+        "video-transcoding"
+      ]
+    },
+    "windows/sumatra": {
+      "source": "https://github.com/sumatrapdfreader/sumatrapdf",
+      "stars": 18250,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
+      "website": "https://www.sumatrapdfreader.org/free-pdf-reader",
+      "archived": false,
+      "created": "2012-10-02T06:59:55Z",
+      "forks": 2133,
+      "language": "C",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-14T17:54:04Z",
+      "topics": [
+        "c",
+        "c-plus-plus",
+        "pdf",
+        "pdf-viewer",
+        "win32"
+      ]
+    },
+    "windows/qbittorrent": {
+      "source": "https://github.com/qbittorrent/qBittorrent",
+      "stars": 42764,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://www.qbittorrent.org/download",
+      "website": "https://www.qbittorrent.org/",
+      "archived": false,
+      "created": "2012-02-04T09:37:46Z",
+      "forks": 5173,
+      "language": "C++",
+      "license": null,
+      "pushed": "2026-12-14T14:27:25Z",
+      "topics": [
+        "bittorrent",
+        "bittorrent-client",
+        "c-plus-plus",
+        "crossplatform",
+        "torrent",
+        "torrent-client"
+      ]
+    },
+    "windows/inkscape": {
+      "source": "https://gitlab.com/inkscape/inkscape",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://inkscape.org/release/",
+      "website": "https://inkscape.org/"
+    },
+    "windows/digikam": {
+      "source": "https://invent.kde.org/graphics/digikam",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://www.digikam.org/download/",
+      "website": "https://www.digikam.org/"
+    },
+    "windows/freecad": {
+      "source": "https://github.com/FreeCAD/FreeCAD",
+      "stars": 36613,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe",
+      "website": "https://www.freecad.org/",
+      "archived": false,
+      "created": "2012-09-09T08:25:02Z",
+      "forks": 6608,
+      "language": "C++",
+      "license": "LGPL-2.1",
+      "pushed": "2026-12-16T00:31:30Z",
+      "topics": [
+        "3d",
+        "3d-printing",
+        "architecture",
+        "bim",
+        "cad",
+        "cam",
+        "civil-engineering",
+        "coin",
+        "engineering",
+        "fem",
+        "freecad",
+        "linux",
+        "macos",
+        "mechanical-engineering",
+        "opencascade",
+        "windows"
+      ]
+    },
+    "windows/vscodium": {
+      "source": "https://github.com/VSCodium/vscodium",
+      "stars": 34530,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
+      "website": "https://vscodium.com/",
+      "archived": false,
+      "created": "2018-08-13T14:26:58Z",
+      "forks": 1964,
+      "language": "Shell",
+      "license": "MIT",
+      "pushed": "2026-12-05T16:36:18Z",
+      "topics": [
+        "editor",
+        "floss",
+        "ide",
+        "open-source-licensing",
+        "vscode"
+      ]
+    },
+    "windows/syncthing": {
+      "source": "https://github.com/syncthing/syncthing",
+      "stars": 91749,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://syncthing.net/downloads/",
+      "website": "https://syncthing.net/",
+      "archived": false,
+      "created": "2013-11-26T09:48:21Z",
+      "forks": 5679,
+      "language": "Go",
+      "license": "MPL-2.0",
+      "pushed": "2026-12-15T01:07:54Z",
+      "topics": [
+        "go",
+        "p2p",
+        "peer-to-peer",
+        "synchronization"
+      ]
+    },
+    "windows/losslesscut": {
+      "source": "https://github.com/mifi/lossless-cut",
+      "stars": 47141,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://mifi.no/losslesscut/",
+      "website": "https://mifi.no/losslesscut/",
+      "archived": false,
+      "created": "2016-10-30T10:49:56Z",
+      "forks": 2443,
+      "language": "TypeScript",
+      "license": "GPL-2.0",
+      "pushed": "2026-12-15T21:55:55Z",
+      "topics": [
+        "codec",
+        "cut",
+        "editor",
+        "ffmpeg",
+        "lossless",
+        "losslesscut",
+        "player",
+        "video",
+        "video-editor",
+        "video-files"
+      ]
+    },
+    "windows/brave": {
+      "source": "https://github.com/brave/brave-browser",
+      "stars": 24498,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://brave.com/download/",
+      "website": "https://brave.com/download/",
+      "archived": false,
+      "created": "2017-11-09T23:44:38Z",
+      "forks": 3322,
+      "language": null,
+      "license": "MPL-2.0",
+      "pushed": "2026-12-16T04:57:33Z",
+      "topics": [
+        "brave",
+        "browser",
+        "chromium",
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "windows/element": {
+      "source": "https://github.com/element-hq/element-web",
+      "stars": 13709,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe",
+      "website": "https://element.io/download",
+      "archived": false,
+      "created": "2015-07-22T05:32:15Z",
+      "forks": 2867,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "pushed": "2026-12-16T08:37:42Z",
+      "topics": [
+        "hacktoberfest",
+        "matrix"
+      ]
+    },
+    "windows/signal": {
+      "source": "https://github.com/signalapp/Signal-Desktop",
+      "stars": 16797,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://signal.org/download/windows/",
+      "website": "https://signal.org/download/",
+      "archived": false,
+      "created": "2014-02-24T19:53:36Z",
+      "forks": 3210,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "pushed": "2026-12-10T22:18:37Z",
+      "topics": []
+    },
+    "windows/dbeaver": {
+      "source": "https://github.com/dbeaver/dbeaver",
+      "stars": 52719,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe",
+      "website": "https://dbeaver.io/download/",
+      "archived": false,
+      "created": "2015-10-21T08:26:28Z",
+      "forks": 4504,
+      "language": "Java",
+      "license": "Apache-2.0",
+      "pushed": "2026-12-16T06:32:09Z",
+      "topics": [
+        "ai",
+        "database",
+        "databricks",
+        "db2",
+        "dbeaver",
+        "erd",
+        "gui",
+        "java",
+        "jdbc",
+        "mysql",
+        "nosql",
+        "oracle",
+        "postgresql",
+        "redshift",
+        "snowflake",
+        "sql",
+        "sqlite",
+        "sqlserver"
+      ]
+    },
+    "windows/zed": {
+      "source": "https://github.com/zed-industries/zed",
+      "stars": 97004,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://zed.dev/download",
+      "website": "https://zed.dev/download",
+      "archived": false,
+      "created": "2021-02-20T03:01:06Z",
+      "forks": 12155,
+      "language": "Rust",
+      "license": null,
+      "pushed": "2026-12-16T02:51:51Z",
+      "topics": [
+        "gpui",
+        "rust-lang",
+        "text-editor",
+        "zed"
+      ]
+    },
+    "windows/flameshot": {
+      "source": "https://github.com/flameshot-org/flameshot",
+      "stars": 31919,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi",
+      "website": "https://flameshot.org/",
+      "archived": false,
+      "created": "2017-05-10T19:44:51Z",
+      "forks": 2179,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-14T19:56:05Z",
+      "topics": [
+        "capture",
+        "cross-platform",
+        "free-software",
+        "gnu-linux",
+        "gui",
+        "hacktoberfest",
+        "image-editing",
+        "qt",
+        "screenshot"
+      ]
+    },
+    "windows/rustdesk": {
+      "source": "https://github.com/rustdesk/rustdesk",
+      "stars": 135689,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe",
+      "website": "https://rustdesk.com/",
+      "archived": false,
+      "created": "2020-09-28T15:36:08Z",
+      "forks": 22341,
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "pushed": "2026-12-16T07:03:29Z",
+      "topics": [
+        "android",
+        "anydesk",
+        "dart",
+        "flatpak",
+        "flutter",
+        "flutter-apps",
+        "ios",
+        "linux",
+        "macos",
+        "p2p",
+        "rdp",
+        "remote-control",
+        "remote-desktop",
+        "rust",
+        "rust-lang",
+        "teamviewer",
+        "vnc",
+        "wayland",
+        "windows"
+      ]
+    },
+    "windows/standardnotes": {
+      "source": "https://github.com/standardnotes/app",
+      "stars": 6763,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win-x64.exe",
+      "website": "https://standardnotes.com/download",
+      "archived": false,
+      "created": "2016-12-05T23:31:33Z",
+      "forks": 577,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "pushed": "2026-12-05T04:16:42Z",
+      "topics": [
+        "encrypted",
+        "evernote",
+        "markdown",
+        "note-taking",
+        "notes",
+        "privacy",
+        "secure",
+        "snippets"
+      ]
+    },
+    "windows/transmission": {
+      "source": "https://github.com/transmission/transmission",
+      "stars": 15563,
+      "http": {
+        "website": 403,
+        "source": 200,
+        "download": 403
+      },
+      "download": "https://transmissionbt.com/download",
+      "website": "https://transmissionbt.com/download",
+      "archived": false,
+      "created": "2015-05-05T23:53:02Z",
+      "forks": 1525,
+      "language": "C++",
+      "license": null,
+      "pushed": "2026-12-08T02:57:35Z",
+      "topics": []
+    },
+    "windows/calibre": {
+      "source": "https://github.com/kovidgoyal/calibre",
+      "stars": 26761,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://calibre-ebook.com/dist/win64",
+      "website": "https://calibre-ebook.com/download_windows",
+      "archived": false,
+      "created": "2013-05-28T10:03:23Z",
+      "forks": 2804,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-15T13:02:36Z",
+      "topics": [
+        "calibre",
+        "ebook",
+        "ebook-formats",
+        "ebook-manager",
+        "ebook-reader",
+        "ebooks",
+        "epub",
+        "epub-generation",
+        "kindle",
+        "python"
+      ]
+    },
+    "windows/mpv": {
+      "source": "https://github.com/mpv-player/mpv",
+      "stars": 38614,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://mpv.io/installation/",
+      "website": "https://mpv.io/installation/",
+      "archived": false,
+      "created": "2012-10-13T08:08:44Z",
+      "forks": 3751,
+      "language": "C",
+      "license": null,
+      "pushed": "2026-12-15T19:00:54Z",
+      "topics": [
+        "audio",
+        "c",
+        "ffmpeg",
+        "mplayer",
+        "mpv",
+        "multimedia",
+        "video"
+      ]
+    },
+    "windows/kicad": {
+      "source": "https://gitlab.com/kicad/code/kicad",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://kicad-downloads.s3.cern.ch/windows/stable/kicad-10.0.9-x86_64.exe",
+      "website": "https://www.kicad.org/download/windows/"
+    },
+    "windows/insomnia": {
+      "source": "https://github.com/Kong/insomnia",
+      "stars": 40227,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://insomnia.rest/download",
+      "website": "https://insomnia.rest/download",
+      "archived": false,
+      "created": "2016-04-23T03:54:26Z",
+      "forks": 2397,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushed": "2026-12-16T08:46:59Z",
+      "topics": [
+        "api",
+        "api-client",
+        "api-design",
+        "curl",
+        "electron-app",
+        "graphql",
+        "grpc",
+        "http-client",
+        "rest-api",
+        "websockets"
+      ]
+    },
+    "windows/kodi": {
+      "source": "https://github.com/xbmc/xbmc",
+      "stars": 21629,
+      "http": {
+        "website": 403,
+        "source": 200,
+        "download": 403
+      },
+      "download": "https://kodi.tv/download/windows/",
+      "website": "https://kodi.tv/download/windows/",
+      "archived": false,
+      "created": "2011-01-03T21:18:51Z",
+      "forks": 6746,
+      "language": "C++",
+      "license": "GPL-2.0",
+      "pushed": "2026-12-16T07:11:06Z",
+      "topics": [
+        "android",
+        "c-plus-plus",
+        "entertainment-hub",
+        "hacktoberfest",
+        "home-theater",
+        "ios",
+        "kodi",
+        "linux",
+        "macos",
+        "media-center",
+        "media-player",
+        "multimedia",
+        "python",
+        "windows-desktop",
+        "windows-uwp",
+        "xbmc",
+        "xml"
+      ]
+    },
+    "windows/gpodder": {
+      "source": "https://github.com/gpodder/gpodder",
+      "stars": 1459,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/gpodder/gpodder/releases/download/3.11.5/windows-gpodder-3.11.5-installer.exe",
+      "website": "https://gpodder.github.io/",
+      "archived": false,
+      "created": "2011-04-28T20:53:14Z",
+      "forks": 225,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-15T08:08:41Z",
+      "topics": []
+    },
+    "windows/wireshark": {
+      "source": "https://gitlab.com/wireshark/wireshark",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://2.na.dl.wireshark.org/win64/Wireshark-5.0.0-x64.exe",
+      "website": "https://www.wireshark.org/download.html"
+    },
+    "windows/alacritty": {
+      "source": "https://github.com/alacritty/alacritty",
+      "stars": 66486,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi",
+      "website": "https://alacritty.org/",
+      "archived": false,
+      "created": "2016-02-18T05:02:30Z",
+      "forks": 3737,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "pushed": "2026-12-10T19:02:47Z",
+      "topics": [
+        "bsd",
+        "gpu",
+        "linux",
+        "macos",
+        "opengl",
+        "rust",
+        "terminal",
+        "terminal-emulators",
+        "vte",
+        "windows"
+      ]
+    },
+    "windows/powershell": {
+      "source": "https://github.com/PowerShell/PowerShell",
+      "stars": 56547,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1.msixbundle",
+      "website": "https://learn.microsoft.com/powershell/",
+      "archived": false,
+      "created": "2016-01-13T23:41:35Z",
+      "forks": 8600,
+      "language": "C#",
+      "license": "MIT",
+      "pushed": "2026-12-16T07:32:08Z",
+      "topics": [
+        "command-line",
+        "hacktoberfest",
+        "linux",
+        "macos",
+        "netcore",
+        "powershell",
+        "shell",
+        "windows"
+      ]
+    },
+    "windows/openshot": {
+      "source": "https://github.com/OpenShot/openshot-qt",
+      "stars": 6946,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe",
+      "website": "https://www.openshot.org/download/",
+      "archived": false,
+      "created": "2015-06-01T08:39:27Z",
+      "forks": 877,
+      "language": "Python",
+      "license": null,
+      "pushed": "2026-12-12T18:51:17Z",
+      "topics": [
+        "c-plus-plus",
+        "ffmpeg",
+        "gplv3",
+        "openshot",
+        "python",
+        "qt5",
+        "video",
+        "video-editing",
+        "video-production"
+      ]
+    },
+    "macos/iina": {
+      "source": "https://github.com/iina/iina",
+      "stars": 47555,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg",
+      "website": "https://iina.io/",
+      "archived": false,
+      "created": "2016-12-19T07:18:45Z",
+      "forks": 3030,
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-15T15:44:38Z",
+      "topics": [
+        "hacktoberfest",
+        "macos",
+        "mpv",
+        "swift",
+        "video",
+        "video-player"
+      ]
+    },
+    "macos/rectangle": {
+      "source": "https://github.com/rxhanson/Rectangle",
+      "stars": 30517,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
+      "website": "https://rectangleapp.com/",
+      "archived": false,
+      "created": "2019-06-21T21:34:53Z",
+      "forks": 1068,
+      "language": "Swift",
+      "license": null,
+      "pushed": "2026-12-16T04:53:17Z",
+      "topics": []
+    },
+    "macos/maccy": {
+      "source": "https://github.com/p0deje/Maccy",
+      "stars": 22712,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip",
+      "website": "https://maccy.app/",
+      "archived": false,
+      "created": "2018-01-31T05:01:53Z",
+      "forks": 1349,
+      "language": "Swift",
+      "license": "MIT",
+      "pushed": "2026-12-06T15:50:16Z",
+      "topics": [
+        "clipboard-manager",
+        "maccy",
+        "macos"
+      ]
+    },
+    "macos/coteditor": {
+      "source": "https://github.com/coteditor/CotEditor",
+      "stars": 8791,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://apps.apple.com/us/app/coteditor/id1024640650",
+      "website": "https://coteditor.com/",
+      "archived": false,
+      "created": "2013-04-05T14:51:28Z",
+      "forks": 556,
+      "language": "Swift",
+      "license": null,
+      "pushed": "2026-12-15T14:21:26Z",
+      "topics": [
+        "cocoa",
+        "coteditor",
+        "editor",
+        "mac-app",
+        "macos",
+        "macos-app",
+        "swift",
+        "texteditor"
+      ]
+    },
+    "macos/stats": {
+      "source": "https://github.com/exelban/stats",
+      "stars": 44062,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg",
+      "website": "https://mac-stats.com/",
+      "archived": false,
+      "created": "2019-05-29T19:24:56Z",
+      "forks": 1702,
+      "language": "Swift",
+      "license": "MIT",
+      "pushed": "2026-12-15T18:53:01Z",
+      "topics": [
+        "battery",
+        "bluetooth",
+        "clock",
+        "cpu",
+        "disk",
+        "fans",
+        "gpu",
+        "macos",
+        "menubar",
+        "monitor",
+        "network",
+        "sensors",
+        "stats",
+        "temperature"
+      ]
+    },
+    "ios/netnewswire": {
+      "source": "https://github.com/Ranchero-Software/NetNewsWire",
+      "stars": 10619,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://apps.apple.com/app/id1480640210",
+      "website": "https://netnewswire.com/",
+      "archived": false,
+      "created": "2017-05-21T17:59:23Z",
+      "forks": 803,
+      "language": "Swift",
+      "license": "MIT",
+      "pushed": "2026-12-16T04:25:30Z",
+      "topics": [
+        "feed-reader",
+        "ios",
+        "json-feed",
+        "macos",
+        "rss",
+        "rss-feed-reader",
+        "rss-reader"
+      ]
+    },
+    "ios/wikipedia": {
+      "source": "https://github.com/wikimedia/wikipedia-ios",
+      "stars": 3489,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://apps.apple.com/app/id324715238",
+      "website": "https://www.wikipedia.org/",
+      "archived": false,
+      "created": "2013-10-25T14:36:56Z",
+      "forks": 959,
+      "language": "Swift",
+      "license": "MIT",
+      "pushed": "2026-12-15T23:41:41Z",
+      "topics": [
+        "objective-c",
+        "swift",
+        "wikipedia"
+      ]
+    },
+    "ios/organicmaps": {
+      "source": "https://github.com/organicmaps/organicmaps",
+      "stars": 16344,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://apps.apple.com/app/id1567437057",
+      "website": "https://organicmaps.app/",
+      "archived": false,
+      "created": "2020-12-27T19:02:26Z",
+      "forks": 1792,
+      "language": "C++",
+      "license": null,
+      "pushed": "2026-12-16T03:15:41Z",
+      "topics": [
+        "android",
+        "app",
+        "cpp",
+        "cyclists",
+        "hacktoberfest",
+        "hikers",
+        "ios",
+        "java",
+        "maps",
+        "mobile",
+        "mobile-app",
+        "navigation",
+        "objective-c",
+        "offline",
+        "offline-maps",
+        "openstreetmap",
+        "privacy",
+        "routing",
+        "tourists",
+        "travelers"
+      ]
+    },
+    "ios/mastodon": {
+      "source": "https://github.com/mastodon/mastodon-ios",
+      "stars": 2287,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://apps.apple.com/us/app/mastodon/id1571998974",
+      "website": "https://joinmastodon.org/",
+      "archived": false,
+      "created": "2021-01-25T11:01:58Z",
+      "forks": 314,
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-16T04:20:08Z",
+      "topics": [
+        "ios",
+        "mastodon"
+      ]
+    },
+    "ios/nextcloud": {
+      "source": "https://github.com/nextcloud/ios",
+      "stars": 2585,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://apps.apple.com/app/id1125420102",
+      "website": "https://nextcloud.com/",
+      "archived": false,
+      "created": "2016-12-01T11:50:14Z",
+      "forks": 1060,
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-16T08:21:28Z",
+      "topics": [
+        "hacktoberfest",
+        "ios",
+        "nextcloud",
+        "open-source"
+      ]
+    },
+    "android/antennapod": {
+      "source": "https://github.com/AntennaPod/AntennaPod",
+      "stars": 8463,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://play.google.com/store/apps/details?id=de.danoeh.antennapod",
+      "website": "https://antennapod.org/",
+      "archived": false,
+      "created": "2012-07-31T10:25:08Z",
+      "forks": 2020,
+      "language": "Java",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-14T15:06:28Z",
+      "topics": [
+        "android",
+        "apps",
+        "podcast-manager",
+        "podcasting20"
+      ]
+    },
+    "android/aegis": {
+      "source": "https://github.com/beemdevelopment/Aegis",
+      "stars": 13828,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis",
+      "website": "https://getaegis.app/",
+      "archived": false,
+      "created": "2016-08-15T19:10:31Z",
+      "forks": 646,
+      "language": "Java",
+      "license": "GPL-3.0",
+      "pushed": "2026-11-27T12:25:54Z",
+      "topics": [
+        "2fa",
+        "android",
+        "authenticator",
+        "encryption",
+        "fingerprint",
+        "hotp",
+        "otp",
+        "secure",
+        "totp"
+      ]
+    },
+    "android/newpipe": {
+      "source": "https://github.com/TeamNewPipe/NewPipe",
+      "stars": 41458,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
+      "website": "https://newpipe.net/",
+      "archived": false,
+      "created": "2015-09-03T23:39:26Z",
+      "forks": 4110,
+      "language": "Java",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-15T10:43:11Z",
+      "topics": [
+        "4k",
+        "android",
+        "bandcamp",
+        "download-videos",
+        "newpipe",
+        "peertube",
+        "soundcloud",
+        "translation",
+        "video",
+        "watch",
+        "youtube-video"
+      ]
+    },
+    "android/fossify": {
+      "source": "https://github.com/FossifyOrg/Gallery",
+      "stars": 4028,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://play.google.com/store/apps/details?id=org.fossify.gallery",
+      "website": "https://www.fossify.org/",
+      "archived": false,
+      "created": "2022-06-12T10:39:25Z",
+      "forks": 361,
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "pushed": "2026-12-15T00:23:26Z",
+      "topics": [
+        "android",
+        "foss",
+        "gallery",
+        "kotlin",
+        "open-source"
+      ]
+    },
+    "android/fdroid": {
+      "source": "https://gitlab.com/fdroid/fdroidclient",
+      "stars": null,
+      "http": {
+        "website": 200,
+        "source": 200,
+        "download": 200
+      },
+      "download": "https://f-droid.org/F-Droid.apk",
+      "website": "https://f-droid.org/"
+    }
+  }
+}

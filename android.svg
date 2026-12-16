@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#111" stroke="none"/></pattern>
+<path id="star" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12Z"/>
+</defs>
+<ellipse cx="169" cy="219" rx="124" ry="10" fill="url(#dots)" stroke="none"/>
+<g transform="rotate(9 170 125)">
+<rect x="118" y="23" width="112" height="194" rx="19" fill="url(#dots)"/>
+<rect x="110" y="23" width="112" height="194" rx="19"/>
+<rect x="117" y="30" width="98" height="180" rx="13" fill="#111"/>
+<path d="M156 201h20" stroke="#fff"/>
+<circle cx="166" cy="41" r="3"/><path d="M132 132a34 34 0 0 1 68 0ZM147 103l-9-15m47 15 9-15" stroke="#fff"/><path d="M148 118v2m36-2v2" stroke-width="6"/>
+<path d="M108 65v9m0 8v14m0 7v14m124-30v31"/>
+</g>
+<path d="M80 165c-23 1-28 24-5 24h12v14a5 5 0 0 0 10 0v-34zM257 172c30-9 33 19 10 19h-5v15a5 5 0 0 1-10 0v-33Z"/>
+<path d="M77 174v7m192-1v3" stroke-width="4"/>
+<use href="#star" x="38" y="80"/><use href="#star" x="302" y="145"/><use href="#star" transform="translate(270 30) scale(.7)"/>
+<path d="M47 136h10m-5-5v10m240-70h10m-5-5v10M85 31l-8-10m18 4-2-11m-16 28-12-4"/>
+</svg>

@@ -1,0 +1,68 @@
+[
+  {
+    "icon": "opengym",
+    "name": "openGym",
+    "category": "Fitness",
+    "description": "Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.",
+    "source": "https://github.com/DuarteSantos8/openGym",
+    "website": "https://opengym.ch/",
+    "download": "https://apps.apple.com/app/id6822275400",
+    "label": "App Store",
+    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/47/17/da47176a-48e9-7c3e-5119-1c820fd8396a/01-circuit-145.png/320x480bb.jpg"
+  },
+  {
+    "icon": "netnewswire",
+    "name": "NetNewsWire",
+    "category": "News",
+    "description": "Follow RSS feeds, save stories and read downloaded articles offline on iPhone or iPad.",
+    "website": "https://netnewswire.com/",
+    "source": "https://github.com/Ranchero-Software/NetNewsWire",
+    "download": "https://apps.apple.com/app/id1480640210",
+    "label": "App Store",
+    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6a/da/d56ada2f-3563-24ee-83b2-827cc42af926/Max-Feeds-Dark.png/320x480bb.jpg"
+  },
+  {
+    "icon": "wikipedia",
+    "name": "Wikipedia",
+    "category": "Reference",
+    "description": "Save articles to reading lists, switch languages and look up nearby places.",
+    "website": "https://www.wikipedia.org/",
+    "source": "https://github.com/wikimedia/wikipedia-ios",
+    "download": "https://apps.apple.com/app/id324715238",
+    "label": "App Store",
+    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/76/19/5c761999-3337-dccc-7eea-8e956fae3692/5.5in_01.png/392x696bb.png"
+  },
+  {
+    "icon": "organicmaps",
+    "name": "Organic Maps",
+    "category": "Travel",
+    "description": "Download maps before a trip and get walking, cycling or driving directions offline.",
+    "website": "https://organicmaps.app/",
+    "source": "https://github.com/organicmaps/organicmaps",
+    "download": "https://apps.apple.com/app/id1567437057",
+    "label": "App Store",
+    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg"
+  },
+  {
+    "icon": "mastodon",
+    "name": "Mastodon",
+    "category": "Social",
+    "description": "Follow people across servers, browse timelines and post photos from your phone.",
+    "website": "https://joinmastodon.org/",
+    "source": "https://github.com/mastodon/mastodon-ios",
+    "download": "https://apps.apple.com/us/app/mastodon/id1571998974",
+    "label": "App Store",
+    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ce/9b/11/ce9b1176-4e57-20aa-ee7e-4db7441a33af/ca26048c-f678-4f6c-a777-a1d9f9d3509c_5.5_inch_iPhone_Slice_0.png/392x696bb.png"
+  },
+  {
+    "icon": "nextcloud",
+    "name": "Nextcloud",
+    "category": "Files",
+    "description": "Back up camera photos and browse files on your own Nextcloud server.",
+    "website": "https://nextcloud.com/",
+    "source": "https://github.com/nextcloud/ios",
+    "download": "https://apps.apple.com/app/id1125420102",
+    "label": "App Store",
+    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/e2/d8/d5e2d821-6e53-6374-f9fb-6bacf6af9847/iPhone-cover.png/320x480bb.jpg"
+  }
+]

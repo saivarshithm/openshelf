@@ -1,0 +1,82 @@
+[
+  {
+    "icon": "mochy",
+    "name": "Mochy Music",
+    "category": "Media",
+    "description": "Play music, customize the player and organize playlists with the universal Android build.",
+    "source": "https://github.com/realidkroo/Mochy-Music",
+    "website": "https://mochy.app/",
+    "download": "https://github.com/realidkroo/Mochy-Music/releases/download/mochy-10.3.1/app-universal-foss-release.apk",
+    "label": "APK",
+    "version": "10.3.1",
+    "preview": "https://raw.githubusercontent.com/realidkroo/Mochy-Music/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"
+  },
+  {
+    "icon": "opengym",
+    "name": "openGym",
+    "category": "Fitness",
+    "description": "Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.",
+    "source": "https://github.com/DuarteSantos8/openGym",
+    "website": "https://opengym.ch/",
+    "download": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-1.4.7.apk",
+    "label": "APK",
+    "version": "1.4.7",
+    "preview": "https://opengym.ch/img/home-v2.png"
+  },
+  {
+    "icon": "antennapod",
+    "name": "AntennaPod",
+    "category": "Media",
+    "description": "Queue podcast episodes, adjust playback speed and schedule offline downloads.",
+    "website": "https://antennapod.org/",
+    "source": "https://github.com/AntennaPod/AntennaPod",
+    "download": "https://play.google.com/store/apps/details?id=de.danoeh.antennapod",
+    "label": "Google Play",
+    "preview": "https://antennapod.org/assets/images/screenshots/en/00.png"
+  },
+  {
+    "icon": "aegis",
+    "name": "Aegis",
+    "category": "Security",
+    "description": "Generate two-factor login codes and export encrypted backups of your accounts.",
+    "website": "https://getaegis.app/",
+    "source": "https://github.com/beemdevelopment/Aegis",
+    "download": "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis",
+    "label": "Google Play",
+    "preview": "https://raw.githubusercontent.com/beemdevelopment/Aegis/master/metadata/en-US/images/phoneScreenshots/screenshot1.png"
+  },
+  {
+    "icon": "newpipe",
+    "name": "NewPipe",
+    "category": "Media",
+    "description": "Play videos in the background and keep channel subscriptions on your device.",
+    "website": "https://newpipe.net/",
+    "source": "https://github.com/TeamNewPipe/NewPipe",
+    "download": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
+    "label": "APK",
+    "version": "0.29.3",
+    "preview": "https://raw.githubusercontent.com/TeamNewPipe/NewPipe/dev/fastlane/metadata/android/en-US/images/phoneScreenshots/00.png"
+  },
+  {
+    "icon": "fossify",
+    "name": "Fossify Gallery",
+    "category": "Graphics",
+    "description": "Organize photo folders, crop images and hide albums from the main view.",
+    "website": "https://www.fossify.org/",
+    "source": "https://github.com/FossifyOrg/Gallery",
+    "download": "https://play.google.com/store/apps/details?id=org.fossify.gallery",
+    "label": "Google Play",
+    "preview": "https://www.fossify.org/assets/apps/gallery/screenshot-1.webp"
+  },
+  {
+    "icon": "fdroid",
+    "name": "F-Droid",
+    "category": "Utilities",
+    "description": "Find free software for Android and manage updates from open-source repositories.",
+    "website": "https://f-droid.org/",
+    "source": "https://gitlab.com/fdroid/fdroidclient",
+    "download": "https://f-droid.org/F-Droid.apk",
+    "label": "APK",
+    "preview": "https://f-droid.org/repo/org.fdroid.fdroid/en-US/phoneScreenshots/01-latest.png"
+  }
+]
