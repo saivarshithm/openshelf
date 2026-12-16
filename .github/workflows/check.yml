@@ -12,10 +12,10 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
-      - run: node build.mjs
+      - run: node src/build.mjs
       - run: node --test
       - run: git diff --exit-code -- '*.html' '*/README.md'
-      - run: node build.mjs --publish
+      - run: node src/build.mjs --publish
       - run: node --test
         env:
           CHECK_PUBLISH: "true"

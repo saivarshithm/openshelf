@@ -23,10 +23,10 @@ jobs:
         with:
           node-version: 22
       - name: Refresh stars and link status
-        run: node refresh.mjs
+        run: node src/refresh.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - run: node build.mjs --publish
+      - run: node src/build.mjs --publish
       - run: node --test
         env:
           CHECK_PUBLISH: "true"

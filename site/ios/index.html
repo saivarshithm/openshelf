@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Open-source apps for iPhone and iPad.">
+<title>iOS apps · OpenShelf</title>
+<link rel="stylesheet" href="../assets/style.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<link rel="stylesheet" href="../assets/shelf.css">
+<script defer src="../assets/site.js"></script>
+</head>
+<body data-platform="ios">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<defs>
+<symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="sort" viewBox="0 0 24 24"><path d="M7 20V4L3 8m4-4 4 4m6-4v16l4-4m-4 4-4-4"/></symbol>
+
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6.6 7.2 1-5.2 5.1 1.2 7.2L12 18.4l-6.3 3.5L7 14.7 1.8 9.6l7.2-1Z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/></symbol>
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 4l9-1v8H2zm11-1 9-1v9h-9zM2 13h9v8l-9-1zm11 0h9v9l-9-1z"/></symbol>
+<symbol id="macos" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="15" rx="2"/><path d="M8 22h8m-4-4v4M2 14h20"/></symbol>
+<symbol id="ios" viewBox="0 0 24 24"><rect x="6" y="1.5" width="12" height="21" rx="3"/><path d="M10 4h4m-3 16h2"/></symbol>
+<symbol id="android" viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0ZM7 8 4 3m13 5 3-5M7 13v.5m10-.5v.5"/></symbol>
+<symbol id="refreshIcon" viewBox="0 0 24 24"><path d="M21 4v6h-6M3 20v-6h6M21 10A9 9 0 0 0 4 8m-1 6a9 9 0 0 0 17 2"/></symbol>
+</defs></svg>
+<header><nav>
+<a class="brand" href="../index.html">OpenShelf</a>
+<div class="platforms"><a href="../windows/index.html" ><svg aria-hidden="true"><use href="#windows"/></svg>Windows</a><a href="../macos/index.html" ><svg aria-hidden="true"><use href="#macos"/></svg>macOS</a><a href="../ios/index.html" aria-current="page"><svg aria-hidden="true"><use href="#ios"/></svg>iOS</a><a href="../android/index.html" ><svg aria-hidden="true"><use href="#android"/></svg>Android</a></div>
+<a class="peopleLink"  href="../contributors.html">Contributors</a>
+<button id="about">About</button>
+<button id="theme" aria-label="Toggle dark theme" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg></button>
+<button class="primary suggest"><svg><use href="#plus"/></svg>Suggest an app</button>
+</nav></header>
+<main>
+    <div class="strip"><a href="../index.html#platforms">← Platform index</a><span>iOS directory</span></div>
+    <section class="hero"><div><h1>iOS apps</h1><p>Open-source apps for iPhone and iPad.</p></div>
+    <img src="../assets/ios.svg" alt=""></section>
+    <div class="bar">
+    <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search iOS apps" placeholder="Search iOS apps…" autocomplete="off"><kbd>/</kbd></label>
+    <select id="filter" aria-label="Category"><option value="">All categories</option><option>Files</option><option>Fitness</option><option>News</option><option>Reference</option><option>Social</option><option>Travel</option></select>
+    <label class="sort"><svg aria-hidden="true"><use href="#sort"/></svg><select id="order" aria-label="Sort apps"><option value="featured">Featured</option><option value="stars">Most stars</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label>
+    </div>
+    <div class="summary"><output id="count">6 apps</output>
+    <details><summary>Checked 2026-12-16 / GitHub stars</summary>
+    <p>Link checks use HTTP headers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
+    <button id="refresh"><svg aria-hidden="true"><use href="#refreshIcon"/></svg>Refresh GitHub stars</button><output id="result"></output></details></div>
+    <div id="grid"><article id="app-opengym" data-category="Fitness" data-stars="26808" data-name="openGym">
+    <div class="identity"><a class="logo" href="opengym.html" aria-label="openGym details"><img src="../icons/opengym.png" width="48" height="48" alt=""></a>
+      <div><h2><a href="opengym.html">openGym</a></h2><div class="category">Fitness  </div></div>
+      <a class="stars" href="https://github.com/DuarteSantos8/openGym/stargazers" title="26,808 GitHub stars as of 2026-12-16" aria-label="26,808 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>26.8K</span></a>
+    </div>
+    <p>Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.</p>
+
+    <a class="readMore" href="opengym.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a>
+    <div class="actions"><a href="https://github.com/DuarteSantos8/openGym" class="source" aria-label="openGym source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a>
+    <a class="download" href="https://apps.apple.com/app/id6822275400" aria-label="openGym · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a></div>
+  </article>
+<article id="app-netnewswire" data-category="News" data-stars="10619" data-name="NetNewsWire">
+    <div class="identity"><a class="logo" href="netnewswire.html" aria-label="NetNewsWire details"><img src="../icons/netnewswire.png" width="48" height="48" alt=""></a>
+      <div><h2><a href="netnewswire.html">NetNewsWire</a></h2><div class="category">News  </div></div>
+      <a class="stars" href="https://github.com/Ranchero-Software/NetNewsWire/stargazers" title="10,619 GitHub stars as of 2026-12-16" aria-label="10,619 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>10.6K</span></a>
+    </div>
+    <p>Follow RSS feeds, save stories and read downloaded articles offline on iPhone or iPad.</p>
+
+    <a class="readMore" href="netnewswire.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a>
+    <div class="actions"><a href="https://github.com/Ranchero-Software/NetNewsWire" class="source" aria-label="NetNewsWire source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a>
+    <a class="download" href="https://apps.apple.com/app/id1480640210" aria-label="NetNewsWire · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a></div>
+  </article>
+<article id="app-wikipedia" data-category="Reference" data-stars="3489" data-name="Wikipedia">
+    <div class="identity"><a class="logo" href="wikipedia.html" aria-label="Wikipedia details"><img src="../icons/wikipedia.png" width="48" height="48" alt=""></a>
+      <div><h2><a href="wikipedia.html">Wikipedia</a></h2><div class="category">Reference  </div></div>
+      <a class="stars" href="https://github.com/wikimedia/wikipedia-ios/stargazers" title="3,489 GitHub stars as of 2026-12-16" aria-label="3,489 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>3.5K</span></a>
+    </div>
+    <p>Save articles to reading lists, switch languages and look up nearby places.</p>
+
+    <a class="readMore" href="wikipedia.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a>
+    <div class="actions"><a href="https://github.com/wikimedia/wikipedia-ios" class="source" aria-label="Wikipedia source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a>
+    <a class="download" href="https://apps.apple.com/app/id324715238" aria-label="Wikipedia · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a></div>
+  </article>
+<article id="app-organicmaps" data-category="Travel" data-stars="16344" data-name="Organic Maps">
+    <div class="identity"><a class="logo" href="organicmaps.html" aria-label="Organic Maps details"><img src="../icons/organicmaps.png" width="48" height="48" alt=""></a>
+      <div><h2><a href="organicmaps.html">Organic Maps</a></h2><div class="category">Travel  </div></div>
+      <a class="stars" href="https://github.com/organicmaps/organicmaps/stargazers" title="16,344 GitHub stars as of 2026-12-16" aria-label="16,344 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>16.3K</span></a>
+    </div>
+    <p>Download maps before a trip and get walking, cycling or driving directions offline.</p>
+
+    <a class="readMore" href="organicmaps.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a>
+    <div class="actions"><a href="https://github.com/organicmaps/organicmaps" class="source" aria-label="Organic Maps source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a>
+    <a class="download" href="https://apps.apple.com/app/id1567437057" aria-label="Organic Maps · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a></div>
+  </article>
+<article id="app-mastodon" data-category="Social" data-stars="2287" data-name="Mastodon">
+    <div class="identity"><a class="logo" href="mastodon.html" aria-label="Mastodon details"><img src="../icons/mastodon.png" width="48" height="48" alt=""></a>
+      <div><h2><a href="mastodon.html">Mastodon</a></h2><div class="category">Social  </div></div>
+      <a class="stars" href="https://github.com/mastodon/mastodon-ios/stargazers" title="2,287 GitHub stars as of 2026-12-16" aria-label="2,287 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>2.3K</span></a>
+    </div>
+    <p>Follow people across servers, browse timelines and post photos from your phone.</p>
+
+    <a class="readMore" href="mastodon.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a>
+    <div class="actions"><a href="https://github.com/mastodon/mastodon-ios" class="source" aria-label="Mastodon source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a>
+    <a class="download" href="https://apps.apple.com/us/app/mastodon/id1571998974" aria-label="Mastodon · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a></div>
+  </article>
+<article id="app-nextcloud" data-category="Files" data-stars="2585" data-name="Nextcloud">
+    <div class="identity"><a class="logo" href="nextcloud.html" aria-label="Nextcloud details"><img src="../icons/nextcloud.png" width="48" height="48" alt=""></a>
+      <div><h2><a href="nextcloud.html">Nextcloud</a></h2><div class="category">Files  </div></div>
+      <a class="stars" href="https://github.com/nextcloud/ios/stargazers" title="2,585 GitHub stars as of 2026-12-16" aria-label="2,585 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>2.6K</span></a>
+    </div>
+    <p>Back up camera photos and browse files on your own Nextcloud server.</p>
+
+    <a class="readMore" href="nextcloud.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a>
+    <div class="actions"><a href="https://github.com/nextcloud/ios" class="source" aria-label="Nextcloud source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a>
+    <a class="download" href="https://apps.apple.com/app/id1125420102" aria-label="Nextcloud · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a></div>
+  </article></div>
+    <div hidden id="empty"><h2>No matching apps</h2><button id="clear">Clear search and filters</button></div>
+    <p class="hint">Check device compatibility on the app’s website before downloading. <a href="../terms.html#distribution">Download policies</a></p></main>
+<footer><strong>OpenShelf</strong><a href="../contributors.html">Contributors</a><a href="../terms.html">Terms &amp; policies</a><a href="../privacy.html">Privacy</a><a href="../copyright.html">Copyright</a><a class="repo" hidden>GitHub</a><a class="report" hidden>Report a problem</a></footer>
+<dialog id="info" aria-labelledby="title"><button class="close" aria-label="Close">×</button>
+<h2 id="title">About the directory</h2>
+<p>OpenShelf is an independent guide to free, open-source apps. Select an app name for its profile, publisher website and download options.</p>
+<p>We welcome community suggestions. We look for useful apps with a free release for the selected platform, public source code and an open-source license.</p>
+<p>Stars reflect GitHub repositories, including mirrors. They do not measure safety or quality. Link checks read HTTP headers and may be blocked. Check the publisher and system requirements before installing.</p>
+<button class="primary suggest">Suggest an app</button></dialog>
+<dialog id="proposal" aria-labelledby="suggestTitle"><button class="close" aria-label="Close">×</button>
+<h2 id="suggestTitle">Suggest an app</h2>
+<p id="instructions">This preview prepares text to copy. Do not include private information.</p>
+<form>
+<label class="consent"><input type="checkbox" required> I’m submitting this myself. AI agents and bots may not open issues or pull requests.</label>
+<label>Platform<select name="platform"><option>Windows</option><option>macOS</option><option>iOS</option><option>Android</option></select></label>
+<label>App name<input required maxlength="80" name="app"></label>
+<label>Official website<input required type="url" pattern="https://.+" placeholder="https://" name="website"></label>
+<label>Source code<input required type="url" pattern="https://.+" placeholder="https://" name="source"></label>
+<label>Official download or store URL<input type="url" pattern="https://.+" placeholder="https://" name="download"></label>
+<label>License or link to license<input name="license" maxlength="180"></label>
+<label>What does it do?<textarea required maxlength="300" name="description"></textarea></label>
+<button class="primary" id="submit">Prepare suggestion</button>
+<textarea hidden aria-label="Suggestion draft" readonly id="draft" rows="7"></textarea>
+</form></dialog>
+</body></html>

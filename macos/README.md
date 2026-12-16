@@ -1,30 +1,30 @@
 # macOS apps
 
-Free, open-source software for your Mac. [All platforms](../README.md) · [Download policies](../TERMS.md)
+Free, open-source software for your Mac. [All platforms](../README.md) · [Download policies](../docs/TERMS.md)
 
-![Open source](../badges/oss.svg) links to the source code. ![Paid](../badges/paid.svg) marks a paid distribution option where applicable.
+![Open source](../docs/badges/oss.svg) links to the source code. ![Paid](../docs/badges/paid.svg) marks a paid distribution option where applicable.
 
 ## Development
 
 | Logo | Website | What it does | Install | Code |
 |---|---|---|---|---|
-| <img src="../icons/coteditor.png" width="32" alt=""> | [CotEditor](https://coteditor.com/) | Edit plain text and code with syntax highlighting and encoding controls. | [App Store](https://apps.apple.com/us/app/coteditor/id1024640650) | [![Open source](../badges/oss.svg)](https://github.com/coteditor/CotEditor) |
+| <img src="../site/icons/coteditor.png" width="32" alt=""> | [CotEditor](https://coteditor.com/) | Edit plain text and code with syntax highlighting and encoding controls. | [App Store](https://apps.apple.com/us/app/coteditor/id1024640650) | [![Open source](../docs/badges/oss.svg)](https://github.com/coteditor/CotEditor) |
 
 ## Media
 
 | Logo | Website | What it does | Install | Code |
 |---|---|---|---|---|
-| <img src="../icons/iina.png" width="32" alt=""> | [IINA](https://iina.io/) | Play local videos and network streams with trackpad gestures and picture-in-picture. | [DMG](https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg) | [![Open source](../badges/oss.svg)](https://github.com/iina/iina) |
+| <img src="../site/icons/iina.png" width="32" alt=""> | [IINA](https://iina.io/) | Play local videos and network streams with trackpad gestures and picture-in-picture. | [DMG](https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg) | [![Open source](../docs/badges/oss.svg)](https://github.com/iina/iina) |
 
 ## Productivity
 
 | Logo | Website | What it does | Install | Code |
 |---|---|---|---|---|
-| <img src="../icons/maccy.png" width="32" alt=""> | [Maccy](https://maccy.app/) | Search your clipboard history and paste earlier copies without leaving the keyboard. | [ZIP](https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip) | [![Open source](../badges/oss.svg)](https://github.com/p0deje/Maccy) |
+| <img src="../site/icons/maccy.png" width="32" alt=""> | [Maccy](https://maccy.app/) | Search your clipboard history and paste earlier copies without leaving the keyboard. | [ZIP](https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip) | [![Open source](../docs/badges/oss.svg)](https://github.com/p0deje/Maccy) |
 
 ## Utilities
 
 | Logo | Website | What it does | Install | Code |
 |---|---|---|---|---|
-| <img src="../icons/rectangle.png" width="32" alt=""> | [Rectangle](https://rectangleapp.com/) | Snap windows to halves, thirds or corners using keyboard shortcuts or drag targets. | [DMG](https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg) | [![Open source](../badges/oss.svg)](https://github.com/rxhanson/Rectangle) |
-| <img src="../icons/stats.png" width="32" alt=""> | [Stats](https://mac-stats.com/) | Watch CPU load, memory pressure and battery levels from your menu bar. | [DMG](https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg) | [![Open source](../badges/oss.svg)](https://github.com/exelban/stats) |
+| <img src="../site/icons/rectangle.png" width="32" alt=""> | [Rectangle](https://rectangleapp.com/) | Snap windows to halves, thirds or corners using keyboard shortcuts or drag targets. | [DMG](https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg) | [![Open source](../docs/badges/oss.svg)](https://github.com/rxhanson/Rectangle) |
+| <img src="../site/icons/stats.png" width="32" alt=""> | [Stats](https://mac-stats.com/) | Watch CPU load, memory pressure and battery levels from your menu bar. | [DMG](https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg) | [![Open source](../docs/badges/oss.svg)](https://github.com/exelban/stats) |
