@@ -203,6 +203,7 @@ export function buildApiData(snapshot, iconsDir = 'site/icons') {
       categories: 'api/v1/categories.json',
       updates: 'api/v1/updates.json',
       trending: 'api/v1/trending.json',
+      activity: 'api/v1/activity.json',
       logos: 'api/v1/logos.json',
       appPattern: 'api/v1/apps/{platform}/{icon}.json',
       platforms: Object.fromEntries(Object.keys(platforms).map(os => [os, `api/v1/${os}.json`]))

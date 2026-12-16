@@ -1292,6 +1292,24 @@ article .notice, .notice {
 }
 
 .stats:empty { display: none; }
+.projectActivity { margin:24px 0 32px; overflow-wrap:anywhere }
+.projectActivity p { color:var(--text); font-size:15px }
+.projectActivity a { color:var(--ink); text-decoration:underline; text-underline-offset:3px }
+.historyPlot { margin:18px 0 0; padding:18px; border:1px solid var(--line); background:var(--surface); border-radius:10px }
+.historyPlot figcaption,.historyPlot li,.plotEnds { display:flex; justify-content:space-between; gap:8px; font-variant-numeric:tabular-nums }
+.historyPlot svg { display:block; width:100%; height:108px; margin:12px 0 4px }
+.plotEnds,.historyPlot details { color:var(--text); font-size:13px }
+.plotEnds b { display:block; font-size:16px; color:var(--ink) }
+.plotEnds span:last-child { text-align:right }
+.historyPlot details { margin-top:14px; border-top:1px solid var(--line); padding-top:12px }
+.historyPlot details[open] { position:static; width:auto; padding:12px 0 0; background:none; box-shadow:none; border:0; border-radius:0; border-top:1px solid var(--line) }
+.historyPlot summary { cursor:pointer; display:list-item; line-height:32px }
+.historyPlot ol { max-height:180px; overflow:auto; padding:0 8px 0 0; margin-bottom:0 }
+.historyPlot li { padding:5px 0 }
+@media (prefers-reduced-motion:no-preference) {
+  .historyPlot polyline { animation:revealHistory .7s ease-out }
+  @keyframes revealHistory { from { clip-path:inset(0 100% 0 0) } to { clip-path:inset(0) } }
+}
 .repoCheck { display:flex; flex-wrap:wrap; align-items:baseline; gap:8px; margin:-14px 0 26px; color:var(--text); font-size:13px; font-variant-numeric:tabular-nums }
 .repoCheck a, .repoCheck button { color:var(--ink); text-decoration:underline; text-underline-offset:3px }
 .repoCheck span::before { content:'· '; }

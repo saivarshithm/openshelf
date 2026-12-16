@@ -1,5 +1,6 @@
 import {home,profile} from './pages.mjs'
 import {leaderboard} from './trending.mjs'
+import {activityFeed} from './activity.mjs'
 import {writeApiFiles} from './api.mjs'
 import {readFileSync, writeFileSync, mkdirSync, cpSync} from 'node:fs'
 import {platforms, json, warnings, isFile, github, blockedDownload, alphabetical, appTags, previewsList} from './catalog.mjs'
@@ -73,6 +74,7 @@ function card(app,os,base) {
 const intro = {windows:'Free, open-source software for your PC.',macos:'Free, open-source software for your Mac.',ios:'Open-source apps for iPhone and iPad.',android:'Open-source apps for Android phones and tablets.'}
 const history = json('data/trends.json')
 const trends = leaderboard(history)
+const activity = activityFeed(snapshot,history)
 render('index.html','Open-source apps for every device',home(trends),'home')
 for (const [os,platform] of entries) {
   const apps = alphabetical(os)
@@ -80,7 +82,7 @@ for (const [os,platform] of entries) {
   mkdirSync(out+os,{recursive:true})
   for (const app of apps) {
     const heroPreview = previewsList(app)[0] || snapshot.apps[os + '/' + app.icon]?.storeScreenshots?.[0] || ''
-    render(os+'/'+app.icon+'.html',app.name+' for '+platform,profile(app,os,snapshot),os,app.description,heroPreview)
+    render(os+'/'+app.icon+'.html',app.name+' for '+platform,profile(app,os,snapshot,activity.apps[os+'/'+app.icon]),os,app.description,heroPreview)
   }
   {
     const path = os+'/index.html'
@@ -154,6 +156,7 @@ for(const page of ['terms','privacy','copyright']) {
 }
 writeApiFiles(out, snapshot, out+'icons')
 write('api/v1/trending.json',JSON.stringify(trends,null,2))
+write('api/v1/activity.json',JSON.stringify(activity,null,2))
 write('api/v1/star-history.json',JSON.stringify(history))
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}sitemap.xml`)
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapPaths.map(u=>`  <url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>`)

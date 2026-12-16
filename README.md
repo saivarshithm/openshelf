@@ -22,6 +22,10 @@ Applications are labeled consistently with **Open Source**, **Free** and **Paid*
 
 ## Preview
 
+[Watch the 15-second OpenShelf demo](docs/media/openshelf-demo.mp4) · [Download MP4](https://raw.githubusercontent.com/saivarshithm/openshelf/main/docs/media/openshelf-demo.mp4)
+
+Browse Android apps, find Mochy Music and open the suggestion form.
+
 [![OpenShelf homepage with search and four platform drawers](docs/media/openshelf-thumbnail.png)](https://saivarshithm.dev/openshelf/)
 
 Open [index.html](site/index.html) in a browser. The homepage suggests a platform locally. Select an app for its profile, interactive multi-screenshot gallery, release notes, release files, download and repository details. The four platform links load independent pages. Search and sorting work locally without network access. No account or build step is needed to browse.

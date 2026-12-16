@@ -12,6 +12,17 @@ Use the [suggestion form](https://saivarshithm.dev/openshelf/#suggest) to share 
 
 Maintainers check for duplicates, verify the license and official platform download, then review the listing before publication. If you built the app, please mention that.
 
+## Approve a suggestion on GitHub
+
+A suggestion is a public issue. It does not require a second pull request. Code pull requests always require manual review and merging.
+
+1. Review the app, attribution rights, license, supported platform, free release and exact download. Check that the submitter is human. A reaction has no effect.
+2. Complete the labeled fields in the issue body before approving. Use a title starting with **Suggest** and keep the submitter’s checked declaration. The automatic path needs App, Platform, Description, Category, a canonical GitHub Source (or GitHub Project) and an official Download. For new icons include a Logo URL for a publisher PNG in the same repository on raw.githubusercontent.com. Prefer a commit-pinned path. A matching icon on another platform is reused. Give the official homepage as Project for same-domain downloads. Leave License empty for GitHub detection or use the matching SPDX ID.
+3. The repository owner adds [approve-app](https://github.com/saivarshithm/openshelf/labels/approve-app). Check [Publish approved app](https://github.com/saivarshithm/openshelf/actions/workflows/approve-app.yml). It rechecks the original issue, validates the repository and license, matches GitHub packages against a stable release, builds the catalog and runs tests. It never downloads an installer. Successful changes go directly to main. It requests a Pages refresh and closes the issue once queued. Check [Pages](https://github.com/saivarshithm/openshelf/actions/workflows/pages.yml) for completion.
+4. If checks fail before the push, correct the details, review again, remove the label and reapply it. If the commit landed but deployment failed, rerun Pages and check the issue manually. Removing the label after a push does not undo a commit.
+
+Use manual review for non-GitHub projects, paid options, ambiguous packages, special attribution requirements and unsupported licenses. Never approve a submission just because automatic checks pass. No extra access token is required.
+
 ## Add an app
 
 1. Edit the relevant file in [Windows](windows/apps.json), [macOS](macos/apps.json), [iOS](ios/apps.json) or [Android](android/apps.json). Preserve the other directories.

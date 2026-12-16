@@ -67,7 +67,43 @@ export function home(trends) {
   <section class="homeCats"><div class="shelfTitle"><h2>Browse by category</h2><a href="windows/index.html">Explore directory ${pict('external')}</a></div><div class="homeCatGrid">${catChips}</div></section>`
 }
 
-export function profile(app,os,snapshot) {
+function starChart(series) {
+  if (series.length<2) return '<p>Star history needs two saved counts. Check back after the next refresh.</p>'
+  const first=series[0], last=series.at(-1)
+  const delta=last.stars-first.stars
+  const low=Math.min(...series.map(p=>p.stars)), high=Math.max(...series.map(p=>p.stars))
+  const coords=series.map(({at,stars})=>{
+    const x=4+592*(Date.parse(at)-Date.parse(first.at))/(Date.parse(last.at)-Date.parse(first.at))
+    const y=high===low?54:96-84*(stars-low)/(high-low)
+    return x.toFixed(2)+','+y.toFixed(2)
+  })
+  const stamp=p=>p.at.slice(0,16).replace('T',' ')
+  return `<figure class="historyPlot">
+    <figcaption>GitHub stars <strong>${delta>0?'+':''}${fmt(delta)} net</strong></figcaption>
+    <svg viewBox="0 0 600 108" preserveAspectRatio="none" role="img" aria-label="${fmt(first.stars)} to ${fmt(last.stars)} GitHub stars">
+      <path d="M0 12H600 M0 54H600 M0 96H600" stroke="var(--line)" stroke-dasharray="3 6"/>
+      <polyline vector-effect="non-scaling-stroke" points="${coords.join(' ')}"/>
+    </svg>
+    <div class="plotEnds">${[first,last].map(p=>`<span><b>${fmt(p.stars)}</b>${stamp(p)}</span>`).join('')}</div>
+    <details><summary>${series.length} observations · UTC</summary>
+      <ol>${series.map(p=>`<li>${stamp(p)}<b>${fmt(p.stars)}</b></li>`).join('')}</ol>
+    </details>
+  </figure>`
+}
+
+function projectPanel(item,source) {
+  if (!item.provider && !item.releaseDate) return ''
+  const status=item.provider?`<p><strong>${item.activity}</strong> · ${item.provider} as of ${item.observedAt?.slice(0,10) || 'unknown'}${item.stale?' (saved data)':''}</p>`:''
+  const release=item.releaseDate
+    ? `Latest release${item.releaseTag?' '+esc(item.releaseTag):''} · ${item.releaseDate.slice(0,10)}${item.releaseStale?' (saved data)':''}`
+    : 'Release date unavailable'
+  return `<section class="projectActivity"><h2>Project activity</h2>${status}
+    <p>${release}${item.provider==='GitHub'?` · <a href="${esc(source)}/releases">Release history ↗</a>`:''}</p>
+    ${item.provider==='GitHub'?starChart(item.series):''}
+  </section>`
+}
+
+export function profile(app,os,snapshot,activity) {
   const {name,icon,source,website,description,label,download,category,version,notes}=app
   const raw=snapshot.apps[os+'/'+icon]
   const data=raw?.source===source?raw:{}
@@ -112,6 +148,7 @@ export function profile(app,os,snapshot) {
     <div class="infoGrid"><div class="mainInfo">
       <dl class="stats">${stats.filter(([,v])=>v).map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
       ${repo?`<div class="repoCheck" data-repo="${esc(repo)}" hidden><a href="${esc(source)}">GitHub stats</a><span></span><button type="button" hidden>Retry</button></div>`:''}
+      ${projectPanel(activity,source)}
       ${galleryHtml}
       ${releaseHtml}
       <h2>Installation</h2><p>${esc(fileLabel)} for ${platforms[os]}. ${mobile?'This package is distributed directly by the publisher outside an app store. Check the publisher and file signature before installation.':isFile(app)?'Check the supported architecture and file signature on the publisher’s site before installation.':label==='Get app'?'Choose the correct installer for your device on the publisher’s site.':'Check availability and system requirements in the store.'}</p>

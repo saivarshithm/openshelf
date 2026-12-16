@@ -21,7 +21,24 @@ function firstHttpsUrl(text) {
   return /https:\/\/[^\s)>\]]+/i.exec(text)?.[0] || ''
 }
 
+export function parseSuggestion(body) {
+  const result = {}
+  for (const line of body.split(/\r?\n/)) {
+    const field = /^(App|Platform|Project|Description|Category|Source|Download|License|Logo):\s*(.*)$/i.exec(line.trim())
+    if (!field) continue
+    const key = field[1].toLowerCase()
+    if (Object.hasOwn(result,key)) throw Error('Repeated field: '+key)
+    result[key]=field[2].trim()
+  }
+  const project=result.project || ''
+  const source=(result.source || (/^https:\/\/github\.com\//i.test(project)?project:'')).replace(/\/$/,'')
+  return {name:result.app,platform:result.platform?.toLowerCase(),website:project||source,
+    description:result.description,category:result.category,source,license:result.license,
+    download:result.download,logo:result.logo}
+}
+
 export function parseIssueBody(body) {
+  if (/^App:/im.test(body)) return parseSuggestion(body)
   const lines = String(body || '').split(/\r?\n/)
   const sections = {}
   let current = ''

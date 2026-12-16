@@ -1,0 +1,2803 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "apps": {
+    "windows/vlc": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T08:51:43.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 20854
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 20854
+        }
+      ]
+    },
+    "windows/7zip": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-11-07T11:22:53.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 4831
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 4831
+        }
+      ]
+    },
+    "windows/obs": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T00:43:07.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 81056
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 81057
+        }
+      ]
+    },
+    "windows/libreoffice": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T10:15:23.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 4798
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 4798
+        }
+      ]
+    },
+    "windows/gimp": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T08:03:57.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 6666
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 6666
+        }
+      ]
+    },
+    "windows/sharex": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-12T06:26:52.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 42323
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 42325
+        }
+      ]
+    },
+    "windows/notepad": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T03:43:36.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 30168
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 30168
+        }
+      ]
+    },
+    "windows/localsend": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-14T16:11:33.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 104306
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 104311
+        }
+      ]
+    },
+    "windows/audacity": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T09:33:51.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 19353
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 19353
+        }
+      ]
+    },
+    "windows/powertoys": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T08:52:48.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 142413
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 142415
+        }
+      ]
+    },
+    "windows/joplin": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T18:58:07.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 57645
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 57645
+        }
+      ]
+    },
+    "windows/krita": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T02:17:30.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 10963
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 10964
+        }
+      ]
+    },
+    "windows/thunderbird": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": null,
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": []
+    },
+    "windows/handbrake": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T10:47:58.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 25409
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 25409
+        }
+      ]
+    },
+    "windows/sumatra": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-14T17:54:04.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 18254
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 18254
+        }
+      ]
+    },
+    "windows/qbittorrent": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-14T14:27:25.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 42779
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 42779
+        }
+      ]
+    },
+    "windows/inkscape": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T06:10:30.805Z",
+      "provider": "GitLab",
+      "releaseDate": "2024-10-12T22:00:00.000Z",
+      "releaseTag": "INKSCAPE_1_4",
+      "releaseStale": false,
+      "series": []
+    },
+    "windows/digikam": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T10:04:26.988Z",
+      "provider": "GitLab",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": []
+    },
+    "windows/freecad": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T00:31:30.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 36624
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 36625
+        }
+      ]
+    },
+    "windows/vscodium": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-05T16:36:18.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 34530
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 34533
+        }
+      ]
+    },
+    "windows/syncthing": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T01:07:54.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 91756
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 91758
+        }
+      ]
+    },
+    "windows/losslesscut": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T09:48:16.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 47159
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 47159
+        }
+      ]
+    },
+    "windows/element": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T10:39:38.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 13708
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 13708
+        }
+      ]
+    },
+    "windows/signal": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-10T22:18:37.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 16798
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 16798
+        }
+      ]
+    },
+    "windows/dbeaver": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T06:32:09.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 52717
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 52717
+        }
+      ]
+    },
+    "windows/zed": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T02:51:51.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 97035
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 97036
+        }
+      ]
+    },
+    "windows/flameshot": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-14T19:56:05.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 31921
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 31921
+        }
+      ]
+    },
+    "windows/rustdesk": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T07:03:29.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 135777
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 135783
+        }
+      ]
+    },
+    "windows/standardnotes": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-05T04:16:42.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 6765
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 6765
+        }
+      ]
+    },
+    "windows/transmission": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-08T02:57:35.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 15568
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 15569
+        }
+      ]
+    },
+    "windows/calibre": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T13:02:36.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 26764
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 26764
+        }
+      ]
+    },
+    "windows/mpv": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T19:00:54.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 38628
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 38629
+        }
+      ]
+    },
+    "windows/kicad": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T11:50:56.359Z",
+      "provider": "GitLab",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": []
+    },
+    "windows/insomnia": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T08:46:59.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 40227
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 40228
+        }
+      ]
+    },
+    "windows/kodi": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T07:11:06.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 21632
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 21632
+        }
+      ]
+    },
+    "windows/gpodder": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T08:08:41.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 1459
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 1459
+        }
+      ]
+    },
+    "windows/wireshark": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T11:36:11.162Z",
+      "provider": "GitLab",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": []
+    },
+    "windows/alacritty": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-10T19:02:47.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 66486
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 66487
+        }
+      ]
+    },
+    "windows/powershell": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T07:32:08.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 56553
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 56553
+        }
+      ]
+    },
+    "windows/openshot": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-12T18:51:17.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 6947
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 6947
+        }
+      ]
+    },
+    "windows/anki": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 33547
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 33547
+        }
+      ]
+    },
+    "windows/stellarium": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 10252
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 10252
+        }
+      ]
+    },
+    "windows/zotero": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 16222
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 16222
+        }
+      ]
+    },
+    "windows/arke": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T10:48:55.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-15T19:10:32.000Z",
+      "releaseTag": "v0.13.2",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 16057
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 16080
+        }
+      ]
+    },
+    "windows/flectar": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T13:08:12.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-03T22:38:06.000Z",
+      "releaseTag": "v0.1.0-beta.1",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 4946
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 4949
+        }
+      ]
+    },
+    "windows/ollama": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T11:23:09.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-05T16:41:42.000Z",
+      "releaseTag": "v0.40.22",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 190375
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 190383
+        }
+      ]
+    },
+    "windows/artcraft-launcher": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T11:07:49.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-14T20:22:40.000Z",
+      "releaseTag": "v0.21.0",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 6103
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 6103
+        }
+      ]
+    },
+    "windows/opencode": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T13:25:30.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-09T20:39:51.000Z",
+      "releaseTag": "v2.5.1",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 233538
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 233548
+        }
+      ]
+    },
+    "windows/jan": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-11-23T07:01:13.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-10-28T03:31:54.000Z",
+      "releaseTag": "v0.8.8",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 46689
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 46689
+        }
+      ]
+    },
+    "windows/bitwarden": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T13:21:37.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-15T22:42:00.000Z",
+      "releaseTag": "web-v2026.11.4",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 14449
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 14449
+        }
+      ]
+    },
+    "windows/photocraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T13:29:10.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-10T22:33:27.000Z",
+      "releaseTag": "v0.24.6",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 84761
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 84765
+        }
+      ]
+    },
+    "windows/vectorcraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T13:28:27.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-07T13:53:05.000Z",
+      "releaseTag": "v0.25.3",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 12587
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 12587
+        }
+      ]
+    },
+    "windows/filmcraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T13:27:31.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-07T05:12:12.000Z",
+      "releaseTag": "v0.21.1",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 19989
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 19990
+        }
+      ]
+    },
+    "windows/lightcraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T13:01:52.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-13T22:58:14.000Z",
+      "releaseTag": "v0.23.0",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 17033
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 17034
+        }
+      ]
+    },
+    "windows/pdfcraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T12:30:37.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-02T11:09:44.000Z",
+      "releaseTag": "v0.23.2",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 23616
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 23624
+        }
+      ]
+    },
+    "windows/effectcraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T13:26:09.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-11-29T09:09:26.000Z",
+      "releaseTag": "v0.26.0",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 9899
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 9899
+        }
+      ]
+    },
+    "windows/anicraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T11:08:24.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-11-28T08:56:06.000Z",
+      "releaseTag": "v0.3.0",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 681
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 681
+        }
+      ]
+    },
+    "windows/designcraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T12:07:43.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-11-28T21:18:29.000Z",
+      "releaseTag": "v0.22.0",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 5588
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 5588
+        }
+      ]
+    },
+    "windows/figcraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T13:18:17.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 6067
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 6067
+        }
+      ]
+    },
+    "windows/texturecraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T11:09:03.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 906
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 906
+        }
+      ]
+    },
+    "windows/materialcraft": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-16T09:03:38.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 570
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 571
+        }
+      ]
+    },
+    "windows/soundcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 4809
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 4810
+        }
+      ]
+    },
+    "windows/wordcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 19377
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 19377
+        }
+      ]
+    },
+    "windows/deckcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 5192
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 5192
+        }
+      ]
+    },
+    "windows/cadcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 9065
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 9067
+        }
+      ]
+    },
+    "windows/gridcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 8212
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 8212
+        }
+      ]
+    },
+    "windows/craft-anything": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 53273
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 53288
+        }
+      ]
+    },
+    "macos/iina": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T15:44:38.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 47560
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 47560
+        }
+      ]
+    },
+    "macos/rectangle": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T04:53:17.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 30522
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 30522
+        }
+      ]
+    },
+    "macos/maccy": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-06T15:50:16.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 22714
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 22714
+        }
+      ]
+    },
+    "macos/coteditor": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T14:21:26.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-09T16:00:45.000Z",
+      "releaseTag": "7.2.1",
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 8791
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 8792
+        }
+      ]
+    },
+    "macos/stats": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T18:53:01.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 44069
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 44069
+        }
+      ]
+    },
+    "macos/anki": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 33547
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 33547
+        }
+      ]
+    },
+    "macos/zotero": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 16222
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 16222
+        }
+      ]
+    },
+    "macos/kiwix": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": "2026-11-22T21:10:57.000Z",
+      "releaseTag": "3.19.0",
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 845
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 845
+        }
+      ]
+    },
+    "macos/alttab": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": "2026-12-15T08:37:15.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-15T08:37:27.000Z",
+      "releaseTag": "v11.12.0",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 16656
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 16656
+        }
+      ]
+    },
+    "macos/flectar": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 4946
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 4949
+        }
+      ]
+    },
+    "macos/ollama": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 190375
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 190383
+        }
+      ]
+    },
+    "macos/artcraft-launcher": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 6103
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 6103
+        }
+      ]
+    },
+    "macos/opencode": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 233538
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 233548
+        }
+      ]
+    },
+    "macos/ghostty": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 65220
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 65220
+        }
+      ]
+    },
+    "macos/jan": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 46689
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 46689
+        }
+      ]
+    },
+    "macos/localsend": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 104306
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 104311
+        }
+      ]
+    },
+    "macos/bitwarden": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 14449
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 14449
+        }
+      ]
+    },
+    "macos/photocraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 84761
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 84765
+        }
+      ]
+    },
+    "macos/vectorcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 12587
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 12587
+        }
+      ]
+    },
+    "macos/filmcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 19989
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 19990
+        }
+      ]
+    },
+    "macos/lightcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 17033
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 17034
+        }
+      ]
+    },
+    "macos/pdfcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 23616
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 23624
+        }
+      ]
+    },
+    "macos/effectcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 9899
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 9899
+        }
+      ]
+    },
+    "macos/anicraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 681
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 681
+        }
+      ]
+    },
+    "macos/designcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 5588
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 5588
+        }
+      ]
+    },
+    "macos/figcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 6067
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 6067
+        }
+      ]
+    },
+    "macos/texturecraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 906
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 906
+        }
+      ]
+    },
+    "macos/materialcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 570
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 571
+        }
+      ]
+    },
+    "macos/soundcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 4809
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 4810
+        }
+      ]
+    },
+    "macos/wordcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 19377
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 19377
+        }
+      ]
+    },
+    "macos/deckcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 5192
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 5192
+        }
+      ]
+    },
+    "macos/cadcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 9065
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 9067
+        }
+      ]
+    },
+    "macos/gridcraft": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 8212
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 8212
+        }
+      ]
+    },
+    "macos/craft-anything": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 53273
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 53288
+        }
+      ]
+    },
+    "ios/opengym": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T04:07:30.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-14T20:41:14.000Z",
+      "releaseTag": "1.4.7",
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 26839
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 26841
+        }
+      ]
+    },
+    "ios/netnewswire": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T04:25:30.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-11-23T20:33:02.000Z",
+      "releaseTag": "7.3.1",
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 10619
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 10619
+        }
+      ]
+    },
+    "ios/wikipedia": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T23:41:41.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-15T22:32:33.000Z",
+      "releaseTag": "2026.12.15",
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 3489
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 3489
+        }
+      ]
+    },
+    "ios/organicmaps": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T03:15:41.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-07T15:46:53.000Z",
+      "releaseTag": "2026.12.02",
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 16348
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 16348
+        }
+      ]
+    },
+    "ios/mastodon": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T04:20:08.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-14T12:45:14.000Z",
+      "releaseTag": "2026.09",
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 2287
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 2287
+        }
+      ]
+    },
+    "ios/nextcloud": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T08:21:28.000Z",
+      "provider": "GitHub",
+      "releaseDate": "2026-12-10T22:44:57.000Z",
+      "releaseTag": "35.3.1",
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 2584
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 2584
+        }
+      ]
+    },
+    "ios/kiwix": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": "2026-11-22T21:10:57.000Z",
+      "releaseTag": "3.19.0",
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 845
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 845
+        }
+      ]
+    },
+    "ios/flectar": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 4946
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 4949
+        }
+      ]
+    },
+    "ios/opencode": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": "2026-12-15T19:49:13.000Z",
+      "releaseTag": "1.0.3",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 233538
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 233548
+        }
+      ]
+    },
+    "ios/localsend": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": "2026-12-12T03:44:07.000Z",
+      "releaseTag": "1.19.1",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 104306
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 104311
+        }
+      ]
+    },
+    "ios/bitwarden": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": "2026-12-11T14:38:23.000Z",
+      "releaseTag": "2026.12.0",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 14449
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 14449
+        }
+      ]
+    },
+    "ios/ente": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": "2026-12-14T09:02:26.000Z",
+      "releaseTag": "1.3.72",
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 31110
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 31111
+        }
+      ]
+    },
+    "android/mochy": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T05:34:28.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 8203
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 8210
+        }
+      ]
+    },
+    "android/opengym": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-16T04:07:30.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 26839
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 26841
+        }
+      ]
+    },
+    "android/antennapod": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-14T15:06:28.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 8464
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 8464
+        }
+      ]
+    },
+    "android/aegis": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-11-27T12:25:54.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 13830
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 13831
+        }
+      ]
+    },
+    "android/newpipe": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T10:43:11.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 41460
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 41460
+        }
+      ]
+    },
+    "android/fossify": {
+      "activity": "Activity within 90 days",
+      "observedAt": "2026-12-16T00:00:00.000Z",
+      "stale": true,
+      "lastActivity": "2026-12-15T00:23:26.000Z",
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 4031
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 4031
+        }
+      ]
+    },
+    "android/kiwix": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T10:49:42.448Z",
+      "stale": true,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": true,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 1608
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 1608
+        }
+      ]
+    },
+    "android/flectar": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 4946
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 4949
+        }
+      ]
+    },
+    "android/opencode": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 233538
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 233548
+        }
+      ]
+    },
+    "android/localsend": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 104306
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 104311
+        }
+      ]
+    },
+    "android/bitwarden": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 14449
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 14449
+        }
+      ]
+    },
+    "android/ente": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 31110
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 31111
+        }
+      ]
+    },
+    "android/breezy": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 12368
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 12368
+        }
+      ]
+    },
+    "android/organicmaps": {
+      "activity": "Activity unknown",
+      "observedAt": "2026-12-16T13:29:18.447Z",
+      "stale": false,
+      "lastActivity": null,
+      "provider": "GitHub",
+      "releaseDate": null,
+      "releaseTag": null,
+      "releaseStale": false,
+      "series": [
+        {
+          "at": "2026-12-16T16:59:39.859Z",
+          "stars": 16348
+        },
+        {
+          "at": "2026-12-16T17:44:16.457Z",
+          "stars": 16348
+        }
+      ]
+    }
+  },
+  "releases": [
+    {
+      "id": "windows/bitwarden",
+      "name": "Bitwarden",
+      "platform": "windows",
+      "category": "Security",
+      "publishedAt": "2026-12-15T22:42:00.000Z",
+      "tag": "web-v2026.11.4",
+      "stale": false,
+      "profileUrl": "windows/bitwarden.html"
+    },
+    {
+      "id": "ios/wikipedia",
+      "name": "Wikipedia",
+      "platform": "ios",
+      "category": "Reference",
+      "publishedAt": "2026-12-15T22:32:33.000Z",
+      "tag": "2026.12.15",
+      "stale": true,
+      "profileUrl": "ios/wikipedia.html"
+    },
+    {
+      "id": "ios/opencode",
+      "name": "OpenCode",
+      "platform": "ios",
+      "category": "Development",
+      "publishedAt": "2026-12-15T19:49:13.000Z",
+      "tag": "1.0.3",
+      "stale": false,
+      "profileUrl": "ios/opencode.html"
+    },
+    {
+      "id": "windows/arke",
+      "name": "Arke",
+      "platform": "windows",
+      "category": "Files",
+      "publishedAt": "2026-12-15T19:10:32.000Z",
+      "tag": "v0.13.2",
+      "stale": false,
+      "profileUrl": "windows/arke.html"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "platform": "macos",
+      "category": "Utilities",
+      "publishedAt": "2026-12-15T08:37:27.000Z",
+      "tag": "v11.12.0",
+      "stale": false,
+      "profileUrl": "macos/alttab.html"
+    },
+    {
+      "id": "ios/opengym",
+      "name": "openGym",
+      "platform": "ios",
+      "category": "Fitness",
+      "publishedAt": "2026-12-14T20:41:14.000Z",
+      "tag": "1.4.7",
+      "stale": true,
+      "profileUrl": "ios/opengym.html"
+    },
+    {
+      "id": "windows/artcraft-launcher",
+      "name": "ArtCraft Launcher",
+      "platform": "windows",
+      "category": "Utilities",
+      "publishedAt": "2026-12-14T20:22:40.000Z",
+      "tag": "v0.21.0",
+      "stale": false,
+      "profileUrl": "windows/artcraft-launcher.html"
+    },
+    {
+      "id": "ios/mastodon",
+      "name": "Mastodon",
+      "platform": "ios",
+      "category": "Communication",
+      "publishedAt": "2026-12-14T12:45:14.000Z",
+      "tag": "2026.09",
+      "stale": true,
+      "profileUrl": "ios/mastodon.html"
+    },
+    {
+      "id": "ios/ente",
+      "name": "Ente Photos",
+      "platform": "ios",
+      "category": "Graphics",
+      "publishedAt": "2026-12-14T09:02:26.000Z",
+      "tag": "1.3.72",
+      "stale": false,
+      "profileUrl": "ios/ente.html"
+    },
+    {
+      "id": "windows/lightcraft",
+      "name": "LightCraft",
+      "platform": "windows",
+      "category": "Graphics",
+      "publishedAt": "2026-12-13T22:58:14.000Z",
+      "tag": "v0.23.0",
+      "stale": false,
+      "profileUrl": "windows/lightcraft.html"
+    },
+    {
+      "id": "ios/localsend",
+      "name": "LocalSend",
+      "platform": "ios",
+      "category": "Files",
+      "publishedAt": "2026-12-12T03:44:07.000Z",
+      "tag": "1.19.1",
+      "stale": false,
+      "profileUrl": "ios/localsend.html"
+    },
+    {
+      "id": "ios/bitwarden",
+      "name": "Bitwarden",
+      "platform": "ios",
+      "category": "Security",
+      "publishedAt": "2026-12-11T14:38:23.000Z",
+      "tag": "2026.12.0",
+      "stale": false,
+      "profileUrl": "ios/bitwarden.html"
+    },
+    {
+      "id": "ios/nextcloud",
+      "name": "Nextcloud",
+      "platform": "ios",
+      "category": "Files",
+      "publishedAt": "2026-12-10T22:44:57.000Z",
+      "tag": "35.3.1",
+      "stale": true,
+      "profileUrl": "ios/nextcloud.html"
+    },
+    {
+      "id": "windows/photocraft",
+      "name": "PhotoCraft",
+      "platform": "windows",
+      "category": "Graphics",
+      "publishedAt": "2026-12-10T22:33:27.000Z",
+      "tag": "v0.24.6",
+      "stale": false,
+      "profileUrl": "windows/photocraft.html"
+    },
+    {
+      "id": "windows/opencode",
+      "name": "OpenCode",
+      "platform": "windows",
+      "category": "Development",
+      "publishedAt": "2026-12-09T20:39:51.000Z",
+      "tag": "v2.5.1",
+      "stale": false,
+      "profileUrl": "windows/opencode.html"
+    },
+    {
+      "id": "macos/coteditor",
+      "name": "CotEditor",
+      "platform": "macos",
+      "category": "Development",
+      "publishedAt": "2026-12-09T16:00:45.000Z",
+      "tag": "7.2.1",
+      "stale": true,
+      "profileUrl": "macos/coteditor.html"
+    },
+    {
+      "id": "ios/organicmaps",
+      "name": "Organic Maps",
+      "platform": "ios",
+      "category": "Travel",
+      "publishedAt": "2026-12-07T15:46:53.000Z",
+      "tag": "2026.12.02",
+      "stale": true,
+      "profileUrl": "ios/organicmaps.html"
+    },
+    {
+      "id": "windows/vectorcraft",
+      "name": "VectorCraft",
+      "platform": "windows",
+      "category": "Graphics",
+      "publishedAt": "2026-12-07T13:53:05.000Z",
+      "tag": "v0.25.3",
+      "stale": false,
+      "profileUrl": "windows/vectorcraft.html"
+    },
+    {
+      "id": "windows/filmcraft",
+      "name": "FilmCraft",
+      "platform": "windows",
+      "category": "Media",
+      "publishedAt": "2026-12-07T05:12:12.000Z",
+      "tag": "v0.21.1",
+      "stale": false,
+      "profileUrl": "windows/filmcraft.html"
+    },
+    {
+      "id": "windows/ollama",
+      "name": "Ollama",
+      "platform": "windows",
+      "category": "Development",
+      "publishedAt": "2026-12-05T16:41:42.000Z",
+      "tag": "v0.40.22",
+      "stale": false,
+      "profileUrl": "windows/ollama.html"
+    },
+    {
+      "id": "windows/flectar",
+      "name": "Flectar Mail",
+      "platform": "windows",
+      "category": "Communication",
+      "publishedAt": "2026-12-03T22:38:06.000Z",
+      "tag": "v0.1.0-beta.1",
+      "stale": false,
+      "profileUrl": "windows/flectar.html"
+    },
+    {
+      "id": "windows/pdfcraft",
+      "name": "PdfCraft",
+      "platform": "windows",
+      "category": "Productivity",
+      "publishedAt": "2026-12-02T11:09:44.000Z",
+      "tag": "v0.23.2",
+      "stale": false,
+      "profileUrl": "windows/pdfcraft.html"
+    },
+    {
+      "id": "windows/effectcraft",
+      "name": "EffectCraft",
+      "platform": "windows",
+      "category": "Media",
+      "publishedAt": "2026-11-29T09:09:26.000Z",
+      "tag": "v0.26.0",
+      "stale": false,
+      "profileUrl": "windows/effectcraft.html"
+    },
+    {
+      "id": "windows/designcraft",
+      "name": "DesignCraft",
+      "platform": "windows",
+      "category": "Design & 3D",
+      "publishedAt": "2026-11-28T21:18:29.000Z",
+      "tag": "v0.22.0",
+      "stale": false,
+      "profileUrl": "windows/designcraft.html"
+    },
+    {
+      "id": "windows/anicraft",
+      "name": "AniCraft",
+      "platform": "windows",
+      "category": "Graphics",
+      "publishedAt": "2026-11-28T08:56:06.000Z",
+      "tag": "v0.3.0",
+      "stale": false,
+      "profileUrl": "windows/anicraft.html"
+    },
+    {
+      "id": "ios/netnewswire",
+      "name": "NetNewsWire",
+      "platform": "ios",
+      "category": "News",
+      "publishedAt": "2026-11-23T20:33:02.000Z",
+      "tag": "7.3.1",
+      "stale": true,
+      "profileUrl": "ios/netnewswire.html"
+    },
+    {
+      "id": "macos/kiwix",
+      "name": "Kiwix",
+      "platform": "macos",
+      "category": "Education",
+      "publishedAt": "2026-11-22T21:10:57.000Z",
+      "tag": "3.19.0",
+      "stale": true,
+      "profileUrl": "macos/kiwix.html"
+    },
+    {
+      "id": "ios/kiwix",
+      "name": "Kiwix",
+      "platform": "ios",
+      "category": "Education",
+      "publishedAt": "2026-11-22T21:10:57.000Z",
+      "tag": "3.19.0",
+      "stale": true,
+      "profileUrl": "ios/kiwix.html"
+    },
+    {
+      "id": "windows/jan",
+      "name": "Jan",
+      "platform": "windows",
+      "category": "Development",
+      "publishedAt": "2026-10-28T03:31:54.000Z",
+      "tag": "v0.8.8",
+      "stale": false,
+      "profileUrl": "windows/jan.html"
+    },
+    {
+      "id": "windows/inkscape",
+      "name": "Inkscape",
+      "platform": "windows",
+      "category": "Graphics",
+      "publishedAt": "2024-10-12T22:00:00.000Z",
+      "tag": "INKSCAPE_1_4",
+      "stale": false,
+      "profileUrl": "windows/inkscape.html"
+    }
+  ]
+}

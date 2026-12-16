@@ -94,6 +94,7 @@ async function worker() {
       }
       try {
         const latest = await request('https://api.github.com/repos/'+repo+'/releases/latest',{headers,signal:AbortSignal.timeout(10000)})
+        if (!latest.ok && latest.status!==404) throw Error('Release lookup unavailable')
         if (latest.ok) {
           const release = await latest.json()
           if (release.tag_name) info.latestTag = release.tag_name
@@ -109,6 +110,7 @@ async function worker() {
         }
       } catch {
         if (old?.source === app.source) {
+          info.releaseStale = true
           for (const f of ['latestTag','latestName','latestDate','latestNotes','latestAssets','newRelease']) {
             if (old[f] !== undefined) info[f] = old[f]
           }

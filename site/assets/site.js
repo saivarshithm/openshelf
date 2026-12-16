@@ -318,9 +318,11 @@ if (repo) {
 }
 $('#proposal form').onsubmit = e => {
   e.preventDefault()
-  const {platform,app,website,source,description,download,license} = Object.fromEntries(new FormData(e.target))
+    const {platform,app,website,source,description,download,license,category,logo} = Object.fromEntries(new FormData(e.target))
   const title = 'Suggest ' + app + ' for '+platform
-  const body = [description, 'Project: '+website, source && 'Source: '+source,license && 'License: '+license,download && 'Download: '+download].filter(Boolean).join('\n\n')
+    const fields = {App:app,Platform:platform,Project:website,Description:description,Category:category,Source:source,Download:download,License:license,Logo:logo}
+    const body = ['- [x] I wrote and submitted this issue myself.',...Object.entries(fields)
+      .map(([label,value])=>label+': '+value.replace(/\s+/g,' ').trim())].join('\n\n')
   if (repo) {
     location.href = repo + '/issues/new?' + new URLSearchParams({template:'suggest.md',title,body})
   } else {

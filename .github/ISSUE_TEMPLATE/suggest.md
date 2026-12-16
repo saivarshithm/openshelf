@@ -8,10 +8,20 @@ Only humans may write and submit issues. Do not share personal information.
 
 - [ ] I wrote and submitted this issue myself.
 
-**App and platform**
+App:
 
-**Official website or source repository**
+Platform:
 
-**What does it help you do?**
+Project:
 
-**Optional details** — License, download link and whether you built the app.
+Description:
+
+Category:
+
+Source:
+
+Download:
+
+License:
+
+Logo:

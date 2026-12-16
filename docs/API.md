@@ -11,6 +11,7 @@ Run `node src/build.mjs` at the repository root. The files in `site/api/` are re
 | apps/{platform}/{icon}.json | One app profile |
 | categories.json, updates.json, logos.json | Category index, maintenance checks and icon inventory |
 | trending.json | Ranked gains grouped by platform |
+| activity.json | Project activity and star observations by listing ID, plus latest releases ordered by publication date |
 | star-history.json | Observation times and public repository star totals |
 
 To display the top five Android media apps from a published build, filter before taking the first five.
@@ -31,6 +32,10 @@ OpenShelf computes its own rankings from the [GitHub repository API](https://doc
 The oldest and newest observations within seven days define one common interval. Read `from` and `to` for actual UTC timestamps. A new deployment may have less than a week of data. Only positive changes with valid counts at both endpoints qualify. Cached stale observations and untracked repositories are excluded. A repository can appear on multiple platforms in its assigned category. Ties share a position and display alphabetically. An empty array means no measured gains.
 
 The Pages job reads the previous public history, limits it to catalog sources and appends a fresh observation. If history is unavailable the bundled observations provide a starting point. A long outage may require two fresh observations. Keep the history URL in `src/trending.mjs` aligned with the deployment if hosting a fork.
+
+### Project activity
+
+The activity feed uses the most recent observed GitHub push or GitLab activity date. Labels compare it with the observation time using 90 and 365 day thresholds. Archive status takes priority. A quiet repository may be stable. These signals cannot establish software safety. The release list includes the latest known dated release per listing. Check the stale flags before displaying saved information. Star charts use the same saved observations as the leaderboard and require at least two points.
 
 ## Optional Rust service
 
