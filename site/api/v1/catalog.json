@@ -2,30 +2,30 @@
   "schemaVersion": 1,
   "project": "OpenShelf",
   "url": "https://saivarshithm.dev/openshelf/",
-  "checkedAt": "2026-12-16",
-  "totalApps": 62,
+  "checkedAt": "2026-12-16T10:49:42.448Z",
+  "totalApps": 71,
   "platforms": {
     "windows": {
       "label": "Windows",
-      "count": 44,
+      "count": 47,
       "url": "windows/index.html",
       "apiUrl": "api/v1/windows.json"
     },
     "macos": {
       "label": "macOS",
-      "count": 5,
+      "count": 8,
       "url": "macos/index.html",
       "apiUrl": "api/v1/macos.json"
     },
     "ios": {
       "label": "iOS",
-      "count": 6,
+      "count": 7,
       "url": "ios/index.html",
       "apiUrl": "api/v1/ios.json"
     },
     "android": {
       "label": "Android",
-      "count": 7,
+      "count": 9,
       "url": "android/index.html",
       "apiUrl": "api/v1/android.json"
     }
@@ -60,8 +60,8 @@
       "profileUrl": "windows/obs.html",
       "repository": {
         "host": "github",
-        "stars": 81036,
-        "forks": 11597,
+        "stars": 81039,
+        "forks": 11598,
         "language": "C",
         "created": "2013-10-01T02:40:31Z",
         "pushed": "2026-12-16T00:43:07Z",
@@ -82,15 +82,16 @@
       },
       "release": {
         "currentVersion": "33.0.3",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "33.0.3",
+        "latestDate": "2026-11-22T02:06:35Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -126,7 +127,7 @@
       "profileUrl": "windows/sharex.html",
       "repository": {
         "host": "github",
-        "stars": 42304,
+        "stars": 42307,
         "forks": 4163,
         "language": "C#",
         "created": "2013-10-08T23:32:10Z",
@@ -157,15 +158,16 @@
       },
       "release": {
         "currentVersion": "22.5.0",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "v22.5.0",
+        "latestDate": "2026-11-26T18:27:47Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -223,11 +225,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -264,7 +267,7 @@
         "forks": 1053,
         "language": "C++",
         "created": "2013-10-31T15:46:52Z",
-        "pushed": "2026-12-16T08:38:07Z",
+        "pushed": "2026-12-16T10:15:23Z",
         "topics": [
           "libreoffice",
           "tdf"
@@ -280,8 +283,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -342,11 +346,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -395,15 +400,16 @@
       },
       "release": {
         "currentVersion": "1.143.17232",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "1.143.17232",
+        "latestDate": "2026-10-28T08:54:31Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -415,7 +421,7 @@
       "platform": "windows",
       "icon": "firefox",
       "name": "Firefox",
-      "category": "Internet",
+      "category": "Browsers",
       "description": "Browse the web with tracker blocking, extensions and synced tabs.",
       "website": "https://www.firefox.com/",
       "source": "https://github.com/mozilla-firefox/firefox",
@@ -439,11 +445,11 @@
       "profileUrl": "windows/firefox.html",
       "repository": {
         "host": "github",
-        "stars": 14149,
+        "stars": 14154,
         "forks": 1931,
         "language": "JavaScript",
         "created": "2024-07-30T01:51:51Z",
-        "pushed": "2026-12-16T08:44:05Z",
+        "pushed": "2026-12-16T10:48:54Z",
         "topics": [],
         "archived": false
       },
@@ -456,8 +462,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -518,8 +525,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -565,15 +573,15 @@
       },
       "release": {
         "currentVersion": "26.06",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "26.06",
+        "latestDate": "2026-11-07T11:45:33Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
-          "source": 200,
-          "download": 200
+          "download": 200,
+          "source": 200
         },
         "mismatch": false,
         "stale": null,
@@ -585,7 +593,7 @@
       "platform": "windows",
       "icon": "blender",
       "name": "Blender",
-      "category": "Graphics",
+      "category": "Design & 3D",
       "description": "Model 3D objects, animate characters and render scenes.",
       "website": "https://www.blender.org/",
       "source": "https://github.com/blender/blender",
@@ -609,11 +617,11 @@
       "profileUrl": "windows/blender.html",
       "repository": {
         "host": "github",
-        "stars": 23749,
-        "forks": 3904,
+        "stars": 23755,
+        "forks": 3908,
         "language": "C++",
         "created": "2019-10-09T12:47:28Z",
-        "pushed": "2026-12-16T08:35:50Z",
+        "pushed": "2026-12-16T10:15:50Z",
         "topics": [
           "3d",
           "animation",
@@ -633,8 +641,9 @@
       "status": {
         "http": {
           "website": 403,
+          "download": 403,
           "source": 200,
-          "download": 403
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -672,8 +681,8 @@
       "profileUrl": "windows/keepassxc.html",
       "repository": {
         "host": "github",
-        "stars": 30639,
-        "forks": 2151,
+        "stars": 30641,
+        "forks": 2150,
         "language": "C++",
         "created": "2016-02-28T15:52:40Z",
         "pushed": "2026-12-15T23:25:27Z",
@@ -695,15 +704,16 @@
       },
       "release": {
         "currentVersion": "2.8.0",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "2.8.0",
+        "latestDate": "2026-10-21T21:57:23Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -739,8 +749,8 @@
       "profileUrl": "windows/gimp.html",
       "repository": {
         "host": "github",
-        "stars": 6666,
-        "forks": 938,
+        "stars": 6667,
+        "forks": 939,
         "language": "C",
         "created": "2012-06-03T13:37:45Z",
         "pushed": "2026-12-16T08:03:57Z",
@@ -756,8 +766,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -793,8 +804,8 @@
       "profileUrl": "windows/notepad.html",
       "repository": {
         "host": "github",
-        "stars": 30164,
-        "forks": 5480,
+        "stars": 30165,
+        "forks": 5478,
         "language": "C++",
         "created": "2015-03-28T00:05:08Z",
         "pushed": "2026-12-15T03:43:36Z",
@@ -808,15 +819,15 @@
       },
       "release": {
         "currentVersion": "8.9.9.1",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "v8.9.9.1",
+        "latestDate": "2026-11-12T01:22:26Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
-          "source": 200,
-          "download": 200
+          "download": 200,
+          "source": 200
         },
         "mismatch": false,
         "stale": null,
@@ -852,7 +863,7 @@
       "profileUrl": "windows/localsend.html",
       "repository": {
         "host": "github",
-        "stars": 104224,
+        "stars": 104244,
         "forks": 6080,
         "language": "Dart",
         "created": "2022-12-16T00:46:07Z",
@@ -867,15 +878,16 @@
       },
       "release": {
         "currentVersion": "1.19.1",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "v1.19.1",
+        "latestDate": "2026-12-12T13:22:09Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -915,7 +927,7 @@
         "forks": 2786,
         "language": "C++",
         "created": "2015-03-26T10:46:17Z",
-        "pushed": "2026-12-16T08:33:17Z",
+        "pushed": "2026-12-16T09:33:51Z",
         "topics": [
           "audio",
           "cross-platform",
@@ -929,15 +941,16 @@
       },
       "release": {
         "currentVersion": "4.0.2",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "Audacity-4.0.2",
+        "latestDate": "2026-11-02T10:01:34Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -973,8 +986,8 @@
       "profileUrl": "windows/powertoys.html",
       "repository": {
         "host": "github",
-        "stars": 142371,
-        "forks": 8775,
+        "stars": 142385,
+        "forks": 8776,
         "language": "C",
         "created": "2019-05-01T17:44:02Z",
         "pushed": "2026-12-16T08:52:48Z",
@@ -996,15 +1009,16 @@
       },
       "release": {
         "currentVersion": "0.102.3290",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "v0.102.3290",
+        "latestDate": "2026-12-01T04:59:17Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1041,7 +1055,7 @@
       "repository": {
         "host": "github",
         "stars": 57640,
-        "forks": 6544,
+        "forks": 6546,
         "language": "TypeScript",
         "created": "2017-01-16T21:49:41Z",
         "pushed": "2026-12-15T18:58:07Z",
@@ -1069,15 +1083,16 @@
       },
       "release": {
         "currentVersion": "3.7.24",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "v3.7.24",
+        "latestDate": "2026-11-19T17:20:16Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1113,7 +1128,7 @@
       "profileUrl": "windows/krita.html",
       "repository": {
         "host": "github",
-        "stars": 10959,
+        "stars": 10963,
         "forks": 955,
         "language": "C++",
         "created": "2015-10-09T19:24:19Z",
@@ -1130,8 +1145,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1143,7 +1159,7 @@
       "platform": "windows",
       "icon": "thunderbird",
       "name": "Thunderbird",
-      "category": "Internet",
+      "category": "Communication",
       "description": "Manage email accounts, calendars and contacts in one place.",
       "website": "https://www.thunderbird.net/",
       "source": "https://searchfox.org/comm-central/source/",
@@ -1184,8 +1200,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1221,11 +1238,11 @@
       "profileUrl": "windows/handbrake.html",
       "repository": {
         "host": "github",
-        "stars": 25405,
+        "stars": 25406,
         "forks": 1791,
         "language": "C",
         "created": "2015-08-22T16:32:28Z",
-        "pushed": "2026-12-16T07:44:15Z",
+        "pushed": "2026-12-16T10:47:58Z",
         "topics": [
           "gplv2",
           "multi-platform",
@@ -1235,15 +1252,16 @@
       },
       "release": {
         "currentVersion": "1.11.2",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "1.11.2",
+        "latestDate": "2026-06-07T19:08:25Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1279,7 +1297,7 @@
       "profileUrl": "windows/sumatra.html",
       "repository": {
         "host": "github",
-        "stars": 18250,
+        "stars": 18254,
         "forks": 2133,
         "language": "C",
         "created": "2012-10-02T06:59:55Z",
@@ -1302,8 +1320,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1315,7 +1334,7 @@
       "platform": "windows",
       "icon": "qbittorrent",
       "name": "qBittorrent",
-      "category": "Internet",
+      "category": "Networking",
       "description": "Download and share torrents with bandwidth limits and scheduling.",
       "website": "https://www.qbittorrent.org/",
       "source": "https://github.com/qbittorrent/qBittorrent",
@@ -1339,7 +1358,7 @@
       "profileUrl": "windows/qbittorrent.html",
       "repository": {
         "host": "github",
-        "stars": 42764,
+        "stars": 42768,
         "forks": 5173,
         "language": "C++",
         "created": "2012-02-04T09:37:46Z",
@@ -1363,8 +1382,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1383,7 +1403,7 @@
       "download": "https://inkscape.org/release/",
       "label": "Get app",
       "version": null,
-      "license": "GPL-2.0",
+      "license": "OTHER",
       "tags": [
         "Open Source",
         "Free"
@@ -1400,12 +1420,19 @@
       "profileUrl": "windows/inkscape.html",
       "repository": {
         "host": "gitlab",
-        "stars": null,
-        "forks": null,
+        "stars": 4035,
+        "forks": 2082,
         "language": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "created": "2017-06-09T14:16:35.615Z",
+        "pushed": "2026-12-16T06:10:30.805Z",
+        "topics": [
+          "C++",
+          "GTK4",
+          "gtkmm",
+          "hacktoberfest",
+          "svg",
+          "vectorgraphics"
+        ],
         "archived": false
       },
       "release": {
@@ -1416,13 +1443,16 @@
       },
       "status": {
         "http": {
-          "website": 200,
+          "website": 0,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
-        "warnings": []
+        "warnings": [
+          "Website unverified"
+        ]
       }
     },
     {
@@ -1437,7 +1467,7 @@
       "download": "https://www.digikam.org/download/",
       "label": "Get app",
       "version": null,
-      "license": "GPL-2.0",
+      "license": "OTHER",
       "tags": [
         "Open Source",
         "Free"
@@ -1454,12 +1484,14 @@
       "profileUrl": "windows/digikam.html",
       "repository": {
         "host": "gitlab",
-        "stars": null,
-        "forks": null,
+        "stars": 33,
+        "forks": 145,
         "language": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "created": "2019-04-21T09:56:36.188Z",
+        "pushed": "2026-12-16T10:04:26.988Z",
+        "topics": [
+          "Graphics"
+        ],
         "archived": false
       },
       "release": {
@@ -1471,8 +1503,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1484,7 +1517,7 @@
       "platform": "windows",
       "icon": "freecad",
       "name": "FreeCAD",
-      "category": "Graphics",
+      "category": "Design & 3D",
       "description": "Design precise 3D parts and prepare technical drawings.",
       "website": "https://www.freecad.org/",
       "source": "https://github.com/FreeCAD/FreeCAD",
@@ -1508,7 +1541,7 @@
       "profileUrl": "windows/freecad.html",
       "repository": {
         "host": "github",
-        "stars": 36613,
+        "stars": 36615,
         "forks": 6608,
         "language": "C++",
         "created": "2012-09-09T08:25:02Z",
@@ -1535,15 +1568,16 @@
       },
       "release": {
         "currentVersion": "26.3",
-        "latestTag": null,
-        "latestDate": null,
+        "latestTag": "26.3",
+        "latestDate": "2026-12-03T15:07:52Z",
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1579,7 +1613,7 @@
       "profileUrl": "windows/syncthing.html",
       "repository": {
         "host": "github",
-        "stars": 91749,
+        "stars": 91750,
         "forks": 5679,
         "language": "Go",
         "created": "2013-11-26T09:48:21Z",
@@ -1601,8 +1635,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1638,11 +1673,11 @@
       "profileUrl": "windows/losslesscut.html",
       "repository": {
         "host": "github",
-        "stars": 47141,
-        "forks": 2443,
+        "stars": 47146,
+        "forks": 2442,
         "language": "TypeScript",
         "created": "2016-10-30T10:49:56Z",
-        "pushed": "2026-12-15T21:55:55Z",
+        "pushed": "2026-12-16T09:48:16Z",
         "topics": [
           "codec",
           "cut",
@@ -1666,8 +1701,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1679,7 +1715,7 @@
       "platform": "windows",
       "icon": "brave",
       "name": "Brave",
-      "category": "Internet",
+      "category": "Browsers",
       "description": "Browse with built-in controls for ads, trackers and site permissions.",
       "website": "https://brave.com/download/",
       "source": "https://github.com/brave/brave-browser",
@@ -1703,8 +1739,8 @@
       "profileUrl": "windows/brave.html",
       "repository": {
         "host": "github",
-        "stars": 24498,
-        "forks": 3322,
+        "stars": 24500,
+        "forks": 3323,
         "language": null,
         "created": "2017-11-09T23:44:38Z",
         "pushed": "2026-12-16T04:57:33Z",
@@ -1727,8 +1763,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1740,7 +1777,7 @@
       "platform": "windows",
       "icon": "element",
       "name": "Element",
-      "category": "Internet",
+      "category": "Communication",
       "description": "Join Matrix rooms and make group calls from your desktop.",
       "website": "https://element.io/download",
       "source": "https://github.com/element-hq/element-web",
@@ -1768,7 +1805,7 @@
         "forks": 2867,
         "language": "TypeScript",
         "created": "2015-07-22T05:32:15Z",
-        "pushed": "2026-12-16T08:37:42Z",
+        "pushed": "2026-12-16T10:39:38Z",
         "topics": [
           "hacktoberfest",
           "matrix"
@@ -1784,8 +1821,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -1797,7 +1835,7 @@
       "platform": "windows",
       "icon": "signal",
       "name": "Signal Desktop",
-      "category": "Internet",
+      "category": "Communication",
       "description": "Link your phone to send private messages and make calls from Windows.",
       "website": "https://signal.org/download/",
       "source": "https://github.com/signalapp/Signal-Desktop",
@@ -1838,11 +1876,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -1911,11 +1950,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -1975,11 +2015,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2049,11 +2090,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2112,11 +2154,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2125,7 +2168,7 @@
       "platform": "windows",
       "icon": "transmission",
       "name": "Transmission",
-      "category": "Internet",
+      "category": "Networking",
       "description": "Download torrents and schedule bandwidth limits.",
       "website": "https://transmissionbt.com/download",
       "source": "https://github.com/transmission/transmission",
@@ -2166,11 +2209,11 @@
       "status": {
         "http": {
           "website": 403,
-          "source": 200,
-          "download": 403
+          "download": 403,
+          "source": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": [
           "Publisher blocked automated checks (403)"
         ]
@@ -2233,11 +2276,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2246,14 +2290,14 @@
       "platform": "windows",
       "icon": "kicad",
       "name": "KiCad",
-      "category": "Graphics",
+      "category": "Design & 3D",
       "description": "Draw electronic schematics and lay out printed circuit boards.",
       "website": "https://www.kicad.org/download/windows/",
       "source": "https://gitlab.com/kicad/code/kicad",
       "download": "https://kicad-downloads.s3.cern.ch/windows/stable/kicad-10.0.9-x86_64.exe",
       "label": "EXE · x64",
       "version": "10.0.9",
-      "license": "GPL-3.0",
+      "license": "GPL-3.0+",
       "tags": [
         "Open Source",
         "Free"
@@ -2270,12 +2314,15 @@
       "profileUrl": "windows/kicad.html",
       "repository": {
         "host": "gitlab",
-        "stars": null,
-        "forks": null,
+        "stars": 1117,
+        "forks": 1072,
         "language": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "created": "2019-11-24T04:57:43.034Z",
+        "pushed": "2026-12-16T10:44:57.509Z",
+        "topics": [
+          "C++",
+          "kicad"
+        ],
         "archived": false
       },
       "release": {
@@ -2287,8 +2334,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -2352,11 +2400,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2424,11 +2473,11 @@
       "status": {
         "http": {
           "website": 403,
-          "source": 200,
-          "download": 403
+          "download": 403,
+          "source": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": [
           "Publisher blocked automated checks (403)"
         ]
@@ -2480,11 +2529,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2493,14 +2543,14 @@
       "platform": "windows",
       "icon": "wireshark",
       "name": "Wireshark",
-      "category": "Internet",
+      "category": "Networking",
       "description": "Inspect network traffic to troubleshoot connection problems.",
       "website": "https://www.wireshark.org/download.html",
       "source": "https://gitlab.com/wireshark/wireshark",
       "download": "https://2.na.dl.wireshark.org/win64/Wireshark-5.0.0-x64.exe",
       "label": "EXE · x64",
       "version": "5.0.0",
-      "license": "GPL-2.0",
+      "license": "GPL-2.0+",
       "tags": [
         "Open Source",
         "Free"
@@ -2517,12 +2567,19 @@
       "profileUrl": "windows/wireshark.html",
       "repository": {
         "host": "gitlab",
-        "stars": null,
-        "forks": null,
+        "stars": 1688,
+        "forks": 1899,
         "language": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "created": "2018-08-10T20:58:07.700Z",
+        "pushed": "2026-12-16T10:32:56.056Z",
+        "topics": [
+          "network analysis",
+          "packet capture",
+          "protocol analysis",
+          "stratoshark",
+          "tshark",
+          "wireshark"
+        ],
         "archived": false
       },
       "release": {
@@ -2534,8 +2591,9 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -2599,11 +2657,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2662,11 +2721,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2726,8 +2786,174 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": "2026-12-16",
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/anki",
+      "platform": "windows",
+      "icon": "anki",
+      "name": "Anki",
+      "category": "Education",
+      "description": "Remember facts, languages and exam material with spaced-repetition flashcards.",
+      "website": "https://apps.ankiweb.net/",
+      "source": "https://github.com/ankitects/anki",
+      "download": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi",
+      "label": "MSI · x64",
+      "version": "26.11",
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/anki.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 25405,
+        "sha256": "7b71e284900fe5dd9075971625ce94cb63ab6a9f63031bc55271dd2c6228c04c"
+      },
+      "preview": "https://apps.ankiweb.net/graphics/deck-graphic-light.svg",
+      "profileUrl": "windows/anki.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "26.11",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/stellarium",
+      "platform": "windows",
+      "icon": "stellarium",
+      "name": "Stellarium",
+      "category": "Education",
+      "description": "Explore stars, constellations and planets in a real-time 3D desktop planetarium.",
+      "website": "https://stellarium.org/",
+      "source": "https://github.com/Stellarium/stellarium",
+      "download": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-win64.exe",
+      "label": "EXE · x64",
+      "version": "26.3",
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/stellarium.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 14635,
+        "sha256": "cea219bd9a50f137c4826d717f4f48871ed04d1503b063670af917e9250ea67a"
+      },
+      "preview": "https://stellarium.org/img/slideshow/slide-1.jpg",
+      "profileUrl": "windows/stellarium.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "26.3",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/zotero",
+      "platform": "windows",
+      "icon": "zotero",
+      "name": "Zotero",
+      "category": "Education",
+      "description": "Collect research papers, organize citations and generate bibliographies offline.",
+      "website": "https://www.zotero.org/",
+      "source": "https://github.com/zotero/zotero",
+      "download": "https://www.zotero.org/download/",
+      "label": "Get app",
+      "version": null,
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/zotero.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 4915,
+        "sha256": "bb5de3785b30de295dba2a171f682d359842c94b826c96cc17930a57b213c905"
+      },
+      "preview": "https://www.zotero.org/static/images/home/screenshot-7.0.png",
+      "profileUrl": "windows/zotero.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -2787,11 +3013,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2841,11 +3068,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2899,11 +3127,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -2962,11 +3191,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3031,8 +3261,174 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": "2026-12-16",
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/anki",
+      "platform": "macos",
+      "icon": "anki",
+      "name": "Anki",
+      "category": "Education",
+      "description": "Remember facts, languages and exam material with spaced-repetition flashcards.",
+      "website": "https://apps.ankiweb.net/",
+      "source": "https://github.com/ankitects/anki",
+      "download": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg",
+      "label": "DMG",
+      "version": "26.11",
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/anki.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 25405,
+        "sha256": "7b71e284900fe5dd9075971625ce94cb63ab6a9f63031bc55271dd2c6228c04c"
+      },
+      "preview": "https://apps.ankiweb.net/graphics/deck-graphic-light.svg",
+      "profileUrl": "macos/anki.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "26.11",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/zotero",
+      "platform": "macos",
+      "icon": "zotero",
+      "name": "Zotero",
+      "category": "Education",
+      "description": "Collect research papers, organize citations and generate bibliographies offline.",
+      "website": "https://www.zotero.org/",
+      "source": "https://github.com/zotero/zotero",
+      "download": "https://www.zotero.org/download/",
+      "label": "Get app",
+      "version": null,
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/zotero.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 4915,
+        "sha256": "bb5de3785b30de295dba2a171f682d359842c94b826c96cc17930a57b213c905"
+      },
+      "preview": "https://www.zotero.org/static/images/home/screenshot-7.0.png",
+      "profileUrl": "macos/zotero.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/kiwix",
+      "platform": "macos",
+      "icon": "kiwix",
+      "name": "Kiwix",
+      "category": "Education",
+      "description": "Download Wikipedia, textbooks and reference libraries for offline reading.",
+      "website": "https://apple.kiwix.org/",
+      "source": "https://github.com/kiwix/kiwix-apple",
+      "download": "https://apps.apple.com/app/kiwix/id997079563",
+      "label": "App Store",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/kiwix.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1888,
+        "sha256": "4478d59814456d8902fce752a01bed76ec20eb485b459dade64e563e997dd6ce"
+      },
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/4b/1e/de4b1ee8-4cf7-a450-b096-095e7e7b0f88/Placeholder.mill/1200x630wa.jpg",
+      "profileUrl": "macos/kiwix.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -3106,11 +3502,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3168,11 +3565,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3226,11 +3624,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3301,11 +3700,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3314,7 +3714,7 @@
       "platform": "ios",
       "icon": "mastodon",
       "name": "Mastodon",
-      "category": "Social",
+      "category": "Communication",
       "description": "Follow people across servers, browse timelines and post photos from your phone.",
       "website": "https://joinmastodon.org/",
       "source": "https://github.com/mastodon/mastodon-ios",
@@ -3358,11 +3758,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3417,8 +3818,64 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": "2026-12-16",
+        "warnings": []
+      }
+    },
+    {
+      "id": "ios/kiwix",
+      "platform": "ios",
+      "icon": "kiwix",
+      "name": "Kiwix",
+      "category": "Education",
+      "description": "Read Wikipedia, medical references and study guides offline on iPhone and iPad.",
+      "website": "https://apple.kiwix.org/",
+      "source": "https://github.com/kiwix/kiwix-apple",
+      "download": "https://apps.apple.com/app/kiwix/id997079563",
+      "label": "App Store",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/kiwix.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1888,
+        "sha256": "4478d59814456d8902fce752a01bed76ec20eb485b459dade64e563e997dd6ce"
+      },
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/4b/1e/de4b1ee8-4cf7-a450-b096-095e7e7b0f88/Placeholder.mill/1200x630wa.jpg",
+      "profileUrl": "ios/kiwix.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,
@@ -3477,11 +3934,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3552,11 +4010,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3611,11 +4070,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3675,11 +4135,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3741,11 +4202,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3801,11 +4263,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -3838,12 +4301,17 @@
       "profileUrl": "android/fdroid.html",
       "repository": {
         "host": "gitlab",
-        "stars": null,
-        "forks": null,
+        "stars": 2711,
+        "forks": 1169,
         "language": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "created": "2014-03-18T12:26:22.000Z",
+        "pushed": "2026-12-16T08:54:03.369Z",
+        "topics": [
+          "android",
+          "app store",
+          "fdroid",
+          "repository"
+        ],
         "archived": false
       },
       "release": {
@@ -3855,8 +4323,119 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "android/ankidroid",
+      "platform": "android",
+      "icon": "ankidroid",
+      "name": "AnkiDroid",
+      "category": "Education",
+      "description": "Study spaced-repetition flashcard decks on Android and sync with AnkiWeb.",
+      "website": "https://ankidroid.org/",
+      "source": "https://github.com/ankidroid/Anki-Android",
+      "download": "https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-full-universal.apk",
+      "label": "APK",
+      "version": "2.25.3",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/ankidroid.png",
+      "logo": {
+        "width": 192,
+        "height": 192,
+        "bytes": 17817,
+        "sha256": "17480dea149e85df510ffee49191f76d8e62c6f0ced35407673e9e83a651d8fb"
+      },
+      "preview": "https://ankidroid.org/img/1-decks.png",
+      "profileUrl": "android/ankidroid.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "2.25.3",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "android/kiwix",
+      "platform": "android",
+      "icon": "kiwix",
+      "name": "Kiwix",
+      "category": "Education",
+      "description": "Read Wikipedia, Project Gutenberg books and educational archives offline on Android.",
+      "website": "https://android.kiwix.org/",
+      "source": "https://github.com/kiwix/kiwix-android",
+      "download": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-universal-standalone.apk",
+      "label": "APK",
+      "version": "4.0.1",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/kiwix.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1888,
+        "sha256": "4478d59814456d8902fce752a01bed76ec20eb485b459dade64e563e997dd6ce"
+      },
+      "preview": "https://play-lh.googleusercontent.com/jgLmRqmlQpUXrEIxoB98SLpbhacPaKct2pdMlE4Uds9cz8F5ewds24pUPWse2H5CCWfNhRRQY-0yB0pCpnQdSA=s0-br30",
+      "profileUrl": "android/kiwix.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "4.0.1",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,

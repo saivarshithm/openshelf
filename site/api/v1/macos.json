@@ -2,12 +2,16 @@
   "schemaVersion": 1,
   "platform": "macos",
   "label": "macOS",
-  "checkedAt": "2026-12-16",
-  "count": 5,
+  "checkedAt": "2026-12-16T10:49:42.448Z",
+  "count": 8,
   "categories": [
     {
       "name": "Development",
       "count": 1
+    },
+    {
+      "name": "Education",
+      "count": 3
     },
     {
       "name": "Media",
@@ -76,11 +80,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -130,11 +135,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -188,11 +194,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -251,11 +258,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -320,8 +328,174 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": "2026-12-16",
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/anki",
+      "platform": "macos",
+      "icon": "anki",
+      "name": "Anki",
+      "category": "Education",
+      "description": "Remember facts, languages and exam material with spaced-repetition flashcards.",
+      "website": "https://apps.ankiweb.net/",
+      "source": "https://github.com/ankitects/anki",
+      "download": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg",
+      "label": "DMG",
+      "version": "26.11",
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/anki.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 25405,
+        "sha256": "7b71e284900fe5dd9075971625ce94cb63ab6a9f63031bc55271dd2c6228c04c"
+      },
+      "preview": "https://apps.ankiweb.net/graphics/deck-graphic-light.svg",
+      "profileUrl": "macos/anki.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "26.11",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/zotero",
+      "platform": "macos",
+      "icon": "zotero",
+      "name": "Zotero",
+      "category": "Education",
+      "description": "Collect research papers, organize citations and generate bibliographies offline.",
+      "website": "https://www.zotero.org/",
+      "source": "https://github.com/zotero/zotero",
+      "download": "https://www.zotero.org/download/",
+      "label": "Get app",
+      "version": null,
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/zotero.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 4915,
+        "sha256": "bb5de3785b30de295dba2a171f682d359842c94b826c96cc17930a57b213c905"
+      },
+      "preview": "https://www.zotero.org/static/images/home/screenshot-7.0.png",
+      "profileUrl": "macos/zotero.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/kiwix",
+      "platform": "macos",
+      "icon": "kiwix",
+      "name": "Kiwix",
+      "category": "Education",
+      "description": "Download Wikipedia, textbooks and reference libraries for offline reading.",
+      "website": "https://apple.kiwix.org/",
+      "source": "https://github.com/kiwix/kiwix-apple",
+      "download": "https://apps.apple.com/app/kiwix/id997079563",
+      "label": "App Store",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/kiwix.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1888,
+        "sha256": "4478d59814456d8902fce752a01bed76ec20eb485b459dade64e563e997dd6ce"
+      },
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/4b/1e/de4b1ee8-4cf7-a450-b096-095e7e7b0f88/Placeholder.mill/1200x630wa.jpg",
+      "profileUrl": "macos/kiwix.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,

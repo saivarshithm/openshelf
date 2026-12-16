@@ -2,9 +2,17 @@
   "schemaVersion": 1,
   "platform": "ios",
   "label": "iOS",
-  "checkedAt": "2026-12-16",
-  "count": 6,
+  "checkedAt": "2026-12-16T10:49:42.448Z",
+  "count": 7,
   "categories": [
+    {
+      "name": "Communication",
+      "count": 1
+    },
+    {
+      "name": "Education",
+      "count": 1
+    },
     {
       "name": "Files",
       "count": 1
@@ -19,10 +27,6 @@
     },
     {
       "name": "Reference",
-      "count": 1
-    },
-    {
-      "name": "Social",
       "count": 1
     },
     {
@@ -98,11 +102,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -160,11 +165,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -218,11 +224,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -293,11 +300,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -306,7 +314,7 @@
       "platform": "ios",
       "icon": "mastodon",
       "name": "Mastodon",
-      "category": "Social",
+      "category": "Communication",
       "description": "Follow people across servers, browse timelines and post photos from your phone.",
       "website": "https://joinmastodon.org/",
       "source": "https://github.com/mastodon/mastodon-ios",
@@ -350,11 +358,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -409,8 +418,64 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": "2026-12-16",
+        "warnings": []
+      }
+    },
+    {
+      "id": "ios/kiwix",
+      "platform": "ios",
+      "icon": "kiwix",
+      "name": "Kiwix",
+      "category": "Education",
+      "description": "Read Wikipedia, medical references and study guides offline on iPhone and iPad.",
+      "website": "https://apple.kiwix.org/",
+      "source": "https://github.com/kiwix/kiwix-apple",
+      "download": "https://apps.apple.com/app/kiwix/id997079563",
+      "label": "App Store",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/kiwix.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1888,
+        "sha256": "4478d59814456d8902fce752a01bed76ec20eb485b459dade64e563e997dd6ce"
+      },
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/4b/1e/de4b1ee8-4cf7-a450-b096-095e7e7b0f88/Placeholder.mill/1200x630wa.jpg",
+      "profileUrl": "ios/kiwix.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,

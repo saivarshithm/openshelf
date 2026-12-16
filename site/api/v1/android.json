@@ -2,9 +2,13 @@
   "schemaVersion": 1,
   "platform": "android",
   "label": "Android",
-  "checkedAt": "2026-12-16",
-  "count": 7,
+  "checkedAt": "2026-12-16T10:49:42.448Z",
+  "count": 9,
   "categories": [
+    {
+      "name": "Education",
+      "count": 2
+    },
     {
       "name": "Fitness",
       "count": 1
@@ -79,11 +83,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -154,11 +159,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -213,11 +219,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -277,11 +284,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -343,11 +351,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -403,11 +412,12 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
         },
         "mismatch": false,
-        "stale": null,
+        "stale": "2026-12-16",
         "warnings": []
       }
     },
@@ -440,12 +450,17 @@
       "profileUrl": "android/fdroid.html",
       "repository": {
         "host": "gitlab",
-        "stars": null,
-        "forks": null,
+        "stars": 2711,
+        "forks": 1169,
         "language": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "created": "2014-03-18T12:26:22.000Z",
+        "pushed": "2026-12-16T08:54:03.369Z",
+        "topics": [
+          "android",
+          "app store",
+          "fdroid",
+          "repository"
+        ],
         "archived": false
       },
       "release": {
@@ -457,8 +472,119 @@
       "status": {
         "http": {
           "website": 200,
+          "download": 200,
           "source": 200,
-          "download": 200
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "android/ankidroid",
+      "platform": "android",
+      "icon": "ankidroid",
+      "name": "AnkiDroid",
+      "category": "Education",
+      "description": "Study spaced-repetition flashcard decks on Android and sync with AnkiWeb.",
+      "website": "https://ankidroid.org/",
+      "source": "https://github.com/ankidroid/Anki-Android",
+      "download": "https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-full-universal.apk",
+      "label": "APK",
+      "version": "2.25.3",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/ankidroid.png",
+      "logo": {
+        "width": 192,
+        "height": 192,
+        "bytes": 17817,
+        "sha256": "17480dea149e85df510ffee49191f76d8e62c6f0ced35407673e9e83a651d8fb"
+      },
+      "preview": "https://ankidroid.org/img/1-decks.png",
+      "profileUrl": "android/ankidroid.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "2.25.3",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "android/kiwix",
+      "platform": "android",
+      "icon": "kiwix",
+      "name": "Kiwix",
+      "category": "Education",
+      "description": "Read Wikipedia, Project Gutenberg books and educational archives offline on Android.",
+      "website": "https://android.kiwix.org/",
+      "source": "https://github.com/kiwix/kiwix-android",
+      "download": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-universal-standalone.apk",
+      "label": "APK",
+      "version": "4.0.1",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/kiwix.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1888,
+        "sha256": "4478d59814456d8902fce752a01bed76ec20eb485b459dade64e563e997dd6ce"
+      },
+      "preview": "https://play-lh.googleusercontent.com/jgLmRqmlQpUXrEIxoB98SLpbhacPaKct2pdMlE4Uds9cz8F5ewds24pUPWse2H5CCWfNhRRQY-0yB0pCpnQdSA=s0-br30",
+      "profileUrl": "android/kiwix.html",
+      "repository": {
+        "host": "github",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "4.0.1",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "download": 200,
+          "source": 200,
+          "preview": 200
         },
         "mismatch": false,
         "stale": null,

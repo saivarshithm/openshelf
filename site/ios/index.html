@@ -5,7 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Open-source apps for iPhone and iPad.">
+<meta name="theme-color" content="#121212">
 <title>iOS apps · OpenShelf</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="canonical" href="https://saivarshithm.dev/openshelf/ios/index.html">
+<meta property="og:site_name" content="OpenShelf">
+<meta property="og:type" content="website">
+<meta property="og:title" content="iOS apps · OpenShelf">
+<meta property="og:description" content="Open-source apps for iPhone and iPad.">
+<meta property="og:url" content="https://saivarshithm.dev/openshelf/ios/index.html">
+<meta property="og:image" content="https://saivarshithm.dev/openshelf/assets/icon-192.png">
+<meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/style.css">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <script defer src="../assets/site.js"></script>
@@ -43,10 +55,10 @@
     <img src="../assets/ios.svg" alt=""></section>
     <div class="bar">
     <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search iOS apps" placeholder="Search iOS apps…" autocomplete="off"><kbd>/</kbd></label>
-    <select id="filter" aria-label="Category"><option value="">All categories</option><option>Files</option><option>Fitness</option><option>News</option><option>Reference</option><option>Social</option><option>Travel</option></select>
-    <label class="sort"><svg aria-hidden="true"><use href="#sort"/></svg><select id="order" aria-label="Sort apps"><option value="featured">Featured</option><option value="stars">Most stars</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label>
+    <div class="sortPills" role="group" aria-label="Sort apps"><button type="button" class="sortPill" data-sort="featured" aria-pressed="true">Featured</button><button type="button" class="sortPill" data-sort="stars" aria-pressed="false">Most stars</button><button type="button" class="sortPill" data-sort="az" aria-pressed="false">Name A–Z</button><button type="button" class="sortPill" data-sort="za" aria-pressed="false">Name Z–A</button></div>
     </div>
-    <div class="summary"><output id="count" aria-live="polite">6 apps</output>
+    <div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (7)</button><button type="button" class="catPill" data-cat="Communication" aria-pressed="false">Communication (1)</button><button type="button" class="catPill" data-cat="Education" aria-pressed="false">Education (1)</button><button type="button" class="catPill" data-cat="Files" aria-pressed="false">Files (1)</button><button type="button" class="catPill" data-cat="Fitness" aria-pressed="false">Fitness (1)</button><button type="button" class="catPill" data-cat="News" aria-pressed="false">News (1)</button><button type="button" class="catPill" data-cat="Reference" aria-pressed="false">Reference (1)</button><button type="button" class="catPill" data-cat="Travel" aria-pressed="false">Travel (1)</button></div>
+    <div class="summary"><output id="count" aria-live="polite">7 apps</output>
     <details><summary>Checked 2026-12-16 / GitHub stars</summary>
     <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
     <button type="button" id="refresh"><svg aria-hidden="true"><use href="#refreshIcon"/></svg>Refresh GitHub stars</button><output id="result"></output></details></div>
@@ -57,7 +69,7 @@
         <h2><a href="opengym.html">openGym</a></h2>
         <div class="category">Fitness</div>
       </div>
-      <a class="stars" href="https://github.com/DuarteSantos8/openGym/stargazers" title="26,808 GitHub stars as of 2026-12-16" aria-label="26,808 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>26.8K</span></a>
+      <a class="stars" href="https://github.com/DuarteSantos8/openGym/stargazers" title="26,808 GitHub stars as of 2026-12-16" aria-label="26,808 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>26.8K*</span></a>
     </div>
     <p class="cardDesc">Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -74,7 +86,7 @@
         <h2><a href="netnewswire.html">NetNewsWire</a></h2>
         <div class="category">News</div>
       </div>
-      <a class="stars" href="https://github.com/Ranchero-Software/NetNewsWire/stargazers" title="10,619 GitHub stars as of 2026-12-16" aria-label="10,619 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>10.6K</span></a>
+      <a class="stars" href="https://github.com/Ranchero-Software/NetNewsWire/stargazers" title="10,619 GitHub stars as of 2026-12-16" aria-label="10,619 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>10.6K*</span></a>
     </div>
     <p class="cardDesc">Follow RSS feeds, save stories and read downloaded articles offline on iPhone or iPad.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -91,7 +103,7 @@
         <h2><a href="wikipedia.html">Wikipedia</a></h2>
         <div class="category">Reference</div>
       </div>
-      <a class="stars" href="https://github.com/wikimedia/wikipedia-ios/stargazers" title="3,489 GitHub stars as of 2026-12-16" aria-label="3,489 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>3.5K</span></a>
+      <a class="stars" href="https://github.com/wikimedia/wikipedia-ios/stargazers" title="3,489 GitHub stars as of 2026-12-16" aria-label="3,489 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>3.5K*</span></a>
     </div>
     <p class="cardDesc">Save articles to reading lists, switch languages and look up nearby places.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -108,7 +120,7 @@
         <h2><a href="organicmaps.html">Organic Maps</a></h2>
         <div class="category">Travel</div>
       </div>
-      <a class="stars" href="https://github.com/organicmaps/organicmaps/stargazers" title="16,344 GitHub stars as of 2026-12-16" aria-label="16,344 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>16.3K</span></a>
+      <a class="stars" href="https://github.com/organicmaps/organicmaps/stargazers" title="16,344 GitHub stars as of 2026-12-16" aria-label="16,344 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>16.3K*</span></a>
     </div>
     <p class="cardDesc">Download maps before a trip and get walking, cycling or driving directions offline.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -118,14 +130,14 @@
       <a class="download" href="https://apps.apple.com/app/id1567437057" aria-label="Organic Maps · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
     </div>
   </article>
-<article id="app-mastodon" data-category="Social" data-stars="2287" data-name="Mastodon" data-tags="open-source free" data-search="mastodon social follow people across servers, browse timelines and post photos from your phone. gpl-3.0 ios mastodon open source free">
+<article id="app-mastodon" data-category="Communication" data-stars="2287" data-name="Mastodon" data-tags="open-source free" data-search="mastodon communication follow people across servers, browse timelines and post photos from your phone. gpl-3.0 ios mastodon open source free">
     <div class="identity">
       <a class="logo logoFrame" href="mastodon.html" aria-label="Mastodon details"><img src="../icons/mastodon.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="mastodon.html">Mastodon</a></h2>
-        <div class="category">Social</div>
+        <div class="category">Communication</div>
       </div>
-      <a class="stars" href="https://github.com/mastodon/mastodon-ios/stargazers" title="2,287 GitHub stars as of 2026-12-16" aria-label="2,287 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>2.3K</span></a>
+      <a class="stars" href="https://github.com/mastodon/mastodon-ios/stargazers" title="2,287 GitHub stars as of 2026-12-16" aria-label="2,287 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>2.3K*</span></a>
     </div>
     <p class="cardDesc">Follow people across servers, browse timelines and post photos from your phone.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -142,7 +154,7 @@
         <h2><a href="nextcloud.html">Nextcloud</a></h2>
         <div class="category">Files</div>
       </div>
-      <a class="stars" href="https://github.com/nextcloud/ios/stargazers" title="2,585 GitHub stars as of 2026-12-16" aria-label="2,585 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>2.6K</span></a>
+      <a class="stars" href="https://github.com/nextcloud/ios/stargazers" title="2,585 GitHub stars as of 2026-12-16" aria-label="2,585 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>2.6K*</span></a>
     </div>
     <p class="cardDesc">Back up camera photos and browse files on your own Nextcloud server.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -151,10 +163,96 @@
       <div class="actionLinks"><a class="readMore" href="nextcloud.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/nextcloud/ios" class="source" aria-label="Nextcloud source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
       <a class="download" href="https://apps.apple.com/app/id1125420102" aria-label="Nextcloud · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
     </div>
+  </article>
+<article id="app-kiwix" data-category="Education" data-stars="-1" data-name="Kiwix" data-tags="open-source free" data-search="kiwix education read wikipedia, medical references and study guides offline on iphone and ipad. gpl-3.0  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="kiwix.html" aria-label="Kiwix details"><img src="../icons/kiwix.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="kiwix.html">Kiwix</a></h2>
+        <div class="category">Education</div>
+      </div>
+      <a class="stars" href="https://github.com/kiwix/kiwix-apple/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Read Wikipedia, medical references and study guides offline on iPhone and iPad.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="kiwix.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/kiwix/kiwix-apple" class="source" aria-label="Kiwix source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://apps.apple.com/app/kiwix/id997079563" aria-label="Kiwix · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
+    </div>
   </article></div>
     <div hidden id="empty"><h2>No matching apps</h2><p>Try clearing your search terms or switching category filters.</p><button type="button" id="clear">Clear search and filters</button></div>
     <p class="hint">Check device compatibility on the app’s website before downloading. <a href="../terms.html#distribution">Download policies</a></p></main>
-<footer><strong>OpenShelf</strong><a href="../contributors.html">Contributors</a><button type="button" class="footerLink aboutTrigger">About</button><a href="../terms.html">Terms &amp; policies</a><a href="../privacy.html">Privacy</a><a href="../copyright.html">Copyright</a><a class="repo" hidden>GitHub</a><a class="report" hidden>Report a problem</a></footer>
+<footer>
+  <div class="footerTop">
+    <div class="footerBrand">
+      <strong>OpenShelf</strong>
+      <p>Independent, community-maintained directory of free and open-source software across desktop and mobile.</p>
+      <div class="footerMeta"><span>© 2026 OpenShelf</span><a class="repo" hidden>GitHub</a><a class="report" hidden>Report a problem</a></div>
+    </div>
+    <div class="footerCol">
+      <h2>Platforms</h2>
+      <a href="../windows/index.html">Windows</a>
+      <a href="../macos/index.html">macOS</a>
+      <a href="../ios/index.html">iOS</a>
+      <a href="../android/index.html">Android</a>
+    </div>
+    <div class="footerCol">
+      <h2>Directory</h2>
+      <a href="../contributors.html">Contributors</a>
+      <button type="button" class="footerLink aboutTrigger">About</button>
+      <button type="button" class="footerLink suggest">Suggest an app</button>
+      <a href="../api/index.json">JSON API</a>
+    </div>
+    <div class="footerCol">
+      <h2>Policies</h2>
+      <a href="../terms.html">Terms &amp; policies</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../copyright.html">Copyright</a>
+    </div>
+  </div>
+  <div class="footerMark" aria-hidden="true">
+    <svg viewBox="0 0 1000 164">
+      <defs>
+        <pattern id="bpHatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <line x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <g class="bpLetters" fill="url(#bpHatch)" fill-rule="evenodd" stroke="currentColor" stroke-width="1.2" vector-effect="non-scaling-stroke">
+        <!-- o -->
+        <path d="M12 36H112V128H12ZM34 58V106H90V58Z"/>
+        <!-- p -->
+        <path d="M128 36H228V128H150V152H128ZM150 58V106H206V58Z"/>
+        <!-- e -->
+        <path d="M244 36H344V94H266V106H344V128H244ZM266 56V76H322V56Z"/>
+        <!-- n -->
+        <path d="M360 36H438V54H460V128H438V58H382V128H360Z"/>
+        <!-- s -->
+        <path d="M476 36H576V56H498V72H576V128H476V108H554V92H476Z"/>
+        <!-- h -->
+        <path d="M592 12H614V36H692V128H670V58H614V128H592Z"/>
+        <!-- e -->
+        <path d="M708 36H808V94H730V106H808V128H708ZM730 56V76H786V56Z"/>
+        <!-- l -->
+        <path d="M824 12H846V106H882V128H824Z"/>
+        <!-- f -->
+        <path d="M916 12H986V34H938V48H974V68H938V128H916V68H898V48H916Z"/>
+      </g>
+      <g class="bpNodes" stroke="currentColor" stroke-width="1">
+        <rect x="10" y="34" width="4" height="4"/><rect x="110" y="34" width="4" height="4"/><rect x="10" y="126" width="4" height="4"/><rect x="110" y="126" width="4" height="4"/>
+        <rect x="32" y="56" width="4" height="4"/><rect x="88" y="56" width="4" height="4"/><rect x="32" y="104" width="4" height="4"/><rect x="88" y="104" width="4" height="4"/>
+        <rect x="126" y="34" width="4" height="4"/><rect x="226" y="34" width="4" height="4"/><rect x="126" y="150" width="4" height="4"/><rect x="148" y="150" width="4" height="4"/><rect x="226" y="126" width="4" height="4"/>
+        <rect x="242" y="34" width="4" height="4"/><rect x="342" y="34" width="4" height="4"/><rect x="242" y="126" width="4" height="4"/><rect x="342" y="126" width="4" height="4"/>
+        <rect x="358" y="34" width="4" height="4"/><rect x="436" y="34" width="4" height="4"/><rect x="458" y="52" width="4" height="4"/><rect x="358" y="126" width="4" height="4"/><rect x="458" y="126" width="4" height="4"/>
+        <rect x="474" y="34" width="4" height="4"/><rect x="574" y="34" width="4" height="4"/><rect x="474" y="126" width="4" height="4"/><rect x="574" y="126" width="4" height="4"/>
+        <rect x="590" y="10" width="4" height="4"/><rect x="612" y="10" width="4" height="4"/><rect x="690" y="34" width="4" height="4"/><rect x="590" y="126" width="4" height="4"/><rect x="690" y="126" width="4" height="4"/>
+        <rect x="706" y="34" width="4" height="4"/><rect x="806" y="34" width="4" height="4"/><rect x="706" y="126" width="4" height="4"/><rect x="806" y="126" width="4" height="4"/>
+        <rect x="822" y="10" width="4" height="4"/><rect x="844" y="10" width="4" height="4"/><rect x="822" y="126" width="4" height="4"/><rect x="880" y="126" width="4" height="4"/>
+        <rect x="914" y="10" width="4" height="4"/><rect x="984" y="10" width="4" height="4"/><rect x="914" y="126" width="4" height="4"/><rect x="936" y="126" width="4" height="4"/>
+      </g>
+    </svg>
+  </div>
+</footer>
 <dialog id="info" aria-labelledby="title"><button class="close" aria-label="Close">×</button>
 <h2 id="title">About the directory</h2>
 <p>OpenShelf is an independent guide to free, open-source apps. Select an app name for its profile, publisher website and download options.</p>

@@ -4,6 +4,29 @@ Free, open-source software for your PC. [All platforms](../README.md) · [Downlo
 
 ![Open source](../docs/badges/oss.svg) Open Source · ![Free](../docs/badges/free.svg) Free · ![Paid](../docs/badges/paid.svg) Paid · ![Favorite](../docs/badges/star.svg) OpenShelf favorite
 
+## Browsers
+
+| Logo | Website | What it does | Install | Tags |
+|---|---|---|---|---|
+| <img src="../site/icons/brave.png" width="32" alt=""> | [Brave](https://brave.com/download/) | Browse with built-in controls for ads, trackers and site permissions. | [Get app](https://brave.com/download/) | [![Open source](../docs/badges/oss.svg)](https://github.com/brave/brave-browser) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/firefox.png" width="32" alt=""> | [Firefox](https://www.firefox.com/) | Browse the web with tracker blocking, extensions and synced tabs. | [EXE · x64](https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US) | [![Open source](../docs/badges/oss.svg)](https://github.com/mozilla-firefox/firefox) ![Free](../docs/badges/free.svg) |
+
+## Communication
+
+| Logo | Website | What it does | Install | Tags |
+|---|---|---|---|---|
+| <img src="../site/icons/element.png" width="32" alt=""> | [Element](https://element.io/download) | Join Matrix rooms and make group calls from your desktop. | [EXE · x64](https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe) | [![Open source](../docs/badges/oss.svg)](https://github.com/element-hq/element-web) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/signal.png" width="32" alt=""> | [Signal Desktop](https://signal.org/download/) | Link your phone to send private messages and make calls from Windows. | [Get app](https://signal.org/download/windows/) | [![Open source](../docs/badges/oss.svg)](https://github.com/signalapp/Signal-Desktop) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/thunderbird.png" width="32" alt=""> | [Thunderbird](https://www.thunderbird.net/) | Manage email accounts, calendars and contacts in one place. | [EXE · x64](https://download.mozilla.org/?product=thunderbird-latest-SSL&os=win64&lang=en-US) | [![Open source](../docs/badges/oss.svg)](https://searchfox.org/comm-central/source/) ![Free](../docs/badges/free.svg) |
+
+## Design & 3D
+
+| Logo | Website | What it does | Install | Tags |
+|---|---|---|---|---|
+| <img src="../site/icons/blender.png" width="32" alt=""> | [Blender](https://www.blender.org/) | Model 3D objects, animate characters and render scenes. | [Get app](https://www.blender.org/download/) | [![Open source](../docs/badges/oss.svg)](https://github.com/blender/blender) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/freecad.png" width="32" alt=""> | [FreeCAD](https://www.freecad.org/) | Design precise 3D parts and prepare technical drawings. | [EXE · x64](https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe) | [![Open source](../docs/badges/oss.svg)](https://github.com/FreeCAD/FreeCAD) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/kicad.png" width="32" alt=""> | [KiCad](https://www.kicad.org/download/windows/) | Draw electronic schematics and lay out printed circuit boards. | [EXE · x64](https://kicad-downloads.s3.cern.ch/windows/stable/kicad-10.0.9-x86_64.exe) | [![Open source](../docs/badges/oss.svg)](https://gitlab.com/kicad/code/kicad) ![Free](../docs/badges/free.svg) |
+
 ## Development
 
 | Logo | Website | What it does | Install | Tags |
@@ -16,6 +39,14 @@ Free, open-source software for your PC. [All platforms](../README.md) · [Downlo
 | <img src="../site/icons/vscodium.png" width="32" alt=""> | [VSCodium](https://vscodium.com/) | Write and debug code in a community build of the VS Code editor. | [EXE · x64](https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe) | [![Open source](../docs/badges/oss.svg)](https://github.com/VSCodium/vscodium) ![Free](../docs/badges/free.svg) ![Favorite](../docs/badges/star.svg) |
 | <img src="../site/icons/zed.png" width="32" alt=""> | [Zed](https://zed.dev/download) | Edit code with teammates in a shared workspace. | [Get app](https://zed.dev/download) | [![Open source](../docs/badges/oss.svg)](https://github.com/zed-industries/zed) ![Free](../docs/badges/free.svg) ![Favorite](../docs/badges/star.svg) |
 
+## Education
+
+| Logo | Website | What it does | Install | Tags |
+|---|---|---|---|---|
+| <img src="../site/icons/anki.png" width="32" alt=""> | [Anki](https://apps.ankiweb.net/) | Remember facts, languages and exam material with spaced-repetition flashcards. | [MSI · x64](https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi) | [![Open source](../docs/badges/oss.svg)](https://github.com/ankitects/anki) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/stellarium.png" width="32" alt=""> | [Stellarium](https://stellarium.org/) | Explore stars, constellations and planets in a real-time 3D desktop planetarium. | [EXE · x64](https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-win64.exe) | [![Open source](../docs/badges/oss.svg)](https://github.com/Stellarium/stellarium) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/zotero.png" width="32" alt=""> | [Zotero](https://www.zotero.org/) | Collect research papers, organize citations and generate bibliographies offline. | [Get app](https://www.zotero.org/download/) | [![Open source](../docs/badges/oss.svg)](https://github.com/zotero/zotero) ![Free](../docs/badges/free.svg) |
+
 ## Files
 
 | Logo | Website | What it does | Install | Tags |
@@ -27,26 +58,10 @@ Free, open-source software for your PC. [All platforms](../README.md) · [Downlo
 
 | Logo | Website | What it does | Install | Tags |
 |---|---|---|---|---|
-| <img src="../site/icons/blender.png" width="32" alt=""> | [Blender](https://www.blender.org/) | Model 3D objects, animate characters and render scenes. | [Get app](https://www.blender.org/download/) | [![Open source](../docs/badges/oss.svg)](https://github.com/blender/blender) ![Free](../docs/badges/free.svg) |
 | <img src="../site/icons/digikam.png" width="32" alt=""> | [digiKam](https://www.digikam.org/) | Sort large photo libraries by date, tags and faces. | [Get app](https://www.digikam.org/download/) | [![Open source](../docs/badges/oss.svg)](https://invent.kde.org/graphics/digikam) ![Free](../docs/badges/free.svg) |
-| <img src="../site/icons/freecad.png" width="32" alt=""> | [FreeCAD](https://www.freecad.org/) | Design precise 3D parts and prepare technical drawings. | [EXE · x64](https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe) | [![Open source](../docs/badges/oss.svg)](https://github.com/FreeCAD/FreeCAD) ![Free](../docs/badges/free.svg) |
 | <img src="../site/icons/gimp.png" width="32" alt=""> | [GIMP](https://www.gimp.org/) | Retouch photos, remove backgrounds and combine images in layers. | [EXE](https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe) | [![Open source](../docs/badges/oss.svg)](https://github.com/GNOME/gimp) ![Free](../docs/badges/free.svg) |
 | <img src="../site/icons/inkscape.png" width="32" alt=""> | [Inkscape](https://inkscape.org/) | Draw scalable illustrations, icons and diagrams in SVG. | [Get app](https://inkscape.org/release/) | [![Open source](../docs/badges/oss.svg)](https://gitlab.com/inkscape/inkscape) ![Free](../docs/badges/free.svg) |
-| <img src="../site/icons/kicad.png" width="32" alt=""> | [KiCad](https://www.kicad.org/download/windows/) | Draw electronic schematics and lay out printed circuit boards. | [EXE · x64](https://kicad-downloads.s3.cern.ch/windows/stable/kicad-10.0.9-x86_64.exe) | [![Open source](../docs/badges/oss.svg)](https://gitlab.com/kicad/code/kicad) ![Free](../docs/badges/free.svg) |
 | <img src="../site/icons/krita.png" width="32" alt=""> | [Krita](https://krita.org/en/) | Sketch and paint with customizable brushes and drawing tablet support. | [Get app](https://krita.org/en/download/) | [![Open source](../docs/badges/oss.svg)](https://github.com/KDE/krita) ![Free](../docs/badges/free.svg) |
-
-## Internet
-
-| Logo | Website | What it does | Install | Tags |
-|---|---|---|---|---|
-| <img src="../site/icons/brave.png" width="32" alt=""> | [Brave](https://brave.com/download/) | Browse with built-in controls for ads, trackers and site permissions. | [Get app](https://brave.com/download/) | [![Open source](../docs/badges/oss.svg)](https://github.com/brave/brave-browser) ![Free](../docs/badges/free.svg) |
-| <img src="../site/icons/element.png" width="32" alt=""> | [Element](https://element.io/download) | Join Matrix rooms and make group calls from your desktop. | [EXE · x64](https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe) | [![Open source](../docs/badges/oss.svg)](https://github.com/element-hq/element-web) ![Free](../docs/badges/free.svg) |
-| <img src="../site/icons/firefox.png" width="32" alt=""> | [Firefox](https://www.firefox.com/) | Browse the web with tracker blocking, extensions and synced tabs. | [EXE · x64](https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US) | [![Open source](../docs/badges/oss.svg)](https://github.com/mozilla-firefox/firefox) ![Free](../docs/badges/free.svg) |
-| <img src="../site/icons/qbittorrent.png" width="32" alt=""> | [qBittorrent](https://www.qbittorrent.org/) | Download and share torrents with bandwidth limits and scheduling. | [Get app](https://www.qbittorrent.org/download) | [![Open source](../docs/badges/oss.svg)](https://github.com/qbittorrent/qBittorrent) ![Free](../docs/badges/free.svg) |
-| <img src="../site/icons/signal.png" width="32" alt=""> | [Signal Desktop](https://signal.org/download/) | Link your phone to send private messages and make calls from Windows. | [Get app](https://signal.org/download/windows/) | [![Open source](../docs/badges/oss.svg)](https://github.com/signalapp/Signal-Desktop) ![Free](../docs/badges/free.svg) |
-| <img src="../site/icons/thunderbird.png" width="32" alt=""> | [Thunderbird](https://www.thunderbird.net/) | Manage email accounts, calendars and contacts in one place. | [EXE · x64](https://download.mozilla.org/?product=thunderbird-latest-SSL&os=win64&lang=en-US) | [![Open source](../docs/badges/oss.svg)](https://searchfox.org/comm-central/source/) ![Free](../docs/badges/free.svg) |
-| <img src="../site/icons/transmission.png" width="32" alt=""> | [Transmission](https://transmissionbt.com/download) | Download torrents and schedule bandwidth limits. | [Get app](https://transmissionbt.com/download) | [![Open source](../docs/badges/oss.svg)](https://github.com/transmission/transmission) ![Free](../docs/badges/free.svg) |
-| <img src="../site/icons/wireshark.png" width="32" alt=""> | [Wireshark](https://www.wireshark.org/download.html) | Inspect network traffic to troubleshoot connection problems. | [EXE · x64](https://2.na.dl.wireshark.org/win64/Wireshark-5.0.0-x64.exe) | [![Open source](../docs/badges/oss.svg)](https://gitlab.com/wireshark/wireshark) ![Free](../docs/badges/free.svg) |
 
 ## Media
 
@@ -61,6 +76,14 @@ Free, open-source software for your PC. [All platforms](../README.md) · [Downlo
 | <img src="../site/icons/obs.png" width="32" alt=""> | [OBS Studio](https://obsproject.com/) | Record your screen or stream live with multiple audio and video sources. | [EXE · x64](https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe) | [![Open source](../docs/badges/oss.svg)](https://github.com/obsproject/obs-studio) ![Free](../docs/badges/free.svg) ![Favorite](../docs/badges/star.svg) |
 | <img src="../site/icons/openshot.png" width="32" alt=""> | [OpenShot](https://www.openshot.org/download/) | Arrange video clips, titles and transitions on a timeline. | [EXE · x64](https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe) | [![Open source](../docs/badges/oss.svg)](https://github.com/OpenShot/openshot-qt) ![Free](../docs/badges/free.svg) |
 | <img src="../site/icons/vlc.png" width="32" alt=""> | [VLC media player](https://www.videolan.org/vlc/) | Play videos, music and DVDs without hunting for extra codecs. | [EXE · x64](https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe) | [![Open source](../docs/badges/oss.svg)](https://github.com/videolan/vlc) ![Free](../docs/badges/free.svg) |
+
+## Networking
+
+| Logo | Website | What it does | Install | Tags |
+|---|---|---|---|---|
+| <img src="../site/icons/qbittorrent.png" width="32" alt=""> | [qBittorrent](https://www.qbittorrent.org/) | Download and share torrents with bandwidth limits and scheduling. | [Get app](https://www.qbittorrent.org/download) | [![Open source](../docs/badges/oss.svg)](https://github.com/qbittorrent/qBittorrent) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/transmission.png" width="32" alt=""> | [Transmission](https://transmissionbt.com/download) | Download torrents and schedule bandwidth limits. | [Get app](https://transmissionbt.com/download) | [![Open source](../docs/badges/oss.svg)](https://github.com/transmission/transmission) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/wireshark.png" width="32" alt=""> | [Wireshark](https://www.wireshark.org/download.html) | Inspect network traffic to troubleshoot connection problems. | [EXE · x64](https://2.na.dl.wireshark.org/win64/Wireshark-5.0.0-x64.exe) | [![Open source](../docs/badges/oss.svg)](https://gitlab.com/wireshark/wireshark) ![Free](../docs/badges/free.svg) |
 
 ## Productivity
 

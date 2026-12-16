@@ -4,19 +4,22 @@ if ($('#grid')) setupDirectory()
 function setupDirectory() {
   const cards = [...document.querySelectorAll('article')]
   const search = $('input[type=search]')
-  const filter = $('#filter')
-  const sort = $('#order')
+  const pills = [...document.querySelectorAll('.catPill')]
+  const sortPills = [...document.querySelectorAll('.sortPill')]
+  let activeCat = ''
+  let activeSort = 'featured'
+
   function show() {
     const rawQuery = search.value.trim().toLowerCase()
     const words = rawQuery ? rawQuery.split(/\s+/) : []
     const sorted = [...cards]
-    if (sort.value === 'stars') sorted.sort((a,b)=>Number(b.dataset.stars)-Number(a.dataset.stars))
-    if (['az','za'].includes(sort.value)) sorted.sort((a,b)=>
-      a.dataset.name.localeCompare(b.dataset.name,'en')*(sort.value === 'az'?1:-1))
+    if (activeSort === 'stars') sorted.sort((a,b)=>Number(b.dataset.stars)-Number(a.dataset.stars))
+    if (['az','za'].includes(activeSort)) sorted.sort((a,b)=>
+      a.dataset.name.localeCompare(b.dataset.name,'en')*(activeSort === 'az'?1:-1))
     let count = 0
     for (const card of sorted) {
       const searchable = (card.dataset.search || '') + ' ' + card.textContent.toLowerCase()
-      card.hidden = (filter.value && filter.value !== card.dataset.category) ||
+      card.hidden = (activeCat && activeCat !== card.dataset.category) ||
         !words.every(word => searchable.includes(word))
       if (!card.hidden) count++
     }
@@ -24,12 +27,25 @@ function setupDirectory() {
     $('#count').textContent = count+(count===1?' app':' apps')
     $('#empty').hidden = count !== 0
   }
+  function syncPills() {
+    pills.forEach(p => p.setAttribute('aria-pressed', String(p.dataset.cat === activeCat)))
+    sortPills.forEach(p => p.setAttribute('aria-pressed', String(p.dataset.sort === activeSort)))
+  }
   function syncHash() {
-    const q = search.value.trim()
-    const target = q ? '#q='+encodeURIComponent(q) : location.pathname+location.search
+    const params = new URLSearchParams()
+    if (search.value.trim()) params.set('q', search.value.trim())
+    if (activeCat) params.set('c', activeCat)
+    const qs = params.toString()
+    const target = qs ? '#' + qs : location.pathname + location.search
     if (location.protocol !== 'file:') history.replaceState(null,'',target)
   }
-  if (location.hash.startsWith('#q=')) search.value = new URLSearchParams(location.hash.slice(1)).get('q') || ''
+  if (location.hash.length > 1) {
+    const params = new URLSearchParams(location.hash.slice(1))
+    if (params.get('q')) search.value = params.get('q')
+    const cat = params.get('c')
+    if (cat && pills.some(p => p.dataset.cat === cat)) activeCat = cat
+  }
+  syncPills()
   let ignoreNextSlash = false
   search.addEventListener('beforeinput', e => {
     if (ignoreNextSlash && e.data === '/') {
@@ -45,9 +61,21 @@ function setupDirectory() {
     show()
     syncHash()
   }
-  filter.onchange = sort.onchange = show
+  pills.forEach(pill => pill.onclick = () => {
+    activeCat = pill.dataset.cat
+    syncPills()
+    show()
+    syncHash()
+  })
+  sortPills.forEach(pill => pill.onclick = () => {
+    activeSort = pill.dataset.sort
+    syncPills()
+    show()
+  })
   $('#clear').onclick = () => {
-    search.value = filter.value = ''
+    search.value = ''
+    activeCat = ''
+    syncPills()
     show()
     syncHash()
     search.focus()

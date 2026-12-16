@@ -1,7 +1,7 @@
 [
   {
     "name": "Firefox",
-    "category": "Internet",
+    "category": "Browsers",
     "description": "Browse the web with tracker blocking, extensions and synced tabs.",
     "website": "https://www.firefox.com/",
     "source": "https://github.com/mozilla-firefox/firefox",
@@ -49,7 +49,7 @@
   },
   {
     "name": "Blender",
-    "category": "Graphics",
+    "category": "Design & 3D",
     "description": "Model 3D objects, animate characters and render scenes.",
     "website": "https://www.blender.org/",
     "source": "https://github.com/blender/blender",
@@ -183,7 +183,7 @@
   },
   {
     "name": "Thunderbird",
-    "category": "Internet",
+    "category": "Communication",
     "description": "Manage email accounts, calendars and contacts in one place.",
     "website": "https://www.thunderbird.net/",
     "source": "https://searchfox.org/comm-central/source/",
@@ -220,7 +220,7 @@
   },
   {
     "name": "qBittorrent",
-    "category": "Internet",
+    "category": "Networking",
     "description": "Download and share torrents with bandwidth limits and scheduling.",
     "website": "https://www.qbittorrent.org/",
     "source": "https://github.com/qbittorrent/qBittorrent",
@@ -256,7 +256,7 @@
   },
   {
     "name": "FreeCAD",
-    "category": "Graphics",
+    "category": "Design & 3D",
     "description": "Design precise 3D parts and prepare technical drawings.",
     "website": "https://www.freecad.org/",
     "source": "https://github.com/FreeCAD/FreeCAD",
@@ -302,7 +302,7 @@
   },
   {
     "name": "Brave",
-    "category": "Internet",
+    "category": "Browsers",
     "description": "Browse with built-in controls for ads, trackers and site permissions.",
     "website": "https://brave.com/download/",
     "source": "https://github.com/brave/brave-browser",
@@ -313,7 +313,7 @@
   },
   {
     "name": "Element",
-    "category": "Internet",
+    "category": "Communication",
     "description": "Join Matrix rooms and make group calls from your desktop.",
     "website": "https://element.io/download",
     "source": "https://github.com/element-hq/element-web",
@@ -324,7 +324,7 @@
   },
   {
     "name": "Signal Desktop",
-    "category": "Internet",
+    "category": "Communication",
     "description": "Link your phone to send private messages and make calls from Windows.",
     "website": "https://signal.org/download/",
     "source": "https://github.com/signalapp/Signal-Desktop",
@@ -394,7 +394,7 @@
   },
   {
     "name": "Transmission",
-    "category": "Internet",
+    "category": "Networking",
     "description": "Download torrents and schedule bandwidth limits.",
     "website": "https://transmissionbt.com/download",
     "source": "https://github.com/transmission/transmission",
@@ -428,7 +428,7 @@
   },
   {
     "name": "KiCad",
-    "category": "Graphics",
+    "category": "Design & 3D",
     "description": "Draw electronic schematics and lay out printed circuit boards.",
     "website": "https://www.kicad.org/download/windows/",
     "source": "https://gitlab.com/kicad/code/kicad",
@@ -474,7 +474,7 @@
   },
   {
     "name": "Wireshark",
-    "category": "Internet",
+    "category": "Networking",
     "description": "Inspect network traffic to troubleshoot connection problems.",
     "website": "https://www.wireshark.org/download.html",
     "source": "https://gitlab.com/wireshark/wireshark",
@@ -521,5 +521,43 @@
     "license": "GPL-3.0",
     "version": "4.3.0",
     "preview": "https://cdn.openshot.org/images/gallery/color-view-with-lut-720.webp"
+  },
+  {
+    "icon": "anki",
+    "name": "Anki",
+    "category": "Education",
+    "description": "Remember facts, languages and exam material with spaced-repetition flashcards.",
+    "website": "https://apps.ankiweb.net/",
+    "source": "https://github.com/ankitects/anki",
+    "download": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi",
+    "label": "MSI · x64",
+    "license": "AGPL-3.0",
+    "version": "26.11",
+    "preview": "https://apps.ankiweb.net/graphics/deck-graphic-light.svg"
+  },
+  {
+    "icon": "stellarium",
+    "name": "Stellarium",
+    "category": "Education",
+    "description": "Explore stars, constellations and planets in a real-time 3D desktop planetarium.",
+    "website": "https://stellarium.org/",
+    "source": "https://github.com/Stellarium/stellarium",
+    "download": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-win64.exe",
+    "label": "EXE · x64",
+    "license": "GPL-2.0",
+    "version": "26.3",
+    "preview": "https://stellarium.org/img/slideshow/slide-1.jpg"
+  },
+  {
+    "icon": "zotero",
+    "name": "Zotero",
+    "category": "Education",
+    "description": "Collect research papers, organize citations and generate bibliographies offline.",
+    "website": "https://www.zotero.org/",
+    "source": "https://github.com/zotero/zotero",
+    "download": "https://www.zotero.org/download/",
+    "label": "Get app",
+    "license": "AGPL-3.0",
+    "preview": "https://www.zotero.org/static/images/home/screenshot-7.0.png"
   }
 ]

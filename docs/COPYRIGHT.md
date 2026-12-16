@@ -4,7 +4,7 @@
 
 ## Directory materials
 
-The people who contribute original descriptions, illustrations and code retain their respective rights. No blanket license to reuse the directory is granted here. Rights provided by law and applicable hosting terms remain unaffected. App profile headings use Cabin Sketch under the [SIL Open Font License 1.1](https://scripts.sil.org/OFL).
+The people who contribute original descriptions, illustrations and code retain their respective rights. No blanket license to reuse the directory is granted here. Rights provided by law and applicable hosting terms remain unaffected.
 
 ## Software and marks
 

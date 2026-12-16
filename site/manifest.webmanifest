@@ -1,0 +1,21 @@
+{
+  "name": "OpenShelf",
+  "short_name": "OpenShelf",
+  "description": "A community-maintained directory of free, open-source apps for Windows, macOS, iOS, and Android.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#fcfcfc",
+  "theme_color": "#121212",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

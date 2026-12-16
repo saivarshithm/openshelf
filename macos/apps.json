@@ -59,5 +59,42 @@
     "label": "DMG",
     "version": "3.1.4",
     "preview": "https://mac-stats.com/img/Stats-1280.webp?v=479dd9f"
+  },
+  {
+    "icon": "anki",
+    "name": "Anki",
+    "category": "Education",
+    "description": "Remember facts, languages and exam material with spaced-repetition flashcards.",
+    "website": "https://apps.ankiweb.net/",
+    "source": "https://github.com/ankitects/anki",
+    "download": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg",
+    "label": "DMG",
+    "license": "AGPL-3.0",
+    "version": "26.11",
+    "preview": "https://apps.ankiweb.net/graphics/deck-graphic-light.svg"
+  },
+  {
+    "icon": "zotero",
+    "name": "Zotero",
+    "category": "Education",
+    "description": "Collect research papers, organize citations and generate bibliographies offline.",
+    "website": "https://www.zotero.org/",
+    "source": "https://github.com/zotero/zotero",
+    "download": "https://www.zotero.org/download/",
+    "label": "Get app",
+    "license": "AGPL-3.0",
+    "preview": "https://www.zotero.org/static/images/home/screenshot-7.0.png"
+  },
+  {
+    "icon": "kiwix",
+    "name": "Kiwix",
+    "category": "Education",
+    "description": "Download Wikipedia, textbooks and reference libraries for offline reading.",
+    "website": "https://apple.kiwix.org/",
+    "source": "https://github.com/kiwix/kiwix-apple",
+    "download": "https://apps.apple.com/app/kiwix/id997079563",
+    "label": "App Store",
+    "license": "GPL-3.0",
+    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/4b/1e/de4b1ee8-4cf7-a450-b096-095e7e7b0f88/Placeholder.mill/1200x630wa.jpg"
   }
 ]

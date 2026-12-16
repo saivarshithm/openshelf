@@ -177,6 +177,23 @@ Play videos cleanly on macOS.
   assert.equal(enriched.version, '2.1.0')
   assert.equal(enriched.license, 'MIT')
 })
+test('SEO, web manifest, favicon, and blueprint footer are present on generated pages',()=>{
+  const home = read('index.html')
+  assert.ok(existsSync(root+'robots.txt'))
+  assert.ok(existsSync(root+'sitemap.xml'))
+  assert.ok(existsSync(root+'manifest.webmanifest'))
+  assert.ok(existsSync(root+'assets/favicon.svg'))
+  assert.ok(existsSync(root+'assets/icon-192.png'))
+  assert.ok(home.includes('rel="canonical"'))
+  assert.ok(home.includes('property="og:title"'))
+  assert.ok(home.includes('class="footerMark"'))
+  assert.ok(!home.includes('Cabin Sketch'))
+  assert.ok(read('windows/index.html').includes('Education ('))
+  assert.ok(read('windows/index.html').includes('Browsers ('))
+  assert.ok(read('macos/index.html').includes('Education ('))
+  assert.ok(read('android/index.html').includes('Education ('))
+  assert.ok(read('ios/index.html').includes('Education ('))
+})
 for(const path of ['index.html','404.html','contributors.html','terms.html','copyright.html','privacy.html',...Object.keys(catalogs).map(os=>os+'/index.html'),...Object.entries(catalogs).flatMap(([os,apps])=>apps.map(a=>os+'/'+a.icon+'.html'))]){
   test(path+' has unique IDs, CSP-safe markup, and working internal links',()=>{
     const page = read(path)
@@ -189,7 +206,7 @@ for(const path of ['index.html','404.html','contributors.html','terms.html','cop
       const [file,fragment]=url.split('#')
       const target = file ? resolve(root,dirname(path),file) : resolve(root,path)
       assert.ok(existsSync(target),url)
-      if(fragment) assert.ok(readFileSync(target,'utf8').includes('id="'+fragment+'"'),fragment)
+      if(fragment && !/^(?:c|q)=/.test(fragment)) assert.ok(readFileSync(target,'utf8').includes('id="'+fragment+'"'),fragment)
     }
   })
 }

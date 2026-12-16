@@ -1,14 +1,29 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16",
+  "checkedAt": "2026-12-16T10:49:42.448Z",
   "counts": {
     "outdated": 0,
-    "broken": 0,
+    "broken": 1,
     "blocked": 3,
     "unchecked": 0
   },
   "outdated": [],
-  "broken": [],
+  "broken": [
+    {
+      "id": "windows/inkscape",
+      "name": "Inkscape",
+      "platform": "windows",
+      "warnings": [
+        "Website unverified"
+      ],
+      "http": {
+        "website": 0,
+        "download": 200,
+        "source": 200,
+        "preview": 200
+      }
+    }
+  ],
   "blocked": [
     {
       "id": "windows/blender",
@@ -19,8 +34,9 @@
       ],
       "http": {
         "website": 403,
+        "download": 403,
         "source": 200,
-        "download": 403
+        "preview": 200
       }
     },
     {
@@ -32,8 +48,8 @@
       ],
       "http": {
         "website": 403,
-        "source": 200,
-        "download": 403
+        "download": 403,
+        "source": 200
       }
     },
     {
@@ -45,8 +61,8 @@
       ],
       "http": {
         "website": 403,
-        "source": 200,
-        "download": 403
+        "download": 403,
+        "source": 200
       }
     }
   ],

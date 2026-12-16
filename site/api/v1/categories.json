@@ -1,13 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16",
+  "checkedAt": "2026-12-16T10:49:42.448Z",
   "categories": [
+    {
+      "category": "Browsers",
+      "count": 2,
+      "platforms": {
+        "windows": 2
+      }
+    },
+    {
+      "category": "Communication",
+      "count": 4,
+      "platforms": {
+        "windows": 3,
+        "ios": 1
+      }
+    },
+    {
+      "category": "Design & 3D",
+      "count": 3,
+      "platforms": {
+        "windows": 3
+      }
+    },
     {
       "category": "Development",
       "count": 8,
       "platforms": {
         "windows": 7,
         "macos": 1
+      }
+    },
+    {
+      "category": "Education",
+      "count": 9,
+      "platforms": {
+        "windows": 3,
+        "macos": 3,
+        "ios": 1,
+        "android": 2
       }
     },
     {
@@ -28,17 +60,10 @@
     },
     {
       "category": "Graphics",
-      "count": 8,
+      "count": 5,
       "platforms": {
-        "windows": 7,
+        "windows": 4,
         "android": 1
-      }
-    },
-    {
-      "category": "Internet",
-      "count": 8,
-      "platforms": {
-        "windows": 8
       }
     },
     {
@@ -48,6 +73,13 @@
         "windows": 9,
         "macos": 1,
         "android": 3
+      }
+    },
+    {
+      "category": "Networking",
+      "count": 3,
+      "platforms": {
+        "windows": 3
       }
     },
     {
@@ -78,13 +110,6 @@
       "platforms": {
         "windows": 1,
         "android": 1
-      }
-    },
-    {
-      "category": "Social",
-      "count": 1,
-      "platforms": {
-        "ios": 1
       }
     },
     {

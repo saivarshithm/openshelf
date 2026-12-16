@@ -4,6 +4,13 @@ Open-source apps for Android phones and tablets. [All platforms](../README.md) �
 
 ![Open source](../docs/badges/oss.svg) Open Source · ![Free](../docs/badges/free.svg) Free · ![Paid](../docs/badges/paid.svg) Paid
 
+## Education
+
+| Logo | Website | What it does | Install | Tags |
+|---|---|---|---|---|
+| <img src="../site/icons/ankidroid.png" width="32" alt=""> | [AnkiDroid](https://ankidroid.org/) | Study spaced-repetition flashcard decks on Android and sync with AnkiWeb. | [APK](https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-full-universal.apk) | [![Open source](../docs/badges/oss.svg)](https://github.com/ankidroid/Anki-Android) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/kiwix.png" width="32" alt=""> | [Kiwix](https://android.kiwix.org/) | Read Wikipedia, Project Gutenberg books and educational archives offline on Android. | [APK](https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-universal-standalone.apk) | [![Open source](../docs/badges/oss.svg)](https://github.com/kiwix/kiwix-android) ![Free](../docs/badges/free.svg) |
+
 ## Fitness
 
 | Logo | Website | What it does | Install | Tags |

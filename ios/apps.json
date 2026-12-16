@@ -47,7 +47,7 @@
   {
     "icon": "mastodon",
     "name": "Mastodon",
-    "category": "Social",
+    "category": "Communication",
     "description": "Follow people across servers, browse timelines and post photos from your phone.",
     "website": "https://joinmastodon.org/",
     "source": "https://github.com/mastodon/mastodon-ios",
@@ -65,5 +65,17 @@
     "download": "https://apps.apple.com/app/id1125420102",
     "label": "App Store",
     "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/e2/d8/d5e2d821-6e53-6374-f9fb-6bacf6af9847/iPhone-cover.png/320x480bb.jpg"
+  },
+  {
+    "icon": "kiwix",
+    "name": "Kiwix",
+    "category": "Education",
+    "description": "Read Wikipedia, medical references and study guides offline on iPhone and iPad.",
+    "website": "https://apple.kiwix.org/",
+    "source": "https://github.com/kiwix/kiwix-apple",
+    "download": "https://apps.apple.com/app/kiwix/id997079563",
+    "label": "App Store",
+    "license": "GPL-3.0",
+    "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/4b/1e/de4b1ee8-4cf7-a450-b096-095e7e7b0f88/Placeholder.mill/1200x630wa.jpg"
   }
 ]

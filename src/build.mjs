@@ -10,19 +10,28 @@ const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;'
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`
 const entries = Object.entries(platforms)
 const compact = n => new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format(n)
+const SITE_URL = 'https://saivarshithm.dev/openshelf/'
 const publish = process.argv.includes('--publish')
 const out = publish ? '_site/' : 'site/'
+const sitemapPaths = []
 mkdirSync(out || '.', {recursive:true})
-if (publish) for (const asset of ['assets','icons']) cpSync('site/'+asset,out+asset,{recursive:true})
+if (publish) {
+  for (const asset of ['assets','icons']) cpSync('site/'+asset,out+asset,{recursive:true})
+  cpSync('site/manifest.webmanifest', out+'manifest.webmanifest')
+}
 function write(path,s) { writeFileSync(out+path,s.replace(/[ \t]+$/gm,'').trimEnd()+'\n') }
 
-function render(path,title,content,os='',description=title+' on OpenShelf, an independent open-source app directory.') {
+function render(path,title,content,os='',description=title+' on OpenShelf, an independent open-source app directory.',previewImage='') {
   const base = path.includes('/') ? '../' : ''
   const tabs = entries.map(([id,label]) =>
     `<a href="${base}${id}/index.html" ${os===id?'aria-current="page"':''}>${icon(id)}${label}</a>`).join('')
   const peopleState = path==='contributors.html' ? 'aria-current="page"' : ''
-  const fields = {tabs,title:esc(title),description:esc(description),os,base,content,peopleState}
+  const canonical = SITE_URL + (path==='index.html' ? '' : path)
+  const ogImage = previewImage || (SITE_URL + 'assets/icon-192.png')
+  const twitterCard = previewImage ? 'summary_large_image' : 'summary'
+  const fields = {tabs,title:esc(title),description:esc(description),os,base,content,peopleState,canonical:esc(canonical),ogImage:esc(ogImage),twitterCard}
   write(path, template.replace(/{{(\w+)}}/g,(_,key)=>fields[key]))
+  if (path !== '404.html') sitemapPaths.push(canonical)
 }
 function card(app,os,base) {
   const {name,source,category,description,download,label} = app
@@ -63,19 +72,20 @@ for (const [os,platform] of entries) {
   const apps = [...new Set([...featured(os),...catalogs[os]])]
   const categories = [...new Set(apps.map(a=>a.category))].sort()
   mkdirSync(out+os,{recursive:true})
-  for (const app of apps) render(os+'/'+app.icon+'.html',app.name+' for '+platform,profile(app,os,snapshot),os,app.description)
+  for (const app of apps) render(os+'/'+app.icon+'.html',app.name+' for '+platform,profile(app,os,snapshot),os,app.description,app.preview||'')
   {
     const path = os+'/index.html'
     const base = '../'
+    const pills = `<div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (${apps.length})</button>${categories.map(c=>{const n=apps.filter(a=>a.category===c).length;return `<button type="button" class="catPill" data-cat="${esc(c)}" aria-pressed="false">${esc(c)} (${n})</button>`}).join('')}</div>`
     render(path,platform+' apps',`
     <div class="strip"><a href="../index.html#platforms">← Platform index</a><span>${platform} directory</span></div>
     <section class="hero"><div><h1>${platform} apps</h1><p>${intro[os]}</p></div>
     <img src="${base}assets/${os==='windows'?'desktop':os}.svg" alt=""></section>
     <div class="bar">
     <label class="search">${icon('search')}<input type="search" aria-label="Search ${platform} apps" placeholder="Search ${platform} apps…" autocomplete="off"><kbd>/</kbd></label>
-    <select id="filter" aria-label="Category"><option value="">All categories</option>${categories.map(c=>'<option>'+esc(c)+'</option>').join('')}</select>
-    <label class="sort">${icon('sort')}<select id="order" aria-label="Sort apps"><option value="featured">Featured</option><option value="stars">Most stars</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label>
+    <div class="sortPills" role="group" aria-label="Sort apps">${[['featured','Featured'],['stars','Most stars'],['az','Name A–Z'],['za','Name Z–A']].map(([val,text],i)=>`<button type="button" class="sortPill" data-sort="${val}" aria-pressed="${i===0}">${text}</button>`).join('')}</div>
     </div>
+    ${pills}
     <div class="summary"><output id="count" aria-live="polite">${apps.length} apps</output>
     <details><summary>Checked ${snapshot.checkedAt.slice(0,10)} / GitHub stars</summary>
     <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
@@ -120,3 +130,5 @@ for(const page of ['terms','privacy','copyright']) {
   render(page+'.html',title.slice(2),'<section class="document"><h1>'+title.slice(2)+'</h1>'+html+'</section>')
 }
 writeApiFiles(out, snapshot, out+'icons')
+write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}sitemap.xml`)
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapPaths.map(u=>`  <url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>`)

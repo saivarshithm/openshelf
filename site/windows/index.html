@@ -5,7 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Free, open-source software for your PC.">
+<meta name="theme-color" content="#121212">
 <title>Windows apps · OpenShelf</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="canonical" href="https://saivarshithm.dev/openshelf/windows/index.html">
+<meta property="og:site_name" content="OpenShelf">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Windows apps · OpenShelf">
+<meta property="og:description" content="Free, open-source software for your PC.">
+<meta property="og:url" content="https://saivarshithm.dev/openshelf/windows/index.html">
+<meta property="og:image" content="https://saivarshithm.dev/openshelf/assets/icon-192.png">
+<meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/style.css">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <script defer src="../assets/site.js"></script>
@@ -43,21 +55,21 @@
     <img src="../assets/desktop.svg" alt=""></section>
     <div class="bar">
     <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search Windows apps" placeholder="Search Windows apps…" autocomplete="off"><kbd>/</kbd></label>
-    <select id="filter" aria-label="Category"><option value="">All categories</option><option>Development</option><option>Files</option><option>Graphics</option><option>Internet</option><option>Media</option><option>Productivity</option><option>Security</option><option>Utilities</option></select>
-    <label class="sort"><svg aria-hidden="true"><use href="#sort"/></svg><select id="order" aria-label="Sort apps"><option value="featured">Featured</option><option value="stars">Most stars</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label>
+    <div class="sortPills" role="group" aria-label="Sort apps"><button type="button" class="sortPill" data-sort="featured" aria-pressed="true">Featured</button><button type="button" class="sortPill" data-sort="stars" aria-pressed="false">Most stars</button><button type="button" class="sortPill" data-sort="az" aria-pressed="false">Name A–Z</button><button type="button" class="sortPill" data-sort="za" aria-pressed="false">Name Z–A</button></div>
     </div>
-    <div class="summary"><output id="count" aria-live="polite">44 apps</output>
+    <div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (47)</button><button type="button" class="catPill" data-cat="Browsers" aria-pressed="false">Browsers (2)</button><button type="button" class="catPill" data-cat="Communication" aria-pressed="false">Communication (3)</button><button type="button" class="catPill" data-cat="Design &amp; 3D" aria-pressed="false">Design &amp; 3D (3)</button><button type="button" class="catPill" data-cat="Development" aria-pressed="false">Development (7)</button><button type="button" class="catPill" data-cat="Education" aria-pressed="false">Education (3)</button><button type="button" class="catPill" data-cat="Files" aria-pressed="false">Files (2)</button><button type="button" class="catPill" data-cat="Graphics" aria-pressed="false">Graphics (4)</button><button type="button" class="catPill" data-cat="Media" aria-pressed="false">Media (9)</button><button type="button" class="catPill" data-cat="Networking" aria-pressed="false">Networking (3)</button><button type="button" class="catPill" data-cat="Productivity" aria-pressed="false">Productivity (5)</button><button type="button" class="catPill" data-cat="Security" aria-pressed="false">Security (1)</button><button type="button" class="catPill" data-cat="Utilities" aria-pressed="false">Utilities (5)</button></div>
+    <div class="summary"><output id="count" aria-live="polite">47 apps</output>
     <details><summary>Checked 2026-12-16 / GitHub stars</summary>
     <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
     <button type="button" id="refresh"><svg aria-hidden="true"><use href="#refreshIcon"/></svg>Refresh GitHub stars</button><output id="result"></output></details></div>
-    <div id="grid"><article id="app-obs" data-category="Media" data-stars="81036" data-name="OBS Studio" data-tags="open-source free" data-search="obs studio media record your screen or stream live with multiple audio and video sources. gpl-2.0 c c-plus-plus directshow facebook-live ffmpeg game-capture live-streaming screen-capture twitch-tv video-recording youtube-live open source free">
+    <div id="grid"><article id="app-obs" data-category="Media" data-stars="81039" data-name="OBS Studio" data-tags="open-source free" data-search="obs studio media record your screen or stream live with multiple audio and video sources. gpl-2.0 c c-plus-plus directshow facebook-live ffmpeg game-capture live-streaming screen-capture twitch-tv video-recording youtube-live open source free">
     <div class="identity">
       <a class="logo logoFrame" href="obs.html" aria-label="OBS Studio details"><img src="../icons/obs.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="obs.html">OBS Studio</a></h2>
         <div class="category">Media</div>
       </div>
-      <a class="stars" href="https://github.com/obsproject/obs-studio/stargazers" title="81,036 GitHub stars as of 2026-12-16" aria-label="81,036 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>81K</span></a>
+      <a class="stars" href="https://github.com/obsproject/obs-studio/stargazers" title="81,039 GitHub stars as of 2026-12-16" aria-label="81,039 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>81K</span></a>
     </div>
     <p class="cardDesc">Record your screen or stream live with multiple audio and video sources.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span><span class="tag tagFavorite" title="OpenShelf favorite"><svg aria-hidden="true"><use href="#star"/></svg>OpenShelf favorite</span></div>
@@ -67,14 +79,14 @@
       <a class="download" href="https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe" aria-label="OBS Studio · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-sharex" data-category="Utilities" data-stars="42304" data-name="ShareX" data-tags="open-source free" data-search="sharex utilities capture screenshots, annotate them and record short gifs. gpl-3.0 avalonia capture color-picker csharp dropbox file-sharing file-upload ftp gif gif-recorder image-annotation ocr productivity region-capture screen-capture screen-recorder screenshot share sharex url-shortener open source free">
+<article id="app-sharex" data-category="Utilities" data-stars="42307" data-name="ShareX" data-tags="open-source free" data-search="sharex utilities capture screenshots, annotate them and record short gifs. gpl-3.0 avalonia capture color-picker csharp dropbox file-sharing file-upload ftp gif gif-recorder image-annotation ocr productivity region-capture screen-capture screen-recorder screenshot share sharex url-shortener open source free">
     <div class="identity">
       <a class="logo logoFrame" href="sharex.html" aria-label="ShareX details"><img src="../icons/sharex.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="sharex.html">ShareX</a></h2>
         <div class="category">Utilities</div>
       </div>
-      <a class="stars" href="https://github.com/ShareX/ShareX/stargazers" title="42,304 GitHub stars as of 2026-12-16" aria-label="42,304 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>42.3K</span></a>
+      <a class="stars" href="https://github.com/ShareX/ShareX/stargazers" title="42,307 GitHub stars as of 2026-12-16" aria-label="42,307 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>42.3K</span></a>
     </div>
     <p class="cardDesc">Capture screenshots, annotate them and record short GIFs.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span><span class="tag tagFavorite" title="OpenShelf favorite"><svg aria-hidden="true"><use href="#star"/></svg>OpenShelf favorite</span></div>
@@ -91,7 +103,7 @@
         <h2><a href="zed.html">Zed</a></h2>
         <div class="category">Development</div>
       </div>
-      <a class="stars" href="https://github.com/zed-industries/zed/stargazers" title="97,004 GitHub stars as of 2026-12-16" aria-label="97,004 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>97K</span></a>
+      <a class="stars" href="https://github.com/zed-industries/zed/stargazers" title="97,004 GitHub stars as of 2026-12-16" aria-label="97,004 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>97K*</span></a>
     </div>
     <p class="cardDesc">Edit code with teammates in a shared workspace.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span><span class="tag tagFavorite" title="OpenShelf favorite"><svg aria-hidden="true"><use href="#star"/></svg>OpenShelf favorite</span></div>
@@ -125,7 +137,7 @@
         <h2><a href="mpv.html">mpv</a></h2>
         <div class="category">Media</div>
       </div>
-      <a class="stars" href="https://github.com/mpv-player/mpv/stargazers" title="38,614 GitHub stars as of 2026-12-16" aria-label="38,614 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>38.6K</span></a>
+      <a class="stars" href="https://github.com/mpv-player/mpv/stargazers" title="38,614 GitHub stars as of 2026-12-16" aria-label="38,614 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>38.6K*</span></a>
     </div>
     <p class="cardDesc">Play videos with custom keyboard shortcuts and subtitle settings.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span><span class="tag tagFavorite" title="OpenShelf favorite"><svg aria-hidden="true"><use href="#star"/></svg>OpenShelf favorite</span></div>
@@ -152,14 +164,14 @@
       <a class="download" href="https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe" aria-label="VSCodium · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-firefox" data-category="Internet" data-stars="14149" data-name="Firefox" data-tags="open-source free" data-search="firefox internet browse the web with tracker blocking, extensions and synced tabs. mpl-2.0  open source free">
+<article id="app-firefox" data-category="Browsers" data-stars="14154" data-name="Firefox" data-tags="open-source free" data-search="firefox browsers browse the web with tracker blocking, extensions and synced tabs. mpl-2.0  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="firefox.html" aria-label="Firefox details"><img src="../icons/firefox.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="firefox.html">Firefox</a></h2>
-        <div class="category">Internet</div>
+        <div class="category">Browsers</div>
       </div>
-      <a class="stars" href="https://github.com/mozilla-firefox/firefox/stargazers" title="14,149 GitHub stars as of 2026-12-16" aria-label="14,149 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>14.1K</span></a>
+      <a class="stars" href="https://github.com/mozilla-firefox/firefox/stargazers" title="14,154 GitHub stars as of 2026-12-16" aria-label="14,154 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>14.2K</span></a>
     </div>
     <p class="cardDesc">Browse the web with tracker blocking, extensions and synced tabs.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -203,14 +215,14 @@
       <a class="download" href="https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe" aria-label="7-Zip · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-blender" data-category="Graphics" data-stars="23749" data-name="Blender" data-tags="open-source free" data-search="blender graphics model 3d objects, animate characters and render scenes. gpl-3.0 3d animation b3d computer-graphics modeling rendering open source free">
+<article id="app-blender" data-category="Design &amp; 3D" data-stars="23755" data-name="Blender" data-tags="open-source free" data-search="blender design &amp; 3d model 3d objects, animate characters and render scenes. gpl-3.0 3d animation b3d computer-graphics modeling rendering open source free">
     <div class="identity">
       <a class="logo logoFrame" href="blender.html" aria-label="Blender details"><img src="../icons/blender.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="blender.html">Blender</a></h2>
-        <div class="category">Graphics</div>
+        <div class="category">Design &amp; 3D</div>
       </div>
-      <a class="stars" href="https://github.com/blender/blender/stargazers" title="23,749 GitHub stars as of 2026-12-16" aria-label="23,749 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>23.7K</span></a>
+      <a class="stars" href="https://github.com/blender/blender/stargazers" title="23,755 GitHub stars as of 2026-12-16" aria-label="23,755 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>23.8K</span></a>
     </div>
     <p class="cardDesc">Model 3D objects, animate characters and render scenes.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -220,14 +232,14 @@
       <a class="download" href="https://www.blender.org/download/" aria-label="Blender · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-keepassxc" data-category="Security" data-stars="30639" data-name="KeePassXC" data-tags="open-source free" data-search="keepassxc security keep passwords in an encrypted vault on your own device. gpl-3.0 cross-platform hacktoberfest keepass keepassxc linux macos password password-manager privacy security windows yubikey open source free">
+<article id="app-keepassxc" data-category="Security" data-stars="30641" data-name="KeePassXC" data-tags="open-source free" data-search="keepassxc security keep passwords in an encrypted vault on your own device. gpl-3.0 cross-platform hacktoberfest keepass keepassxc linux macos password password-manager privacy security windows yubikey open source free">
     <div class="identity">
       <a class="logo logoFrame" href="keepassxc.html" aria-label="KeePassXC details"><img src="../icons/keepassxc.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="keepassxc.html">KeePassXC</a></h2>
         <div class="category">Security</div>
       </div>
-      <a class="stars" href="https://github.com/keepassxreboot/keepassxc/stargazers" title="30,639 GitHub stars as of 2026-12-16" aria-label="30,639 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>30.6K</span></a>
+      <a class="stars" href="https://github.com/keepassxreboot/keepassxc/stargazers" title="30,641 GitHub stars as of 2026-12-16" aria-label="30,641 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>30.6K</span></a>
     </div>
     <p class="cardDesc">Keep passwords in an encrypted vault on your own device.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -237,14 +249,14 @@
       <a class="download" href="https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi" aria-label="KeePassXC · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
     </div>
   </article>
-<article id="app-gimp" data-category="Graphics" data-stars="6666" data-name="GIMP" data-tags="open-source free" data-search="gimp graphics retouch photos, remove backgrounds and combine images in layers. gpl-3.0  open source free">
+<article id="app-gimp" data-category="Graphics" data-stars="6667" data-name="GIMP" data-tags="open-source free" data-search="gimp graphics retouch photos, remove backgrounds and combine images in layers. gpl-3.0  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="gimp.html" aria-label="GIMP details"><img src="../icons/gimp.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="gimp.html">GIMP</a></h2>
         <div class="category">Graphics</div>
       </div>
-      <a class="stars" href="https://github.com/GNOME/gimp/stargazers" title="6,666 GitHub stars as of 2026-12-16" aria-label="6,666 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>6.7K</span></a>
+      <a class="stars" href="https://github.com/GNOME/gimp/stargazers" title="6,667 GitHub stars as of 2026-12-16" aria-label="6,667 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>6.7K</span></a>
     </div>
     <p class="cardDesc">Retouch photos, remove backgrounds and combine images in layers.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -254,14 +266,14 @@
       <a class="download" href="https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe" aria-label="GIMP · EXE"><svg aria-hidden="true"><use href="#down"/></svg>EXE</a>
     </div>
   </article>
-<article id="app-notepad" data-category="Development" data-stars="30164" data-name="Notepad++" data-tags="open-source free" data-search="notepad++ development edit text and source code with tabs, syntax highlighting and regular expressions. gpl-3.0 editor notepad notepad-official windows open source free">
+<article id="app-notepad" data-category="Development" data-stars="30165" data-name="Notepad++" data-tags="open-source free" data-search="notepad++ development edit text and source code with tabs, syntax highlighting and regular expressions. gpl-3.0 editor notepad notepad-official windows open source free">
     <div class="identity">
       <a class="logo logoFrame" href="notepad.html" aria-label="Notepad++ details"><img src="../icons/notepad.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="notepad.html">Notepad++</a></h2>
         <div class="category">Development</div>
       </div>
-      <a class="stars" href="https://github.com/notepad-plus-plus/notepad-plus-plus/stargazers" title="30,164 GitHub stars as of 2026-12-16" aria-label="30,164 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>30.2K</span></a>
+      <a class="stars" href="https://github.com/notepad-plus-plus/notepad-plus-plus/stargazers" title="30,165 GitHub stars as of 2026-12-16" aria-label="30,165 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>30.2K</span></a>
     </div>
     <p class="cardDesc">Edit text and source code with tabs, syntax highlighting and regular expressions.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -271,14 +283,14 @@
       <a class="download" href="https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe" aria-label="Notepad++ · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-localsend" data-category="Files" data-stars="104224" data-name="LocalSend" data-tags="open-source free" data-search="localsend files send files between nearby phones and computers over wi-fi. apache-2.0 dart file-sharing flutter flutter-apps open source free">
+<article id="app-localsend" data-category="Files" data-stars="104244" data-name="LocalSend" data-tags="open-source free" data-search="localsend files send files between nearby phones and computers over wi-fi. apache-2.0 dart file-sharing flutter flutter-apps open source free">
     <div class="identity">
       <a class="logo logoFrame" href="localsend.html" aria-label="LocalSend details"><img src="../icons/localsend.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="localsend.html">LocalSend</a></h2>
         <div class="category">Files</div>
       </div>
-      <a class="stars" href="https://github.com/localsend/localsend/stargazers" title="104,224 GitHub stars as of 2026-12-16" aria-label="104,224 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>104.2K</span></a>
+      <a class="stars" href="https://github.com/localsend/localsend/stargazers" title="104,244 GitHub stars as of 2026-12-16" aria-label="104,244 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>104.2K</span></a>
     </div>
     <p class="cardDesc">Send files between nearby phones and computers over Wi-Fi.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -305,14 +317,14 @@
       <a class="download" href="https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi" aria-label="Audacity · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
     </div>
   </article>
-<article id="app-powertoys" data-category="Utilities" data-stars="142371" data-name="PowerToys" data-tags="open-source free" data-search="powertoys utilities arrange windows in custom layouts and rename files in batches. mit advanced-paste color-picker command-palette desktop fancyzones keyboard-manager microsoft-powertoys powerrename powertoys windows windows-10 windows-11 open source free">
+<article id="app-powertoys" data-category="Utilities" data-stars="142385" data-name="PowerToys" data-tags="open-source free" data-search="powertoys utilities arrange windows in custom layouts and rename files in batches. mit advanced-paste color-picker command-palette desktop fancyzones keyboard-manager microsoft-powertoys powerrename powertoys windows windows-10 windows-11 open source free">
     <div class="identity">
       <a class="logo logoFrame" href="powertoys.html" aria-label="PowerToys details"><img src="../icons/powertoys.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="powertoys.html">PowerToys</a></h2>
         <div class="category">Utilities</div>
       </div>
-      <a class="stars" href="https://github.com/microsoft/PowerToys/stargazers" title="142,371 GitHub stars as of 2026-12-16" aria-label="142,371 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>142.4K</span></a>
+      <a class="stars" href="https://github.com/microsoft/PowerToys/stargazers" title="142,385 GitHub stars as of 2026-12-16" aria-label="142,385 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>142.4K</span></a>
     </div>
     <p class="cardDesc">Arrange windows in custom layouts and rename files in batches.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -339,14 +351,14 @@
       <a class="download" href="https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe" aria-label="Joplin · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-krita" data-category="Graphics" data-stars="10959" data-name="Krita" data-tags="open-source free" data-search="krita graphics sketch and paint with customizable brushes and drawing tablet support. gpl-3.0  open source free">
+<article id="app-krita" data-category="Graphics" data-stars="10963" data-name="Krita" data-tags="open-source free" data-search="krita graphics sketch and paint with customizable brushes and drawing tablet support. gpl-3.0  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="krita.html" aria-label="Krita details"><img src="../icons/krita.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="krita.html">Krita</a></h2>
         <div class="category">Graphics</div>
       </div>
-      <a class="stars" href="https://github.com/KDE/krita/stargazers" title="10,959 GitHub stars as of 2026-12-16" aria-label="10,959 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>11K</span></a>
+      <a class="stars" href="https://github.com/KDE/krita/stargazers" title="10,963 GitHub stars as of 2026-12-16" aria-label="10,963 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>11K</span></a>
     </div>
     <p class="cardDesc">Sketch and paint with customizable brushes and drawing tablet support.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -356,12 +368,12 @@
       <a class="download" href="https://krita.org/en/download/" aria-label="Krita · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-thunderbird" data-category="Internet" data-stars="-1" data-name="Thunderbird" data-tags="open-source free" data-search="thunderbird internet manage email accounts, calendars and contacts in one place. mpl-2.0  open source free">
+<article id="app-thunderbird" data-category="Communication" data-stars="-1" data-name="Thunderbird" data-tags="open-source free" data-search="thunderbird communication manage email accounts, calendars and contacts in one place. mpl-2.0  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="thunderbird.html" aria-label="Thunderbird details"><img src="../icons/thunderbird.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="thunderbird.html">Thunderbird</a></h2>
-        <div class="category">Internet</div>
+        <div class="category">Communication</div>
       </div>
 
     </div>
@@ -373,14 +385,14 @@
       <a class="download" href="https://download.mozilla.org/?product=thunderbird-latest-SSL&amp;os=win64&amp;lang=en-US" aria-label="Thunderbird · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-handbrake" data-category="Media" data-stars="25405" data-name="HandBrake" data-tags="open-source free" data-search="handbrake media convert videos to smaller files and add subtitles. gpl-2.0 gplv2 multi-platform video-transcoding open source free">
+<article id="app-handbrake" data-category="Media" data-stars="25406" data-name="HandBrake" data-tags="open-source free" data-search="handbrake media convert videos to smaller files and add subtitles. gpl-2.0 gplv2 multi-platform video-transcoding open source free">
     <div class="identity">
       <a class="logo logoFrame" href="handbrake.html" aria-label="HandBrake details"><img src="../icons/handbrake.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="handbrake.html">HandBrake</a></h2>
         <div class="category">Media</div>
       </div>
-      <a class="stars" href="https://github.com/HandBrake/HandBrake/stargazers" title="25,405 GitHub stars as of 2026-12-16" aria-label="25,405 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>25.4K</span></a>
+      <a class="stars" href="https://github.com/HandBrake/HandBrake/stargazers" title="25,406 GitHub stars as of 2026-12-16" aria-label="25,406 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>25.4K</span></a>
     </div>
     <p class="cardDesc">Convert videos to smaller files and add subtitles.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -390,14 +402,14 @@
       <a class="download" href="https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe" aria-label="HandBrake · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-sumatra" data-category="Productivity" data-stars="18250" data-name="SumatraPDF" data-tags="open-source free" data-search="sumatrapdf productivity read pdfs, ebooks and comics in a lightweight viewer. gpl-3.0 c c-plus-plus pdf pdf-viewer win32 open source free">
+<article id="app-sumatra" data-category="Productivity" data-stars="18254" data-name="SumatraPDF" data-tags="open-source free" data-search="sumatrapdf productivity read pdfs, ebooks and comics in a lightweight viewer. gpl-3.0 c c-plus-plus pdf pdf-viewer win32 open source free">
     <div class="identity">
       <a class="logo logoFrame" href="sumatra.html" aria-label="SumatraPDF details"><img src="../icons/sumatra.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="sumatra.html">SumatraPDF</a></h2>
         <div class="category">Productivity</div>
       </div>
-      <a class="stars" href="https://github.com/sumatrapdfreader/sumatrapdf/stargazers" title="18,250 GitHub stars as of 2026-12-16" aria-label="18,250 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>18.3K</span></a>
+      <a class="stars" href="https://github.com/sumatrapdfreader/sumatrapdf/stargazers" title="18,254 GitHub stars as of 2026-12-16" aria-label="18,254 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>18.3K</span></a>
     </div>
     <p class="cardDesc">Read PDFs, ebooks and comics in a lightweight viewer.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -407,14 +419,14 @@
       <a class="download" href="https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe" aria-label="SumatraPDF · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-qbittorrent" data-category="Internet" data-stars="42764" data-name="qBittorrent" data-tags="open-source free" data-search="qbittorrent internet download and share torrents with bandwidth limits and scheduling. gpl-2.0 bittorrent bittorrent-client c-plus-plus crossplatform torrent torrent-client open source free">
+<article id="app-qbittorrent" data-category="Networking" data-stars="42768" data-name="qBittorrent" data-tags="open-source free" data-search="qbittorrent networking download and share torrents with bandwidth limits and scheduling. gpl-2.0 bittorrent bittorrent-client c-plus-plus crossplatform torrent torrent-client open source free">
     <div class="identity">
       <a class="logo logoFrame" href="qbittorrent.html" aria-label="qBittorrent details"><img src="../icons/qbittorrent.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="qbittorrent.html">qBittorrent</a></h2>
-        <div class="category">Internet</div>
+        <div class="category">Networking</div>
       </div>
-      <a class="stars" href="https://github.com/qbittorrent/qBittorrent/stargazers" title="42,764 GitHub stars as of 2026-12-16" aria-label="42,764 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>42.8K</span></a>
+      <a class="stars" href="https://github.com/qbittorrent/qBittorrent/stargazers" title="42,768 GitHub stars as of 2026-12-16" aria-label="42,768 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>42.8K</span></a>
     </div>
     <p class="cardDesc">Download and share torrents with bandwidth limits and scheduling.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -424,7 +436,7 @@
       <a class="download" href="https://www.qbittorrent.org/download" aria-label="qBittorrent · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-inkscape" data-category="Graphics" data-stars="-1" data-name="Inkscape" data-tags="open-source free" data-search="inkscape graphics draw scalable illustrations, icons and diagrams in svg. gpl-2.0  open source free">
+<article id="app-inkscape" data-category="Graphics" data-stars="4035" data-name="Inkscape" data-tags="open-source free" data-search="inkscape graphics draw scalable illustrations, icons and diagrams in svg. other c++ gtk4 gtkmm hacktoberfest svg vectorgraphics open source free">
     <div class="identity">
       <a class="logo logoFrame" href="inkscape.html" aria-label="Inkscape details"><img src="../icons/inkscape.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -435,13 +447,13 @@
     </div>
     <p class="cardDesc">Draw scalable illustrations, icons and diagrams in SVG.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
-
+    <p class="notice">Website unverified</p>
     <div class="actions">
       <div class="actionLinks"><a class="readMore" href="inkscape.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://gitlab.com/inkscape/inkscape" class="source" aria-label="Inkscape source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
       <a class="download" href="https://inkscape.org/release/" aria-label="Inkscape · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-digikam" data-category="Graphics" data-stars="-1" data-name="digiKam" data-tags="open-source free" data-search="digikam graphics sort large photo libraries by date, tags and faces. gpl-2.0  open source free">
+<article id="app-digikam" data-category="Graphics" data-stars="33" data-name="digiKam" data-tags="open-source free" data-search="digikam graphics sort large photo libraries by date, tags and faces. other graphics open source free">
     <div class="identity">
       <a class="logo logoFrame" href="digikam.html" aria-label="digiKam details"><img src="../icons/digikam.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -458,14 +470,14 @@
       <a class="download" href="https://www.digikam.org/download/" aria-label="digiKam · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-freecad" data-category="Graphics" data-stars="36613" data-name="FreeCAD" data-tags="open-source free" data-search="freecad graphics design precise 3d parts and prepare technical drawings. lgpl-2.1 3d 3d-printing architecture bim cad cam civil-engineering coin engineering fem freecad linux macos mechanical-engineering opencascade windows open source free">
+<article id="app-freecad" data-category="Design &amp; 3D" data-stars="36615" data-name="FreeCAD" data-tags="open-source free" data-search="freecad design &amp; 3d design precise 3d parts and prepare technical drawings. lgpl-2.1 3d 3d-printing architecture bim cad cam civil-engineering coin engineering fem freecad linux macos mechanical-engineering opencascade windows open source free">
     <div class="identity">
       <a class="logo logoFrame" href="freecad.html" aria-label="FreeCAD details"><img src="../icons/freecad.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="freecad.html">FreeCAD</a></h2>
-        <div class="category">Graphics</div>
+        <div class="category">Design &amp; 3D</div>
       </div>
-      <a class="stars" href="https://github.com/FreeCAD/FreeCAD/stargazers" title="36,613 GitHub stars as of 2026-12-16" aria-label="36,613 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>36.6K</span></a>
+      <a class="stars" href="https://github.com/FreeCAD/FreeCAD/stargazers" title="36,615 GitHub stars as of 2026-12-16" aria-label="36,615 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>36.6K</span></a>
     </div>
     <p class="cardDesc">Design precise 3D parts and prepare technical drawings.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -475,14 +487,14 @@
       <a class="download" href="https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe" aria-label="FreeCAD · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-syncthing" data-category="Files" data-stars="91749" data-name="Syncthing" data-tags="open-source free" data-search="syncthing files keep folders in sync directly between your devices. mpl-2.0 go p2p peer-to-peer synchronization open source free">
+<article id="app-syncthing" data-category="Files" data-stars="91750" data-name="Syncthing" data-tags="open-source free" data-search="syncthing files keep folders in sync directly between your devices. mpl-2.0 go p2p peer-to-peer synchronization open source free">
     <div class="identity">
       <a class="logo logoFrame" href="syncthing.html" aria-label="Syncthing details"><img src="../icons/syncthing.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="syncthing.html">Syncthing</a></h2>
         <div class="category">Files</div>
       </div>
-      <a class="stars" href="https://github.com/syncthing/syncthing/stargazers" title="91,749 GitHub stars as of 2026-12-16" aria-label="91,749 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>91.7K</span></a>
+      <a class="stars" href="https://github.com/syncthing/syncthing/stargazers" title="91,750 GitHub stars as of 2026-12-16" aria-label="91,750 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>91.8K</span></a>
     </div>
     <p class="cardDesc">Keep folders in sync directly between your devices.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -492,14 +504,14 @@
       <a class="download" href="https://syncthing.net/downloads/" aria-label="Syncthing · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-losslesscut" data-category="Media" data-stars="47141" data-name="LosslessCut" data-tags="open-source free" data-search="losslesscut media trim video clips and join segments without re-encoding the footage. gpl-2.0 codec cut editor ffmpeg lossless losslesscut player video video-editor video-files open source free">
+<article id="app-losslesscut" data-category="Media" data-stars="47146" data-name="LosslessCut" data-tags="open-source free" data-search="losslesscut media trim video clips and join segments without re-encoding the footage. gpl-2.0 codec cut editor ffmpeg lossless losslesscut player video video-editor video-files open source free">
     <div class="identity">
       <a class="logo logoFrame" href="losslesscut.html" aria-label="LosslessCut details"><img src="../icons/losslesscut.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="losslesscut.html">LosslessCut</a></h2>
         <div class="category">Media</div>
       </div>
-      <a class="stars" href="https://github.com/mifi/lossless-cut/stargazers" title="47,141 GitHub stars as of 2026-12-16" aria-label="47,141 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>47.1K</span></a>
+      <a class="stars" href="https://github.com/mifi/lossless-cut/stargazers" title="47,146 GitHub stars as of 2026-12-16" aria-label="47,146 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>47.1K</span></a>
     </div>
     <p class="cardDesc">Trim video clips and join segments without re-encoding the footage.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -509,14 +521,14 @@
       <a class="download" href="https://mifi.no/losslesscut/" aria-label="LosslessCut · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-brave" data-category="Internet" data-stars="24498" data-name="Brave" data-tags="open-source free" data-search="brave internet browse with built-in controls for ads, trackers and site permissions. mpl-2.0 brave browser chromium linux macos windows open source free">
+<article id="app-brave" data-category="Browsers" data-stars="24500" data-name="Brave" data-tags="open-source free" data-search="brave browsers browse with built-in controls for ads, trackers and site permissions. mpl-2.0 brave browser chromium linux macos windows open source free">
     <div class="identity">
       <a class="logo logoFrame" href="brave.html" aria-label="Brave details"><img src="../icons/brave.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="brave.html">Brave</a></h2>
-        <div class="category">Internet</div>
+        <div class="category">Browsers</div>
       </div>
-      <a class="stars" href="https://github.com/brave/brave-browser/stargazers" title="24,498 GitHub stars as of 2026-12-16" aria-label="24,498 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>24.5K</span></a>
+      <a class="stars" href="https://github.com/brave/brave-browser/stargazers" title="24,500 GitHub stars as of 2026-12-16" aria-label="24,500 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>24.5K</span></a>
     </div>
     <p class="cardDesc">Browse with built-in controls for ads, trackers and site permissions.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -526,12 +538,12 @@
       <a class="download" href="https://brave.com/download/" aria-label="Brave · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-element" data-category="Internet" data-stars="13709" data-name="Element" data-tags="open-source free" data-search="element internet join matrix rooms and make group calls from your desktop. agpl-3.0 hacktoberfest matrix open source free">
+<article id="app-element" data-category="Communication" data-stars="13709" data-name="Element" data-tags="open-source free" data-search="element communication join matrix rooms and make group calls from your desktop. agpl-3.0 hacktoberfest matrix open source free">
     <div class="identity">
       <a class="logo logoFrame" href="element.html" aria-label="Element details"><img src="../icons/element.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="element.html">Element</a></h2>
-        <div class="category">Internet</div>
+        <div class="category">Communication</div>
       </div>
       <a class="stars" href="https://github.com/element-hq/element-web/stargazers" title="13,709 GitHub stars as of 2026-12-16" aria-label="13,709 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>13.7K</span></a>
     </div>
@@ -543,14 +555,14 @@
       <a class="download" href="https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe" aria-label="Element · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-signal" data-category="Internet" data-stars="16797" data-name="Signal Desktop" data-tags="open-source free" data-search="signal desktop internet link your phone to send private messages and make calls from windows. agpl-3.0  open source free">
+<article id="app-signal" data-category="Communication" data-stars="16797" data-name="Signal Desktop" data-tags="open-source free" data-search="signal desktop communication link your phone to send private messages and make calls from windows. agpl-3.0  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="signal.html" aria-label="Signal Desktop details"><img src="../icons/signal.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="signal.html">Signal Desktop</a></h2>
-        <div class="category">Internet</div>
+        <div class="category">Communication</div>
       </div>
-      <a class="stars" href="https://github.com/signalapp/Signal-Desktop/stargazers" title="16,797 GitHub stars as of 2026-12-16" aria-label="16,797 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>16.8K</span></a>
+      <a class="stars" href="https://github.com/signalapp/Signal-Desktop/stargazers" title="16,797 GitHub stars as of 2026-12-16" aria-label="16,797 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>16.8K*</span></a>
     </div>
     <p class="cardDesc">Link your phone to send private messages and make calls from Windows.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -567,7 +579,7 @@
         <h2><a href="dbeaver.html">DBeaver Community</a></h2>
         <div class="category">Development</div>
       </div>
-      <a class="stars" href="https://github.com/dbeaver/dbeaver/stargazers" title="52,719 GitHub stars as of 2026-12-16" aria-label="52,719 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>52.7K</span></a>
+      <a class="stars" href="https://github.com/dbeaver/dbeaver/stargazers" title="52,719 GitHub stars as of 2026-12-16" aria-label="52,719 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>52.7K*</span></a>
     </div>
     <p class="cardDesc">Explore database tables, write SQL queries and export results.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -584,7 +596,7 @@
         <h2><a href="flameshot.html">Flameshot</a></h2>
         <div class="category">Utilities</div>
       </div>
-      <a class="stars" href="https://github.com/flameshot-org/flameshot/stargazers" title="31,919 GitHub stars as of 2026-12-16" aria-label="31,919 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>31.9K</span></a>
+      <a class="stars" href="https://github.com/flameshot-org/flameshot/stargazers" title="31,919 GitHub stars as of 2026-12-16" aria-label="31,919 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>31.9K*</span></a>
     </div>
     <p class="cardDesc">Select a screen region and add arrows or blur details before sharing.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -601,7 +613,7 @@
         <h2><a href="rustdesk.html">RustDesk</a></h2>
         <div class="category">Utilities</div>
       </div>
-      <a class="stars" href="https://github.com/rustdesk/rustdesk/stargazers" title="135,689 GitHub stars as of 2026-12-16" aria-label="135,689 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>135.7K</span></a>
+      <a class="stars" href="https://github.com/rustdesk/rustdesk/stargazers" title="135,689 GitHub stars as of 2026-12-16" aria-label="135,689 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>135.7K*</span></a>
     </div>
     <p class="cardDesc">Connect to another computer to provide remote support.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -618,7 +630,7 @@
         <h2><a href="standardnotes.html">Standard Notes</a></h2>
         <div class="category">Productivity</div>
       </div>
-      <a class="stars" href="https://github.com/standardnotes/app/stargazers" title="6,763 GitHub stars as of 2026-12-16" aria-label="6,763 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>6.8K</span></a>
+      <a class="stars" href="https://github.com/standardnotes/app/stargazers" title="6,763 GitHub stars as of 2026-12-16" aria-label="6,763 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>6.8K*</span></a>
     </div>
     <p class="cardDesc">Keep an encrypted notebook in sync across your devices.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -628,14 +640,14 @@
       <a class="download" href="https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win-x64.exe" aria-label="Standard Notes · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-transmission" data-category="Internet" data-stars="15563" data-name="Transmission" data-tags="open-source free" data-search="transmission internet download torrents and schedule bandwidth limits. gpl-2.0  open source free">
+<article id="app-transmission" data-category="Networking" data-stars="15563" data-name="Transmission" data-tags="open-source free" data-search="transmission networking download torrents and schedule bandwidth limits. gpl-2.0  open source free">
     <div class="identity">
       <a class="logo logoFrame" href="transmission.html" aria-label="Transmission details"><img src="../icons/transmission.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="transmission.html">Transmission</a></h2>
-        <div class="category">Internet</div>
+        <div class="category">Networking</div>
       </div>
-      <a class="stars" href="https://github.com/transmission/transmission/stargazers" title="15,563 GitHub stars as of 2026-12-16" aria-label="15,563 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>15.6K</span></a>
+      <a class="stars" href="https://github.com/transmission/transmission/stargazers" title="15,563 GitHub stars as of 2026-12-16" aria-label="15,563 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>15.6K*</span></a>
     </div>
     <p class="cardDesc">Download torrents and schedule bandwidth limits.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -652,7 +664,7 @@
         <h2><a href="calibre.html">calibre</a></h2>
         <div class="category">Productivity</div>
       </div>
-      <a class="stars" href="https://github.com/kovidgoyal/calibre/stargazers" title="26,761 GitHub stars as of 2026-12-16" aria-label="26,761 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>26.8K</span></a>
+      <a class="stars" href="https://github.com/kovidgoyal/calibre/stargazers" title="26,761 GitHub stars as of 2026-12-16" aria-label="26,761 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>26.8K*</span></a>
     </div>
     <p class="cardDesc">Organize an ebook collection, convert formats and send books to a reader.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -662,12 +674,12 @@
       <a class="download" href="https://calibre-ebook.com/dist/win64" aria-label="calibre · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
     </div>
   </article>
-<article id="app-kicad" data-category="Graphics" data-stars="-1" data-name="KiCad" data-tags="open-source free" data-search="kicad graphics draw electronic schematics and lay out printed circuit boards. gpl-3.0  open source free">
+<article id="app-kicad" data-category="Design &amp; 3D" data-stars="1117" data-name="KiCad" data-tags="open-source free" data-search="kicad design &amp; 3d draw electronic schematics and lay out printed circuit boards. gpl-3.0+ c++ kicad open source free">
     <div class="identity">
       <a class="logo logoFrame" href="kicad.html" aria-label="KiCad details"><img src="../icons/kicad.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="kicad.html">KiCad</a></h2>
-        <div class="category">Graphics</div>
+        <div class="category">Design &amp; 3D</div>
       </div>
 
     </div>
@@ -686,7 +698,7 @@
         <h2><a href="insomnia.html">Insomnia</a></h2>
         <div class="category">Development</div>
       </div>
-      <a class="stars" href="https://github.com/Kong/insomnia/stargazers" title="40,227 GitHub stars as of 2026-12-16" aria-label="40,227 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>40.2K</span></a>
+      <a class="stars" href="https://github.com/Kong/insomnia/stargazers" title="40,227 GitHub stars as of 2026-12-16" aria-label="40,227 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>40.2K*</span></a>
     </div>
     <p class="cardDesc">Build and test API requests in reusable collections.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -703,7 +715,7 @@
         <h2><a href="kodi.html">Kodi</a></h2>
         <div class="category">Media</div>
       </div>
-      <a class="stars" href="https://github.com/xbmc/xbmc/stargazers" title="21,629 GitHub stars as of 2026-12-16" aria-label="21,629 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>21.6K</span></a>
+      <a class="stars" href="https://github.com/xbmc/xbmc/stargazers" title="21,629 GitHub stars as of 2026-12-16" aria-label="21,629 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>21.6K*</span></a>
     </div>
     <p class="cardDesc">Browse a library of movies, TV shows and music from your couch.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -720,7 +732,7 @@
         <h2><a href="gpodder.html">gPodder</a></h2>
         <div class="category">Media</div>
       </div>
-      <a class="stars" href="https://github.com/gpodder/gpodder/stargazers" title="1,459 GitHub stars as of 2026-12-16" aria-label="1,459 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>1.5K</span></a>
+      <a class="stars" href="https://github.com/gpodder/gpodder/stargazers" title="1,459 GitHub stars as of 2026-12-16" aria-label="1,459 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>1.5K*</span></a>
     </div>
     <p class="cardDesc">Subscribe to podcasts and download episodes for offline listening.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -730,12 +742,12 @@
       <a class="download" href="https://github.com/gpodder/gpodder/releases/download/3.11.5/windows-gpodder-3.11.5-installer.exe" aria-label="gPodder · EXE"><svg aria-hidden="true"><use href="#down"/></svg>EXE</a>
     </div>
   </article>
-<article id="app-wireshark" data-category="Internet" data-stars="-1" data-name="Wireshark" data-tags="open-source free" data-search="wireshark internet inspect network traffic to troubleshoot connection problems. gpl-2.0  open source free">
+<article id="app-wireshark" data-category="Networking" data-stars="1688" data-name="Wireshark" data-tags="open-source free" data-search="wireshark networking inspect network traffic to troubleshoot connection problems. gpl-2.0+ network analysis packet capture protocol analysis stratoshark tshark wireshark open source free">
     <div class="identity">
       <a class="logo logoFrame" href="wireshark.html" aria-label="Wireshark details"><img src="../icons/wireshark.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
         <h2><a href="wireshark.html">Wireshark</a></h2>
-        <div class="category">Internet</div>
+        <div class="category">Networking</div>
       </div>
 
     </div>
@@ -754,7 +766,7 @@
         <h2><a href="alacritty.html">Alacritty</a></h2>
         <div class="category">Development</div>
       </div>
-      <a class="stars" href="https://github.com/alacritty/alacritty/stargazers" title="66,486 GitHub stars as of 2026-12-16" aria-label="66,486 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>66.5K</span></a>
+      <a class="stars" href="https://github.com/alacritty/alacritty/stargazers" title="66,486 GitHub stars as of 2026-12-16" aria-label="66,486 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>66.5K*</span></a>
     </div>
     <p class="cardDesc">Run a command shell in a GPU-accelerated terminal.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -771,7 +783,7 @@
         <h2><a href="powershell.html">PowerShell</a></h2>
         <div class="category">Development</div>
       </div>
-      <a class="stars" href="https://github.com/PowerShell/PowerShell/stargazers" title="56,547 GitHub stars as of 2026-12-16" aria-label="56,547 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>56.5K</span></a>
+      <a class="stars" href="https://github.com/PowerShell/PowerShell/stargazers" title="56,547 GitHub stars as of 2026-12-16" aria-label="56,547 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>56.5K*</span></a>
     </div>
     <p class="cardDesc">Automate repetitive Windows tasks with scripts and commands.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -788,7 +800,7 @@
         <h2><a href="openshot.html">OpenShot</a></h2>
         <div class="category">Media</div>
       </div>
-      <a class="stars" href="https://github.com/OpenShot/openshot-qt/stargazers" title="6,946 GitHub stars as of 2026-12-16" aria-label="6,946 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>6.9K</span></a>
+      <a class="stars" href="https://github.com/OpenShot/openshot-qt/stargazers" title="6,946 GitHub stars as of 2026-12-16" aria-label="6,946 GitHub stars as of 2026-12-16"><svg aria-hidden="true"><use href="#star"/></svg><span>6.9K*</span></a>
     </div>
     <p class="cardDesc">Arrange video clips, titles and transitions on a timeline.</p>
     <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
@@ -797,10 +809,130 @@
       <div class="actionLinks"><a class="readMore" href="openshot.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/OpenShot/openshot-qt" class="source" aria-label="OpenShot source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
       <a class="download" href="https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe" aria-label="OpenShot · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
+  </article>
+<article id="app-anki" data-category="Education" data-stars="-1" data-name="Anki" data-tags="open-source free" data-search="anki education remember facts, languages and exam material with spaced-repetition flashcards. agpl-3.0  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="anki.html" aria-label="Anki details"><img src="../icons/anki.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="anki.html">Anki</a></h2>
+        <div class="category">Education</div>
+      </div>
+      <a class="stars" href="https://github.com/ankitects/anki/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Remember facts, languages and exam material with spaced-repetition flashcards.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="anki.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/ankitects/anki" class="source" aria-label="Anki source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi" aria-label="Anki · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
+    </div>
+  </article>
+<article id="app-stellarium" data-category="Education" data-stars="-1" data-name="Stellarium" data-tags="open-source free" data-search="stellarium education explore stars, constellations and planets in a real-time 3d desktop planetarium. gpl-2.0  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="stellarium.html" aria-label="Stellarium details"><img src="../icons/stellarium.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="stellarium.html">Stellarium</a></h2>
+        <div class="category">Education</div>
+      </div>
+      <a class="stars" href="https://github.com/Stellarium/stellarium/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Explore stars, constellations and planets in a real-time 3D desktop planetarium.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="stellarium.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/Stellarium/stellarium" class="source" aria-label="Stellarium source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-win64.exe" aria-label="Stellarium · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
+    </div>
+  </article>
+<article id="app-zotero" data-category="Education" data-stars="-1" data-name="Zotero" data-tags="open-source free" data-search="zotero education collect research papers, organize citations and generate bibliographies offline. agpl-3.0  open source free">
+    <div class="identity">
+      <a class="logo logoFrame" href="zotero.html" aria-label="Zotero details"><img src="../icons/zotero.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="zotero.html">Zotero</a></h2>
+        <div class="category">Education</div>
+      </div>
+      <a class="stars" href="https://github.com/zotero/zotero/stargazers" title="Star count unavailable" aria-label="Star count unavailable"><svg aria-hidden="true"><use href="#star"/></svg><span>—</span></a>
+    </div>
+    <p class="cardDesc">Collect research papers, organize citations and generate bibliographies offline.</p>
+    <div class="tagRow cardTags"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="zotero.html">App info <svg aria-hidden="true"><use href="#external"/></svg></a><a href="https://github.com/zotero/zotero" class="source" aria-label="Zotero source code"><svg aria-hidden="true"><use href="#code"/></svg>Source</a></div>
+      <a class="download" href="https://www.zotero.org/download/" aria-label="Zotero · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
+    </div>
   </article></div>
     <div hidden id="empty"><h2>No matching apps</h2><p>Try clearing your search terms or switching category filters.</p><button type="button" id="clear">Clear search and filters</button></div>
     <p class="hint">Check device compatibility on the app’s website before downloading. <a href="../terms.html#distribution">Download policies</a></p></main>
-<footer><strong>OpenShelf</strong><a href="../contributors.html">Contributors</a><button type="button" class="footerLink aboutTrigger">About</button><a href="../terms.html">Terms &amp; policies</a><a href="../privacy.html">Privacy</a><a href="../copyright.html">Copyright</a><a class="repo" hidden>GitHub</a><a class="report" hidden>Report a problem</a></footer>
+<footer>
+  <div class="footerTop">
+    <div class="footerBrand">
+      <strong>OpenShelf</strong>
+      <p>Independent, community-maintained directory of free and open-source software across desktop and mobile.</p>
+      <div class="footerMeta"><span>© 2026 OpenShelf</span><a class="repo" hidden>GitHub</a><a class="report" hidden>Report a problem</a></div>
+    </div>
+    <div class="footerCol">
+      <h2>Platforms</h2>
+      <a href="../windows/index.html">Windows</a>
+      <a href="../macos/index.html">macOS</a>
+      <a href="../ios/index.html">iOS</a>
+      <a href="../android/index.html">Android</a>
+    </div>
+    <div class="footerCol">
+      <h2>Directory</h2>
+      <a href="../contributors.html">Contributors</a>
+      <button type="button" class="footerLink aboutTrigger">About</button>
+      <button type="button" class="footerLink suggest">Suggest an app</button>
+      <a href="../api/index.json">JSON API</a>
+    </div>
+    <div class="footerCol">
+      <h2>Policies</h2>
+      <a href="../terms.html">Terms &amp; policies</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../copyright.html">Copyright</a>
+    </div>
+  </div>
+  <div class="footerMark" aria-hidden="true">
+    <svg viewBox="0 0 1000 164">
+      <defs>
+        <pattern id="bpHatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <line x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <g class="bpLetters" fill="url(#bpHatch)" fill-rule="evenodd" stroke="currentColor" stroke-width="1.2" vector-effect="non-scaling-stroke">
+        <!-- o -->
+        <path d="M12 36H112V128H12ZM34 58V106H90V58Z"/>
+        <!-- p -->
+        <path d="M128 36H228V128H150V152H128ZM150 58V106H206V58Z"/>
+        <!-- e -->
+        <path d="M244 36H344V94H266V106H344V128H244ZM266 56V76H322V56Z"/>
+        <!-- n -->
+        <path d="M360 36H438V54H460V128H438V58H382V128H360Z"/>
+        <!-- s -->
+        <path d="M476 36H576V56H498V72H576V128H476V108H554V92H476Z"/>
+        <!-- h -->
+        <path d="M592 12H614V36H692V128H670V58H614V128H592Z"/>
+        <!-- e -->
+        <path d="M708 36H808V94H730V106H808V128H708ZM730 56V76H786V56Z"/>
+        <!-- l -->
+        <path d="M824 12H846V106H882V128H824Z"/>
+        <!-- f -->
+        <path d="M916 12H986V34H938V48H974V68H938V128H916V68H898V48H916Z"/>
+      </g>
+      <g class="bpNodes" stroke="currentColor" stroke-width="1">
+        <rect x="10" y="34" width="4" height="4"/><rect x="110" y="34" width="4" height="4"/><rect x="10" y="126" width="4" height="4"/><rect x="110" y="126" width="4" height="4"/>
+        <rect x="32" y="56" width="4" height="4"/><rect x="88" y="56" width="4" height="4"/><rect x="32" y="104" width="4" height="4"/><rect x="88" y="104" width="4" height="4"/>
+        <rect x="126" y="34" width="4" height="4"/><rect x="226" y="34" width="4" height="4"/><rect x="126" y="150" width="4" height="4"/><rect x="148" y="150" width="4" height="4"/><rect x="226" y="126" width="4" height="4"/>
+        <rect x="242" y="34" width="4" height="4"/><rect x="342" y="34" width="4" height="4"/><rect x="242" y="126" width="4" height="4"/><rect x="342" y="126" width="4" height="4"/>
+        <rect x="358" y="34" width="4" height="4"/><rect x="436" y="34" width="4" height="4"/><rect x="458" y="52" width="4" height="4"/><rect x="358" y="126" width="4" height="4"/><rect x="458" y="126" width="4" height="4"/>
+        <rect x="474" y="34" width="4" height="4"/><rect x="574" y="34" width="4" height="4"/><rect x="474" y="126" width="4" height="4"/><rect x="574" y="126" width="4" height="4"/>
+        <rect x="590" y="10" width="4" height="4"/><rect x="612" y="10" width="4" height="4"/><rect x="690" y="34" width="4" height="4"/><rect x="590" y="126" width="4" height="4"/><rect x="690" y="126" width="4" height="4"/>
+        <rect x="706" y="34" width="4" height="4"/><rect x="806" y="34" width="4" height="4"/><rect x="706" y="126" width="4" height="4"/><rect x="806" y="126" width="4" height="4"/>
+        <rect x="822" y="10" width="4" height="4"/><rect x="844" y="10" width="4" height="4"/><rect x="822" y="126" width="4" height="4"/><rect x="880" y="126" width="4" height="4"/>
+        <rect x="914" y="10" width="4" height="4"/><rect x="984" y="10" width="4" height="4"/><rect x="914" y="126" width="4" height="4"/><rect x="936" y="126" width="4" height="4"/>
+      </g>
+    </svg>
+  </div>
+</footer>
 <dialog id="info" aria-labelledby="title"><button class="close" aria-label="Close">×</button>
 <h2 id="title">About the directory</h2>
 <p>OpenShelf is an independent guide to free, open-source apps. Select an app name for its profile, publisher website and download options.</p>

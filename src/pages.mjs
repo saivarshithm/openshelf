@@ -12,6 +12,15 @@ export function home() {
       <div class="pickHead"><span class="logoFrame"><img width="44" height="44" alt="" src="icons/${app.icon}.png"></span>${pict('external')}</div>
       <h3>${esc(app.name)}</h3><p>${esc(app.description)}</p></a>`).join('')}
     </div>`).join('')
+  const categoryIndex=new Map()
+  for (const os of Object.keys(platforms)) {
+    for (const app of catalogs[os]) {
+      if (!categoryIndex.has(app.category)) categoryIndex.set(app.category,{count:0,os})
+      categoryIndex.get(app.category).count+=1
+    }
+  }
+  const catChips=[...categoryIndex.entries()].sort((a,b)=>a[0].localeCompare(b[0])).map(([cat,meta])=>
+    `<a class="homeCat" href="${meta.os}/index.html#c=${encodeURIComponent(cat)}"><strong>${esc(cat)}</strong><span>${meta.count} ${meta.count===1?'app':'apps'}</span></a>`).join('')
   return `<section class="front" id="platforms">
     <div class="welcome">
       <h1>A shelf of free,<br>open-source apps.</h1>
@@ -24,7 +33,8 @@ export function home() {
     </div>
     <div class="cabinet"><img src="assets/cabinet.svg" alt=""><div class="drawers">${drawers}</div></div>
   </section>
-  <section class="picks"><div class="shelfTitle"><h2>From the <span>Windows</span> shelf</h2><a id="browse" href="windows/index.html">Browse all ${pict('external')}</a></div>${picks}</section>`
+  <section class="picks"><div class="shelfTitle"><h2>From the <span>Windows</span> shelf</h2><a id="browse" href="windows/index.html">Browse all ${pict('external')}</a></div>${picks}</section>
+  <section class="homeCats"><div class="shelfTitle"><h2>Browse by category</h2><a href="windows/index.html">Explore directory ${pict('external')}</a></div><div class="homeCatGrid">${catChips}</div></section>`
 }
 
 export function profile(app,os,snapshot) {

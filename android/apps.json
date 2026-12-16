@@ -79,5 +79,31 @@
     "label": "APK",
     "license": "GPL-3.0",
     "preview": "https://f-droid.org/repo/org.fdroid.fdroid/en-US/phoneScreenshots/01-latest.png"
+  },
+  {
+    "icon": "ankidroid",
+    "name": "AnkiDroid",
+    "category": "Education",
+    "description": "Study spaced-repetition flashcard decks on Android and sync with AnkiWeb.",
+    "website": "https://ankidroid.org/",
+    "source": "https://github.com/ankidroid/Anki-Android",
+    "download": "https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-full-universal.apk",
+    "label": "APK",
+    "license": "GPL-3.0",
+    "version": "2.25.3",
+    "preview": "https://ankidroid.org/img/1-decks.png"
+  },
+  {
+    "icon": "kiwix",
+    "name": "Kiwix",
+    "category": "Education",
+    "description": "Read Wikipedia, Project Gutenberg books and educational archives offline on Android.",
+    "website": "https://android.kiwix.org/",
+    "source": "https://github.com/kiwix/kiwix-android",
+    "download": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-universal-standalone.apk",
+    "label": "APK",
+    "license": "GPL-3.0",
+    "version": "4.0.1",
+    "preview": "https://play-lh.googleusercontent.com/jgLmRqmlQpUXrEIxoB98SLpbhacPaKct2pdMlE4Uds9cz8F5ewds24pUPWse2H5CCWfNhRRQY-0yB0pCpnQdSA=s0-br30"
   }
 ]

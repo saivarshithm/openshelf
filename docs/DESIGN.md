@@ -2,7 +2,7 @@
 
 ## Shared visual language
 
-Black and white editorial chrome throughout: paper canvas (`#fcfcfc`), `#121212` text and primary actions, `#525252` supporting text, `#d6d6d6` rules. Display publisher icons in their authentic full colors inside subtle neutral icon frames. Use Georgia for directory display titles, self-hosted Cabin Sketch for app profile headings, Arial for content and Consolas for compact metadata. The illustrated cabinet with sleeping cat, books and plant is the platform selector. Align the drawer handles and keep the labels readable without motion. Support a true theme-tokenized dark mode (including dialogs and scrollbars). Keep all interactive states visible without color.
+Black and white editorial chrome throughout: paper canvas (`#fcfcfc`), `#121212` text and primary actions, `#525252` supporting text, `#d6d6d6` rules. Display publisher icons in their authentic full colors inside subtle neutral icon frames. Use Georgia consistently for display titles across all pages, Arial for content and Consolas for compact metadata. The illustrated cabinet with sleeping cat, books and plant is the platform selector, paired with a blueprint-hatched footer wordmark. Support a true theme-tokenized dark mode (including dialogs and scrollbars). Keep all interactive states visible without color.
 
 ## Pages
 

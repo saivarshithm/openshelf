@@ -10,6 +10,14 @@ Free, open-source software for your Mac. [All platforms](../README.md) · [Downl
 |---|---|---|---|---|
 | <img src="../site/icons/coteditor.png" width="32" alt=""> | [CotEditor](https://coteditor.com/) | Edit plain text and code with syntax highlighting and encoding controls. | [App Store](https://apps.apple.com/us/app/coteditor/id1024640650) | [![Open source](../docs/badges/oss.svg)](https://github.com/coteditor/CotEditor) ![Free](../docs/badges/free.svg) |
 
+## Education
+
+| Logo | Website | What it does | Install | Tags |
+|---|---|---|---|---|
+| <img src="../site/icons/anki.png" width="32" alt=""> | [Anki](https://apps.ankiweb.net/) | Remember facts, languages and exam material with spaced-repetition flashcards. | [DMG](https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg) | [![Open source](../docs/badges/oss.svg)](https://github.com/ankitects/anki) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/kiwix.png" width="32" alt=""> | [Kiwix](https://apple.kiwix.org/) | Download Wikipedia, textbooks and reference libraries for offline reading. | [App Store](https://apps.apple.com/app/kiwix/id997079563) | [![Open source](../docs/badges/oss.svg)](https://github.com/kiwix/kiwix-apple) ![Free](../docs/badges/free.svg) |
+| <img src="../site/icons/zotero.png" width="32" alt=""> | [Zotero](https://www.zotero.org/) | Collect research papers, organize citations and generate bibliographies offline. | [Get app](https://www.zotero.org/download/) | [![Open source](../docs/badges/oss.svg)](https://github.com/zotero/zotero) ![Free](../docs/badges/free.svg) |
+
 ## Media
 
 | Logo | Website | What it does | Install | Tags |
