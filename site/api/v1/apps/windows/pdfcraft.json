@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/pdfcraft",
   "platform": "windows",
   "icon": "pdfcraft",
@@ -36,13 +36,13 @@
   "apiUrl": "api/v1/apps/windows/pdfcraft.json",
   "repository": {
     "host": "github",
-    "stars": 23573,
-    "forks": 8083,
-    "openIssues": 4414,
+    "stars": 23632,
+    "forks": 8087,
+    "openIssues": 4441,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-09-30T13:39:37Z",
-    "pushed": "2026-12-16T12:30:37Z",
+    "pushed": "2026-12-16T18:32:00Z",
     "topics": [
       "document-processing",
       "documents",
@@ -66,34 +66,34 @@
     "notes": "PdfCraft 0.23.2 restores Greek and Cyrillic Add Text, keeps form and OCR edits from being lost, and fixes window, scrolling and Web issues reported against 0.23.1.\nViewing, scrolling and the window\n- Press F11 for a full-screen editing workspace that keeps the menu bar, tools and the selected page layout. Ctrl+L still enters presentation mode. Full-screen workspace\n- Click the current All tools tab to bring a clos…",
     "assets": [
       {
-        "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.asc"
+        "name": "pdfcraft-0.23.2-windows-arm64-portable.zip",
+        "size": 157487363,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64-portable.zip"
       },
       {
-        "name": "pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage.zsync.asc"
+        "name": "pdfcraft-0.23.2-windows-arm64.msi",
+        "size": 121577472,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64.msi"
       },
       {
-        "name": "pdfcraft-0.23.2-linux-aarch64.deb.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb.asc"
+        "name": "pdfcraft-0.23.2-windows-x64-portable.zip",
+        "size": 165738879,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64-portable.zip"
       },
       {
-        "name": "pdfcraft-0.23.2-linux-aarch64.flatpak.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.flatpak.asc"
+        "name": "pdfcraft-0.23.2-windows-x64.msi",
+        "size": 129761280,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi"
       },
       {
-        "name": "pdfcraft-0.23.2-linux-aarch64.oci.sig",
-        "size": 383,
-        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.oci.sig"
+        "name": "pdfcraft-web-0.23.2.zip",
+        "size": 49477450,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-web-0.23.2.zip"
       },
       {
-        "name": "pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig",
-        "size": 119,
-        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.pkg.tar.zst.sig"
+        "name": "SHA256SUMS.txt",
+        "size": 5463,
+        "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/SHA256SUMS.txt"
       }
     ]
   },

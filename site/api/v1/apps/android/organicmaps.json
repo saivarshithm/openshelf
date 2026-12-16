@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/organicmaps",
   "platform": "android",
   "icon": "organicmaps",
@@ -37,26 +37,53 @@
   "apiUrl": "api/v1/apps/android/organicmaps.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 16349,
+    "forks": 1793,
+    "openIssues": 3885,
+    "language": "C++",
+    "defaultBranch": "master",
+    "created": "2020-12-27T19:02:26Z",
+    "pushed": "2026-12-16T17:55:51Z",
+    "topics": [
+      "android",
+      "app",
+      "cpp",
+      "cyclists",
+      "hacktoberfest",
+      "hikers",
+      "ios",
+      "java",
+      "maps",
+      "mobile",
+      "mobile-app",
+      "navigation",
+      "objective-c",
+      "offline",
+      "offline-maps",
+      "openstreetmap",
+      "privacy",
+      "routing",
+      "tourists",
+      "travelers"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "2026.12.02-5-android",
-    "latestTag": null,
+    "latestTag": "2026.12.02-5-android",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-02T23:48:55Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "• Pick a starting point on the map or elevation chart and follow a saved track in either direction\n• Improved address search in the US and Canada. Search is faster everywhere\n• OpenStreetMap data as of December 2\n• Avoid stairs when walking or cycling. Cyclists can also avoid unpaved roads\n• Walking routes mark difficult trails so you can choose to avoid them\n• Improved track recording and GPS recovery\n• Android A…",
+    "assets": [
+      {
+        "name": "OrganicMaps-26120205-web-release.apk",
+        "size": 66071726,
+        "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk"
+      }
+    ]
   },
   "status": {
     "http": {

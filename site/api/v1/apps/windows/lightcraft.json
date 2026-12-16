@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/lightcraft",
   "platform": "windows",
   "icon": "lightcraft",
@@ -36,13 +36,13 @@
   "apiUrl": "api/v1/apps/windows/lightcraft.json",
   "repository": {
     "host": "github",
-    "stars": 17030,
-    "forks": 6361,
-    "openIssues": 1708,
+    "stars": 17034,
+    "forks": 6362,
+    "openIssues": 1701,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-09-30T14:09:27Z",
-    "pushed": "2026-12-16T13:01:52Z",
+    "pushed": "2026-12-16T18:20:02Z",
     "topics": [
       "art",
       "photography",
@@ -64,34 +64,34 @@
     "notes": "Before you update\n- **Your library is upgraded and older versions can't open it.** Once v0.23.0 has upgraded a library, v0.22.0 and earlier refuse it. The desktop app keeps a copy of the old library files beside the library as a way back, but changes made after the upgrade are not in that copy; the web version keeps none. See Going back to an older version.\n- **The interface has been rebuilt** on the shared Craft…",
     "assets": [
       {
-        "name": "lightcraft-0.23.0-linux-aarch64.AppImage.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.AppImage.asc"
+        "name": "lightcraft-0.23.0-windows-arm64-portable.zip",
+        "size": 153191385,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-arm64-portable.zip"
       },
       {
-        "name": "lightcraft-0.23.0-linux-aarch64.AppImage.zsync.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.AppImage.zsync.asc"
+        "name": "lightcraft-0.23.0-windows-arm64.msi",
+        "size": 121253888,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-arm64.msi"
       },
       {
-        "name": "lightcraft-0.23.0-linux-aarch64.deb.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.deb.asc"
+        "name": "lightcraft-0.23.0-windows-x64-portable.zip",
+        "size": 161150491,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64-portable.zip"
       },
       {
-        "name": "lightcraft-0.23.0-linux-aarch64.flatpak.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.flatpak.asc"
+        "name": "lightcraft-0.23.0-windows-x64.msi",
+        "size": 127336448,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64.msi"
       },
       {
-        "name": "lightcraft-0.23.0-linux-aarch64.oci.sig",
-        "size": 388,
-        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.oci.sig"
+        "name": "lightcraft-web-0.23.0.zip",
+        "size": 92318476,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-web-0.23.0.zip"
       },
       {
-        "name": "lightcraft-0.23.0-linux-aarch64.pkg.tar.zst.sig",
-        "size": 119,
-        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.pkg.tar.zst.sig"
+        "name": "SHA256SUMS.txt",
+        "size": 5330,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/SHA256SUMS.txt"
       }
     ]
   },

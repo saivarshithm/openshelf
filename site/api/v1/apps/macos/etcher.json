@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/etcher",
+  "platform": "macos",
+  "icon": "etcher",
+  "name": "balenaEtcher",
+  "category": "Files",
+  "description": "Flash OS images safely onto SD cards and USB drives with verification.",
+  "notes": null,
+  "website": "https://etcher.balena.io/",
+  "source": "https://github.com/balena-io/etcher",
+  "download": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-arm64.dmg",
+  "label": "DMG",
+  "version": "2.1.12",
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/etcher.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 759,
+    "sha256": "6456efa01717b01da79d7c5ace953fb2a4d0e2275c67da4b8d08399ba9f81de8"
+  },
+  "preview": null,
+  "previews": [],
+  "profileUrl": "macos/etcher.html",
+  "apiUrl": "api/v1/apps/macos/etcher.json",
+  "repository": {
+    "host": "github",
+    "stars": 34915,
+    "forks": 2457,
+    "openIssues": 717,
+    "language": "TypeScript",
+    "defaultBranch": "master",
+    "created": "2015-10-27T16:53:23Z",
+    "pushed": "2026-12-14T20:07:54Z",
+    "topics": [
+      "cross-platform",
+      "etcher",
+      "sd-cards",
+      "usb-drives"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "2.1.12",
+    "latestTag": "v2.1.12",
+    "latestName": null,
+    "latestDate": "2026-12-07T13:48:05Z",
+    "assetCount": 2,
+    "updateAvailable": false,
+    "notes": "Following the rebrand of Balena, this is the rebrand of Etcher.\r\nIt's back to it's original name, and has a new skin; but besides that, it's the same Etcher we know and love.\r\n\r\nae3b7aff (naming, 2026-12-02)\r\n906befdd (styling, 2026-12-02)\r\n24270071 (font, 2026-12-02)\r\n5ac94f57 (styling, 2026-12-03)\r\n357e75a8 (styling adjustments, 2026-12-03)\r\nc56672fd (patch fix naming, 2026-12-03)\r\n488bbe94 (dmg background, 2026…",
+    "assets": [
+      {
+        "name": "Etcher-2.1.12-arm64.dmg",
+        "size": 201357364,
+        "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-arm64.dmg"
+      },
+      {
+        "name": "Etcher-2.1.12-x64.dmg",
+        "size": 210903344,
+        "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-x64.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/localsend",
+      "name": "LocalSend",
+      "category": "Files",
+      "profileUrl": "macos/localsend.html",
+      "apiUrl": "api/v1/apps/macos/localsend.json"
+    },
+    {
+      "id": "macos/macpacker",
+      "name": "MacPacker",
+      "category": "Files",
+      "profileUrl": "macos/macpacker.html",
+      "apiUrl": "api/v1/apps/macos/macpacker.json"
+    },
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    }
+  ],
+  "alsoOn": []
+}

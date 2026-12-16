@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/vectorcraft",
   "platform": "windows",
   "icon": "vectorcraft",
@@ -36,13 +36,13 @@
   "apiUrl": "api/v1/apps/windows/vectorcraft.json",
   "repository": {
     "host": "github",
-    "stars": 12585,
-    "forks": 5872,
-    "openIssues": 1424,
+    "stars": 12590,
+    "forks": 5875,
+    "openIssues": 1413,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-09-30T13:43:03Z",
-    "pushed": "2026-12-16T13:28:27Z",
+    "pushed": "2026-12-16T18:34:17Z",
     "topics": [
       "art",
       "rust",
@@ -56,42 +56,42 @@
   "store": null,
   "release": {
     "currentVersion": "0.25.3",
-    "latestTag": "v0.25.3",
-    "latestName": "VectorCraft v0.25.3",
-    "latestDate": "2026-12-07T13:53:05Z",
+    "latestTag": "v0.26.0",
+    "latestName": "VectorCraft v0.26.0",
+    "latestDate": "2026-12-16T16:51:40Z",
     "assetCount": 6,
-    "updateAvailable": false,
-    "notes": "What's Changed\r\n* Command Palette: a plural or verb form finds the command by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/8033\r\n* Shapes: double-clicking a live shape's corner widget with a shape tool shows the Transform panel by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/8225\r\n* Pen: choosing the Pen again while a path is being drawn ends that path, as Escape does by @dotCooCoo in…",
+    "updateAvailable": true,
+    "notes": "What's Changed\n* Retire Simplify and Smooth strips after File Revert by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/9646\n* Require fresh Package approval after File Revert by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/9641\n* Keep Expand approval off restored artwork by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/9647\n* Keep 3D effect previews in their opening drawin…",
     "assets": [
       {
-        "name": "release-signing-key.asc",
-        "size": 803,
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/release-signing-key.asc"
-      },
-      {
         "name": "SHA256SUMS.txt",
-        "size": 5170,
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/SHA256SUMS.txt"
+        "size": 5379,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/SHA256SUMS.txt"
       },
       {
         "name": "SHA256SUMS.txt.asc",
         "size": 228,
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/SHA256SUMS.txt.asc"
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/SHA256SUMS.txt.asc"
       },
       {
-        "name": "vectorcraft-0.25.3-linux-aarch64.AppImage.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.AppImage.asc"
+        "name": "vectorcraft-0.26.0-windows-arm64-portable.zip",
+        "size": 274170363,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-windows-arm64-portable.zip"
       },
       {
-        "name": "vectorcraft-0.25.3-linux-aarch64.AppImage.zsync.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.AppImage.zsync.asc"
+        "name": "vectorcraft-0.26.0-windows-arm64.msi",
+        "size": 206970880,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-windows-arm64.msi"
       },
       {
-        "name": "vectorcraft-0.25.3-linux-aarch64.deb.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.deb.asc"
+        "name": "vectorcraft-0.26.0-windows-x64-portable.zip",
+        "size": 292261378,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-windows-x64-portable.zip"
+      },
+      {
+        "name": "vectorcraft-0.26.0-windows-x64.msi",
+        "size": 224047104,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-windows-x64.msi"
       }
     ]
   },

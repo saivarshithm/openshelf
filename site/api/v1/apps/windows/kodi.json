@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/kodi",
   "platform": "windows",
   "icon": "kodi",
@@ -33,13 +33,13 @@
   "apiUrl": "api/v1/apps/windows/kodi.json",
   "repository": {
     "host": "github",
-    "stars": 21629,
-    "forks": 6746,
-    "openIssues": null,
+    "stars": 21633,
+    "forks": 6747,
+    "openIssues": 686,
     "language": "C++",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2011-01-03T21:18:51Z",
-    "pushed": "2026-12-16T07:11:06Z",
+    "pushed": "2026-12-16T18:43:23Z",
     "topics": [
       "android",
       "c-plus-plus",
@@ -64,12 +64,12 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
+    "latestTag": "21.3-Omega",
+    "latestName": "v21.3-Omega",
+    "latestDate": "2025-10-31T17:21:33Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": null,
+    "notes": "Release Summary\r\n\r\nMajor user-facing changes include:\r\n\r\n**Video**\r\n\r\n* Added HDR support on Xbox One\r\n* Fixed Blu-ray playback on Linux\r\n* Fixed audio/subtitle issues when resuming Blu-rays\r\n* Fixed handling of HDR10 light metadata changes\r\n* Fixed subtitle selection for ISO 639-1 (two-letter) language codes\r\n\r\n**Library/Sources and Management**\r\n\r\n* Improved speed of video library rescans\r\n* Fixed multi-episode…",
     "assets": []
   },
   "status": {
@@ -83,7 +83,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": [
       "Publisher blocked automated checks (403)"
     ]
@@ -111,5 +111,12 @@
       "apiUrl": "api/v1/apps/windows/filmcraft.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/kodi.html",
+      "apiUrl": "api/v1/apps/macos/kodi.json"
+    }
+  ]
 }

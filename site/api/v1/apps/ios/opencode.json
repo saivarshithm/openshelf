@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "ios/opencode",
   "platform": "ios",
   "icon": "opencode",
@@ -39,13 +39,13 @@
   "apiUrl": "api/v1/apps/ios/opencode.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 233558,
+    "forks": 32085,
+    "openIssues": 4553,
+    "language": "Rust",
+    "defaultBranch": "dev",
+    "created": "2025-04-30T20:08:00Z",
+    "pushed": "2026-12-16T18:49:41Z",
     "topics": [],
     "archived": false
   },
@@ -55,18 +55,24 @@
   },
   "release": {
     "currentVersion": null,
-    "latestTag": "1.0.3",
+    "latestTag": "v2.5.1",
     "latestName": null,
-    "latestDate": "2026-12-15T19:49:13Z",
-    "assetCount": 0,
+    "latestDate": "2026-12-09T20:39:51Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": "- Faster session switching and transcript reuse across open sessions.\n- More reliable dictation with automatic audio recovery and clearer error messages throughout the app.\n- Markdown tables now preserve pipes inside inline code, math, and escaped cells, and Mermaid diagrams recover from common syntax quirks.\n- Crash and layout fixes for iPad, Server Details, pairing recovery, pending requests, file viewing, and C…",
-    "assets": []
+    "notes": "Highlights\n- **Faster desktop tab strip**: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. (#69411)\n- **Model picker follows other clients**: The composer's model and agent pickers update when another client changes the session's model or agent. (#69482)\nCore\nImprovements\n- Report Claude Agent plan limits as quota errors with their reset time…",
+    "assets": [
+      {
+        "name": "SHA256SUMS",
+        "size": 2544,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/SHA256SUMS"
+      }
+    ]
   },
   "status": {
     "http": {
       "website": 200,
-      "download": 200,
+      "download": 429,
       "source": 200,
       "preview": 200,
       "previews": [
@@ -79,7 +85,9 @@
     },
     "mismatch": false,
     "stale": null,
-    "warnings": []
+    "warnings": [
+      "Download unverified (429)"
+    ]
   },
   "related": [
     {

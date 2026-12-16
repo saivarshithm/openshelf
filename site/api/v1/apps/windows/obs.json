@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/obs",
   "platform": "windows",
   "icon": "obs",
@@ -34,13 +34,13 @@
   "apiUrl": "api/v1/apps/windows/obs.json",
   "repository": {
     "host": "github",
-    "stars": 81039,
-    "forks": 11598,
-    "openIssues": null,
+    "stars": 81058,
+    "forks": 11603,
+    "openIssues": 1221,
     "language": "C",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2013-10-01T02:40:31Z",
-    "pushed": "2026-12-16T00:43:07Z",
+    "pushed": "2026-12-16T18:37:28Z",
     "topics": [
       "c",
       "c-plus-plus",
@@ -59,13 +59,39 @@
   "store": null,
   "release": {
     "currentVersion": "33.0.3",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "33.0.3",
+    "latestName": "OBS Studio 33.0.3",
+    "latestDate": "2026-11-22T02:06:35Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "33.0.3 Hotfix Changes\r\n---------------------\r\n\r\n- Fixed a crash on Windows in 33.0.2 with certain older CPUs [R1CH/Warchamp7]\r\n\r\n\r\n33.0.2 Hotfix Changes\r\n---------------------\r\n\r\n* Fixed macOS Screen Capture not working on Intel-based systems [jcm93]\r\n* Fixed Hybrid MP4 not splitting by time [Johnsoac671]\r\n* Fixed frequent audio dropouts on Decklink output [CyBeRoni]\r\n* Fixed a potential crash when right-clicking…",
+    "assets": [
+      {
+        "name": "OBS-Studio-33.0.3-Windows-arm64-PDBs.zip",
+        "size": 59936488,
+        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64-PDBs.zip"
+      },
+      {
+        "name": "OBS-Studio-33.0.3-Windows-arm64.zip",
+        "size": 210119591,
+        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip"
+      },
+      {
+        "name": "OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+        "size": 193809816,
+        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe"
+      },
+      {
+        "name": "OBS-Studio-33.0.3-Windows-x64-PDBs.zip",
+        "size": 64725662,
+        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-PDBs.zip"
+      },
+      {
+        "name": "OBS-Studio-33.0.3-Windows-x64.zip",
+        "size": 235774237,
+        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -75,14 +101,11 @@
       "preview": 200,
       "previews": [
         200,
-        200,
-        200,
-        200,
         200
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -108,5 +131,12 @@
       "apiUrl": "api/v1/apps/windows/filmcraft.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/obs.html",
+      "apiUrl": "api/v1/apps/macos/obs.json"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/photocraft",
   "platform": "windows",
   "icon": "photocraft",
@@ -36,13 +36,13 @@
   "apiUrl": "api/v1/apps/windows/photocraft.json",
   "repository": {
     "host": "github",
-    "stars": 84746,
-    "forks": 14720,
-    "openIssues": 6414,
+    "stars": 84774,
+    "forks": 14726,
+    "openIssues": 6422,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-09-30T13:37:48Z",
-    "pushed": "2026-12-16T13:29:10Z",
+    "pushed": "2026-12-16T18:48:27Z",
     "topics": [
       "art",
       "image-editing",
@@ -65,34 +65,34 @@
     "notes": "What's Changed\r\n* Integration batch integration-photocraft-20261210-35 by @autocraft-bot[bot] in https://github.com/storytold/photocraft/pull/22667\r\n* Skip off-canvas taps in the feather oracle by @yoriswind in https://github.com/storytold/photocraft/pull/21543\r\n* Integration batch integration-photocraft-20261210-40 by @autocraft-bot[bot] in https://github.com/storytold/photocraft/pull/22672\r\n* Sample Shape Burst…",
     "assets": [
       {
-        "name": "photocraft-0.24.6-linux-aarch64.AppImage.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage.asc"
+        "name": "photocraft-0.24.6-windows-arm64-portable.zip",
+        "size": 205355284,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64-portable.zip"
       },
       {
-        "name": "photocraft-0.24.6-linux-aarch64.AppImage.zsync.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage.zsync.asc"
+        "name": "photocraft-0.24.6-windows-arm64-symbols.zip",
+        "size": 9733587,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64-symbols.zip"
       },
       {
-        "name": "photocraft-0.24.6-linux-aarch64.deb.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.deb.asc"
+        "name": "photocraft-0.24.6-windows-arm64.msi",
+        "size": 160559104,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64.msi"
       },
       {
-        "name": "photocraft-0.24.6-linux-aarch64.flatpak.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.flatpak.asc"
+        "name": "photocraft-0.24.6-windows-x64-portable.zip",
+        "size": 216408913,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64-portable.zip"
       },
       {
-        "name": "photocraft-0.24.6-linux-aarch64.oci.sig",
-        "size": 384,
-        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.oci.sig"
+        "name": "photocraft-0.24.6-windows-x64-symbols.zip",
+        "size": 10361088,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64-symbols.zip"
       },
       {
-        "name": "photocraft-0.24.6-linux-aarch64.pkg.tar.zst.sig",
-        "size": 119,
-        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.pkg.tar.zst.sig"
+        "name": "photocraft-0.24.6-windows-x64.msi",
+        "size": 171552768,
+        "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi"
       }
     ]
   },

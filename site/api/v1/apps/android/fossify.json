@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/fossify",
   "platform": "android",
   "icon": "fossify",
@@ -37,11 +37,11 @@
   "apiUrl": "api/v1/apps/android/fossify.json",
   "repository": {
     "host": "github",
-    "stars": 4028,
-    "forks": 361,
-    "openIssues": null,
+    "stars": 4031,
+    "forks": 362,
+    "openIssues": 360,
     "language": "Kotlin",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2022-06-12T10:39:25Z",
     "pushed": "2026-12-15T00:23:26Z",
     "topics": [
@@ -56,13 +56,39 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "1.14.3",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-11-21T17:10:55Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Changed\n- Updated translations\n**Full Changelog:** https://github.com/FossifyOrg/Gallery/compare/1.14.2...1.14.3",
+    "assets": [
+      {
+        "name": "gallery-50-foss-release.apk",
+        "size": 38543199,
+        "url": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-50-foss-release.apk"
+      },
+      {
+        "name": "gallery-51-foss-armeabi-v7a-release.apk",
+        "size": 15804322,
+        "url": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-51-foss-armeabi-v7a-release.apk"
+      },
+      {
+        "name": "gallery-52-foss-arm64-v8a-release.apk",
+        "size": 17488062,
+        "url": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-52-foss-arm64-v8a-release.apk"
+      },
+      {
+        "name": "gallery-53-foss-x86-release.apk",
+        "size": 18370954,
+        "url": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-53-foss-x86-release.apk"
+      },
+      {
+        "name": "gallery-54-foss-x86_64-release.apk",
+        "size": 19338394,
+        "url": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-54-foss-x86_64-release.apk"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -79,7 +105,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

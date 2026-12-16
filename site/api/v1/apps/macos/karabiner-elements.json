@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/karabiner-elements",
+  "platform": "macos",
+  "icon": "karabiner-elements",
+  "name": "Karabiner-Elements",
+  "category": "Utilities",
+  "description": "Remap keys and build custom keyboard rules across external and built-in keyboards.",
+  "notes": null,
+  "website": "https://karabiner-elements.pqrs.org/",
+  "source": "https://github.com/pqrs-org/Karabiner-Elements",
+  "download": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/v17.0.0/Karabiner-Elements-17.0.0.dmg",
+  "label": "DMG",
+  "version": "17.0.0",
+  "license": "Unlicense",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/karabiner-elements.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 13437,
+    "sha256": "4e240d66b4b2b4360ccf797d15baa7d2162679b14a069188adc0c2d74b3f1258"
+  },
+  "preview": null,
+  "previews": [],
+  "profileUrl": "macos/karabiner-elements.html",
+  "apiUrl": "api/v1/apps/macos/karabiner-elements.json",
+  "repository": {
+    "host": "github",
+    "stars": 23260,
+    "forks": 970,
+    "openIssues": 52,
+    "language": "C++",
+    "defaultBranch": "main",
+    "created": "2016-07-11T04:57:55Z",
+    "pushed": "2026-12-11T14:33:09Z",
+    "topics": [
+      "keyboard",
+      "macos"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "17.0.0",
+    "latestTag": "v17.0.0",
+    "latestName": null,
+    "latestDate": "2026-11-26T23:02:09Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "- 📦 Download\r\n- 📅 Release date\r\n    - Nov 27, 2026\r\n- 🔔 Important Notes\r\n    - After upgrading, enable `Karabiner-Elements Privileged Daemons v3` under Background App Activity in System Settings.\r\n    - When upgrading, a one-time `Karabiner-Updater.app can't be opened` error may appear after the update. This error can be safely ignored.\r\n- 💥 Breaking Changes\r\n    - Moved `karabiner_cli` from `/Library/Applicat…",
+    "assets": [
+      {
+        "name": "Karabiner-Elements-17.0.0.dmg",
+        "size": 36850918,
+        "url": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/v17.0.0/Karabiner-Elements-17.0.0.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    }
+  ],
+  "alsoOn": []
+}

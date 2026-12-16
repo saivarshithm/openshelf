@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/anki",
   "platform": "windows",
   "icon": "anki",
@@ -33,26 +33,37 @@
   "apiUrl": "api/v1/apps/windows/anki.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 33547,
+    "forks": 3500,
+    "openIssues": 627,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2012-12-21T08:03:31Z",
+    "pushed": "2026-12-16T15:25:09Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "26.11",
-    "latestTag": null,
+    "latestTag": "26.11",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-09T16:57:23Z",
+    "assetCount": 2,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\r\n\r\nNotable Changes\r\n\r\n* Fix the \"User interface size\" preference not taking effect since 26.09.3 by @4RH1T3CT0R7 in https://github.com/ankitects/anki/pull/5686\r\n* Fix software rendering not fully taking effect on Windows/macOS since 26.09.3 by @LouisVct in https://github.com/ankitects/anki/pull/5701\r\n* Fix Windows Smart App Control blocking Anki on some systems by @abdnh in https://github.com/ankite…",
+    "assets": [
+      {
+        "name": "anki-26.11-win-arm64.msi",
+        "size": 168800256,
+        "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-arm64.msi"
+      },
+      {
+        "name": "anki-26.11-win-x64.msi",
+        "size": 202170368,
+        "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -65,7 +76,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [

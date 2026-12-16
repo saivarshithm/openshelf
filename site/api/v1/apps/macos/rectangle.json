@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/rectangle",
   "platform": "macos",
   "icon": "rectangle",
@@ -36,11 +36,11 @@
   "apiUrl": "api/v1/apps/macos/rectangle.json",
   "repository": {
     "host": "github",
-    "stars": 30517,
+    "stars": 30522,
     "forks": 1068,
-    "openIssues": null,
+    "openIssues": 31,
     "language": "Swift",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2019-06-21T21:34:53Z",
     "pushed": "2026-12-16T04:53:17Z",
     "topics": [],
@@ -49,13 +49,29 @@
   "store": null,
   "release": {
     "currentVersion": "2.0.6",
-    "latestTag": null,
+    "latestTag": "v2.0.6",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-16T04:53:18Z",
+    "assetCount": 3,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\r\n* Translate the new 2.0.5 Behavior strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1980\r\n* Add Liquid Glass as an optional blur material by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1904\r\n* Fix Swedish translation for \"Left\" by @NENT-Simon in https://github.com/rxhanson/Rectangle/pull/1987\r\n* Translate the Liquid Glass footprint toggle for zh-Han…",
+    "assets": [
+      {
+        "name": "Rectangle2.0.6.dmg",
+        "size": 5425290,
+        "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg"
+      },
+      {
+        "name": "Rectangle2.0.6.pkg",
+        "size": 5425773,
+        "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.pkg"
+      },
+      {
+        "name": "Rectangle2.0.6.zip",
+        "size": 5548073,
+        "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -67,15 +83,21 @@
         200,
         200,
         200,
-        200,
         200
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
     {
       "id": "macos/alttab",
       "name": "AltTab",
@@ -84,18 +106,11 @@
       "apiUrl": "api/v1/apps/macos/alttab.json"
     },
     {
-      "id": "macos/artcraft-launcher",
-      "name": "ArtCraft Launcher",
+      "id": "macos/amethyst",
+      "name": "Amethyst",
       "category": "Utilities",
-      "profileUrl": "macos/artcraft-launcher.html",
-      "apiUrl": "api/v1/apps/macos/artcraft-launcher.json"
-    },
-    {
-      "id": "macos/stats",
-      "name": "Stats",
-      "category": "Utilities",
-      "profileUrl": "macos/stats.html",
-      "apiUrl": "api/v1/apps/macos/stats.json"
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
     }
   ],
   "alsoOn": []

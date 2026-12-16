@@ -257,6 +257,8 @@ Play videos cleanly on macOS.
   assert.equal(inferLabel('https://apps.apple.com/app/id123'), 'App Store')
   const picked = pickReleaseAsset([{name:'app-linux.tar.gz'},{name:'app-win-x64.exe'},{name:'app-arm64.exe'}], 'windows')
   assert.equal(picked?.name, 'app-win-x64.exe')
+  const macPicked = pickReleaseAsset([{name:'HandBrake-1.11.2-arm64-Win_GUI.zip'},{name:'HandBrake-1.11.2.dmg'}], 'macos')
+  assert.equal(macPicked?.name, 'HandBrake-1.11.2.dmg')
   const enriched = await enrichFromSource({platform:'macos', source:'https://github.com/example/macapp'}, async url => {
     if (url.endsWith('/releases/latest')) return new Response(JSON.stringify({tag_name:'v2.1.0', assets:[{name:'MacApp.dmg', browser_download_url:'https://github.com/example/macapp/releases/download/v2.1.0/MacApp.dmg'}]}), {status:200})
     return new Response(JSON.stringify({name:'MacApp', description:'Tidy tool', homepage:'https://macapp.example', license:{spdx_id:'MIT'}}), {status:200})

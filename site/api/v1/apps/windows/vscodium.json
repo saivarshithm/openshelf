@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/vscodium",
   "platform": "windows",
   "icon": "vscodium",
@@ -33,11 +33,11 @@
   "apiUrl": "api/v1/apps/windows/vscodium.json",
   "repository": {
     "host": "github",
-    "stars": 34530,
-    "forks": 1964,
-    "openIssues": null,
+    "stars": 34533,
+    "forks": 1965,
+    "openIssues": 149,
     "language": "Shell",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2018-08-13T14:26:58Z",
     "pushed": "2026-12-05T16:36:18Z",
     "topics": [
@@ -52,13 +52,44 @@
   "store": null,
   "release": {
     "currentVersion": "1.143.17232",
-    "latestTag": null,
+    "latestTag": "1.143.17232",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-10-28T08:54:31Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "update vscode to 1.143.1\nWhat's Changed\n* fix: replace removed variable with correct variable by @daiyam in https://github.com/VSCodium/vscodium/pull/3094\n**Full Changelog**: https://github.com/VSCodium/vscodium/compare/1.143.17183...1.143.17232\nx86 64bits\n   \n      Windows\n      User Installer\n      VSCodiumUserSetup-x64-1.143.17232.exe\n   \n   \n      System Installer\n      VSCodiumSetup-x64-1.143.17232.exe…",
+    "assets": [
+      {
+        "name": "VSCodium-1.143.17232-src.zip",
+        "size": 11178490,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-src.zip"
+      },
+      {
+        "name": "VSCodium-1.143.17232-src.zip.sha256",
+        "size": 95,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-src.zip.sha256"
+      },
+      {
+        "name": "VSCodium-win32-arm64-1.143.17232.zip",
+        "size": 223765351,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-win32-arm64-1.143.17232.zip"
+      },
+      {
+        "name": "VSCodium-win32-arm64-1.143.17232.zip.sha256",
+        "size": 103,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-win32-arm64-1.143.17232.zip.sha256"
+      },
+      {
+        "name": "VSCodium-win32-x64-1.143.17232.zip",
+        "size": 231406156,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-win32-x64-1.143.17232.zip"
+      },
+      {
+        "name": "VSCodium-win32-x64-1.143.17232.zip.sha256",
+        "size": 101,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-win32-x64-1.143.17232.zip.sha256"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -67,12 +98,11 @@
       "source": 200,
       "preview": 200,
       "previews": [
-        200,
         200
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -98,5 +128,12 @@
       "apiUrl": "api/v1/apps/windows/dbeaver.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/vscodium.html",
+      "apiUrl": "api/v1/apps/macos/vscodium.json"
+    }
+  ]
 }

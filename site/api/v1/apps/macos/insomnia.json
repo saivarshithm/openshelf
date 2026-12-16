@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/insomnia",
+  "platform": "macos",
+  "icon": "insomnia",
+  "name": "Insomnia",
+  "category": "Development",
+  "description": "Build and test API requests in reusable collections.",
+  "notes": null,
+  "website": "https://insomnia.rest/",
+  "source": "https://github.com/Kong/insomnia",
+  "download": "https://insomnia.rest/download",
+  "label": "Get app",
+  "version": null,
+  "license": "Apache-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/insomnia.png",
+  "logo": {
+    "width": 48,
+    "height": 48,
+    "bytes": 2202,
+    "sha256": "0d2c4ba326f7402406446da659a4db20e462d359ae615745d67db99f860756bb"
+  },
+  "preview": "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png",
+  "previews": [
+    "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png",
+    "https://insomnia.rest/images/open-graph-insomnia.png"
+  ],
+  "profileUrl": "macos/insomnia.html",
+  "apiUrl": "api/v1/apps/macos/insomnia.json",
+  "repository": {
+    "host": "github",
+    "stars": 40228,
+    "forks": 2396,
+    "openIssues": 933,
+    "language": "TypeScript",
+    "defaultBranch": "develop",
+    "created": "2016-04-23T03:54:26Z",
+    "pushed": "2026-12-16T11:12:41Z",
+    "topics": [
+      "api",
+      "api-client",
+      "api-design",
+      "curl",
+      "electron-app",
+      "graphql",
+      "grpc",
+      "http-client",
+      "rest-api",
+      "websockets"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "core@13.5.0",
+    "latestName": "13.5.0 📦",
+    "latestDate": "2026-11-25T08:35:45Z",
+    "assetCount": 4,
+    "updateAvailable": false,
+    "notes": "What's Changed\n* fix: Request name is applied to request list css  by @cwangsmv in https://github.com/Kong/insomnia/pull/10659\n* fix(ci): apply macOS stapling workaround before packaging app by @notjaywu in https://github.com/Kong/insomnia/pull/10661\n* fix: handle invalid vault tag when there is no args set by @cwangsmv in https://github.com/Kong/insomnia/pull/10663\n* fix: upgrade node-forge to 1.4.2 for CVE-2026-…",
+    "assets": [
+      {
+        "name": "inso-macos-13.5.0.zip",
+        "size": 97966353,
+        "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/inso-macos-13.5.0.zip"
+      },
+      {
+        "name": "inso-macos-15-large-13.5.0.pkg",
+        "size": 97982241,
+        "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/inso-macos-15-large-13.5.0.pkg"
+      },
+      {
+        "name": "Insomnia.Core-13.5.0.dmg",
+        "size": 405713650,
+        "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.dmg"
+      },
+      {
+        "name": "Insomnia.Core-13.5.0.zip",
+        "size": 390246607,
+        "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    },
+    {
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "Development",
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
+    },
+    {
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
+      "category": "Development",
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/insomnia.html",
+      "apiUrl": "api/v1/apps/windows/insomnia.json"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/stellarium",
   "platform": "windows",
   "icon": "stellarium",
@@ -37,26 +37,69 @@
   "apiUrl": "api/v1/apps/windows/stellarium.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 10252,
+    "forks": 1097,
+    "openIssues": 411,
+    "language": "C++",
+    "defaultBranch": "master",
+    "created": "2014-04-13T02:41:56Z",
+    "pushed": "2026-12-16T18:20:39Z",
+    "topics": [
+      "astronomy",
+      "c",
+      "c-plus-plus",
+      "planetarium",
+      "qt5",
+      "qt6",
+      "science",
+      "sky",
+      "stars",
+      "stellarium",
+      "universe"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "26.3",
-    "latestTag": null,
+    "latestTag": "v26.3",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-09-28T15:22:29Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "**The installers are located in the \"Assets\" section at the end of these release notes!**\r\n\r\n[](https://github.com/Stellarium/stellarium/releases/v26.3)\r\n\r\nGlad to announce the release of Stellarium 26.3 for all platforms. This is our third release in 2026 with exciting features and many bug fixes. \r\n\r\nThe major changes of this version:\r\n- Added Potawatomi skyculture\r\n- Added new plugin: Object visibility\r\n- Many…",
+    "assets": [
+      {
+        "name": "stellarium-26.3-qt5-win64.exe",
+        "size": 501891176,
+        "url": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt5-win64.exe"
+      },
+      {
+        "name": "stellarium-26.3-qt5-win64.exe.asc",
+        "size": 313,
+        "url": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt5-win64.exe.asc"
+      },
+      {
+        "name": "Stellarium-26.3-qt5-x86_64.zip",
+        "size": 474917618,
+        "url": "https://github.com/Stellarium/stellarium/releases/download/v26.3/Stellarium-26.3-qt5-x86_64.zip"
+      },
+      {
+        "name": "Stellarium-26.3-qt5-x86_64.zip.asc",
+        "size": 313,
+        "url": "https://github.com/Stellarium/stellarium/releases/download/v26.3/Stellarium-26.3-qt5-x86_64.zip.asc"
+      },
+      {
+        "name": "stellarium-26.3-qt6-arm64.exe",
+        "size": 457224640,
+        "url": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-arm64.exe"
+      },
+      {
+        "name": "stellarium-26.3-qt6-arm64.exe.asc",
+        "size": 313,
+        "url": "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-arm64.exe.asc"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -73,7 +116,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [

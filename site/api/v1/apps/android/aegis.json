@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/aegis",
   "platform": "android",
   "icon": "aegis",
@@ -34,11 +34,11 @@
   "apiUrl": "api/v1/apps/android/aegis.json",
   "repository": {
     "host": "github",
-    "stars": 13828,
+    "stars": 13831,
     "forks": 646,
-    "openIssues": null,
+    "openIssues": 132,
     "language": "Java",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2016-08-15T19:10:31Z",
     "pushed": "2026-11-27T12:25:54Z",
     "topics": [
@@ -57,13 +57,19 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "v3.4.3",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-09-06T10:31:12Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "New features\r\n\r\n* Support for importing encrypted Proton Authenticator exports\r\n\r\nFixed bugs\r\n\r\n* A maliciously crafted icon pack could overwrite Aegis' internal files if imported, including the vault file (thanks @GICodeWarrior for reporting this issue)",
+    "assets": [
+      {
+        "name": "aegis-v3.4.3.apk",
+        "size": 6881897,
+        "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -73,12 +79,11 @@
       "preview": 200,
       "previews": [
         200,
-        200,
         200
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

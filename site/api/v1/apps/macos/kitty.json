@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/kitty",
+  "platform": "macos",
+  "icon": "kitty",
+  "name": "kitty",
+  "category": "Development",
+  "description": "Run a GPU-accelerated, scriptable terminal emulator with tabs and layouts.",
+  "notes": null,
+  "website": "https://sw.kovidgoyal.net/kitty/",
+  "source": "https://github.com/kovidgoyal/kitty",
+  "download": "https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.dmg",
+  "label": "DMG",
+  "version": "0.51.1",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/kitty.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 8352,
+    "sha256": "238d24e2730c94e9aaed76d25140bb3e2ade241ec313cc0b29d206e46cbfdabe"
+  },
+  "preview": "https://sw.kovidgoyal.net/kitty/_images/social_previews/summary_index_f767dd9c.png",
+  "previews": [
+    "https://sw.kovidgoyal.net/kitty/_images/social_previews/summary_index_f767dd9c.png"
+  ],
+  "profileUrl": "macos/kitty.html",
+  "apiUrl": "api/v1/apps/macos/kitty.json",
+  "repository": {
+    "host": "github",
+    "stars": 36105,
+    "forks": 1666,
+    "openIssues": 11,
+    "language": "Python",
+    "defaultBranch": "master",
+    "created": "2016-10-16T14:48:28Z",
+    "pushed": "2026-12-16T07:37:20Z",
+    "topics": [
+      "c",
+      "go",
+      "golang",
+      "golang-application",
+      "kitty",
+      "kitty-terminal",
+      "opengl",
+      "python",
+      "terminal",
+      "terminal-emulators",
+      "terminfo",
+      "vt100"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.51.1",
+    "latestTag": "v0.51.1",
+    "latestName": "version 0.51.1",
+    "latestDate": "2026-11-23T06:15:27Z",
+    "assetCount": 2,
+    "updateAvailable": false,
+    "notes": "Release version 0.51.1. For changelog, see https://sw.kovidgoyal.net/kitty/changelog/#detailed-list-of-changes GPG key used for signing tarballs is: https://calibre-ebook.com/signatures/kovid.gpg",
+    "assets": [
+      {
+        "name": "kitty-0.51.1.dmg",
+        "size": 80945095,
+        "url": "https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.dmg"
+      },
+      {
+        "name": "kitty-0.51.1.dmg.sig",
+        "size": 566,
+        "url": "https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.dmg.sig"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    },
+    {
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "Development",
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
+    },
+    {
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
+      "category": "Development",
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
+    }
+  ],
+  "alsoOn": []
+}

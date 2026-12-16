@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/7zip",
   "platform": "windows",
   "icon": "7zip",
@@ -31,11 +31,11 @@
   "apiUrl": "api/v1/apps/windows/7zip.json",
   "repository": {
     "host": "github",
-    "stars": 4826,
+    "stars": 4831,
     "forks": 543,
-    "openIssues": null,
+    "openIssues": 247,
     "language": "C++",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2022-03-05T12:25:21Z",
     "pushed": "2026-11-07T11:22:53Z",
     "topics": [],
@@ -44,13 +44,44 @@
   "store": null,
   "release": {
     "currentVersion": "26.06",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "26.06",
+    "latestName": "7-Zip 26.06",
+    "latestDate": "2026-11-07T11:45:33Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "7-Zip 26.06\r\n- Improved support for split files created by \"split\" utility in Linux.\r\n- Some bugs and vulnerabilities were fixed.",
+    "assets": [
+      {
+        "name": "7z2606-arm.exe",
+        "size": 1662427,
+        "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm.exe"
+      },
+      {
+        "name": "7z2606-arm64.exe",
+        "size": 1589681,
+        "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe"
+      },
+      {
+        "name": "7z2606-x64.exe",
+        "size": 1659704,
+        "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe"
+      },
+      {
+        "name": "7z2606-x64.msi",
+        "size": 2003456,
+        "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi"
+      },
+      {
+        "name": "7z2606.exe",
+        "size": 1359350,
+        "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe"
+      },
+      {
+        "name": "7z2606.msi",
+        "size": 1569792,
+        "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.msi"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -59,7 +90,7 @@
       "source": 200
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [

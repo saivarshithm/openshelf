@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/powertoys",
   "platform": "windows",
   "icon": "powertoys",
@@ -37,13 +37,13 @@
   "apiUrl": "api/v1/apps/windows/powertoys.json",
   "repository": {
     "host": "github",
-    "stars": 142385,
-    "forks": 8776,
-    "openIssues": null,
+    "stars": 142416,
+    "forks": 8779,
+    "openIssues": 6632,
     "language": "C",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2019-05-01T17:44:02Z",
-    "pushed": "2026-12-16T08:52:48Z",
+    "pushed": "2026-12-16T18:28:31Z",
     "topics": [
       "advanced-paste",
       "color-picker",
@@ -63,13 +63,44 @@
   "store": null,
   "release": {
     "currentVersion": "0.102.3290",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.102.3290",
+    "latestName": "Release v0.102.3290.0",
+    "latestDate": "2026-12-01T04:59:17Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "This patch improves upgrade reliability, fixes Mouse Without Borders IP mapping and clipboard file handling, and makes generated diagnostic reports safer to share. See the v0.102.2933.0 release notes for the full list of changes in PowerToys v0.102.\r\n\r\nInstaller Hashes\r\n\r\n| Description | Filename | SHA256 |\r\n| --- | --- | --- |\r\n| Per user - x64 | PowerToysUserSetup-0.102.3290.0-x64.exe | `5B65A6711D21B3AD6B44D84F…",
+    "assets": [
+      {
+        "name": "GroupPolicyObjectFiles-0.102.3290.0.zip",
+        "size": 9137,
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/GroupPolicyObjectFiles-0.102.3290.0.zip"
+      },
+      {
+        "name": "PowerToysSetup-0.102.3290.0-arm64.exe",
+        "size": 294276920,
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-arm64.exe"
+      },
+      {
+        "name": "PowerToysSetup-0.102.3290.0-x64.exe",
+        "size": 304273568,
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe"
+      },
+      {
+        "name": "PowerToysUserSetup-0.102.3290.0-arm64.exe",
+        "size": 294232024,
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-arm64.exe"
+      },
+      {
+        "name": "PowerToysUserSetup-0.102.3290.0-x64.exe",
+        "size": 304233344,
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe"
+      },
+      {
+        "name": "symbols-arm64.zip",
+        "size": 609767455,
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/symbols-arm64.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -86,7 +117,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [

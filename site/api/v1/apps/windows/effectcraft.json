@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/effectcraft",
   "platform": "windows",
   "icon": "effectcraft",
@@ -36,13 +36,13 @@
   "apiUrl": "api/v1/apps/windows/effectcraft.json",
   "repository": {
     "host": "github",
-    "stars": 9894,
-    "forks": 4863,
-    "openIssues": 1635,
+    "stars": 9900,
+    "forks": 4866,
+    "openIssues": 1646,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-10-01T14:24:46Z",
-    "pushed": "2026-12-16T13:26:09Z",
+    "pushed": "2026-12-16T18:35:33Z",
     "topics": [
       "art",
       "compositing",
@@ -63,34 +63,34 @@
     "notes": "Highlights\n- More reliable shutdown, GPU recovery, and export cleanup, including fixes for crashes while preview frames are rendering.\n- Smoother long-GOP playback by retaining shared video decoders across frames already in flight.\n- Better preservation of layer property targets and frozen Object Matte data when duplicating or importing projects.\n- Lower memory use for CLI footage caching and scaled text rendering…",
     "assets": [
       {
-        "name": "effectcraft-0.26.0-linux-aarch64.AppImage.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.asc"
+        "name": "effectcraft-0.26.0-windows-arm64-portable.zip",
+        "size": 97664199,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64-portable.zip"
       },
       {
-        "name": "effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc"
+        "name": "effectcraft-0.26.0-windows-arm64.msi",
+        "size": 70799360,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64.msi"
       },
       {
-        "name": "effectcraft-0.26.0-linux-aarch64.deb.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.deb.asc"
+        "name": "effectcraft-0.26.0-windows-x64-portable.zip",
+        "size": 105762067,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64-portable.zip"
       },
       {
-        "name": "effectcraft-0.26.0-linux-aarch64.flatpak.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.flatpak.asc"
+        "name": "effectcraft-0.26.0-windows-x64.msi",
+        "size": 79441920,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi"
       },
       {
-        "name": "effectcraft-0.26.0-linux-aarch64.oci.sig",
-        "size": 383,
-        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.oci.sig"
+        "name": "effectcraft-web-0.26.0.zip",
+        "size": 28492575,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-web-0.26.0.zip"
       },
       {
-        "name": "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig",
-        "size": 119,
-        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig"
+        "name": "SHA256SUMS.txt",
+        "size": 5170,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/SHA256SUMS.txt"
       }
     ]
   },

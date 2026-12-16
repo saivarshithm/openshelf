@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/appflowy",
+  "platform": "macos",
+  "icon": "appflowy",
+  "name": "AppFlowy",
+  "category": "Productivity",
+  "description": "Build notes, wikis and project boards in a local-first workspace.",
+  "notes": null,
+  "website": "https://www.appflowy.io/",
+  "source": "https://github.com/AppFlowy-IO/AppFlowy",
+  "download": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-arm64.dmg",
+  "label": "DMG",
+  "version": "0.15.3",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/appflowy.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 9205,
+    "sha256": "d1a91e49062f949537e3796936359a6cfd202f1f146e28906fd8ada39d687262"
+  },
+  "preview": "https://appflowy.com/_next/static/media/vibrant-community.763a3641.webp",
+  "previews": [
+    "https://appflowy.com/_next/static/media/vibrant-community.763a3641.webp",
+    "https://appflowy.com/_next/static/media/og-image.838814e7.png",
+    "https://appflowy.com/_next/static/media/project-tracking.330c2889.webp",
+    "https://appflowy.com/_next/static/media/ai-search.0b06a7cb.webp",
+    "https://appflowy.com/_next/static/media/knowledge-base.c1a47744.webp"
+  ],
+  "profileUrl": "macos/appflowy.html",
+  "apiUrl": "api/v1/apps/macos/appflowy.json",
+  "repository": {
+    "host": "github",
+    "stars": 80544,
+    "forks": 6495,
+    "openIssues": 808,
+    "language": "Dart",
+    "defaultBranch": "main",
+    "created": "2021-06-16T12:56:48Z",
+    "pushed": "2026-12-11T08:25:22Z",
+    "topics": [
+      "blog",
+      "confluence-alternative",
+      "content-management",
+      "content-services",
+      "documentation",
+      "flutter",
+      "note-taking",
+      "notion-alternative",
+      "project-management",
+      "task-management",
+      "team-collaboration",
+      "wiki"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.15.3",
+    "latestTag": "0.15.3",
+    "latestName": "v0.15.3",
+    "latestDate": "2026-12-11T08:25:23Z",
+    "assetCount": 5,
+    "updateAvailable": false,
+    "notes": "New Features\r\n\r\n- **Linked database views** — Added support for anchored views in workspaces where the server enables them. These views follow the source database as rows are added or removed, and remember the row order you set by dragging. All clients using the workspace need to support this format before an administrator enables it.\r\n- **Support diagnostics** — Added a performance report to diagnostic log upload…",
+    "assets": [
+      {
+        "name": "AppFlowy-0.15.3-macos-arm64.dmg",
+        "size": 120954511,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-arm64.dmg"
+      },
+      {
+        "name": "AppFlowy-0.15.3-macos-arm64.zip",
+        "size": 122252344,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-arm64.zip"
+      },
+      {
+        "name": "AppFlowy-0.15.3-macos-universal.dmg",
+        "size": 235098433,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-universal.dmg"
+      },
+      {
+        "name": "AppFlowy-0.15.3-macos-universal.zip",
+        "size": 236979909,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-universal.zip"
+      },
+      {
+        "name": "AppFlowy-0.15.3-macos-x86_64.dmg",
+        "size": 130007362,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-x86_64.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/calibre",
+      "name": "calibre",
+      "category": "Productivity",
+      "profileUrl": "macos/calibre.html",
+      "apiUrl": "api/v1/apps/macos/calibre.json"
+    },
+    {
+      "id": "macos/deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json"
+    },
+    {
+      "id": "macos/gridcraft",
+      "name": "GridCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/gridcraft.html",
+      "apiUrl": "api/v1/apps/macos/gridcraft.json"
+    }
+  ],
+  "alsoOn": []
+}

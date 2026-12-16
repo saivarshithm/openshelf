@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/opengym",
   "platform": "android",
   "icon": "opengym",
@@ -37,13 +37,13 @@
   "apiUrl": "api/v1/apps/android/opengym.json",
   "repository": {
     "host": "github",
-    "stars": 26808,
-    "forks": 3676,
-    "openIssues": null,
+    "stars": 26843,
+    "forks": 3685,
+    "openIssues": 401,
     "language": "JavaScript",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2026-07-18T20:41:24Z",
-    "pushed": "2026-12-16T04:07:30Z",
+    "pushed": "2026-12-16T17:25:53Z",
     "topics": [
       "apple-watch",
       "bodyweight",
@@ -71,13 +71,44 @@
   "store": null,
   "release": {
     "currentVersion": "1.4.7",
-    "latestTag": null,
+    "latestTag": "v1.4.7",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-13T21:27:01Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "openGym 1.4.7\nThe programmes one. openGym now runs training max plans like 5/3/1 for you, lets your routine catch up with what you actually did, and puts a whole workout on one share picture. Plus three new languages and a long list of fixes for the watches, sync and self-hosting.\nHighlights\n- **Training max plans.** 5/3/1 and accumulation / intensification per exercise: a top set, % back-off sets and sets to fail…",
+    "assets": [
+      {
+        "name": "openGym-1.4.7.apk",
+        "size": 323212724,
+        "url": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-1.4.7.apk"
+      },
+      {
+        "name": "openGym-1.4.7.apk.sha256",
+        "size": 84,
+        "url": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-1.4.7.apk.sha256"
+      },
+      {
+        "name": "openGym-FDroid-1.4.7.apk",
+        "size": 215767020,
+        "url": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-FDroid-1.4.7.apk"
+      },
+      {
+        "name": "openGym-FDroid-1.4.7.apk.sha256",
+        "size": 91,
+        "url": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-FDroid-1.4.7.apk.sha256"
+      },
+      {
+        "name": "openGym-HD-1.4.7.apk",
+        "size": 767841716,
+        "url": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-HD-1.4.7.apk"
+      },
+      {
+        "name": "openGym-HD-1.4.7.apk.sha256",
+        "size": 87,
+        "url": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-HD-1.4.7.apk.sha256"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -94,7 +125,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/linearmouse",
+  "platform": "macos",
+  "icon": "linearmouse",
+  "name": "LinearMouse",
+  "category": "Utilities",
+  "description": "Customize mouse acceleration, scroll direction and button bindings per device.",
+  "notes": null,
+  "website": "https://linearmouse.app/",
+  "source": "https://github.com/linearmouse/linearmouse",
+  "download": "https://github.com/linearmouse/linearmouse/releases/download/v0.13.0/LinearMouse.dmg",
+  "label": "DMG",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/linearmouse.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 7594,
+    "sha256": "4c695a9a549ed92bf5fe3d8dd84b0e31995ddb697b17480d112509b988e5b55e"
+  },
+  "preview": "https://linearmouse.app/hero/screenshots/buttons.png",
+  "previews": [
+    "https://linearmouse.app/hero/screenshots/buttons.png",
+    "https://linearmouse.app/hero/screenshots/buttons-dark.png",
+    "https://linearmouse.app/features/feature-1.png",
+    "https://linearmouse.app/features/feature-1-dark.png",
+    "https://linearmouse.app/features/feature-2.png"
+  ],
+  "profileUrl": "macos/linearmouse.html",
+  "apiUrl": "api/v1/apps/macos/linearmouse.json",
+  "repository": {
+    "host": "github",
+    "stars": 7339,
+    "forks": 213,
+    "openIssues": 180,
+    "language": "Swift",
+    "defaultBranch": "main",
+    "created": "2021-06-10T10:09:21Z",
+    "pushed": "2026-12-10T13:59:19Z",
+    "topics": [
+      "acceleration",
+      "cursor",
+      "mac",
+      "macos",
+      "mouse",
+      "productivity",
+      "scrolling",
+      "sensitivity",
+      "utility"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "v0.13.0",
+    "latestName": null,
+    "latestDate": "2026-11-15T07:06:14Z",
+    "assetCount": 2,
+    "updateAvailable": false,
+    "notes": "What's Changed\r\nNew features\r\n* Add a hold trigger for converting pointer movement to scroll by @anandghegde in https://github.com/linearmouse/linearmouse/pull/1400\r\n* Lock the pointer during button mapping swipes by @lujjjh in https://github.com/linearmouse/linearmouse/pull/1415\r\n* Add focus follows mouse without raising windows by @lujjjh in https://github.com/linearmouse/linearmouse/pull/1419\r\n* Make swipe dist…",
+    "assets": [
+      {
+        "name": "LinearMouse.dmg",
+        "size": 6184959,
+        "url": "https://github.com/linearmouse/linearmouse/releases/download/v0.13.0/LinearMouse.dmg"
+      },
+      {
+        "name": "LinearMouse.dSYM.zip",
+        "size": 17085697,
+        "url": "https://github.com/linearmouse/linearmouse/releases/download/v0.13.0/LinearMouse.dSYM.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    }
+  ],
+  "alsoOn": []
+}

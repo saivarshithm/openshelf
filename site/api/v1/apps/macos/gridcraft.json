@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/gridcraft",
   "platform": "macos",
   "icon": "gridcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg",
   "label": "DMG",
   "version": "0.20.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,52 @@
   "apiUrl": "api/v1/apps/macos/gridcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 8213,
+    "forks": 3783,
+    "openIssues": 2737,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-07T05:18:16Z",
+    "pushed": "2026-12-16T18:45:52Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.20.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.20.0",
+    "latestName": "GridCraft v0.20.0",
+    "latestDate": "2026-11-29T04:23:55Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Highlights\n- Improvements to charts, pivot refresh, filtering, CSV import, and printing.\n- Spreadsheet compatibility fixes covering formulas, table resizing, sorting, and preserved chart XML.\nParity delta\nThe command catalog increased from 281/296 (94.9%) to 282/296 (95.3%), adding Decorative Text. All 282 implemented catalog commands are available through the engine registry used by the CLI and MCP server. This m…",
+    "assets": [
+      {
+        "name": "gridcraft-0.20.0-macos-universal.dmg",
+        "size": 104461070,
+        "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg"
+      },
+      {
+        "name": "gridcraft-cli-0.20.0-macos-universal.zip",
+        "size": 21049868,
+        "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-cli-0.20.0-macos-universal.zip"
+      },
+      {
+        "name": "gridcraft-web-0.20.0.zip",
+        "size": 14452431,
+        "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-web-0.20.0.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5076,
+        "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/SHA256SUMS.txt.asc"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -76,25 +102,25 @@
   },
   "related": [
     {
+      "id": "macos/appflowy",
+      "name": "AppFlowy",
+      "category": "Productivity",
+      "profileUrl": "macos/appflowy.html",
+      "apiUrl": "api/v1/apps/macos/appflowy.json"
+    },
+    {
+      "id": "macos/calibre",
+      "name": "calibre",
+      "category": "Productivity",
+      "profileUrl": "macos/calibre.html",
+      "apiUrl": "api/v1/apps/macos/calibre.json"
+    },
+    {
       "id": "macos/deckcraft",
       "name": "DeckCraft",
       "category": "Productivity",
       "profileUrl": "macos/deckcraft.html",
       "apiUrl": "api/v1/apps/macos/deckcraft.json"
-    },
-    {
-      "id": "macos/maccy",
-      "name": "Maccy",
-      "category": "Productivity",
-      "profileUrl": "macos/maccy.html",
-      "apiUrl": "api/v1/apps/macos/maccy.json"
-    },
-    {
-      "id": "macos/pdfcraft",
-      "name": "PdfCraft",
-      "category": "Productivity",
-      "profileUrl": "macos/pdfcraft.html",
-      "apiUrl": "api/v1/apps/macos/pdfcraft.json"
     }
   ],
   "alsoOn": [

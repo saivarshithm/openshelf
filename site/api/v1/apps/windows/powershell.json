@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/powershell",
   "platform": "windows",
   "icon": "powershell",
@@ -35,13 +35,13 @@
   "apiUrl": "api/v1/apps/windows/powershell.json",
   "repository": {
     "host": "github",
-    "stars": 56547,
-    "forks": 8600,
-    "openIssues": null,
+    "stars": 56553,
+    "forks": 8602,
+    "openIssues": 1776,
     "language": "C#",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2016-01-13T23:41:35Z",
-    "pushed": "2026-12-16T07:32:08Z",
+    "pushed": "2026-12-16T18:26:51Z",
     "topics": [
       "command-line",
       "hacktoberfest",
@@ -57,13 +57,44 @@
   "store": null,
   "release": {
     "currentVersion": "7.7.1",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v7.7.1",
+    "latestName": "v7.7.1 Release of PowerShell",
+    "latestDate": "2026-12-08T19:29:32Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "## [7.7.1]\r\n\r\nBuild and Packaging Improvements\r\n\r\n\r\n\r\n\r\n\r\nUpdate to .NET SDK 11.0.101\r\n\r\n\r\n\r\n\r\nAdd 1ES pipeline entry points (#28566)\r\nUpdate license URL and README for global tool RID packages (#28560)\r\nLocalized file check-in by OneLocBuild Task: Build definition ID 13420: Build ID 2805126 (#28556)\r\nBump the codeql group across 1 directory with 3 updates (#28552)\r\nUse latest compression for macOS pkg (#28546)\r\nA…",
+    "assets": [
+      {
+        "name": "PowerShell-7.7.1-win-arm64.zip",
+        "size": 107954303,
+        "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1-win-arm64.zip"
+      },
+      {
+        "name": "PowerShell-7.7.1-win-fxdependent.zip",
+        "size": 25531372,
+        "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1-win-fxdependent.zip"
+      },
+      {
+        "name": "PowerShell-7.7.1-win-fxdependentWinDesktop.zip",
+        "size": 23809921,
+        "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1-win-fxdependentWinDesktop.zip"
+      },
+      {
+        "name": "PowerShell-7.7.1-win-x64.zip",
+        "size": 115465936,
+        "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1-win-x64.zip"
+      },
+      {
+        "name": "PowerShell-7.7.1-win-x86.zip",
+        "size": 107337540,
+        "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1-win-x86.zip"
+      },
+      {
+        "name": "PowerShell-7.7.1.msixbundle",
+        "size": 369499509,
+        "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1.msixbundle"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -74,12 +105,11 @@
       "previews": [
         200,
         200,
-        200,
         200
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

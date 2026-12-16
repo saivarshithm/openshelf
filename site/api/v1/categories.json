@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "categories": [
     {
       "category": "Communication",
-      "count": 8,
+      "count": 10,
       "platforms": {
         "windows": 4,
-        "macos": 1,
+        "macos": 3,
         "ios": 2,
         "android": 1
       }
     },
     {
       "category": "Design & 3D",
-      "count": 12,
+      "count": 13,
       "platforms": {
         "windows": 7,
-        "macos": 5
+        "macos": 6
       }
     },
     {
       "category": "Development",
-      "count": 19,
+      "count": 32,
       "platforms": {
         "windows": 11,
-        "macos": 6,
+        "macos": 19,
         "ios": 1,
         "android": 1
       }
@@ -42,10 +42,10 @@
     },
     {
       "category": "Files",
-      "count": 7,
+      "count": 9,
       "platforms": {
         "windows": 3,
-        "macos": 1,
+        "macos": 3,
         "ios": 2,
         "android": 1
       }
@@ -60,28 +60,29 @@
     },
     {
       "category": "Graphics",
-      "count": 15,
+      "count": 21,
       "platforms": {
         "windows": 8,
-        "macos": 4,
+        "macos": 10,
         "ios": 1,
         "android": 2
       }
     },
     {
       "category": "Media",
-      "count": 19,
+      "count": 28,
       "platforms": {
         "windows": 12,
-        "macos": 4,
+        "macos": 13,
         "android": 3
       }
     },
     {
       "category": "Networking",
-      "count": 3,
+      "count": 7,
       "platforms": {
-        "windows": 3
+        "windows": 3,
+        "macos": 4
       }
     },
     {
@@ -93,10 +94,10 @@
     },
     {
       "category": "Productivity",
-      "count": 14,
+      "count": 21,
       "platforms": {
         "windows": 9,
-        "macos": 5
+        "macos": 12
       }
     },
     {
@@ -108,10 +109,10 @@
     },
     {
       "category": "Security",
-      "count": 5,
+      "count": 6,
       "platforms": {
         "windows": 1,
-        "macos": 1,
+        "macos": 2,
         "ios": 1,
         "android": 2
       }
@@ -126,10 +127,10 @@
     },
     {
       "category": "Utilities",
-      "count": 11,
+      "count": 24,
       "platforms": {
         "windows": 6,
-        "macos": 4,
+        "macos": 17,
         "android": 1
       }
     }

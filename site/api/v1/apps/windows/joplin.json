@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/joplin",
   "platform": "windows",
   "icon": "joplin",
@@ -34,13 +34,13 @@
   "apiUrl": "api/v1/apps/windows/joplin.json",
   "repository": {
     "host": "github",
-    "stars": 57640,
-    "forks": 6546,
-    "openIssues": null,
+    "stars": 57646,
+    "forks": 6549,
+    "openIssues": 684,
     "language": "TypeScript",
-    "defaultBranch": null,
+    "defaultBranch": "dev",
     "created": "2017-01-16T21:49:41Z",
-    "pushed": "2026-12-15T18:58:07Z",
+    "pushed": "2026-12-16T18:32:31Z",
     "topics": [
       "android",
       "dropbox",
@@ -66,13 +66,29 @@
   "store": null,
   "release": {
     "currentVersion": "3.7.24",
-    "latestTag": null,
+    "latestTag": "v3.7.24",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-11-19T17:20:16Z",
+    "assetCount": 3,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "- Improved: Add a first-class OpenAI provider using the Responses API (#16864) (#16450 by @Rygaa)\r\n- Improved: Create the application authorisation ID in one place (79d954a)\r\n- Improved: Prioritize local changes to sync info over values with unchanged far-future remote timestamps (2624b35 by Henry Heino)\r\n- Improved: Sync/E2EE: Avoid propagating share/publish status until an item has decrypted (b6692eb by Henry He…",
+    "assets": [
+      {
+        "name": "Joplin-3.7.24-arm64.zip",
+        "size": 203584207,
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.zip"
+      },
+      {
+        "name": "Joplin-Setup-3.7.24.exe",
+        "size": 368947560,
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe"
+      },
+      {
+        "name": "JoplinPortable.exe",
+        "size": 368718896,
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/JoplinPortable.exe"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -82,12 +98,11 @@
       "preview": 200,
       "previews": [
         200,
-        200,
         200
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -113,5 +128,12 @@
       "apiUrl": "api/v1/apps/windows/gridcraft.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/joplin.html",
+      "apiUrl": "api/v1/apps/macos/joplin.json"
+    }
+  ]
 }

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/obs",
+  "platform": "macos",
+  "icon": "obs",
+  "name": "OBS Studio",
+  "category": "Media",
+  "description": "Record your screen or stream live with multiple audio and video sources.",
+  "notes": null,
+  "website": "https://obsproject.com/",
+  "source": "https://github.com/obsproject/obs-studio",
+  "download": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple.dmg",
+  "label": "DMG",
+  "version": "33.0.3",
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/obs.png",
+  "logo": {
+    "width": 96,
+    "height": 96,
+    "bytes": 14348,
+    "sha256": "4f5ccfda11695bfe3a45556387406427de5914c1c41378443899362195b1c7d1"
+  },
+  "preview": "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+  "previews": [
+    "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+    "https://obsproject.com/assets/images/features-new/layouts.png"
+  ],
+  "profileUrl": "macos/obs.html",
+  "apiUrl": "api/v1/apps/macos/obs.json",
+  "repository": {
+    "host": "github",
+    "stars": 81058,
+    "forks": 11603,
+    "openIssues": 1221,
+    "language": "C",
+    "defaultBranch": "master",
+    "created": "2013-10-01T02:40:31Z",
+    "pushed": "2026-12-16T18:37:28Z",
+    "topics": [
+      "c",
+      "c-plus-plus",
+      "directshow",
+      "facebook-live",
+      "ffmpeg",
+      "game-capture",
+      "live-streaming",
+      "screen-capture",
+      "twitch-tv",
+      "video-recording",
+      "youtube-live"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "33.0.3",
+    "latestTag": "33.0.3",
+    "latestName": "OBS Studio 33.0.3",
+    "latestDate": "2026-11-22T02:06:35Z",
+    "assetCount": 2,
+    "updateAvailable": false,
+    "notes": "33.0.3 Hotfix Changes\r\n---------------------\r\n\r\n- Fixed a crash on Windows in 33.0.2 with certain older CPUs [R1CH/Warchamp7]\r\n\r\n\r\n33.0.2 Hotfix Changes\r\n---------------------\r\n\r\n* Fixed macOS Screen Capture not working on Intel-based systems [jcm93]\r\n* Fixed Hybrid MP4 not splitting by time [Johnsoac671]\r\n* Fixed frequent audio dropouts on Decklink output [CyBeRoni]\r\n* Fixed a potential crash when right-clicking…",
+    "assets": [
+      {
+        "name": "OBS-Studio-33.0.3-macOS-Apple.dmg",
+        "size": 209590030,
+        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple.dmg"
+      },
+      {
+        "name": "OBS-Studio-33.0.3-macOS-Intel.dmg",
+        "size": 221815078,
+        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Intel.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    },
+    {
+      "id": "macos/background-music",
+      "name": "Background Music",
+      "category": "Media",
+      "profileUrl": "macos/background-music.html",
+      "apiUrl": "api/v1/apps/macos/background-music.json"
+    },
+    {
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/obs.html",
+      "apiUrl": "api/v1/apps/windows/obs.json"
+    }
+  ]
+}

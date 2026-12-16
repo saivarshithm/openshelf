@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/upscayl",
+  "platform": "macos",
+  "icon": "upscayl",
+  "name": "Upscayl",
+  "category": "Graphics",
+  "description": "Upscale and sharpen low-resolution images locally using open-source AI models.",
+  "notes": null,
+  "website": "https://upscayl.org/",
+  "source": "https://github.com/upscayl/upscayl",
+  "download": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg",
+  "label": "DMG",
+  "version": "2.15.0",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/upscayl.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 9618,
+    "sha256": "4abaf72769e3d0c2f6642085f5137c1ac401f9e4defc9a7a8bf288cd502dd6fb"
+  },
+  "preview": "https://upscayl.org/home/desktop-screenshot-2.webp",
+  "previews": [
+    "https://upscayl.org/home/desktop-screenshot-2.webp",
+    "https://upscayl.org/og-image.webp",
+    "https://upscayl.org/home/comparison/image-4.webp",
+    "https://upscayl.org/home/comparison/image-4-upscayl.webp",
+    "https://upscayl.org/home/ring.png"
+  ],
+  "profileUrl": "macos/upscayl.html",
+  "apiUrl": "api/v1/apps/macos/upscayl.json",
+  "repository": {
+    "host": "github",
+    "stars": 54425,
+    "forks": 2912,
+    "openIssues": 65,
+    "language": "TypeScript",
+    "defaultBranch": "main",
+    "created": "2022-07-30T17:19:20Z",
+    "pushed": "2026-12-14T12:52:25Z",
+    "topics": [
+      "ai",
+      "electron",
+      "esrgan",
+      "gigapixel",
+      "gigapixel-images",
+      "image",
+      "image-upscaling",
+      "topaz",
+      "upscale",
+      "upscalerimage",
+      "upscayl"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "2.15.0",
+    "latestTag": "v2.15.0",
+    "latestName": "2.15 New Year Update",
+    "latestDate": "2024-12-25T13:44:34Z",
+    "assetCount": 3,
+    "updateAvailable": false,
+    "notes": "🎉 Upscayl v2.15 New Year Update! 🥳 \r\n      \r\n\r\nI'm a chill kinda guy\r\n\r\n> [!IMPORTANT]\r\n> If you downloaded or updated Upscayl a few hours ago, and the new 'High Fidelity' model is not working, please download v2.15.0 again for your device below. The issue has been fixed and the build has been updated again, sorry for the inconvenience.\r\n\r\n🚨 What's Changed \r\n* A new updated interface for the 500th time! 💅🏻\r\n*…",
+    "assets": [
+      {
+        "name": "upscayl-2.15.0-mac.dmg",
+        "size": 385264901,
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg"
+      },
+      {
+        "name": "upscayl-2.15.0-mac.zip",
+        "size": 376811048,
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.zip"
+      },
+      {
+        "name": "upscayl-2.15.0-win.zip",
+        "size": 304247780,
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-win.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/anicraft",
+      "name": "AniCraft",
+      "category": "Graphics",
+      "profileUrl": "macos/anicraft.html",
+      "apiUrl": "api/v1/apps/macos/anicraft.json"
+    },
+    {
+      "id": "macos/darktable",
+      "name": "darktable",
+      "category": "Graphics",
+      "profileUrl": "macos/darktable.html",
+      "apiUrl": "api/v1/apps/macos/darktable.json"
+    },
+    {
+      "id": "macos/gimp",
+      "name": "GIMP",
+      "category": "Graphics",
+      "profileUrl": "macos/gimp.html",
+      "apiUrl": "api/v1/apps/macos/gimp.json"
+    }
+  ],
+  "alsoOn": []
+}

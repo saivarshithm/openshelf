@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/artcraft-launcher",
   "platform": "macos",
   "icon": "artcraft-launcher",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-macos-universal.dmg",
   "label": "DMG",
   "version": "0.21.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -34,26 +34,57 @@
   "apiUrl": "api/v1/apps/macos/artcraft-launcher.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 6103,
+    "forks": 1657,
+    "openIssues": 1001,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-09T23:21:59Z",
+    "pushed": "2026-12-16T13:54:41Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.21.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.21.0",
+    "latestName": "ArtCraft Launcher v0.21.0",
+    "latestDate": "2026-12-14T20:22:40Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\r\n* fix(native): allow ASSETS.md in macOS and Linux nightly archives by @DreamCatchedStudios in https://github.com/storytold/craft-launcher/pull/1745\r\n* feat(catalog): onboard NoteCraft as a community app by @dylanmtaylor in https://github.com/storytold/craft-launcher/pull/1744\r\n* fix(i18n): update NoteCraft tagline translations to match catalog by @dylanmtaylor in https://github.com/storytold/craft-…",
+    "assets": [
+      {
+        "name": "artcraft-launcher-0.21.0-freebsd-aarch64.pkg",
+        "size": 16676883,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-freebsd-aarch64.pkg"
+      },
+      {
+        "name": "artcraft-launcher-0.21.0-freebsd-x86_64.pkg",
+        "size": 17960951,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-freebsd-x86_64.pkg"
+      },
+      {
+        "name": "artcraft-launcher-0.21.0-macos-aarch64.dmg",
+        "size": 19574253,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-macos-aarch64.dmg"
+      },
+      {
+        "name": "artcraft-launcher-0.21.0-macos-universal.dmg",
+        "size": 39345776,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-macos-universal.dmg"
+      },
+      {
+        "name": "artcraft-launcher-0.21.0-macos-x86_64.dmg",
+        "size": 20926159,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-macos-x86_64.dmg"
+      },
+      {
+        "name": "artcraft-launcher-web-0.21.0.zip",
+        "size": 5721833,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-web-0.21.0.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -72,6 +103,13 @@
   },
   "related": [
     {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
       "id": "macos/alttab",
       "name": "AltTab",
       "category": "Utilities",
@@ -79,18 +117,11 @@
       "apiUrl": "api/v1/apps/macos/alttab.json"
     },
     {
-      "id": "macos/rectangle",
-      "name": "Rectangle",
+      "id": "macos/amethyst",
+      "name": "Amethyst",
       "category": "Utilities",
-      "profileUrl": "macos/rectangle.html",
-      "apiUrl": "api/v1/apps/macos/rectangle.json"
-    },
-    {
-      "id": "macos/stats",
-      "name": "Stats",
-      "category": "Utilities",
-      "profileUrl": "macos/stats.html",
-      "apiUrl": "api/v1/apps/macos/stats.json"
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
     }
   ],
   "alsoOn": [

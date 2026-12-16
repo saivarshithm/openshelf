@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/sequel-ace",
+  "platform": "macos",
+  "icon": "sequel-ace",
+  "name": "Sequel Ace",
+  "category": "Development",
+  "description": "Browse schemas, run queries and manage MySQL and MariaDB databases natively.",
+  "notes": null,
+  "website": "https://sequel-ace.com/",
+  "source": "https://github.com/Sequel-Ace/Sequel-Ace",
+  "download": "https://github.com/Sequel-Ace/Sequel-Ace/releases/download/production/6.1.0-20117/Sequel-Ace-6.1.0.zip",
+  "label": "ZIP",
+  "version": "6.1.0",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/sequel-ace.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 28228,
+    "sha256": "0d41611bce7ac926000b7628ec50175f4708980cac03870aefdf8064e3f67925"
+  },
+  "preview": "https://sequel-ace.com/images/download_on_mas.png",
+  "previews": [
+    "https://sequel-ace.com/images/download_on_mas.png",
+    "https://private-user-images.githubusercontent.com/10710367/556168238-1ed88ef5-c89d-4dca-95d5-0a567aa1409b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc0NDcwMjIsIm5iZiI6MTc5NzQ0NjcyMiwicGF0aCI6Ii8xMDcxMDM2Ny81NTYxNjgyMzgtMWVkODhlZjUtYzg5ZC00ZGNhLTk1ZDUtMGE1NjdhYTE0MDliLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjE2VDE4NDUyMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdlMjFlMDRmYTgyZjJlMmFkODg4YjRlOWMzMTBhNTk1Zjc0YzMzZmZhMjFiOGE1MGRiOTkwZDNhMzJmNDM0ZDUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.KIVOrZcQyP0wuZF1H2BZrFYjm6OYOqIOBwT6FSk7hEQ"
+  ],
+  "profileUrl": "macos/sequel-ace.html",
+  "apiUrl": "api/v1/apps/macos/sequel-ace.json",
+  "repository": {
+    "host": "github",
+    "stars": 7571,
+    "forks": 350,
+    "openIssues": 199,
+    "language": "Objective-C",
+    "defaultBranch": "main",
+    "created": "2020-06-11T13:31:01Z",
+    "pushed": "2026-12-14T02:31:46Z",
+    "topics": [
+      "hacktoberfest",
+      "macos",
+      "mariadb",
+      "mysql",
+      "objective-c",
+      "sequel",
+      "sequelace",
+      "sequelpro"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "6.1.0",
+    "latestTag": "production/6.1.0-20117",
+    "latestName": "6.1.0 (20117)",
+    "latestDate": "2026-10-23T21:51:01Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "App Store Release Notes\r\n\r\n- Add search to the database selector for quickly finding databases\r\n- Improve connection-loss detection and recovery, prevent hangs during connection setup, and fix a crash when closing a lost connection\r\n- Restore Sphinx queries when no database is selected\r\n- Improve macOS Tahoe layouts and connection button alignment\r\n- Fix repeated filter layout updates while tables load\r\n- Show INE…",
+    "assets": [
+      {
+        "name": "Sequel-Ace-6.1.0.zip",
+        "size": 22071704,
+        "url": "https://github.com/Sequel-Ace/Sequel-Ace/releases/download/production/6.1.0-20117/Sequel-Ace-6.1.0.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    },
+    {
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "Development",
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
+    },
+    {
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
+      "category": "Development",
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
+    }
+  ],
+  "alsoOn": []
+}

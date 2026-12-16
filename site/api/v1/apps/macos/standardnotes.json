@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/standardnotes",
+  "platform": "macos",
+  "icon": "standardnotes",
+  "name": "Standard Notes",
+  "category": "Productivity",
+  "description": "Keep an encrypted notebook in sync across your devices.",
+  "notes": null,
+  "website": "https://standardnotes.com/",
+  "source": "https://github.com/standardnotes/app",
+  "download": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.dmg",
+  "label": "DMG",
+  "version": "3.203.0",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/standardnotes.png",
+  "logo": {
+    "width": 75,
+    "height": 75,
+    "bytes": 1677,
+    "sha256": "cfe53ea100dc1e470772c1b322414dcf522e7ed1a6fdc0b292add4d31387f6e7"
+  },
+  "preview": "https://standardnotes.com/static/292c6ba50c69a3ae4f8b1883e7f505f6/1f7f6/vault-wide.jpg",
+  "previews": [
+    "https://standardnotes.com/static/292c6ba50c69a3ae4f8b1883e7f505f6/1f7f6/vault-wide.jpg"
+  ],
+  "profileUrl": "macos/standardnotes.html",
+  "apiUrl": "api/v1/apps/macos/standardnotes.json",
+  "repository": {
+    "host": "github",
+    "stars": 6765,
+    "forks": 578,
+    "openIssues": 101,
+    "language": "TypeScript",
+    "defaultBranch": "main",
+    "created": "2016-12-05T23:31:33Z",
+    "pushed": "2026-12-05T04:16:42Z",
+    "topics": [
+      "encrypted",
+      "evernote",
+      "markdown",
+      "note-taking",
+      "notes",
+      "privacy",
+      "secure",
+      "snippets"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.203.0",
+    "latestTag": "@standardnotes/desktop@3.203.0",
+    "latestName": "Desktop 3.203.0",
+    "latestDate": "2026-11-02T14:54:13Z",
+    "assetCount": 5,
+    "updateAvailable": false,
+    "notes": "Web Changes\r\nFeatures\r\n\r\n*  Introduces localization with support for multiple languages (#3073) (b2f812b)\r\n\r\nDesktop Changes\r\n*  Version bump only for package @standardnotes/desktop",
+    "assets": [
+      {
+        "name": "SHA256SUMS",
+        "size": 1725,
+        "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/SHA256SUMS"
+      },
+      {
+        "name": "standard-notes-3.203.0-mac-arm64.dmg",
+        "size": 160127566,
+        "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.dmg"
+      },
+      {
+        "name": "standard-notes-3.203.0-mac-arm64.zip",
+        "size": 153853306,
+        "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.zip"
+      },
+      {
+        "name": "standard-notes-3.203.0-mac-x64.dmg",
+        "size": 166042550,
+        "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-x64.dmg"
+      },
+      {
+        "name": "standard-notes-3.203.0-mac-x64.zip",
+        "size": 166373293,
+        "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-x64.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/appflowy",
+      "name": "AppFlowy",
+      "category": "Productivity",
+      "profileUrl": "macos/appflowy.html",
+      "apiUrl": "api/v1/apps/macos/appflowy.json"
+    },
+    {
+      "id": "macos/calibre",
+      "name": "calibre",
+      "category": "Productivity",
+      "profileUrl": "macos/calibre.html",
+      "apiUrl": "api/v1/apps/macos/calibre.json"
+    },
+    {
+      "id": "macos/deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/standardnotes.html",
+      "apiUrl": "api/v1/apps/windows/standardnotes.json"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/iina",
   "platform": "macos",
   "icon": "iina",
@@ -34,11 +34,11 @@
   "apiUrl": "api/v1/apps/macos/iina.json",
   "repository": {
     "host": "github",
-    "stars": 47555,
-    "forks": 3030,
-    "openIssues": null,
+    "stars": 47561,
+    "forks": 3032,
+    "openIssues": 2032,
     "language": "Swift",
-    "defaultBranch": null,
+    "defaultBranch": "develop",
     "created": "2016-12-19T07:18:45Z",
     "pushed": "2026-12-15T15:44:38Z",
     "topics": [
@@ -54,13 +54,19 @@
   "store": null,
   "release": {
     "currentVersion": "1.5.2",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v1.5.2",
+    "latestName": "IINA 1.5.2",
+    "latestDate": "2026-11-29T04:58:35Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "IINA 1.5.2 fixes laggy full screen animation and contains an important security fix on a vulnerability in `libjxl` and `libbrotlidec` libraries (CVE-2026-111497).\r\n\r\nNew\r\n- New localization for Cantonese was added #6470.\r\n\r\nBug fixes\r\n- Fixed laggy full screen transition animation #6443, #6622.\r\n- Fixed leading sidebar leaving space for traffic lights in full screen #6430.\r\n- Fixed plugin overlay covering OSC.…",
+    "assets": [
+      {
+        "name": "IINA.v1.5.2.dmg",
+        "size": 112444318,
+        "url": "https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -70,35 +76,34 @@
       "preview": 200,
       "previews": [
         200,
-        200,
         200
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
+    {
+      "id": "macos/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    },
+    {
+      "id": "macos/background-music",
+      "name": "Background Music",
+      "category": "Media",
+      "profileUrl": "macos/background-music.html",
+      "apiUrl": "api/v1/apps/macos/background-music.json"
+    },
     {
       "id": "macos/effectcraft",
       "name": "EffectCraft",
       "category": "Media",
       "profileUrl": "macos/effectcraft.html",
       "apiUrl": "api/v1/apps/macos/effectcraft.json"
-    },
-    {
-      "id": "macos/filmcraft",
-      "name": "FilmCraft",
-      "category": "Media",
-      "profileUrl": "macos/filmcraft.html",
-      "apiUrl": "api/v1/apps/macos/filmcraft.json"
-    },
-    {
-      "id": "macos/soundcraft",
-      "name": "SoundCraft",
-      "category": "Media",
-      "profileUrl": "macos/soundcraft.html",
-      "apiUrl": "api/v1/apps/macos/soundcraft.json"
     }
   ],
   "alsoOn": []

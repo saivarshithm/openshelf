@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/beekeeper-studio",
+  "platform": "macos",
+  "icon": "beekeeper-studio",
+  "name": "Beekeeper Studio",
+  "category": "Development",
+  "description": "Query PostgreSQL, MySQL, SQLite and SQL Server databases in a clean editor.",
+  "notes": null,
+  "website": "https://www.beekeeperstudio.io/",
+  "source": "https://github.com/beekeeper-studio/beekeeper-studio",
+  "download": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64-mac.zip",
+  "label": "ZIP",
+  "version": "6.3.5",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/beekeeper-studio.png",
+  "logo": {
+    "width": 192,
+    "height": 192,
+    "bytes": 7632,
+    "sha256": "6d348fd8629564f2af40154aa9cdeb120000999ca8366906de65c0a67f22463c"
+  },
+  "preview": "https://www.beekeeperstudio.io/assets/img/screenshots/main-dark-4a9d553efc2856d03967ef19a6da61a030bf1b3bba584c4faf720d00262ad5fd1c405821e62dc220cca2579f95d7f56a1048ca02690a52aac44312e44b66b7f8.png",
+  "previews": [
+    "https://www.beekeeperstudio.io/assets/img/screenshots/main-dark-4a9d553efc2856d03967ef19a6da61a030bf1b3bba584c4faf720d00262ad5fd1c405821e62dc220cca2579f95d7f56a1048ca02690a52aac44312e44b66b7f8.png",
+    "https://www.beekeeperstudio.io/assets/43756b70158e-33cf13e6e9de5f658669fd416974a7e296196ee104882b677a3e2e3d48a53acf154788c342e5b4f844cb7063cb0c539a815ba519684b33796624cf1f3245d781.webp",
+    "https://www.beekeeperstudio.io/assets/efd3fe4285fb-932ed2089f08f02e9c613198b26d6a060ef21afd6de1df773039c903951571707fed6d90157cc314cbd941b70632814de8c43545aa89607e588376ca78d68380.webp",
+    "https://www.beekeeperstudio.io/assets/cf0ab999ca1c-c9e3badc57a76c26c9e5cf32707ae241e4bf72daf4e4569358465f3fe570084eb8726b49a77de5dafaab4e5e2ecb5f05580e66f801668027114fc1f6a09d3f37.webp",
+    "https://www.beekeeperstudio.io/assets/686072a8a8b5-29c428a4d39b449c3d7d7db93961e1bf7b5365e686bac95f056968038bf6454a5019f9c5a9f81afed563c72476847105eacc6eec6aecc9935bc72f43689b40b6.webp"
+  ],
+  "profileUrl": "macos/beekeeper-studio.html",
+  "apiUrl": "api/v1/apps/macos/beekeeper-studio.json",
+  "repository": {
+    "host": "github",
+    "stars": 23988,
+    "forks": 1712,
+    "openIssues": 1259,
+    "language": "TypeScript",
+    "defaultBranch": "master",
+    "created": "2019-07-23T18:12:33Z",
+    "pushed": "2026-12-16T06:20:11Z",
+    "topics": [
+      "cockroachdb",
+      "database-client",
+      "database-gui",
+      "database-management",
+      "datagrip-alternative",
+      "dbeaver-alternative",
+      "electron",
+      "firebird",
+      "linux-app",
+      "mac-app",
+      "mariadb",
+      "mssql",
+      "mysql",
+      "postgres",
+      "postgresql",
+      "sql",
+      "sql-editor",
+      "sql-server",
+      "sqlite",
+      "windows-app"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "6.3.5",
+    "latestTag": "v6.3.5",
+    "latestName": null,
+    "latestDate": "2026-12-04T16:56:40Z",
+    "assetCount": 4,
+    "updateAvailable": false,
+    "notes": "A quick fix to fix issues with Windows when SAC is enabled\r\n\r\nWhat's Changed\r\n* fix unsigned native deps by @not-night-but in https://github.com/beekeeper-studio/beekeeper-studio/pull/5188\r\n\r\n\r\n**Full Changelog**: https://github.com/beekeeper-studio/beekeeper-studio/compare/v6.3.4...v6.3.5",
+    "assets": [
+      {
+        "name": "Beekeeper-Studio-6.3.5-arm64-mac.zip",
+        "size": 378600464,
+        "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64-mac.zip"
+      },
+      {
+        "name": "Beekeeper-Studio-6.3.5-arm64.dmg",
+        "size": 378077005,
+        "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64.dmg"
+      },
+      {
+        "name": "Beekeeper-Studio-6.3.5-mac.zip",
+        "size": 384762738,
+        "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-mac.zip"
+      },
+      {
+        "name": "Beekeeper-Studio-6.3.5.dmg",
+        "size": 384206104,
+        "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    },
+    {
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
+      "category": "Development",
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
+    },
+    {
+      "id": "macos/coteditor",
+      "name": "CotEditor",
+      "category": "Development",
+      "profileUrl": "macos/coteditor.html",
+      "apiUrl": "api/v1/apps/macos/coteditor.json"
+    }
+  ],
+  "alsoOn": []
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/openshot",
   "platform": "windows",
   "icon": "openshot",
@@ -34,11 +34,11 @@
   "apiUrl": "api/v1/apps/windows/openshot.json",
   "repository": {
     "host": "github",
-    "stars": 6946,
-    "forks": 877,
-    "openIssues": null,
+    "stars": 6947,
+    "forks": 878,
+    "openIssues": 335,
     "language": "Python",
-    "defaultBranch": null,
+    "defaultBranch": "develop",
     "created": "2015-06-01T08:39:27Z",
     "pushed": "2026-12-12T18:51:17Z",
     "topics": [
@@ -57,13 +57,24 @@
   "store": null,
   "release": {
     "currentVersion": "4.3.0",
-    "latestTag": null,
+    "latestTag": "v4.3.0",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-07T23:07:56Z",
+    "assetCount": 2,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Highlights & Features\r\n\r\n- **Vulkan GPU acceleration** powers preview, compositing, and many effects. Supported hardware can also accelerate decoding and encoding. The GPU Inspector and export summary show where the GPU is used, and OpenShot can fall back to CPU processing when needed.\r\n- **New Distort and Pitch Shift effects** give you an editable mesh with keyframes and motion presets for video, and pitch contro…",
+    "assets": [
+      {
+        "name": "OpenShot-v4.3.0-x86.exe",
+        "size": 245048400,
+        "url": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86.exe"
+      },
+      {
+        "name": "OpenShot-v4.3.0-x86_64.exe",
+        "size": 249810272,
+        "url": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -77,7 +88,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

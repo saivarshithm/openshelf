@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/bitwarden",
   "platform": "windows",
   "icon": "bitwarden",
@@ -39,12 +39,12 @@
   "repository": {
     "host": "github",
     "stars": 14449,
-    "forks": 2328,
-    "openIssues": 1671,
+    "forks": 2327,
+    "openIssues": 1673,
     "language": "TypeScript",
     "defaultBranch": "main",
     "created": "2016-03-09T23:14:01Z",
-    "pushed": "2026-12-16T13:21:37Z",
+    "pushed": "2026-12-16T18:46:36Z",
     "topics": [
       "angular",
       "bitwarden",

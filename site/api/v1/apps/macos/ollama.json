@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/ollama",
   "platform": "macos",
   "icon": "ollama",
@@ -35,26 +35,57 @@
   "apiUrl": "api/v1/apps/macos/ollama.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 190388,
+    "forks": 19644,
+    "openIssues": 5212,
+    "language": "Go",
+    "defaultBranch": "main",
+    "created": "2023-06-26T19:39:32Z",
+    "pushed": "2026-12-16T18:46:25Z",
+    "topics": [
+      "deepseek",
+      "gemma",
+      "glm",
+      "go",
+      "golang",
+      "gpt-oss",
+      "llama",
+      "llm",
+      "llms",
+      "minimax",
+      "mistral",
+      "muse",
+      "ollama",
+      "qwen"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "v0.40.22",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-05T16:41:42Z",
+    "assetCount": 3,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Conversation paging\r\n\r\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.\r\n\r\nPaging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem…",
+    "assets": [
+      {
+        "name": "Ollama-darwin.zip",
+        "size": 236667483,
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/Ollama-darwin.zip"
+      },
+      {
+        "name": "Ollama.dmg",
+        "size": 237473923,
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/Ollama.dmg"
+      },
+      {
+        "name": "sha256sum.txt",
+        "size": 1368,
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/sha256sum.txt"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -74,25 +105,25 @@
   },
   "related": [
     {
-      "id": "macos/coteditor",
-      "name": "CotEditor",
+      "id": "macos/alacritty",
+      "name": "Alacritty",
       "category": "Development",
-      "profileUrl": "macos/coteditor.html",
-      "apiUrl": "api/v1/apps/macos/coteditor.json"
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
     },
     {
-      "id": "macos/craft-anything",
-      "name": "Craft Anything",
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
       "category": "Development",
-      "profileUrl": "macos/craft-anything.html",
-      "apiUrl": "api/v1/apps/macos/craft-anything.json"
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
     },
     {
-      "id": "macos/ghostty",
-      "name": "Ghostty",
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
       "category": "Development",
-      "profileUrl": "macos/ghostty.html",
-      "apiUrl": "api/v1/apps/macos/ghostty.json"
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
     }
   ],
   "alsoOn": [

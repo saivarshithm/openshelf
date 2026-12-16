@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/mpv",
   "platform": "windows",
   "icon": "mpv",
@@ -33,11 +33,11 @@
   "apiUrl": "api/v1/apps/windows/mpv.json",
   "repository": {
     "host": "github",
-    "stars": 38614,
-    "forks": 3751,
-    "openIssues": null,
+    "stars": 38630,
+    "forks": 3755,
+    "openIssues": 1248,
     "language": "C",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2012-10-13T08:08:44Z",
     "pushed": "2026-12-15T19:00:54Z",
     "topics": [
@@ -54,13 +54,44 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "v0.42.0",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-11-05T00:56:42Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "We are excited to announce the release of mpv 0.42.0.\r\n\r\nKey highlights:\r\n\r\n* libcurl based network backend with HTTP/2, HTTP/3 and connection reuse\r\n* DVD-Video, Blu-ray HDMV and BD-J menu navigation\r\n* DVD-Audio playback\r\n* Direct playback of .iso images of DVD-Video, DVD-Audio and Blu-ray discs\r\n* Dolby Vision Profile 7 enhancement layer support in `gpu-next`\r\n* MPEG-TS programs and HLS variants are exposed as…",
+    "assets": [
+      {
+        "name": "libmpv-v0.42.0-aarch64-w64-mingw32-gpl.zip",
+        "size": 47456595,
+        "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/libmpv-v0.42.0-aarch64-w64-mingw32-gpl.zip"
+      },
+      {
+        "name": "libmpv-v0.42.0-aarch64-w64-mingw32-gpl.zip.asc",
+        "size": 228,
+        "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/libmpv-v0.42.0-aarch64-w64-mingw32-gpl.zip.asc"
+      },
+      {
+        "name": "libmpv-v0.42.0-aarch64-w64-mingw32-lgpl.zip",
+        "size": 40252796,
+        "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/libmpv-v0.42.0-aarch64-w64-mingw32-lgpl.zip"
+      },
+      {
+        "name": "libmpv-v0.42.0-aarch64-w64-mingw32-lgpl.zip.asc",
+        "size": 228,
+        "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/libmpv-v0.42.0-aarch64-w64-mingw32-lgpl.zip.asc"
+      },
+      {
+        "name": "libmpv-v0.42.0-x86_64-w64-mingw32-gpl.zip",
+        "size": 65742725,
+        "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/libmpv-v0.42.0-x86_64-w64-mingw32-gpl.zip"
+      },
+      {
+        "name": "libmpv-v0.42.0-x86_64-w64-mingw32-gpl.zip.asc",
+        "size": 228,
+        "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/libmpv-v0.42.0-x86_64-w64-mingw32-gpl.zip.asc"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -73,7 +104,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -99,5 +130,12 @@
       "apiUrl": "api/v1/apps/windows/filmcraft.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/mpv.html",
+      "apiUrl": "api/v1/apps/macos/mpv.json"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/transmission",
   "platform": "windows",
   "icon": "transmission",
@@ -31,11 +31,11 @@
   "apiUrl": "api/v1/apps/windows/transmission.json",
   "repository": {
     "host": "github",
-    "stars": 15563,
-    "forks": 1525,
-    "openIssues": null,
+    "stars": 15569,
+    "forks": 1526,
+    "openIssues": 952,
     "language": "C++",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2015-05-05T23:53:02Z",
     "pushed": "2026-12-08T02:57:35Z",
     "topics": [],
@@ -44,13 +44,39 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "4.1.5",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-08T13:42:58Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Transmission 4.1.5\r\n\r\nThis is Transmission 4.1.5, a security and bugfix release. It fixes several security vulnerabilities, the most serious of which affects 32-bit builds. We are not aware of any of them being exploited, but we recommend that all users upgrade promptly, especially on 32-bit systems such as 32-bit Raspberry Pi OS and some NAS devices and routers. This release also fixes UI freezes in the macOS app…",
+    "assets": [
+      {
+        "name": "Transmission-4.1.5-dsym.zip",
+        "size": 6622995,
+        "url": "https://github.com/transmission/transmission/releases/download/4.1.5/Transmission-4.1.5-dsym.zip"
+      },
+      {
+        "name": "transmission-4.1.5-qt5-x64.msi",
+        "size": 19652608,
+        "url": "https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5-qt5-x64.msi"
+      },
+      {
+        "name": "transmission-4.1.5-qt5-x86.msi",
+        "size": 17444864,
+        "url": "https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5-qt5-x86.msi"
+      },
+      {
+        "name": "transmission-4.1.5-x64.msi",
+        "size": 23457792,
+        "url": "https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5-x64.msi"
+      },
+      {
+        "name": "transmission-4.1.5-x86.msi",
+        "size": 20717568,
+        "url": "https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5-x86.msi"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -59,7 +85,7 @@
       "source": 200
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": [
       "Publisher blocked automated checks (403)"
     ]
@@ -87,5 +113,12 @@
       "apiUrl": "api/v1/apps/windows/7zip.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/transmission.html",
+      "apiUrl": "api/v1/apps/macos/transmission.json"
+    }
+  ]
 }

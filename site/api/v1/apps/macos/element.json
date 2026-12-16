@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/element",
+  "platform": "macos",
+  "icon": "element",
+  "name": "Element",
+  "category": "Communication",
+  "description": "Chat and hold encrypted voice or video calls over Matrix.",
+  "notes": null,
+  "website": "https://element.io/",
+  "source": "https://github.com/element-hq/element-web",
+  "download": "https://element.io/download",
+  "label": "Get app",
+  "version": null,
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/element.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1271,
+    "sha256": "b6a400aa43cce467eed5fba70503bcc2a34f87b918dada5e8c86aea0baedcea8"
+  },
+  "preview": "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/672265b5ef7ae4699700a4f2_app-desktop-crop.webp",
+  "previews": [
+    "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/672265b5ef7ae4699700a4f2_app-desktop-crop.webp",
+    "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/68ee72d6b3f79f8a8bcf1cb7_element-pro-app.png",
+    "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66321434f6d0130675494cd8_mobile-light.webp",
+    "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66603f672a6ab9f22d544152_cyber-essentials-plus.webp",
+    "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66c31f0d655c34817b90a308_ISOMark_27001-2022.png"
+  ],
+  "profileUrl": "macos/element.html",
+  "apiUrl": "api/v1/apps/macos/element.json",
+  "repository": {
+    "host": "github",
+    "stars": 13708,
+    "forks": 2867,
+    "openIssues": 3676,
+    "language": "TypeScript",
+    "defaultBranch": "develop",
+    "created": "2015-07-22T05:32:15Z",
+    "pushed": "2026-12-16T18:48:39Z",
+    "topics": [
+      "hacktoberfest",
+      "matrix"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "v1.12.37",
+    "latestName": null,
+    "latestDate": "2026-12-15T13:33:44Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "🦖 Deprecations\n* Remove MSC4362 (encrypted state events) (#35286). Contributed by @Half-Shot.\n✨ Features\n* Redesign composer link preview (#35696). Contributed by @ZacksBot.\n* Bump element call component to version 0.30.0 (#36129). Contributed by @toger5.\n* Add EXIF sanitiser for WEBP \\& WAV files (#36070). Contributed by @t3chguy.\n* Add guest decoration to restricted guest users (#36069). Contributed by @florian…",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/flectar",
+      "name": "Flectar Mail",
+      "category": "Communication",
+      "profileUrl": "macos/flectar.html",
+      "apiUrl": "api/v1/apps/macos/flectar.json"
+    },
+    {
+      "id": "macos/signal",
+      "name": "Signal Desktop",
+      "category": "Communication",
+      "profileUrl": "macos/signal.html",
+      "apiUrl": "api/v1/apps/macos/signal.json"
+    },
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/element.html",
+      "apiUrl": "api/v1/apps/windows/element.json"
+    }
+  ]
+}

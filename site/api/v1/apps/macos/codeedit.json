@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/codeedit",
+  "platform": "macos",
+  "icon": "codeedit",
+  "name": "CodeEdit",
+  "category": "Development",
+  "description": "Edit code and browse projects in a fast native Swift IDE built for macOS.",
+  "notes": null,
+  "website": "https://www.codeedit.app/",
+  "source": "https://github.com/CodeEditApp/CodeEdit",
+  "download": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.6/CodeEdit.dmg",
+  "label": "DMG",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/codeedit.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 56105,
+    "sha256": "900e90f847de4fea68a42e284d79d8bbdd9f40e6c4728a7807e879371c119331"
+  },
+  "preview": "https://www.codeedit.app/social-preview.jpg",
+  "previews": [
+    "https://www.codeedit.app/social-preview.jpg",
+    "https://private-user-images.githubusercontent.com/806104/277774171-a9379df0-ab26-4ef8-98a9-2e2b4bd8c7b4.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc0NDY5OTYsIm5iZiI6MTc5NzQ0NjY5NiwicGF0aCI6Ii84MDYxMDQvMjc3Nzc0MTcxLWE5Mzc5ZGYwLWFiMjYtNGVmOC05OGE5LTJlMmI0YmQ4YzdiNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIxNlQxODQ0NTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZDE4MzBlOGQ5OTA2YTQ3ZDBhMDk0NDEzZmI0OGQyMmU5OGY2NDY1N2E2YmVkODM2NzRmZWU0ZmNlNmEzODAyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.4uZH35ObPaHP0FLYi_1bKJu6NkXzxVemPgrqr8eo3tk",
+    "https://user-images.githubusercontent.com/806104/194004176-3143d19f-1ad9-449c-bd41-8c4f9998f44b.png",
+    "https://user-images.githubusercontent.com/806104/162766170-60f3b95a-ca30-4015-a3e3-a605df78b98a.png",
+    "https://user-images.githubusercontent.com/806104/162766594-eff7f985-31a9-48c5-9e58-139794fefa10.png"
+  ],
+  "profileUrl": "macos/codeedit.html",
+  "apiUrl": "api/v1/apps/macos/codeedit.json",
+  "repository": {
+    "host": "github",
+    "stars": 23148,
+    "forks": 1196,
+    "openIssues": 214,
+    "language": "Swift",
+    "defaultBranch": "main",
+    "created": "2022-03-10T21:28:14Z",
+    "pushed": "2026-10-17T18:45:36Z",
+    "topics": [
+      "app",
+      "appkit",
+      "apple",
+      "code",
+      "code-edit",
+      "code-editor",
+      "editor",
+      "ide",
+      "ios",
+      "mac",
+      "macos",
+      "open-source",
+      "swift",
+      "swiftui",
+      "xcode"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "v0.3.6",
+    "latestName": null,
+    "latestDate": "2025-08-26T20:35:39Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "Task Output, External File Changes, Invisible Characters\r\n\r\nThis release introduces editor restoration, a new feature that keeps your place across files, tabs, and sessions so you can pick up right where you left off. It also adds a global search shortcut for faster navigation, a major upgrade to task output with a full terminal emulator so you can view and interact with tasks just like a real terminal, and improv…",
+    "assets": [
+      {
+        "name": "CodeEdit.dmg",
+        "size": 35962501,
+        "url": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.6/CodeEdit.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        404,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    },
+    {
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "Development",
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
+    },
+    {
+      "id": "macos/coteditor",
+      "name": "CotEditor",
+      "category": "Development",
+      "profileUrl": "macos/coteditor.html",
+      "apiUrl": "api/v1/apps/macos/coteditor.json"
+    }
+  ],
+  "alsoOn": []
+}

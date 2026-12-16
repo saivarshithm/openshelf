@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/gpodder",
   "platform": "windows",
   "icon": "gpodder",
@@ -36,24 +36,35 @@
     "host": "github",
     "stars": 1459,
     "forks": 225,
-    "openIssues": null,
+    "openIssues": 350,
     "language": "Python",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2011-04-28T20:53:14Z",
-    "pushed": "2026-12-15T08:08:41Z",
+    "pushed": "2026-12-16T08:54:26Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "3.11.5",
-    "latestTag": null,
+    "latestTag": "3.11.5",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2024-12-20T11:38:37Z",
+    "assetCount": 2,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Linux, macOS and Windows are supported.\r\n\r\nThanks to @Piraty, @TheNightRider12, @Vistaus, @auouymous, @ciampix, @elelay, @huftis, @masoudd, @ndias, @sr093906, @tpikonen and @yakushabb for contributing to this release!\r\n\r\nChanges since **3.11.4**:\r\n\r\nNew features\r\n - Add PotPlayer Support For Windows (#1583)\r\n - New subscription statistics extension (#1590)\r\n - Add `path.alternate` setting so users can append to PA…",
+    "assets": [
+      {
+        "name": "windows-gpodder-3.11.5-installer.exe",
+        "size": 35871209,
+        "url": "https://github.com/gpodder/gpodder/releases/download/3.11.5/windows-gpodder-3.11.5-installer.exe"
+      },
+      {
+        "name": "windows-gpodder-3.11.5-portable.exe",
+        "size": 35954673,
+        "url": "https://github.com/gpodder/gpodder/releases/download/3.11.5/windows-gpodder-3.11.5-portable.exe"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -67,7 +78,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

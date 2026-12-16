@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/sumatra",
   "platform": "windows",
   "icon": "sumatra",
@@ -37,11 +37,11 @@
   "apiUrl": "api/v1/apps/windows/sumatra.json",
   "repository": {
     "host": "github",
-    "stars": 18254,
+    "stars": 18255,
     "forks": 2133,
-    "openIssues": null,
+    "openIssues": 47,
     "language": "C",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2012-10-02T06:59:55Z",
     "pushed": "2026-12-14T17:54:04Z",
     "topics": [
@@ -56,12 +56,12 @@
   "store": null,
   "release": {
     "currentVersion": "3.6.1",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
+    "latestTag": "3.6.1rel",
+    "latestName": "3.6.1 release",
+    "latestDate": "2026-04-06T13:47:05Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": null,
+    "notes": "Bugfixes.",
     "assets": []
   },
   "status": {
@@ -79,7 +79,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [

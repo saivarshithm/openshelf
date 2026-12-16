@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/coteditor",
   "platform": "macos",
   "icon": "coteditor",
@@ -38,13 +38,13 @@
   "apiUrl": "api/v1/apps/macos/coteditor.json",
   "repository": {
     "host": "github",
-    "stars": 8791,
+    "stars": 8792,
     "forks": 556,
-    "openIssues": null,
+    "openIssues": 15,
     "language": "Swift",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2013-04-05T14:51:28Z",
-    "pushed": "2026-12-15T14:21:26Z",
+    "pushed": "2026-12-16T12:42:09Z",
     "topics": [
       "cocoa",
       "coteditor",
@@ -65,11 +65,17 @@
     "currentVersion": null,
     "latestTag": "7.2.1",
     "latestName": null,
-    "latestDate": "2026-12-09T16:00:45Z",
-    "assetCount": 0,
+    "latestDate": "2026-12-09T22:40:29Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": "New Features\n- Add the AsciiDoc, WebVTT, and SRT syntaxes.\nImprovements\n- Accept rmate connections on the IPv6 loopback address (::1) in addition to 127.0.0.1.\n- Improve VoiceOver support.\n- Update tree-sitter-scala to 0.26.14.\nFixes\n- Fix an issue in the file browser where the app could crash when a file or folder was added to a subfolder while filtering.\n- Fix an issue where the replacement result in the Find wi…",
-    "assets": []
+    "notes": "system requirements: __macOS 26__ and later\r\n\r\nNew Features\r\n\r\n- Add the AsciiDoc, WebVTT, and SRT syntaxes.\r\n\r\n\r\nImprovements\r\n\r\n- Accept `rmate` connections on the IPv6 loopback address (`::1`) in addition to `127.0.0.1`.\r\n- Improve VoiceOver support.\r\n- Update tree-sitter-scala to 0.26.14.\r\n\r\n\r\nFixes\r\n\r\n- Fix an issue in the file browser where the app could crash when a file or folder was added to a subfolder w…",
+    "assets": [
+      {
+        "name": "CotEditor_7.2.1.dmg",
+        "size": 27994624,
+        "url": "https://github.com/coteditor/CotEditor/releases/download/7.2.1/CotEditor_7.2.1.dmg"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -86,30 +92,30 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
     {
-      "id": "macos/craft-anything",
-      "name": "Craft Anything",
+      "id": "macos/alacritty",
+      "name": "Alacritty",
       "category": "Development",
-      "profileUrl": "macos/craft-anything.html",
-      "apiUrl": "api/v1/apps/macos/craft-anything.json"
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
     },
     {
-      "id": "macos/ghostty",
-      "name": "Ghostty",
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
       "category": "Development",
-      "profileUrl": "macos/ghostty.html",
-      "apiUrl": "api/v1/apps/macos/ghostty.json"
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
     },
     {
-      "id": "macos/jan",
-      "name": "Jan",
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
       "category": "Development",
-      "profileUrl": "macos/jan.html",
-      "apiUrl": "api/v1/apps/macos/jan.json"
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
     }
   ],
   "alsoOn": []

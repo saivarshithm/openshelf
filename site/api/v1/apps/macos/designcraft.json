@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/designcraft",
   "platform": "macos",
   "icon": "designcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
   "label": "DMG",
   "version": "0.22.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,57 @@
   "apiUrl": "api/v1/apps/macos/designcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 5588,
+    "forks": 3738,
+    "openIssues": 1510,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-01T13:13:14Z",
+    "pushed": "2026-12-16T18:03:43Z",
+    "topics": [
+      "art",
+      "layout",
+      "print",
+      "rust"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.22.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.22.0",
+    "latestName": "DesignCraft v0.22.0",
+    "latestDate": "2026-11-28T21:18:29Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\n* revert: restore scheduled release.yml dry-run on main by @dylanmtaylor in https://github.com/storytold/designcraft/pull/3188\n* packaging(linux): support co-installable nightly packages by @dylanmtaylor in https://github.com/storytold/designcraft/pull/3206\n* Use the shared nightly launcher template by @skylartaylor in https://github.com/storytold/designcraft/pull/3246\n* Damage: editing an anchored…",
+    "assets": [
+      {
+        "name": "designcraft-0.22.0-macos-universal.dmg",
+        "size": 277520533,
+        "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg"
+      },
+      {
+        "name": "designcraft-cli-0.22.0-macos-universal.zip",
+        "size": 124500957,
+        "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-cli-0.22.0-macos-universal.zip"
+      },
+      {
+        "name": "designcraft-web-0.22.0.zip",
+        "size": 32451081,
+        "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-web-0.22.0.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5170,
+        "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/SHA256SUMS.txt.asc"
+      }
+    ]
   },
   "status": {
     "http": {

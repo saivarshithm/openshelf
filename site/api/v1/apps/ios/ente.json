@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "ios/ente",
   "platform": "ios",
   "icon": "ente",
@@ -40,14 +40,32 @@
   "apiUrl": "api/v1/apps/ios/ente.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 31111,
+    "forks": 1998,
+    "openIssues": 203,
+    "language": "Dart",
+    "defaultBranch": "main",
+    "created": "2022-11-01T06:10:25Z",
+    "pushed": "2026-12-16T18:43:45Z",
+    "topics": [
+      "2fa",
+      "android",
+      "authy",
+      "e2ee",
+      "encryption",
+      "end-to-end-encryption",
+      "flutter",
+      "golang",
+      "google-photos",
+      "google-photos-alternative",
+      "ios",
+      "opensource",
+      "photos",
+      "privacy",
+      "privacy-tools",
+      "typescript",
+      "zero-knowledge"
+    ],
     "archived": false
   },
   "store": {
@@ -56,18 +74,24 @@
   },
   "release": {
     "currentVersion": null,
-    "latestTag": "1.3.72",
+    "latestTag": "photos-v1.3.72",
     "latestName": null,
-    "latestDate": "2026-12-14T09:02:26Z",
-    "assetCount": 0,
+    "latestDate": "2026-12-14T08:58:41Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": "• Explore your photos on a redesigned map\n• Picture in picture for videos\n• Improved backup status\n• Bug fixes and performance improvements",
-    "assets": []
+    "notes": "- Redesigned the map: jump to a country or city, pull up the photos in view, and go to the nearest photos when there are none.\r\n- Added picture in picture for videos on Android.\r\n- Added picture in picture for videos on iOS.\r\n- Added post-quantum encryption to sharing and other flows.\r\n- Added \"Require approval\" for public album links, so the album owner and admins can review guest uploads before they appear in th…",
+    "assets": [
+      {
+        "name": "SHA256SUMS",
+        "size": 90,
+        "url": "https://github.com/ente/ente/releases/download/photos-v1.3.72/SHA256SUMS"
+      }
+    ]
   },
   "status": {
     "http": {
       "website": 200,
-      "download": 200,
+      "download": 429,
       "source": 200,
       "preview": 200,
       "previews": [
@@ -80,7 +104,9 @@
     },
     "mismatch": false,
     "stale": null,
-    "warnings": []
+    "warnings": [
+      "Download unverified (429)"
+    ]
   },
   "related": [
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/kiwix",
   "platform": "android",
   "icon": "kiwix",
@@ -33,26 +33,59 @@
   "apiUrl": "api/v1/apps/android/kiwix.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 1608,
+    "forks": 589,
+    "openIssues": 157,
+    "language": "Kotlin",
+    "defaultBranch": "main",
+    "created": "2017-01-18T19:48:46Z",
+    "pushed": "2026-12-15T17:04:41Z",
+    "topics": [
+      "android",
+      "kiwix",
+      "kotlin",
+      "offline",
+      "wikipedia",
+      "zim"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "4.0.1",
-    "latestTag": null,
+    "latestTag": "4.0.1",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-11-18T13:41:14Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "* Re-enabled publishing to F-Droid and IzzyOnDroid, which was blocked by the Play Store's In-App Review API dependency. (@MohitMaliFtechiz https://github.com/kiwix/kiwix-android/pull/5294)\r\n* App ignored the previously configured language setting after installing/upgrading to 4.0.0, defaulting to the device's system language instead. (@harshsomankar123-tech https://github.com/kiwix/kiwix-android/pull/5291)\r\n* Scre…",
+    "assets": [
+      {
+        "name": "app-arm64-v8a-standalone.apk",
+        "size": 33112485,
+        "url": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-arm64-v8a-standalone.apk"
+      },
+      {
+        "name": "app-armeabi-v7a-standalone.apk",
+        "size": 29729735,
+        "url": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-armeabi-v7a-standalone.apk"
+      },
+      {
+        "name": "app-universal-standalone.apk",
+        "size": 98735146,
+        "url": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-universal-standalone.apk"
+      },
+      {
+        "name": "app-x86-standalone.apk",
+        "size": 34322843,
+        "url": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-x86-standalone.apk"
+      },
+      {
+        "name": "app-x86_64-standalone.apk",
+        "size": 34164180,
+        "url": "https://github.com/kiwix/kiwix-android/releases/download/4.0.1/app-x86_64-standalone.apk"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -65,7 +98,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [

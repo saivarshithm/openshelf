@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/arke",
   "platform": "windows",
   "icon": "arke",
@@ -37,9 +37,9 @@
   "apiUrl": "api/v1/apps/windows/arke.json",
   "repository": {
     "host": "github",
-    "stars": 15893,
-    "forks": 662,
-    "openIssues": 582,
+    "stars": 16107,
+    "forks": 670,
+    "openIssues": 594,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-11-08T17:57:47Z",

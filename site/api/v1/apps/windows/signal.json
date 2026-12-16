@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/signal",
   "platform": "windows",
   "icon": "signal",
@@ -36,11 +36,11 @@
   "apiUrl": "api/v1/apps/windows/signal.json",
   "repository": {
     "host": "github",
-    "stars": 16797,
+    "stars": 16799,
     "forks": 3210,
-    "openIssues": null,
+    "openIssues": 948,
     "language": "TypeScript",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2014-02-24T19:53:36Z",
     "pushed": "2026-12-10T22:18:37Z",
     "topics": [],
@@ -49,12 +49,12 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "v8.38.0",
     "latestName": null,
-    "latestDate": null,
+    "latestDate": "2026-12-10T22:15:17Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": null,
+    "notes": "- Handful of bug fixes to keep your app running smoothly. More exciting changes on the horizon!",
     "assets": []
   },
   "status": {
@@ -71,7 +71,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -97,5 +97,12 @@
       "apiUrl": "api/v1/apps/windows/thunderbird.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/signal.html",
+      "apiUrl": "api/v1/apps/macos/signal.json"
+    }
+  ]
 }

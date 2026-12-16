@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/handbrake",
   "platform": "windows",
   "icon": "handbrake",
@@ -35,13 +35,13 @@
   "apiUrl": "api/v1/apps/windows/handbrake.json",
   "repository": {
     "host": "github",
-    "stars": 25406,
+    "stars": 25409,
     "forks": 1791,
-    "openIssues": null,
+    "openIssues": 298,
     "language": "C",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2015-08-22T16:32:28Z",
-    "pushed": "2026-12-16T10:47:58Z",
+    "pushed": "2026-12-16T15:21:02Z",
     "topics": [
       "gplv2",
       "multi-platform",
@@ -52,13 +52,44 @@
   "store": null,
   "release": {
     "currentVersion": "1.11.2",
-    "latestTag": null,
+    "latestTag": "1.11.2",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-06-07T19:08:25Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Upgrade Notice\r\n\r\nBefore updating HandBrake, please make sure there are no pending encodes in the queue, and be sure to make a backup of any custom presets and app preferences you have, as they may not be compatible with newer versions.\r\n\r\nWindows users, please make sure to install Microsoft .NET Desktop Runtime version 10.0\r\nDownload available from Microsoft:\r\n- For x64 (AMD or Intel CPUs)\r\n- For Arm64 (Qualcomm…",
+    "assets": [
+      {
+        "name": "HandBrake-1.11.2-arm64-Win_GUI.exe",
+        "size": 18595792,
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.exe"
+      },
+      {
+        "name": "HandBrake-1.11.2-arm64-Win_GUI.exe.sig",
+        "size": 566,
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.exe.sig"
+      },
+      {
+        "name": "HandBrake-1.11.2-arm64-Win_GUI.zip",
+        "size": 27418450,
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.zip"
+      },
+      {
+        "name": "HandBrake-1.11.2-arm64-Win_GUI.zip.sig",
+        "size": 566,
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.zip.sig"
+      },
+      {
+        "name": "HandBrake-1.11.2-x86_64-Win_GUI.exe",
+        "size": 25331264,
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe"
+      },
+      {
+        "name": "HandBrake-1.11.2-x86_64-Win_GUI.exe.sig",
+        "size": 566,
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe.sig"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -73,7 +104,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -99,5 +130,12 @@
       "apiUrl": "api/v1/apps/windows/filmcraft.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/handbrake.html",
+      "apiUrl": "api/v1/apps/macos/handbrake.json"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/ollama",
   "platform": "windows",
   "icon": "ollama",
@@ -35,13 +35,13 @@
   "apiUrl": "api/v1/apps/windows/ollama.json",
   "repository": {
     "host": "github",
-    "stars": 190352,
-    "forks": 19642,
-    "openIssues": 5209,
+    "stars": 190388,
+    "forks": 19644,
+    "openIssues": 5212,
     "language": "Go",
     "defaultBranch": "main",
     "created": "2023-06-26T19:39:32Z",
-    "pushed": "2026-12-16T11:23:09Z",
+    "pushed": "2026-12-16T18:46:25Z",
     "topics": [
       "deepseek",
       "gemma",

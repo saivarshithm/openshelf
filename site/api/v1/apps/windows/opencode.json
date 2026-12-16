@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/opencode",
   "platform": "windows",
   "icon": "opencode",
@@ -35,13 +35,13 @@
   "apiUrl": "api/v1/apps/windows/opencode.json",
   "repository": {
     "host": "github",
-    "stars": 233485,
-    "forks": 32064,
-    "openIssues": 4543,
+    "stars": 233558,
+    "forks": 32084,
+    "openIssues": 4552,
     "language": "Rust",
     "defaultBranch": "dev",
     "created": "2025-04-30T20:08:00Z",
-    "pushed": "2026-12-16T13:25:30Z",
+    "pushed": "2026-12-16T18:47:03Z",
     "topics": [],
     "archived": false
   },

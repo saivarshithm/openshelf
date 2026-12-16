@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/opencode",
   "platform": "macos",
   "icon": "opencode",
@@ -35,26 +35,52 @@
   "apiUrl": "api/v1/apps/macos/opencode.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 233558,
+    "forks": 32085,
+    "openIssues": 4553,
+    "language": "Rust",
+    "defaultBranch": "dev",
+    "created": "2025-04-30T20:08:00Z",
+    "pushed": "2026-12-16T18:49:41Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "2.5.1",
-    "latestTag": null,
+    "latestTag": "v2.5.1",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-09T20:39:51Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Highlights\n- **Faster desktop tab strip**: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. (#69411)\n- **Model picker follows other clients**: The composer's model and agent pickers update when another client changes the session's model or agent. (#69482)\nCore\nImprovements\n- Report Claude Agent plan limits as quota errors with their reset time…",
+    "assets": [
+      {
+        "name": "opencode-desktop-mac-arm64.dmg",
+        "size": 348380860,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-mac-arm64.dmg"
+      },
+      {
+        "name": "opencode-desktop-mac-arm64.zip",
+        "size": 315527741,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-mac-arm64.zip"
+      },
+      {
+        "name": "opencode-desktop-mac-x64.dmg",
+        "size": 357725083,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-mac-x64.dmg"
+      },
+      {
+        "name": "opencode-desktop-mac-x64.zip",
+        "size": 322801592,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-mac-x64.zip"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 2544,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/SHA256SUMS"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -74,25 +100,25 @@
   },
   "related": [
     {
-      "id": "macos/coteditor",
-      "name": "CotEditor",
+      "id": "macos/alacritty",
+      "name": "Alacritty",
       "category": "Development",
-      "profileUrl": "macos/coteditor.html",
-      "apiUrl": "api/v1/apps/macos/coteditor.json"
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
     },
     {
-      "id": "macos/craft-anything",
-      "name": "Craft Anything",
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
       "category": "Development",
-      "profileUrl": "macos/craft-anything.html",
-      "apiUrl": "api/v1/apps/macos/craft-anything.json"
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
     },
     {
-      "id": "macos/ghostty",
-      "name": "Ghostty",
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
       "category": "Development",
-      "profileUrl": "macos/ghostty.html",
-      "apiUrl": "api/v1/apps/macos/ghostty.json"
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
     }
   ],
   "alsoOn": [

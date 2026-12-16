@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/jan",
   "platform": "macos",
   "icon": "jan",
@@ -34,26 +34,46 @@
   "apiUrl": "api/v1/apps/macos/jan.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 46690,
+    "forks": 3358,
+    "openIssues": 632,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2023-08-17T02:17:10Z",
+    "pushed": "2026-11-23T07:01:13Z",
+    "topics": [
+      "chatgpt",
+      "gpt",
+      "llamacpp",
+      "llm",
+      "localai",
+      "open-source",
+      "self-hosted",
+      "tauri"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.8.8",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.8.8",
+    "latestName": "0.8.8",
+    "latestDate": "2026-10-28T03:31:54Z",
+    "assetCount": 2,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Jan v0.8.8: security fixes, llama.cpp 0.7.0, and Trusted Hosts for the local API\nA security update to v0.8.7. We recommend updating. Your data and settings carry over; a few behaviours change, listed under **What you might notice**.\nSecurity\n- **Links in chat open in your browser.** Links in model replies, tool results, model cards and release notes now always open in your system browser, never inside Jan's window…",
+    "assets": [
+      {
+        "name": "jan-mac-universal-0.8.8.zip",
+        "size": 115640203,
+        "url": "https://github.com/janhq/jan/releases/download/v0.8.8/jan-mac-universal-0.8.8.zip"
+      },
+      {
+        "name": "Jan_0.8.8_universal.dmg",
+        "size": 115908917,
+        "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_universal.dmg"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -72,25 +92,25 @@
   },
   "related": [
     {
-      "id": "macos/coteditor",
-      "name": "CotEditor",
+      "id": "macos/alacritty",
+      "name": "Alacritty",
       "category": "Development",
-      "profileUrl": "macos/coteditor.html",
-      "apiUrl": "api/v1/apps/macos/coteditor.json"
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
     },
     {
-      "id": "macos/craft-anything",
-      "name": "Craft Anything",
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
       "category": "Development",
-      "profileUrl": "macos/craft-anything.html",
-      "apiUrl": "api/v1/apps/macos/craft-anything.json"
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
     },
     {
-      "id": "macos/ghostty",
-      "name": "Ghostty",
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
       "category": "Development",
-      "profileUrl": "macos/ghostty.html",
-      "apiUrl": "api/v1/apps/macos/ghostty.json"
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
     }
   ],
   "alsoOn": [

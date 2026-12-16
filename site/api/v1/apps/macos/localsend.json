@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/localsend",
   "platform": "macos",
   "icon": "localsend",
@@ -34,26 +34,37 @@
   "apiUrl": "api/v1/apps/macos/localsend.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 104317,
+    "forks": 6086,
+    "openIssues": 1103,
+    "language": "Dart",
+    "defaultBranch": "main",
+    "created": "2022-12-16T00:46:07Z",
+    "pushed": "2026-12-14T16:11:33Z",
+    "topics": [
+      "dart",
+      "file-sharing",
+      "flutter",
+      "flutter-apps"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "1.19.1",
-    "latestTag": null,
+    "latestTag": "v1.19.1",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-12T13:22:09Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Contains crucial bug fixes and QoL changes for Android TV.\r\n\r\n- feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\r\n- feat(android): draw a focus ring around the focused control on TV (@Tienisto)\r\n- security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\r\n- security: limit the size of JSON request bodies to prevent memory exhaustion (@T…",
+    "assets": [
+      {
+        "name": "LocalSend-1.19.1.dmg",
+        "size": 52946666,
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -72,25 +83,25 @@
   },
   "related": [
     {
-      "id": "macos/alttab",
-      "name": "AltTab",
+      "id": "macos/etcher",
+      "name": "balenaEtcher",
+      "category": "Files",
+      "profileUrl": "macos/etcher.html",
+      "apiUrl": "api/v1/apps/macos/etcher.json"
+    },
+    {
+      "id": "macos/macpacker",
+      "name": "MacPacker",
+      "category": "Files",
+      "profileUrl": "macos/macpacker.html",
+      "apiUrl": "api/v1/apps/macos/macpacker.json"
+    },
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
       "category": "Utilities",
-      "profileUrl": "macos/alttab.html",
-      "apiUrl": "api/v1/apps/macos/alttab.json"
-    },
-    {
-      "id": "macos/anicraft",
-      "name": "AniCraft",
-      "category": "Graphics",
-      "profileUrl": "macos/anicraft.html",
-      "apiUrl": "api/v1/apps/macos/anicraft.json"
-    },
-    {
-      "id": "macos/anki",
-      "name": "Anki",
-      "category": "Education",
-      "profileUrl": "macos/anki.html",
-      "apiUrl": "api/v1/apps/macos/anki.json"
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
     }
   ],
   "alsoOn": [

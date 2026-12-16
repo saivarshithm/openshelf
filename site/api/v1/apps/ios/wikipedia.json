@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "ios/wikipedia",
   "platform": "ios",
   "icon": "wikipedia",
@@ -40,9 +40,9 @@
     "host": "github",
     "stars": 3489,
     "forks": 959,
-    "openIssues": null,
+    "openIssues": 29,
     "language": "Swift",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2013-10-25T14:36:56Z",
     "pushed": "2026-12-15T23:41:41Z",
     "topics": [
@@ -58,12 +58,12 @@
   },
   "release": {
     "currentVersion": null,
-    "latestTag": "2026.12.15",
-    "latestName": null,
-    "latestDate": "2026-12-15T22:32:33Z",
+    "latestTag": "releases/2026.12.15",
+    "latestName": "Release 2026.12.15",
+    "latestDate": "2026-12-15T22:34:20Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": "Beta testing Semantic Search in Arabic, French and Japanese",
+    "notes": "Wikipedia iOS 2026.12.15 (6222)",
     "assets": []
   },
   "status": {
@@ -81,7 +81,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

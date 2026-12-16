@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/handbrake",
+  "platform": "macos",
+  "icon": "handbrake",
+  "name": "HandBrake",
+  "category": "Media",
+  "description": "Convert videos to smaller files and add subtitles.",
+  "notes": null,
+  "website": "https://handbrake.fr/",
+  "source": "https://github.com/HandBrake/HandBrake",
+  "download": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2.dmg",
+  "label": "DMG",
+  "version": "1.11.2",
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/handbrake.png",
+  "logo": {
+    "width": 32,
+    "height": 32,
+    "bytes": 3114,
+    "sha256": "9cdeb3f66e0c0511e9886c9bb2745c37b6262df023005d4771f1eeefa4dd46e5"
+  },
+  "preview": "https://handbrake.fr/img/slides/slide1_mac.png",
+  "previews": [
+    "https://handbrake.fr/img/slides/slide1_mac.png",
+    "https://handbrake.fr/img/slides/slide2_mac.png",
+    "https://handbrake.fr/img/slides/slide3_mac.png"
+  ],
+  "profileUrl": "macos/handbrake.html",
+  "apiUrl": "api/v1/apps/macos/handbrake.json",
+  "repository": {
+    "host": "github",
+    "stars": 25409,
+    "forks": 1791,
+    "openIssues": 298,
+    "language": "C",
+    "defaultBranch": "master",
+    "created": "2015-08-22T16:32:28Z",
+    "pushed": "2026-12-16T15:21:02Z",
+    "topics": [
+      "gplv2",
+      "multi-platform",
+      "video-transcoding"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.11.2",
+    "latestTag": "1.11.2",
+    "latestName": null,
+    "latestDate": "2026-06-07T19:08:25Z",
+    "assetCount": 4,
+    "updateAvailable": false,
+    "notes": "Upgrade Notice\r\n\r\nBefore updating HandBrake, please make sure there are no pending encodes in the queue, and be sure to make a backup of any custom presets and app preferences you have, as they may not be compatible with newer versions.\r\n\r\nWindows users, please make sure to install Microsoft .NET Desktop Runtime version 10.0\r\nDownload available from Microsoft:\r\n- For x64 (AMD or Intel CPUs)\r\n- For Arm64 (Qualcomm…",
+    "assets": [
+      {
+        "name": "HandBrake-1.11.2.dmg",
+        "size": 47978117,
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2.dmg"
+      },
+      {
+        "name": "HandBrake-1.11.2.dmg.sig",
+        "size": 566,
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2.dmg.sig"
+      },
+      {
+        "name": "HandBrakeCLI-1.11.2.dmg",
+        "size": 38186738,
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2.dmg"
+      },
+      {
+        "name": "HandBrakeCLI-1.11.2.dmg.sig",
+        "size": 566,
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2.dmg.sig"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    },
+    {
+      "id": "macos/background-music",
+      "name": "Background Music",
+      "category": "Media",
+      "profileUrl": "macos/background-music.html",
+      "apiUrl": "api/v1/apps/macos/background-music.json"
+    },
+    {
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/handbrake.html",
+      "apiUrl": "api/v1/apps/windows/handbrake.json"
+    }
+  ]
+}

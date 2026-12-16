@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/sqlitebrowser",
+  "platform": "macos",
+  "icon": "sqlitebrowser",
+  "name": "DB Browser for SQLite",
+  "category": "Development",
+  "description": "Inspect tables, edit records and run SQL queries on SQLite database files.",
+  "notes": null,
+  "website": "https://sqlitebrowser.org/",
+  "source": "https://github.com/sqlitebrowser/sqlitebrowser",
+  "download": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-arm64.zip",
+  "label": "ZIP",
+  "version": "3.13.1",
+  "license": "MPL-2.0 / GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/sqlitebrowser.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 14637,
+    "sha256": "ae930f2c612729081a95fb50762f0f9a94222308e13708895ac289337053d339"
+  },
+  "preview": "https://github.com/sqlitebrowser/sqlitebrowser/raw/master/images/sqlitebrowser.png",
+  "previews": [
+    "https://github.com/sqlitebrowser/sqlitebrowser/raw/master/images/sqlitebrowser.png"
+  ],
+  "profileUrl": "macos/sqlitebrowser.html",
+  "apiUrl": "api/v1/apps/macos/sqlitebrowser.json",
+  "repository": {
+    "host": "github",
+    "stars": 24906,
+    "forks": 2440,
+    "openIssues": 789,
+    "language": "C++",
+    "defaultBranch": "master",
+    "created": "2014-05-04T01:54:44Z",
+    "pushed": "2026-12-16T13:28:07Z",
+    "topics": [
+      "c-plus-plus",
+      "cross-platform",
+      "database",
+      "database-browser",
+      "database-gui",
+      "sqlite",
+      "sqlitebrowser"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.13.1",
+    "latestTag": "v3.13.1",
+    "latestName": "DB Browser for SQLite v3.13.1",
+    "latestDate": "2024-10-16T08:42:55Z",
+    "assetCount": 2,
+    "updateAvailable": false,
+    "notes": "> [!NOTE]\r\n> Binaries for Windows on ARM were released on April 3, 2026.\r\n> and this work was successfully completed thanks to the support provided by the **Microsoft App Assure Service team**.\r\n> We would like to take this opportunity to express our gratitude. :)\r\n\r\n> [!NOTE]\r\n> A problem has been reported where the AppImage cannot be run on some previous OS versions,\r\n> leading to the release of version v2 speci…",
+    "assets": [
+      {
+        "name": "DB.Browser.for.SQLite-v3.13.1-arm64.zip",
+        "size": 22816477,
+        "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-arm64.zip"
+      },
+      {
+        "name": "DB.Browser.for.SQLite-v3.13.1.dmg",
+        "size": 45618256,
+        "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    },
+    {
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "Development",
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
+    },
+    {
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
+      "category": "Development",
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
+    }
+  ],
+  "alsoOn": []
+}

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "android",
   "label": "Android",
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "count": 14,
   "categories": [
     {
@@ -81,11 +81,11 @@
       "apiUrl": "api/v1/apps/android/aegis.json",
       "repository": {
         "host": "github",
-        "stars": 13828,
+        "stars": 13831,
         "forks": 646,
-        "openIssues": null,
+        "openIssues": 132,
         "language": "Java",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2016-08-15T19:10:31Z",
         "pushed": "2026-11-27T12:25:54Z",
         "topics": [
@@ -104,10 +104,10 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "v3.4.3",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-09-06T10:31:12Z",
+        "assetCount": 1,
         "updateAvailable": false
       },
       "status": {
@@ -118,12 +118,11 @@
           "preview": 200,
           "previews": [
             200,
-            200,
             200
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -161,11 +160,11 @@
       "apiUrl": "api/v1/apps/android/antennapod.json",
       "repository": {
         "host": "github",
-        "stars": 8463,
-        "forks": 2020,
-        "openIssues": null,
+        "stars": 8464,
+        "forks": 2021,
+        "openIssues": 418,
         "language": "Java",
-        "defaultBranch": null,
+        "defaultBranch": "develop",
         "created": "2012-07-31T10:25:08Z",
         "pushed": "2026-12-14T15:06:28Z",
         "topics": [
@@ -179,9 +178,9 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "3.13.0",
         "latestName": null,
-        "latestDate": null,
+        "latestDate": "2026-11-22T14:12:43Z",
         "assetCount": 0,
         "updateAvailable": false
       },
@@ -197,7 +196,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -239,22 +238,36 @@
       "apiUrl": "api/v1/apps/android/bitwarden.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 14449,
+        "forks": 2327,
+        "openIssues": 1673,
+        "language": "TypeScript",
+        "defaultBranch": "main",
+        "created": "2016-03-09T23:14:01Z",
+        "pushed": "2026-12-16T18:46:36Z",
+        "topics": [
+          "angular",
+          "bitwarden",
+          "browser-extension",
+          "chrome",
+          "cli",
+          "desktop",
+          "electron",
+          "firefox",
+          "javascript",
+          "nodejs",
+          "safari",
+          "typescript",
+          "webextension"
+        ],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
+        "latestTag": "web-v2026.11.4",
+        "latestName": "Web v2026.11.4",
+        "latestDate": "2026-12-15T22:42:00Z",
         "assetCount": 0,
         "updateAvailable": false
       },
@@ -311,24 +324,24 @@
       "apiUrl": "api/v1/apps/android/breezy.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 12369,
+        "forks": 466,
+        "openIssues": 118,
+        "language": "Kotlin",
+        "defaultBranch": "main",
+        "created": "2022-04-16T13:45:06Z",
+        "pushed": "2026-12-16T13:25:52Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "6.2.2",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
-        "updateAvailable": false
+        "latestTag": "v6.2.3",
+        "latestName": "Breezy Weather v6.2.3",
+        "latestDate": "2026-12-16T13:27:25Z",
+        "assetCount": 6,
+        "updateAvailable": true
       },
       "status": {
         "http": {
@@ -384,24 +397,42 @@
       "apiUrl": "api/v1/apps/android/ente.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 31111,
+        "forks": 1998,
+        "openIssues": 203,
+        "language": "Dart",
+        "defaultBranch": "main",
+        "created": "2022-11-01T06:10:25Z",
+        "pushed": "2026-12-16T18:43:45Z",
+        "topics": [
+          "2fa",
+          "android",
+          "authy",
+          "e2ee",
+          "encryption",
+          "end-to-end-encryption",
+          "flutter",
+          "golang",
+          "google-photos",
+          "google-photos-alternative",
+          "ios",
+          "opensource",
+          "photos",
+          "privacy",
+          "privacy-tools",
+          "typescript",
+          "zero-knowledge"
+        ],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "1.3.72",
-        "latestTag": null,
+        "latestTag": "photos-v1.3.72",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
-        "updateAvailable": false
+        "latestDate": "2026-12-14T08:58:41Z",
+        "assetCount": 2,
+        "updateAvailable": true
       },
       "status": {
         "http": {
@@ -458,23 +489,44 @@
       "apiUrl": "api/v1/apps/android/flectar.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 4951,
+        "forks": 336,
+        "openIssues": 150,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-09-03T00:12:32Z",
+        "pushed": "2026-12-16T17:45:08Z",
+        "topics": [
+          "android",
+          "caldav",
+          "calendar",
+          "contacts",
+          "cross-platform",
+          "desktop-app",
+          "email",
+          "email-client",
+          "groupware",
+          "imap",
+          "ios",
+          "jmap",
+          "lightweight",
+          "linux",
+          "macos",
+          "mail-client",
+          "rust",
+          "slint",
+          "smtp",
+          "windows"
+        ],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "0.1.0-beta.1",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.1.0-beta.1",
+        "latestName": "0.1.0-beta.1",
+        "latestDate": "2026-12-03T22:38:06Z",
+        "assetCount": 2,
         "updateAvailable": false
       },
       "status": {
@@ -532,11 +584,11 @@
       "apiUrl": "api/v1/apps/android/fossify.json",
       "repository": {
         "host": "github",
-        "stars": 4028,
-        "forks": 361,
-        "openIssues": null,
+        "stars": 4031,
+        "forks": 362,
+        "openIssues": 360,
         "language": "Kotlin",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2022-06-12T10:39:25Z",
         "pushed": "2026-12-15T00:23:26Z",
         "topics": [
@@ -551,10 +603,10 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "1.14.3",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-11-21T17:10:55Z",
+        "assetCount": 5,
         "updateAvailable": false
       },
       "status": {
@@ -572,7 +624,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -609,23 +661,30 @@
       "apiUrl": "api/v1/apps/android/kiwix.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 1608,
+        "forks": 589,
+        "openIssues": 157,
+        "language": "Kotlin",
+        "defaultBranch": "main",
+        "created": "2017-01-18T19:48:46Z",
+        "pushed": "2026-12-15T17:04:41Z",
+        "topics": [
+          "android",
+          "kiwix",
+          "kotlin",
+          "offline",
+          "wikipedia",
+          "zim"
+        ],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "4.0.1",
-        "latestTag": null,
+        "latestTag": "4.0.1",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-11-18T13:41:14Z",
+        "assetCount": 5,
         "updateAvailable": false
       },
       "status": {
@@ -639,7 +698,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -676,23 +735,28 @@
       "apiUrl": "api/v1/apps/android/localsend.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 104317,
+        "forks": 6086,
+        "openIssues": 1103,
+        "language": "Dart",
+        "defaultBranch": "main",
+        "created": "2022-12-16T00:46:07Z",
+        "pushed": "2026-12-14T16:11:33Z",
+        "topics": [
+          "dart",
+          "file-sharing",
+          "flutter",
+          "flutter-apps"
+        ],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "1.19.1",
-        "latestTag": null,
+        "latestTag": "v1.19.1",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-12T13:22:09Z",
+        "assetCount": 4,
         "updateAvailable": false
       },
       "status": {
@@ -744,13 +808,13 @@
       "apiUrl": "api/v1/apps/android/mochy.json",
       "repository": {
         "host": "github",
-        "stars": 8112,
-        "forks": 286,
-        "openIssues": null,
+        "stars": 8224,
+        "forks": 289,
+        "openIssues": 223,
         "language": "Kotlin",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2026-06-15T12:13:15Z",
-        "pushed": "2026-12-16T05:34:28Z",
+        "pushed": "2026-12-16T17:50:24Z",
         "topics": [
           "music",
           "music-player",
@@ -763,10 +827,10 @@
       "store": null,
       "release": {
         "currentVersion": "10.3.1",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "mochy-10.3.1",
+        "latestName": "Mochy 10.3.1",
+        "latestDate": "2026-12-16T05:34:29Z",
+        "assetCount": 2,
         "updateAvailable": false
       },
       "status": {
@@ -781,7 +845,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -822,13 +886,13 @@
       "apiUrl": "api/v1/apps/android/newpipe.json",
       "repository": {
         "host": "github",
-        "stars": 41458,
-        "forks": 4110,
-        "openIssues": null,
+        "stars": 41461,
+        "forks": 4115,
+        "openIssues": 1445,
         "language": "Java",
-        "defaultBranch": null,
+        "defaultBranch": "dev",
         "created": "2015-09-03T23:39:26Z",
-        "pushed": "2026-12-15T10:43:11Z",
+        "pushed": "2026-12-16T14:40:51Z",
         "topics": [
           "4k",
           "android",
@@ -847,10 +911,10 @@
       "store": null,
       "release": {
         "currentVersion": "0.29.3",
-        "latestTag": null,
+        "latestTag": "v0.29.3",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-11-10T09:52:10Z",
+        "assetCount": 2,
         "updateAvailable": false
       },
       "status": {
@@ -868,7 +932,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -909,23 +973,23 @@
       "apiUrl": "api/v1/apps/android/opencode.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 233558,
+        "forks": 32085,
+        "openIssues": 4553,
+        "language": "Rust",
+        "defaultBranch": "dev",
+        "created": "2025-04-30T20:08:00Z",
+        "pushed": "2026-12-16T18:49:41Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "v2.5.1",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-09T20:39:51Z",
+        "assetCount": 1,
         "updateAvailable": false
       },
       "status": {
@@ -984,13 +1048,13 @@
       "apiUrl": "api/v1/apps/android/opengym.json",
       "repository": {
         "host": "github",
-        "stars": 26808,
-        "forks": 3676,
-        "openIssues": null,
+        "stars": 26843,
+        "forks": 3685,
+        "openIssues": 401,
         "language": "JavaScript",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2026-07-18T20:41:24Z",
-        "pushed": "2026-12-16T04:07:30Z",
+        "pushed": "2026-12-16T17:25:53Z",
         "topics": [
           "apple-watch",
           "bodyweight",
@@ -1018,10 +1082,10 @@
       "store": null,
       "release": {
         "currentVersion": "1.4.7",
-        "latestTag": null,
+        "latestTag": "v1.4.7",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-13T21:27:01Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -1039,7 +1103,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -1080,23 +1144,44 @@
       "apiUrl": "api/v1/apps/android/organicmaps.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 16349,
+        "forks": 1793,
+        "openIssues": 3885,
+        "language": "C++",
+        "defaultBranch": "master",
+        "created": "2020-12-27T19:02:26Z",
+        "pushed": "2026-12-16T17:55:51Z",
+        "topics": [
+          "android",
+          "app",
+          "cpp",
+          "cyclists",
+          "hacktoberfest",
+          "hikers",
+          "ios",
+          "java",
+          "maps",
+          "mobile",
+          "mobile-app",
+          "navigation",
+          "objective-c",
+          "offline",
+          "offline-maps",
+          "openstreetmap",
+          "privacy",
+          "routing",
+          "tourists",
+          "travelers"
+        ],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "2026.12.02-5-android",
-        "latestTag": null,
+        "latestTag": "2026.12.02-5-android",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-02T23:48:55Z",
+        "assetCount": 1,
         "updateAvailable": false
       },
       "status": {

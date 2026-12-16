@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/monitorcontrol",
+  "platform": "macos",
+  "icon": "monitorcontrol",
+  "name": "MonitorControl",
+  "category": "Utilities",
+  "description": "Adjust brightness, contrast and volume on external displays with native keys.",
+  "notes": null,
+  "website": "https://github.com/MonitorControl/MonitorControl",
+  "source": "https://github.com/MonitorControl/MonitorControl",
+  "download": "https://github.com/MonitorControl/MonitorControl/releases/download/v4.4.0/MonitorControl.4.4.0.dmg",
+  "label": "DMG",
+  "version": "4.4.0",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/monitorcontrol.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 15534,
+    "sha256": "985bfdbfd316d515c84ccf2fba18da2f741f9a994b45d3b5cb9d9c2f857b84cd"
+  },
+  "preview": "https://github.com/MonitorControl/MonitorControl/raw/main/.github/screenshot.png",
+  "previews": [
+    "https://github.com/MonitorControl/MonitorControl/raw/main/.github/screenshot.png",
+    "https://github.com/MonitorControl/MonitorControl/raw/main/.github/pref_1.png",
+    "https://github.com/MonitorControl/MonitorControl/raw/main/.github/pref_2.png",
+    "https://github.com/MonitorControl/MonitorControl/raw/main/.github/pref_3.png",
+    "https://github.com/MonitorControl/MonitorControl/raw/main/.github/pref_4.png"
+  ],
+  "profileUrl": "macos/monitorcontrol.html",
+  "apiUrl": "api/v1/apps/macos/monitorcontrol.json",
+  "repository": {
+    "host": "github",
+    "stars": 35042,
+    "forks": 1058,
+    "openIssues": 43,
+    "language": "Swift",
+    "defaultBranch": "main",
+    "created": "2017-09-16T21:13:40Z",
+    "pushed": "2026-10-14T15:14:19Z",
+    "topics": [
+      "apple",
+      "brightness",
+      "control",
+      "ddc",
+      "display",
+      "external-monitor",
+      "gamma",
+      "keyboard",
+      "m1",
+      "macos",
+      "macos-app",
+      "menubar",
+      "osx",
+      "shade",
+      "silicon",
+      "swift",
+      "volume",
+      "xcode"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "4.4.0",
+    "latestTag": "v4.4.0",
+    "latestName": "MonitorControl v4.4.0",
+    "latestDate": "2026-09-15T09:41:29Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "This is a maintenance update addressing compatibility issues with macOS 27 Golden Gate and macOS 26 Tahoe, helping keep our beloved MonitorControl going in its original glory.\r\n\r\nIt is for those who have grown attached to MonitorControl just the way it is, and still prefer its simple, familiar way of doing things over some of the fancier alternatives out there.\r\n\r\nWhat's Changed\r\n\r\n- Restored the traditional OSD f…",
+    "assets": [
+      {
+        "name": "MonitorControl.4.4.0.dmg",
+        "size": 20391423,
+        "url": "https://github.com/MonitorControl/MonitorControl/releases/download/v4.4.0/MonitorControl.4.4.0.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    }
+  ],
+  "alsoOn": []
+}

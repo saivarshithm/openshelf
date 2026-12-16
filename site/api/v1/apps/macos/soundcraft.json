@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/soundcraft",
   "platform": "macos",
   "icon": "soundcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg",
   "label": "DMG",
   "version": "0.21.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,52 @@
   "apiUrl": "api/v1/apps/macos/soundcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 4810,
+    "forks": 2759,
+    "openIssues": 1147,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-07T08:31:31Z",
+    "pushed": "2026-12-16T18:07:54Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.21.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.21.0",
+    "latestName": "SoundCraft v0.21.0",
+    "latestDate": "2026-11-29T07:39:09Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Highlights\n- More reliable MIDI playback, including held notes after seeking and note releases at clip boundaries.\n- Bus-send pan and mute automation, working default send preferences, and clearer playback-device status.\n- Improved audio callback handling, with underrun and late-callback tracking and meters that return to silence when playback stops.\n- macOS signing entitlements for third-party plugin loading in b…",
+    "assets": [
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5123,
+        "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/SHA256SUMS.txt.asc"
+      },
+      {
+        "name": "soundcraft-0.21.0-macos-universal.dmg",
+        "size": 46520375,
+        "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg"
+      },
+      {
+        "name": "soundcraft-cli-0.21.0-macos-universal.zip",
+        "size": 9862432,
+        "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-cli-0.21.0-macos-universal.zip"
+      },
+      {
+        "name": "soundcraft-web-0.21.0.zip",
+        "size": 11978345,
+        "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-web-0.21.0.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -76,25 +102,25 @@
   },
   "related": [
     {
+      "id": "macos/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    },
+    {
+      "id": "macos/background-music",
+      "name": "Background Music",
+      "category": "Media",
+      "profileUrl": "macos/background-music.html",
+      "apiUrl": "api/v1/apps/macos/background-music.json"
+    },
+    {
       "id": "macos/effectcraft",
       "name": "EffectCraft",
       "category": "Media",
       "profileUrl": "macos/effectcraft.html",
       "apiUrl": "api/v1/apps/macos/effectcraft.json"
-    },
-    {
-      "id": "macos/filmcraft",
-      "name": "FilmCraft",
-      "category": "Media",
-      "profileUrl": "macos/filmcraft.html",
-      "apiUrl": "api/v1/apps/macos/filmcraft.json"
-    },
-    {
-      "id": "macos/iina",
-      "name": "IINA",
-      "category": "Media",
-      "profileUrl": "macos/iina.html",
-      "apiUrl": "api/v1/apps/macos/iina.json"
     }
   ],
   "alsoOn": [

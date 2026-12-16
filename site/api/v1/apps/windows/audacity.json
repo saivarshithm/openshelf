@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/audacity",
   "platform": "windows",
   "icon": "audacity",
@@ -36,13 +36,13 @@
   "apiUrl": "api/v1/apps/windows/audacity.json",
   "repository": {
     "host": "github",
-    "stars": 19352,
+    "stars": 19353,
     "forks": 2786,
-    "openIssues": null,
+    "openIssues": 2016,
     "language": "C++",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2015-03-26T10:46:17Z",
-    "pushed": "2026-12-16T09:33:51Z",
+    "pushed": "2026-12-16T13:50:40Z",
     "topics": [
       "audio",
       "cross-platform",
@@ -57,13 +57,29 @@
   "store": null,
   "release": {
     "currentVersion": "4.0.2",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "Audacity-4.0.2",
+    "latestName": "Audacity 4.0.2",
+    "latestDate": "2026-11-02T10:01:34Z",
+    "assetCount": 3,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "While we work hard to add new features and bring back missing ones in the upcoming 4.1, this patch release fixes many crashes and project corruption issues.\r\n\r\n- #12544 Fixed project corruption when loading projects that contain empty clips.\r\n- #12123 Fixed duplicate .aup4 extensions and errors when replacing projects during Save As.\r\n- #12436 Fixed project corruption when copying between projects.\r\n- #12436 Fixed…",
+    "assets": [
+      {
+        "name": "audacity-win-4.0.2-arm64.msi",
+        "size": 38240256,
+        "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.msi"
+      },
+      {
+        "name": "audacity-win-4.0.2-x86_64.msi",
+        "size": 49823744,
+        "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi"
+      },
+      {
+        "name": "CHECKSUMS.txt",
+        "size": 1632,
+        "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/CHECKSUMS.txt"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -75,12 +91,11 @@
         200,
         200,
         200,
-        200,
         200
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -106,5 +121,12 @@
       "apiUrl": "api/v1/apps/windows/gpodder.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    }
+  ]
 }

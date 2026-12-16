@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/cadcraft",
   "platform": "macos",
   "icon": "cadcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-macos-universal.dmg",
   "label": "DMG",
   "version": "0.21.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -35,26 +35,52 @@
   "apiUrl": "api/v1/apps/macos/cadcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 9067,
+    "forks": 3712,
+    "openIssues": 1478,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-07T05:22:31Z",
+    "pushed": "2026-12-16T13:49:12Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.21.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.21.0",
+    "latestName": "CADCraft v0.21.0",
+    "latestDate": "2026-11-28T21:31:59Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\n* fix(fonts): one retained-point allowance per MTEXT layout and per stroke line by @dylanmtaylor in https://github.com/storytold/cadcraft/pull/3070\n* fix(engine): an atomic replacement keeps the old file's group, or drops the group bits by @dylanmtaylor in https://github.com/storytold/cadcraft/pull/2743\n* fix: bound or confine seven name, path and file inputs by @dylanmtaylor in https://github.com/s…",
+    "assets": [
+      {
+        "name": "cadcraft-0.21.0-macos-universal.dmg",
+        "size": 109605795,
+        "url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-macos-universal.dmg"
+      },
+      {
+        "name": "cadcraft-cli-0.21.0-macos-universal.zip",
+        "size": 71861325,
+        "url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-cli-0.21.0-macos-universal.zip"
+      },
+      {
+        "name": "cadcraft-web-0.21.0.zip",
+        "size": 17897992,
+        "url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-web-0.21.0.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5029,
+        "url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/SHA256SUMS.txt.asc"
+      }
+    ]
   },
   "status": {
     "http": {

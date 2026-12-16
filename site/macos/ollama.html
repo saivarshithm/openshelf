@@ -58,23 +58,23 @@
     <section class="overview"><span class="logoFrame profileLogo"><img src="../icons/ollama.png" alt=""></span><div><div class="category">macOS / Development</div>
       <div class="tagRow"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
       <h1>Ollama</h1><p>Download and run open-weight language models locally on macOS.</p>
-      <div class="buttons"><a class="primary" href="https://ollama.com/download/Ollama.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download DMG</a>
+      <div class="buttons"><a class="primary" href="https://ollama.com/download/Ollama.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download DMG (226 MB)</a>
       <a class="outline" href="https://github.com/ollama/ollama"><svg aria-hidden="true"><use href="#code"/></svg>Source</a><a class="outline" href="https://ollama.com/">Website <svg aria-hidden="true"><use href="#external"/></svg></a></div>
       </div></section>
     <div class="infoGrid"><div class="mainInfo">
-      <dl class="stats"><div><dt>License</dt><dd>MIT</dd></div></dl>
+      <dl class="stats"><div><dt>Stars</dt><dd>190,388</dd></div><div><dt>Forks</dt><dd>19,644</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Last push</dt><dd>2026-12-16</dd></div><div><dt>Language</dt><dd>Go</dd></div><div><dt>Issues + PRs</dt><dd>5,212</dd></div></dl>
       <div class="repoCheck" data-repo="ollama/ollama" hidden><a href="https://github.com/ollama/ollama">GitHub stats</a><span></span><button type="button" hidden>Retry</button></div>
-      <section class="projectActivity"><h2>Project activity</h2><p><strong>Activity unknown</strong> · GitHub as of 2026-12-16</p>
-    <p>Release date unavailable · <a href="https://github.com/ollama/ollama/releases">Release history ↗</a></p>
+      <section class="projectActivity"><h2>Project activity</h2><p><strong>Activity within 90 days</strong> · GitHub as of 2026-12-16</p>
+    <p>Latest release v0.40.22 · 2026-12-05 · <a href="https://github.com/ollama/ollama/releases">Release history ↗</a></p>
     <figure class="historyPlot">
-    <figcaption>GitHub stars <strong>+8 net</strong></figcaption>
-    <svg viewBox="0 0 600 108" preserveAspectRatio="none" role="img" aria-label="190,375 to 190,383 GitHub stars">
+    <figcaption>GitHub stars <strong>+13 net</strong></figcaption>
+    <svg viewBox="0 0 600 108" preserveAspectRatio="none" role="img" aria-label="190,375 to 190,388 GitHub stars">
       <path d="M0 12H600 M0 54H600 M0 96H600" stroke="var(--line)" stroke-dasharray="3 6"/>
-      <polyline vector-effect="non-scaling-stroke" points="4.00,96.00 596.00,12.00"/>
+      <polyline vector-effect="non-scaling-stroke" points="4.00,96.00 245.79,44.31 347.70,44.31 434.44,37.85 456.61,37.85 596.00,12.00"/>
     </svg>
-    <div class="plotEnds"><span><b>190,375</b>2026-12-16 16:59</span><span><b>190,383</b>2026-12-16 17:44</span></div>
-    <details><summary>2 observations · UTC</summary>
-      <ol><li>2026-12-16 16:59<b>190,375</b></li><li>2026-12-16 17:44<b>190,383</b></li></ol>
+    <div class="plotEnds"><span><b>190,375</b>2026-12-16 16:59</span><span><b>190,388</b>2026-12-16 18:48</span></div>
+    <details><summary>6 observations · UTC</summary>
+      <ol><li>2026-12-16 16:59<b>190,375</b></li><li>2026-12-16 17:44<b>190,383</b></li><li>2026-12-16 18:03<b>190,383</b></li><li>2026-12-16 18:19<b>190,384</b></li><li>2026-12-16 18:23<b>190,384</b></li><li>2026-12-16 18:48<b>190,388</b></li></ol>
     </details>
   </figure>
   </section>
@@ -87,19 +87,23 @@
         <div class="galThumbs" role="group" aria-label="Choose screenshot"><button type="button" class="galThumb" data-src="https://ollama.com/public/home/ready-for-work.png" data-index="0" aria-pressed="true" aria-label="Show screenshot 1 of 3"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://ollama.com/public/home/ready-for-work.png" alt=""></button><button type="button" class="galThumb" data-src="https://ollama.com/public/home/usecase-assistants.png" data-index="1" aria-pressed="false" aria-label="Show screenshot 2 of 3"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://ollama.com/public/home/usecase-assistants.png" alt=""></button><button type="button" class="galThumb" data-src="https://ollama.com/public/og.png" data-index="2" aria-pressed="false" aria-label="Show screenshot 3 of 3"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://ollama.com/public/og.png" alt=""></button></div>
         <figcaption class="galMeta"><span class="galHost">Source: ollama.com</span><span class="galCount" aria-live="polite">1 / 3</span><a class="galOpen" href="https://ollama.com/public/home/ready-for-work.png" target="_blank" rel="noopener noreferrer">Open full size <svg aria-hidden="true"><use href="#external"/></svg></a></figcaption>
       </figure>
+      <h2>What’s new <span class="relBadge">v0.40.22</span></h2><p class="releaseNotes">Conversation paging
 
+Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.
+
+Paging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem…</p>
       <h2>Installation</h2><p>DMG for macOS. Check the supported architecture and file signature on the publisher’s site before installation.</p>
 
       <p><a href="../terms.html#distribution">Download policies</a></p>
 
-
+      <details class="assetsBox"><summary>All release files &amp; checksums (3)</summary><ul class="assetList"><li><a href="https://github.com/ollama/ollama/releases/download/v0.40.22/Ollama-darwin.zip" rel="noopener noreferrer">Ollama-darwin.zip</a><span>226 MB</span></li><li><a href="https://github.com/ollama/ollama/releases/download/v0.40.22/Ollama.dmg" rel="noopener noreferrer">Ollama.dmg</a><span>226 MB</span></li><li><a href="https://github.com/ollama/ollama/releases/download/v0.40.22/sha256sum.txt" rel="noopener noreferrer">sha256sum.txt</a><span>1 KB</span></li></ul></details>
     </div>
     <aside><h2>Information</h2>
-      <dl><div><dt>Platform</dt><dd>macOS</dd></div><div><dt>Category</dt><dd>Development</dd></div><div><dt>Download</dt><dd>DMG</dd></div><div><dt>Data as of</dt><dd>2026-12-16</dd></div>
+      <dl><div><dt>Platform</dt><dd>macOS</dd></div><div><dt>Category</dt><dd>Development</dd></div><div><dt>Download</dt><dd>DMG</dd></div><div><dt>Latest release</dt><dd>v0.40.22</dd></div><div><dt>Branch</dt><dd>main</dd></div><div><dt>Created</dt><dd>2023-06-26</dd></div><div><dt>Data as of</dt><dd>2026-12-16</dd></div>
       <div><dt>Repository</dt><dd><a href="https://github.com/ollama/ollama">ollama/ollama</a></dd></div>
       </dl>
       <h2>Also on</h2><p class="alsoOn"><a href="../windows/ollama.html">Windows</a></p>
-
+      <h2>Topics</h2><div class="topicRow"><a class="topicChip" href="index.html#q=deepseek">deepseek</a><a class="topicChip" href="index.html#q=gemma">gemma</a><a class="topicChip" href="index.html#q=glm">glm</a><a class="topicChip" href="index.html#q=go">go</a><a class="topicChip" href="index.html#q=golang">golang</a><a class="topicChip" href="index.html#q=gpt-oss">gpt-oss</a><a class="topicChip" href="index.html#q=llama">llama</a><a class="topicChip" href="index.html#q=llm">llm</a></div>
     </aside></div>
     <div class="strip">More for macOS</div><div class="related"><a href="coteditor.html"><span class="logoFrame relatedLogo"><img width="36" height="36" alt="" src="../icons/coteditor.png"></span><span>CotEditor</span> <svg aria-hidden="true"><use href="#external"/></svg></a><a href="opencode.html"><span class="logoFrame relatedLogo"><img width="36" height="36" alt="" src="../icons/opencode.png"></span><span>OpenCode</span> <svg aria-hidden="true"><use href="#external"/></svg></a><a href="ghostty.html"><span class="logoFrame relatedLogo"><img width="36" height="36" alt="" src="../icons/ghostty.png"></span><span>Ghostty</span> <svg aria-hidden="true"><use href="#external"/></svg></a></div>
   </div></main>

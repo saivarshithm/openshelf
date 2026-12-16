@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "ios/localsend",
   "platform": "ios",
   "icon": "localsend",
@@ -39,14 +39,19 @@
   "apiUrl": "api/v1/apps/ios/localsend.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 104317,
+    "forks": 6086,
+    "openIssues": 1103,
+    "language": "Dart",
+    "defaultBranch": "main",
+    "created": "2022-12-16T00:46:07Z",
+    "pushed": "2026-12-14T16:11:33Z",
+    "topics": [
+      "dart",
+      "file-sharing",
+      "flutter",
+      "flutter-apps"
+    ],
     "archived": false
   },
   "store": {
@@ -55,18 +60,18 @@
   },
   "release": {
     "currentVersion": null,
-    "latestTag": "1.19.1",
+    "latestTag": "v1.19.1",
     "latestName": null,
-    "latestDate": "2026-12-12T03:44:07Z",
+    "latestDate": "2026-12-12T13:22:09Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": "Hashtag codes, connection diagnostics, lower memory use during transfers, and security and stability fixes",
+    "notes": "Contains crucial bug fixes and QoL changes for Android TV.\r\n\r\n- feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\r\n- feat(android): draw a focus ring around the focused control on TV (@Tienisto)\r\n- security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\r\n- security: limit the size of JSON request bodies to prevent memory exhaustion (@T…",
     "assets": []
   },
   "status": {
     "http": {
       "website": 200,
-      "download": 200,
+      "download": 429,
       "source": 200,
       "preview": 200,
       "previews": [
@@ -75,7 +80,9 @@
     },
     "mismatch": false,
     "stale": null,
-    "warnings": []
+    "warnings": [
+      "Download unverified (429)"
+    ]
   },
   "related": [
     {

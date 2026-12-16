@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/flameshot",
+  "platform": "macos",
+  "icon": "flameshot",
+  "name": "Flameshot",
+  "category": "Utilities",
+  "description": "Capture screenshots and annotate them with arrows, text and blur.",
+  "notes": null,
+  "website": "https://flameshot.org/",
+  "source": "https://github.com/flameshot-org/flameshot",
+  "download": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-arm64.dmg",
+  "label": "DMG",
+  "version": "15.0.0",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/flameshot.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1702,
+    "sha256": "218c4194e86402aaa356f44a31f3583bf7d34d921a95ad6d8743353ae7958ec8"
+  },
+  "preview": "https://flameshot.org/img/in-app-screenshot-editing.jpg",
+  "previews": [
+    "https://flameshot.org/img/in-app-screenshot-editing.jpg",
+    "https://flameshot.org/img/flameshot-hero.jpg",
+    "https://flameshot.org/img/customizable-appearance.jpg",
+    "https://flameshot.org/img/simple-and-easy-to-use.jpg",
+    "https://flameshot.org/img/cli.jpg"
+  ],
+  "profileUrl": "macos/flameshot.html",
+  "apiUrl": "api/v1/apps/macos/flameshot.json",
+  "repository": {
+    "host": "github",
+    "stars": 31921,
+    "forks": 2179,
+    "openIssues": 771,
+    "language": "C++",
+    "defaultBranch": "master",
+    "created": "2017-05-10T19:44:51Z",
+    "pushed": "2026-12-16T11:32:40Z",
+    "topics": [
+      "capture",
+      "cross-platform",
+      "free-software",
+      "gnu-linux",
+      "gui",
+      "hacktoberfest",
+      "image-editing",
+      "qt",
+      "screenshot"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "15.0.0",
+    "latestTag": "v15.0.0",
+    "latestName": null,
+    "latestDate": "2026-11-07T16:42:38Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "What's Changed\r\nNew Features\r\n* Let the GUI colors be choosen via hex values by @IndolikarQuantifier in https://github.com/flameshot-org/flameshot/pull/4738\r\n* Add arrow style selector by @serebryakov02 in https://github.com/flameshot-org/flameshot/pull/4769\r\n* Increment/decrement circle counter on mouse wheel by @milnadar in https://github.com/flameshot-org/flameshot/pull/4698\r\n* Add keyboard controls to monitor…",
+    "assets": [
+      {
+        "name": "Flameshot-15.0.0-macos-arm64.dmg",
+        "size": 38997972,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-arm64.dmg"
+      },
+      {
+        "name": "Flameshot-15.0.0-macos-intel.dmg",
+        "size": 43497495,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-intel.dmg"
+      },
+      {
+        "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-fedora-43-x86_64.zip",
+        "size": 829991,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-fedora-43-x86_64.zip"
+      },
+      {
+        "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-fedora-44-x86_64.zip",
+        "size": 836056,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-fedora-44-x86_64.zip"
+      },
+      {
+        "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-flatpak-x86_64.zip",
+        "size": 1626723,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-flatpak-x86_64.zip"
+      },
+      {
+        "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-snap-x86_64.zip",
+        "size": 40969669,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-snap-x86_64.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/flameshot.html",
+      "apiUrl": "api/v1/apps/windows/flameshot.json"
+    }
+  ]
+}

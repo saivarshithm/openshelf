@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/ice",
+  "platform": "macos",
+  "icon": "ice",
+  "name": "Ice",
+  "category": "Utilities",
+  "description": "Hide, search and organize crowded macOS menu bar items cleanly.",
+  "notes": null,
+  "website": "https://icemenubar.app/",
+  "source": "https://github.com/jordanbaird/Ice",
+  "download": "https://github.com/jordanbaird/Ice/releases/download/0.11.12/Ice.zip",
+  "label": "ZIP",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/ice.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 14208,
+    "sha256": "572afa892261650712bb77e7e6430592cbae49d5524f8b9c9d92e2ea9a0a325f"
+  },
+  "preview": "https://icemenubar.app/gallery/Ice%20Cube.png?ts=1737648866",
+  "previews": [
+    "https://icemenubar.app/gallery/Ice%20Cube.png?ts=1737648866",
+    "https://icemenubar.app/gallery_gen/f90734b4b6fa729a803d1274df1f9446_350x350_fit.png?ts=1737648866",
+    "https://icemenubar.app/gallery/ice-bar.png?ts=1737648866",
+    "https://icemenubar.app/gallery/menu-bar-layout.png?ts=1737648866",
+    "https://icemenubar.app/gallery_gen/9cbecc66aaa1868a8402127a38355784_fit.png?ts=1737648866"
+  ],
+  "profileUrl": "macos/ice.html",
+  "apiUrl": "api/v1/apps/macos/ice.json",
+  "repository": {
+    "host": "github",
+    "stars": 30236,
+    "forks": 1086,
+    "openIssues": 457,
+    "language": "Swift",
+    "defaultBranch": "main",
+    "created": "2023-08-04T22:51:56Z",
+    "pushed": "2026-10-06T20:43:59Z",
+    "topics": [
+      "macos",
+      "macos-app",
+      "menu-bar",
+      "menubar",
+      "menubar-app",
+      "status-bar",
+      "statusbar",
+      "swift",
+      "swiftui",
+      "utility"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "0.11.12",
+    "latestName": "Ice 0.11.12",
+    "latestDate": "2024-10-29T19:29:03Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "What's New\r\n* Ice can now work in a limited mode without screen recording permissions.\r\n\r\nBug Fixes\r\n* Fixes a bug where Ice would think a modifier key was pressed and mistakenly prevent some users from moving items.\r\n\r\nNew Contributors\r\n* @michyprima made their first contribution in https://github.com/jordanbaird/Ice/pull/412\r\n\r\n**Full Changelog**: https://github.com/jordanbaird/Ice/compare/0.11.11...0.11.12",
+    "assets": [
+      {
+        "name": "Ice.zip",
+        "size": 3497507,
+        "url": "https://github.com/jordanbaird/Ice/releases/download/0.11.12/Ice.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    }
+  ],
+  "alsoOn": []
+}

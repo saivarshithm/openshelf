@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/thunderbird",
   "platform": "windows",
   "icon": "thunderbird",
@@ -64,7 +64,6 @@
       "source": 200,
       "preview": 200,
       "previews": [
-        200,
         200,
         200,
         200,

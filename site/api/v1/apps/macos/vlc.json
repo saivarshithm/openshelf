@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/vlc",
+  "platform": "macos",
+  "icon": "vlc",
+  "name": "VLC media player",
+  "category": "Media",
+  "description": "Play videos, music and DVDs without hunting for extra codecs.",
+  "notes": null,
+  "website": "https://www.videolan.org/vlc/",
+  "source": "https://github.com/videolan/vlc",
+  "download": "https://www.videolan.org/vlc/download-macosx.html",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/vlc.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 3537,
+    "sha256": "24e829d7fd98b0a6f2a44a3e08bcf2c0c3f44b81fa536309025cd660415fbb78"
+  },
+  "preview": "https://images.videolan.org/vlc/screenshots/3.0.0/3.0.17-windows11-fitted.jpg",
+  "previews": [
+    "https://images.videolan.org/vlc/screenshots/3.0.0/3.0.17-windows11-fitted.jpg",
+    "https://images.videolan.org/vlc/screenshots/android/playback-medium.jpg",
+    "https://images.videolan.org/images/screenshots/skins.png",
+    "https://images.videolan.org/vlc/screenshots/1.0.0/tm_VLC_Gnome.jpg",
+    "https://images.videolan.org/vlc/screenshots/1.0.0/tm_vlc_101_w7_2.jpg"
+  ],
+  "profileUrl": "macos/vlc.html",
+  "apiUrl": "api/v1/apps/macos/vlc.json",
+  "repository": {
+    "host": "github",
+    "stars": 20854,
+    "forks": 6523,
+    "openIssues": 2,
+    "language": "C",
+    "defaultBranch": "master",
+    "created": "2012-01-29T19:30:36Z",
+    "pushed": "2026-12-16T18:19:54Z",
+    "topics": [
+      "c",
+      "framework",
+      "gplv2",
+      "lgpl",
+      "multimedia",
+      "open-source",
+      "vlc"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    },
+    {
+      "id": "macos/background-music",
+      "name": "Background Music",
+      "category": "Media",
+      "profileUrl": "macos/background-music.html",
+      "apiUrl": "api/v1/apps/macos/background-music.json"
+    },
+    {
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/vlc.html",
+      "apiUrl": "api/v1/apps/windows/vlc.json"
+    }
+  ]
+}

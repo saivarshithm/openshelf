@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/amethyst",
+  "platform": "macos",
+  "icon": "amethyst",
+  "name": "Amethyst",
+  "category": "Utilities",
+  "description": "Tile and cycle windows automatically across macOS spaces using keyboard shortcuts.",
+  "notes": null,
+  "website": "https://ianyh.com/amethyst/",
+  "source": "https://github.com/ianyh/Amethyst",
+  "download": "https://github.com/ianyh/Amethyst/releases/download/v0.25.1/Amethyst.zip",
+  "label": "ZIP",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/amethyst.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 12482,
+    "sha256": "678ac174c9ce8867413f08fb69960e9cb200420f2d1fb066e818f963f762f002"
+  },
+  "preview": "https://ianyh.com/amethyst/images/windows.png",
+  "previews": [
+    "https://ianyh.com/amethyst/images/windows.png",
+    "https://raw.githubusercontent.com/ianyh/Amethyst/v0.24.3/docs/images/accessibility-permission.png",
+    "https://raw.githubusercontent.com/ianyh/Amethyst/v0.24.3/docs/images/auto-rearranage.png",
+    "https://raw.githubusercontent.com/ianyh/Amethyst/HEAD/docs/images/accessibility-permission.png",
+    "https://raw.githubusercontent.com/ianyh/Amethyst/HEAD/docs/images/auto-rearranage.png"
+  ],
+  "profileUrl": "macos/amethyst.html",
+  "apiUrl": "api/v1/apps/macos/amethyst.json",
+  "repository": {
+    "host": "github",
+    "stars": 16365,
+    "forks": 552,
+    "openIssues": 280,
+    "language": "Swift",
+    "defaultBranch": "development",
+    "created": "2013-05-17T04:15:55Z",
+    "pushed": "2026-11-22T01:24:28Z",
+    "topics": [
+      "mac",
+      "macos",
+      "window-manager",
+      "xmonad"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "v0.25.1",
+    "latestName": "Amethyst 0.25.1",
+    "latestDate": "2026-11-21T21:36:24Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "What's New\r\n* Fix an issue with setting keyboard shortcuts in preferences on macOS 27. Thanks, @djp3!\r\n* Fix an issue with bsp tree integrity. Thanks, @djp3!\r\n* Fix a few other smaller issues. Thanks, @djp3 and @monsterlag!\r\n\r\nWhat's Changed\r\n* Keep the BSP tree whole when removing a window by @djp3 in https://github.com/ianyh/Amethyst/pull/1890\r\n* Cap the Wide layout's main pane count at the number of windows by…",
+    "assets": [
+      {
+        "name": "Amethyst.zip",
+        "size": 7597173,
+        "url": "https://github.com/ianyh/Amethyst/releases/download/v0.25.1/Amethyst.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/artcraft-launcher",
+      "name": "ArtCraft Launcher",
+      "category": "Utilities",
+      "profileUrl": "macos/artcraft-launcher.html",
+      "apiUrl": "api/v1/apps/macos/artcraft-launcher.json"
+    }
+  ],
+  "alsoOn": []
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "ios/opengym",
   "platform": "ios",
   "icon": "opengym",
@@ -38,13 +38,13 @@
   "apiUrl": "api/v1/apps/ios/opengym.json",
   "repository": {
     "host": "github",
-    "stars": 26808,
-    "forks": 3676,
-    "openIssues": null,
+    "stars": 26843,
+    "forks": 3685,
+    "openIssues": 401,
     "language": "JavaScript",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2026-07-18T20:41:24Z",
-    "pushed": "2026-12-16T04:07:30Z",
+    "pushed": "2026-12-16T17:25:53Z",
     "topics": [
       "apple-watch",
       "bodyweight",
@@ -75,13 +75,19 @@
   },
   "release": {
     "currentVersion": null,
-    "latestTag": "1.4.7",
+    "latestTag": "v1.4.7",
     "latestName": null,
-    "latestDate": "2026-12-14T20:41:14Z",
-    "assetCount": 0,
+    "latestDate": "2026-12-13T21:27:01Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": "• Training max plans like 5/3/1: a top set, back-off sets and sets to failure, all worked out for you.\n• Workout went off script? At the end, tick what to keep and your routine catches up.\n• One date, several routines. Legs in the morning, a run at night, both on the plan.\n• The new All sets share picture puts every set of your workout on one long image.\n• Forgot to log a workout? Tap any past day and add it there…",
-    "assets": []
+    "notes": "openGym 1.4.7\nThe programmes one. openGym now runs training max plans like 5/3/1 for you, lets your routine catch up with what you actually did, and puts a whole workout on one share picture. Plus three new languages and a long list of fixes for the watches, sync and self-hosting.\nHighlights\n- **Training max plans.** 5/3/1 and accumulation / intensification per exercise: a top set, % back-off sets and sets to fail…",
+    "assets": [
+      {
+        "name": "SHA256SUMS",
+        "size": 545,
+        "url": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/SHA256SUMS"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -98,7 +104,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

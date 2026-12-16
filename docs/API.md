@@ -52,18 +52,25 @@ The service loads the generated catalog and rankings once at startup. Restart it
 ```sh
 curl "http://127.0.0.1:3000/health"
 curl "http://127.0.0.1:3000/v1/apps?platform=windows&q=obs&limit=5"
+curl "http://127.0.0.1:3000/v1/apps?platform=macos&sort=stars&direct=true&limit=10"
 curl "http://127.0.0.1:3000/v1/apps/windows/obs"
+curl "http://127.0.0.1:3000/v1/categories?platform=macos"
+curl "http://127.0.0.1:3000/v1/updates?platform=macos"
+curl "http://127.0.0.1:3000/v1/activity?platform=macos&limit=10"
 curl "http://127.0.0.1:3000/v1/trending?platform=android&category=Media&offset=0&limit=10"
 ```
 
-List endpoints return `schemaVersion`, `total`, `limit`, `offset` and `items`. Catalog results include `checkedAt`. Rankings include the observation window, metric and source. Each item is a platform listing, so filter by platform when displaying a single chart.
+List endpoints return `schemaVersion`, `total`, `limit`, `offset` and `items`. Catalog results include `checkedAt`. Rankings include the observation window, metric and source. Each item is a platform listing, so filter by platform when displaying a single chart. `/v1/apps/{platform}/{icon}` serves the full per-app profile (including `related`, `alsoOn`, `release.notes`, and `release.assets` when generated), falling back to the catalog summary.
 
 - `platform` accepts windows, macos, ios or android.
 - `category` matches an exact category, ignoring ASCII case. Use URL encoding for spaces and ampersands.
-- `q` searches name and category, and description for catalog entries. Maximum 160 UTF-8 bytes after normalization.
+- `q` searches whitespace-separated terms across name, category, description, license, label, platform, tags, language and topics. Maximum 160 UTF-8 bytes after normalization.
+- `sort` accepts `az`, `za` or `stars` on `/v1/apps` (and additionally `gain` on `/v1/trending`).
+- `tag` filters by tag label ignoring ASCII case (e.g. `open-source`, `free`, `paid`).
+- `direct` accepts `true` or `false` to filter direct package installers vs store or download-page links.
 - `limit` defaults to 20 and accepts 1 through 100. `offset` defaults to zero and accepts up to 1,000,000.
 
-Invalid filters return HTTP 400. Missing profiles return 404. An empty search returns 200 with an empty items array. The service binds to loopback, has no write routes and needs no GitHub credentials. For public service hosting, configure TLS, request limits and access controls at a reverse proxy.
+`/v1/categories`, `/v1/updates` and `/v1/activity` mirror the corresponding static v1 feeds and accept an optional `platform` filter (`limit` and `offset` also apply to `/v1/activity`). Invalid filters return HTTP 400. Missing profiles return 404. An empty search returns 200 with an empty items array. The service binds to loopback, has no write routes and needs no GitHub credentials. For public service hosting, configure TLS, request limits and access controls at a reverse proxy.
 
 ## Adding an app
 

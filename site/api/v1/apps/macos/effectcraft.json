@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/effectcraft",
   "platform": "macos",
   "icon": "effectcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg",
   "label": "DMG",
   "version": "0.26.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,58 @@
   "apiUrl": "api/v1/apps/macos/effectcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 9900,
+    "forks": 4866,
+    "openIssues": 1646,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-01T14:24:46Z",
+    "pushed": "2026-12-16T18:49:48Z",
+    "topics": [
+      "art",
+      "compositing",
+      "compositing-software",
+      "motion-graphics",
+      "rust"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.26.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.26.0",
+    "latestName": "EffectCraft v0.26.0",
+    "latestDate": "2026-11-29T09:09:26Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Highlights\n- More reliable shutdown, GPU recovery, and export cleanup, including fixes for crashes while preview frames are rendering.\n- Smoother long-GOP playback by retaining shared video decoders across frames already in flight.\n- Better preservation of layer property targets and frozen Object Matte data when duplicating or importing projects.\n- Lower memory use for CLI footage caching and scaled text rendering…",
+    "assets": [
+      {
+        "name": "effectcraft-0.26.0-macos-universal.dmg",
+        "size": 102578691,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg"
+      },
+      {
+        "name": "effectcraft-cli-0.26.0-macos-universal.zip",
+        "size": 97277056,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-cli-0.26.0-macos-universal.zip"
+      },
+      {
+        "name": "effectcraft-web-0.26.0.zip",
+        "size": 28492575,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-web-0.26.0.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5170,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/SHA256SUMS.txt.asc"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -76,25 +108,25 @@
   },
   "related": [
     {
+      "id": "macos/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    },
+    {
+      "id": "macos/background-music",
+      "name": "Background Music",
+      "category": "Media",
+      "profileUrl": "macos/background-music.html",
+      "apiUrl": "api/v1/apps/macos/background-music.json"
+    },
+    {
       "id": "macos/filmcraft",
       "name": "FilmCraft",
       "category": "Media",
       "profileUrl": "macos/filmcraft.html",
       "apiUrl": "api/v1/apps/macos/filmcraft.json"
-    },
-    {
-      "id": "macos/iina",
-      "name": "IINA",
-      "category": "Media",
-      "profileUrl": "macos/iina.html",
-      "apiUrl": "api/v1/apps/macos/iina.json"
-    },
-    {
-      "id": "macos/soundcraft",
-      "name": "SoundCraft",
-      "category": "Media",
-      "profileUrl": "macos/soundcraft.html",
-      "apiUrl": "api/v1/apps/macos/soundcraft.json"
     }
   ],
   "alsoOn": [

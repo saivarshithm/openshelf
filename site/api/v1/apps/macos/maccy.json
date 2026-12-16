@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/maccy",
   "platform": "macos",
   "icon": "maccy",
@@ -33,11 +33,11 @@
   "apiUrl": "api/v1/apps/macos/maccy.json",
   "repository": {
     "host": "github",
-    "stars": 22712,
-    "forks": 1349,
-    "openIssues": null,
+    "stars": 22714,
+    "forks": 1350,
+    "openIssues": 259,
     "language": "Swift",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2018-01-31T05:01:53Z",
     "pushed": "2026-12-06T15:50:16Z",
     "topics": [
@@ -50,13 +50,19 @@
   "store": null,
   "release": {
     "currentVersion": "2.8.0",
-    "latestTag": null,
+    "latestTag": "2.8.0",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-10-26T15:19:27Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "- Added VoiceOver accessibility (#1448).\r\n- Added drag and drop reordering of pinned items.\r\n- Added editing of pinned items inside the preview. The Pins settings pane is removed.\r\n- Added support for special symbols as pin keys (`[];'./-=\\`).\r\n- Added image size to the image preview (#1589).\r\n- Added support for ignoring apps outside /Applications (#1540).\r\n- Improved OCR accuracy with automatic language detectio…",
+    "assets": [
+      {
+        "name": "Maccy.app.zip",
+        "size": 5288775,
+        "url": "https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -69,30 +75,30 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
+    {
+      "id": "macos/appflowy",
+      "name": "AppFlowy",
+      "category": "Productivity",
+      "profileUrl": "macos/appflowy.html",
+      "apiUrl": "api/v1/apps/macos/appflowy.json"
+    },
+    {
+      "id": "macos/calibre",
+      "name": "calibre",
+      "category": "Productivity",
+      "profileUrl": "macos/calibre.html",
+      "apiUrl": "api/v1/apps/macos/calibre.json"
+    },
     {
       "id": "macos/deckcraft",
       "name": "DeckCraft",
       "category": "Productivity",
       "profileUrl": "macos/deckcraft.html",
       "apiUrl": "api/v1/apps/macos/deckcraft.json"
-    },
-    {
-      "id": "macos/gridcraft",
-      "name": "GridCraft",
-      "category": "Productivity",
-      "profileUrl": "macos/gridcraft.html",
-      "apiUrl": "api/v1/apps/macos/gridcraft.json"
-    },
-    {
-      "id": "macos/pdfcraft",
-      "name": "PdfCraft",
-      "category": "Productivity",
-      "profileUrl": "macos/pdfcraft.html",
-      "apiUrl": "api/v1/apps/macos/pdfcraft.json"
     }
   ],
   "alsoOn": []

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/hammerspoon",
+  "platform": "macos",
+  "icon": "hammerspoon",
+  "name": "Hammerspoon",
+  "category": "Utilities",
+  "description": "Automate macOS windows, hotkeys and system events using Lua scripts.",
+  "notes": null,
+  "website": "https://www.hammerspoon.org/",
+  "source": "https://github.com/Hammerspoon/hammerspoon",
+  "download": "https://github.com/Hammerspoon/hammerspoon/releases/download/1.1.1/Hammerspoon-1.1.1.zip",
+  "label": "ZIP",
+  "version": "1.1.1",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/hammerspoon.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 20233,
+    "sha256": "b8b9b27199fe97d4135fb717b91eef3966f5d5d026899ea9e8ea6c02f618e3f0"
+  },
+  "preview": "https://www.hammerspoon.org/images/hammerspoon.png",
+  "previews": [
+    "https://www.hammerspoon.org/images/hammerspoon.png"
+  ],
+  "profileUrl": "macos/hammerspoon.html",
+  "apiUrl": "api/v1/apps/macos/hammerspoon.json",
+  "repository": {
+    "host": "github",
+    "stars": 16567,
+    "forks": 743,
+    "openIssues": 711,
+    "language": "Objective-C",
+    "defaultBranch": "master",
+    "created": "2014-10-08T19:24:44Z",
+    "pushed": "2026-11-22T21:43:13Z",
+    "topics": [
+      "automation",
+      "hammerspoon",
+      "irc",
+      "lua",
+      "macos",
+      "mjolnir",
+      "objective-c",
+      "osx"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.1.1",
+    "latestTag": "1.1.1",
+    "latestName": null,
+    "latestDate": "2026-02-26T10:52:34Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "---\nlayout: post\ntitle: 1.1.1\npermalink: /releasenotes/1.1.1.html\n---\nMinimum macOS version: 13.0\nFixed\n- Download archive of Hammerspoon should no longer contain spurious resource forks that can confuse macOS Gatekeeper",
+    "assets": [
+      {
+        "name": "Hammerspoon-1.1.1.zip",
+        "size": 9704557,
+        "url": "https://github.com/Hammerspoon/hammerspoon/releases/download/1.1.1/Hammerspoon-1.1.1.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    }
+  ],
+  "alsoOn": []
+}

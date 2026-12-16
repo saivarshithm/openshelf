@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/ghostty",
   "platform": "macos",
   "icon": "ghostty",
@@ -33,13 +33,13 @@
   "apiUrl": "api/v1/apps/macos/ghostty.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 65221,
+    "forks": 4075,
+    "openIssues": 286,
+    "language": "Zig",
+    "defaultBranch": "main",
+    "created": "2022-03-29T17:38:26Z",
+    "pushed": "2026-12-16T17:10:07Z",
     "topics": [],
     "archived": false
   },
@@ -70,25 +70,25 @@
   },
   "related": [
     {
-      "id": "macos/coteditor",
-      "name": "CotEditor",
+      "id": "macos/alacritty",
+      "name": "Alacritty",
       "category": "Development",
-      "profileUrl": "macos/coteditor.html",
-      "apiUrl": "api/v1/apps/macos/coteditor.json"
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
     },
     {
-      "id": "macos/craft-anything",
-      "name": "Craft Anything",
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
       "category": "Development",
-      "profileUrl": "macos/craft-anything.html",
-      "apiUrl": "api/v1/apps/macos/craft-anything.json"
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
     },
     {
-      "id": "macos/jan",
-      "name": "Jan",
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
       "category": "Development",
-      "profileUrl": "macos/jan.html",
-      "apiUrl": "api/v1/apps/macos/jan.json"
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
     }
   ],
   "alsoOn": []

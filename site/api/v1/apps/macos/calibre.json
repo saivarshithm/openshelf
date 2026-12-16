@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/calibre",
+  "platform": "macos",
+  "icon": "calibre",
+  "name": "calibre",
+  "category": "Productivity",
+  "description": "Organize an ebook collection, convert formats and send books to a reader.",
+  "notes": null,
+  "website": "https://calibre-ebook.com/",
+  "source": "https://github.com/kovidgoyal/calibre",
+  "download": "https://calibre-ebook.com/download_osx",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/calibre.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 2629,
+    "sha256": "5fc00233213a2a2a4037c3da6fe521c7b360bbd6c9b7e9700f67a9c891ff4f65"
+  },
+  "preview": "https://manual.calibre-ebook.com/_images/search.png",
+  "previews": [
+    "https://manual.calibre-ebook.com/_images/search.png",
+    "https://raw.githubusercontent.com/kovidgoyal/calibre/master/resources/images/lt.png"
+  ],
+  "profileUrl": "macos/calibre.html",
+  "apiUrl": "api/v1/apps/macos/calibre.json",
+  "repository": {
+    "host": "github",
+    "stars": 26764,
+    "forks": 2804,
+    "openIssues": 6,
+    "language": "Python",
+    "defaultBranch": "master",
+    "created": "2013-05-28T10:03:23Z",
+    "pushed": "2026-12-16T14:14:24Z",
+    "topics": [
+      "calibre",
+      "ebook",
+      "ebook-formats",
+      "ebook-manager",
+      "ebook-reader",
+      "ebooks",
+      "epub",
+      "epub-generation",
+      "kindle",
+      "python"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "v9.20.0",
+    "latestName": "version 9.20.0",
+    "latestDate": "2026-12-04T03:56:44Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "Release version 9.20.0",
+    "assets": [
+      {
+        "name": "calibre-9.20.0.dmg",
+        "size": 414933747,
+        "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-9.20.0.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/appflowy",
+      "name": "AppFlowy",
+      "category": "Productivity",
+      "profileUrl": "macos/appflowy.html",
+      "apiUrl": "api/v1/apps/macos/appflowy.json"
+    },
+    {
+      "id": "macos/deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json"
+    },
+    {
+      "id": "macos/gridcraft",
+      "name": "GridCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/gridcraft.html",
+      "apiUrl": "api/v1/apps/macos/gridcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/calibre.html",
+      "apiUrl": "api/v1/apps/windows/calibre.json"
+    }
+  ]
+}

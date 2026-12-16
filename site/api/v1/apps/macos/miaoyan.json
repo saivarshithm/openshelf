@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/miaoyan",
+  "platform": "macos",
+  "icon": "miaoyan",
+  "name": "MiaoYan",
+  "category": "Productivity",
+  "description": "Write Markdown notes stored as local files with split preview and presentation mode.",
+  "notes": null,
+  "website": "https://miaoyan.app/",
+  "source": "https://github.com/tw93/MiaoYan",
+  "download": "https://github.com/tw93/MiaoYan/releases/download/V4.14.0/MiaoYan.dmg",
+  "label": "DMG",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/miaoyan.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 11349,
+    "sha256": "149978dd8ea5a02b2cbb545fc57c57f1d272ec66289c02b3a3517b86ad9a76e3"
+  },
+  "preview": "https://miaoyan.app/assets/shots/en-preview-1400.webp",
+  "previews": [
+    "https://miaoyan.app/assets/shots/en-preview-1400.webp",
+    "https://miaoyan.app/assets/shots/og-en.jpg",
+    "https://miaoyan.app/assets/shots/en-edit-1400.webp",
+    "https://miaoyan.app/assets/shots/en-split-1400.webp",
+    "https://miaoyan.app/assets/shots/en-dark-1400.webp"
+  ],
+  "profileUrl": "macos/miaoyan.html",
+  "apiUrl": "api/v1/apps/macos/miaoyan.json",
+  "repository": {
+    "host": "github",
+    "stars": 8893,
+    "forks": 533,
+    "openIssues": 1,
+    "language": "Swift",
+    "defaultBranch": "main",
+    "created": "2020-04-06T10:12:33Z",
+    "pushed": "2026-12-15T12:38:01Z",
+    "topics": [
+      "editor",
+      "ios",
+      "ipad",
+      "latex",
+      "local-first",
+      "macos",
+      "markdown",
+      "markdown-editor",
+      "mermaid",
+      "notes-app",
+      "obsidian-alternative",
+      "swift",
+      "typora-alternative"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "V4.14.0",
+    "latestName": "V4.14.0 Zinogre 🐺",
+    "latestDate": "2026-12-07T14:42:44Z",
+    "assetCount": 2,
+    "updateAvailable": false,
+    "notes": "MiaoYan V4.14.0 Zinogre 🐺\n  A native Markdown editor for engineers.\nChangelog\n  \n    Mac: Press Space on any Markdown file in Finder to preview it in MiaoYan's warm paper or charcoal dark layout, with syntax-highlighted code blocks, task checkboxes, tables, highlight marks, and quiet pills for local images\n    Mac: Switch back from any opened external folder or single file to your default library with ⌘⇧W without…",
+    "assets": [
+      {
+        "name": "MiaoYan.dmg",
+        "size": 14606065,
+        "url": "https://github.com/tw93/MiaoYan/releases/download/V4.14.0/MiaoYan.dmg"
+      },
+      {
+        "name": "MiaoYan_V4.14.0.zip",
+        "size": 15091258,
+        "url": "https://github.com/tw93/MiaoYan/releases/download/V4.14.0/MiaoYan_V4.14.0.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/appflowy",
+      "name": "AppFlowy",
+      "category": "Productivity",
+      "profileUrl": "macos/appflowy.html",
+      "apiUrl": "api/v1/apps/macos/appflowy.json"
+    },
+    {
+      "id": "macos/calibre",
+      "name": "calibre",
+      "category": "Productivity",
+      "profileUrl": "macos/calibre.html",
+      "apiUrl": "api/v1/apps/macos/calibre.json"
+    },
+    {
+      "id": "macos/deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json"
+    }
+  ],
+  "alsoOn": []
+}

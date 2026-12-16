@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/antennapod",
   "platform": "android",
   "icon": "antennapod",
@@ -34,11 +34,11 @@
   "apiUrl": "api/v1/apps/android/antennapod.json",
   "repository": {
     "host": "github",
-    "stars": 8463,
-    "forks": 2020,
-    "openIssues": null,
+    "stars": 8464,
+    "forks": 2021,
+    "openIssues": 418,
     "language": "Java",
-    "defaultBranch": null,
+    "defaultBranch": "develop",
     "created": "2012-07-31T10:25:08Z",
     "pushed": "2026-12-14T15:06:28Z",
     "topics": [
@@ -52,12 +52,12 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "3.13.0",
     "latestName": null,
-    "latestDate": null,
+    "latestDate": "2026-11-22T14:12:43Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": null,
+    "notes": "- Enable bottom navigation for all existing users (@ByteHamster)\r\n- Add metadata support for additional file formats (@ByteHamster)\r\n- Allow to protect ‘add feed’ screen with a password (parental control) (@mpollmeier, @ByteHamster)\r\n- Add swipe in queue actions: move to top/bottom and share (@edmondlafay)\r\n- Support widget resizing (@ByteHamster)\r\n- Improve filter dialog (@thiagotpadrao) and synchronization setup…",
     "assets": []
   },
   "status": {
@@ -72,7 +72,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

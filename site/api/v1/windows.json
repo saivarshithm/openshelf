@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "windows",
   "label": "Windows",
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "count": 67,
   "categories": [
     {
@@ -82,11 +82,11 @@
       "apiUrl": "api/v1/apps/windows/7zip.json",
       "repository": {
         "host": "github",
-        "stars": 4826,
+        "stars": 4831,
         "forks": 543,
-        "openIssues": null,
+        "openIssues": 247,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2022-03-05T12:25:21Z",
         "pushed": "2026-11-07T11:22:53Z",
         "topics": [],
@@ -95,10 +95,10 @@
       "store": null,
       "release": {
         "currentVersion": "26.06",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "26.06",
+        "latestName": "7-Zip 26.06",
+        "latestDate": "2026-11-07T11:45:33Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -108,7 +108,7 @@
           "source": 200
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -146,11 +146,11 @@
       "apiUrl": "api/v1/apps/windows/alacritty.json",
       "repository": {
         "host": "github",
-        "stars": 66486,
-        "forks": 3737,
-        "openIssues": null,
+        "stars": 66487,
+        "forks": 3738,
+        "openIssues": 346,
         "language": "Rust",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2016-02-18T05:02:30Z",
         "pushed": "2026-12-10T19:02:47Z",
         "topics": [
@@ -170,10 +170,10 @@
       "store": null,
       "release": {
         "currentVersion": "0.17.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.17.0",
+        "latestName": "Alacritty Version 0.17.0",
+        "latestDate": "2026-04-06T19:24:18Z",
+        "assetCount": 2,
         "updateAvailable": false
       },
       "status": {
@@ -188,7 +188,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -228,9 +228,9 @@
       "apiUrl": "api/v1/apps/windows/anicraft.json",
       "repository": {
         "host": "github",
-        "stars": 679,
+        "stars": 681,
         "forks": 282,
-        "openIssues": 295,
+        "openIssues": 296,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-10-14T17:14:25Z",
@@ -298,23 +298,23 @@
       "apiUrl": "api/v1/apps/windows/anki.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 33547,
+        "forks": 3500,
+        "openIssues": 627,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2012-12-21T08:03:31Z",
+        "pushed": "2026-12-16T15:25:09Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "26.11",
-        "latestTag": null,
+        "latestTag": "26.11",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-09T16:57:23Z",
+        "assetCount": 2,
         "updateAvailable": false
       },
       "status": {
@@ -328,7 +328,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -369,9 +369,9 @@
       "apiUrl": "api/v1/apps/windows/arke.json",
       "repository": {
         "host": "github",
-        "stars": 15893,
-        "forks": 662,
-        "openIssues": 582,
+        "stars": 16107,
+        "forks": 670,
+        "openIssues": 594,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-11-08T17:57:47Z",
@@ -448,13 +448,13 @@
       "apiUrl": "api/v1/apps/windows/artcraft-launcher.json",
       "repository": {
         "host": "github",
-        "stars": 6098,
-        "forks": 1654,
-        "openIssues": 998,
+        "stars": 6103,
+        "forks": 1657,
+        "openIssues": 1001,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-10-09T23:21:59Z",
-        "pushed": "2026-12-16T11:07:49Z",
+        "pushed": "2026-12-16T13:54:41Z",
         "topics": [],
         "archived": false
       },
@@ -519,13 +519,13 @@
       "apiUrl": "api/v1/apps/windows/audacity.json",
       "repository": {
         "host": "github",
-        "stars": 19352,
+        "stars": 19353,
         "forks": 2786,
-        "openIssues": null,
+        "openIssues": 2016,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2015-03-26T10:46:17Z",
-        "pushed": "2026-12-16T09:33:51Z",
+        "pushed": "2026-12-16T13:50:40Z",
         "topics": [
           "audio",
           "cross-platform",
@@ -540,10 +540,10 @@
       "store": null,
       "release": {
         "currentVersion": "4.0.2",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "Audacity-4.0.2",
+        "latestName": "Audacity 4.0.2",
+        "latestDate": "2026-11-02T10:01:34Z",
+        "assetCount": 3,
         "updateAvailable": false
       },
       "status": {
@@ -556,12 +556,11 @@
             200,
             200,
             200,
-            200,
             200
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -604,12 +603,12 @@
       "repository": {
         "host": "github",
         "stars": 14449,
-        "forks": 2328,
-        "openIssues": 1671,
+        "forks": 2327,
+        "openIssues": 1673,
         "language": "TypeScript",
         "defaultBranch": "main",
         "created": "2016-03-09T23:14:01Z",
-        "pushed": "2026-12-16T13:21:37Z",
+        "pushed": "2026-12-16T18:46:36Z",
         "topics": [
           "angular",
           "bitwarden",
@@ -668,7 +667,7 @@
       "download": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi",
       "label": "MSI · x64",
       "version": "0.21.0",
-      "license": "MIT / Apache-2.0",
+      "license": "Apache-2.0",
       "tags": [
         "Open Source",
         "Free"
@@ -690,23 +689,23 @@
       "apiUrl": "api/v1/apps/windows/cadcraft.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 9067,
+        "forks": 3712,
+        "openIssues": 1478,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-07T05:22:31Z",
+        "pushed": "2026-12-16T13:49:12Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "0.21.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.21.0",
+        "latestName": "CADCraft v0.21.0",
+        "latestDate": "2026-11-28T21:31:59Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -760,13 +759,13 @@
       "apiUrl": "api/v1/apps/windows/calibre.json",
       "repository": {
         "host": "github",
-        "stars": 26761,
+        "stars": 26764,
         "forks": 2804,
-        "openIssues": null,
+        "openIssues": 6,
         "language": "Python",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2013-05-28T10:03:23Z",
-        "pushed": "2026-12-15T13:02:36Z",
+        "pushed": "2026-12-16T14:14:24Z",
         "topics": [
           "calibre",
           "ebook",
@@ -784,10 +783,10 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v9.20.0",
+        "latestName": "version 9.20.0",
+        "latestDate": "2026-12-04T03:56:44Z",
+        "assetCount": 3,
         "updateAvailable": false
       },
       "status": {
@@ -798,12 +797,11 @@
           "preview": 200,
           "previews": [
             200,
-            200,
             200
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -820,7 +818,7 @@
       "download": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-windows-x64.msi",
       "label": "MSI · x64",
       "version": "0.7.0",
-      "license": "MIT / Apache-2.0",
+      "license": "Apache-2.0",
       "tags": [
         "Open Source",
         "Free"
@@ -843,23 +841,23 @@
       "apiUrl": "api/v1/apps/windows/craft-anything.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 53298,
+        "forks": 10513,
+        "openIssues": 632,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-31T14:50:00Z",
+        "pushed": "2026-12-16T18:31:30Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "0.7.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.7.0",
+        "latestName": "Craft Anything v0.7.0",
+        "latestDate": "2026-12-08T17:40:00Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -914,13 +912,13 @@
       "apiUrl": "api/v1/apps/windows/dbeaver.json",
       "repository": {
         "host": "github",
-        "stars": 52719,
-        "forks": 4504,
-        "openIssues": null,
+        "stars": 52718,
+        "forks": 4506,
+        "openIssues": 3298,
         "language": "Java",
-        "defaultBranch": null,
+        "defaultBranch": "devel",
         "created": "2015-10-21T08:26:28Z",
-        "pushed": "2026-12-16T06:32:09Z",
+        "pushed": "2026-12-16T18:36:53Z",
         "topics": [
           "ai",
           "database",
@@ -946,10 +944,10 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "26.3.0",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-11-30T09:46:10Z",
+        "assetCount": 4,
         "updateAvailable": false
       },
       "status": {
@@ -964,7 +962,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -981,7 +979,7 @@
       "download": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
       "label": "MSI · x64",
       "version": "0.20.0",
-      "license": "MIT / Apache-2.0",
+      "license": "Apache-2.0",
       "tags": [
         "Open Source",
         "Free"
@@ -1004,23 +1002,23 @@
       "apiUrl": "api/v1/apps/windows/deckcraft.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 5194,
+        "forks": 2957,
+        "openIssues": 1150,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-07T05:27:21Z",
+        "pushed": "2026-12-16T17:59:31Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "0.20.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.20.0",
+        "latestName": "DeckCraft v0.20.0",
+        "latestDate": "2026-11-28T20:55:59Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -1077,13 +1075,13 @@
       "apiUrl": "api/v1/apps/windows/designcraft.json",
       "repository": {
         "host": "github",
-        "stars": 5587,
-        "forks": 3737,
-        "openIssues": 1504,
+        "stars": 5588,
+        "forks": 3738,
+        "openIssues": 1510,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-10-01T13:13:14Z",
-        "pushed": "2026-12-16T12:07:43Z",
+        "pushed": "2026-12-16T18:03:43Z",
         "topics": [
           "art",
           "layout",
@@ -1158,7 +1156,7 @@
         "language": null,
         "defaultBranch": null,
         "created": "2019-04-21T09:56:36.188Z",
-        "pushed": "2026-12-16T10:04:26.988Z",
+        "pushed": "2026-12-16T17:01:59.999Z",
         "topics": [
           "Graphics"
         ],
@@ -1224,13 +1222,13 @@
       "apiUrl": "api/v1/apps/windows/effectcraft.json",
       "repository": {
         "host": "github",
-        "stars": 9894,
-        "forks": 4863,
-        "openIssues": 1635,
+        "stars": 9900,
+        "forks": 4866,
+        "openIssues": 1646,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-10-01T14:24:46Z",
-        "pushed": "2026-12-16T13:26:09Z",
+        "pushed": "2026-12-16T18:35:33Z",
         "topics": [
           "art",
           "compositing",
@@ -1304,13 +1302,13 @@
       "apiUrl": "api/v1/apps/windows/element.json",
       "repository": {
         "host": "github",
-        "stars": 13709,
+        "stars": 13708,
         "forks": 2867,
-        "openIssues": null,
+        "openIssues": 3675,
         "language": "TypeScript",
-        "defaultBranch": null,
+        "defaultBranch": "develop",
         "created": "2015-07-22T05:32:15Z",
-        "pushed": "2026-12-16T10:39:38Z",
+        "pushed": "2026-12-16T18:48:39Z",
         "topics": [
           "hacktoberfest",
           "matrix"
@@ -1320,9 +1318,9 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "v1.12.37",
         "latestName": null,
-        "latestDate": null,
+        "latestDate": "2026-12-15T13:33:44Z",
         "assetCount": 0,
         "updateAvailable": false
       },
@@ -1341,7 +1339,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -1381,13 +1379,13 @@
       "apiUrl": "api/v1/apps/windows/figcraft.json",
       "repository": {
         "host": "github",
-        "stars": 6062,
-        "forks": 2127,
-        "openIssues": 310,
+        "stars": 6068,
+        "forks": 2128,
+        "openIssues": 309,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-10-09T16:02:13Z",
-        "pushed": "2026-12-16T13:18:17Z",
+        "pushed": "2026-12-16T17:18:23Z",
         "topics": [
           "design",
           "rust",
@@ -1398,11 +1396,11 @@
       "store": null,
       "release": {
         "currentVersion": "0.20.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
-        "updateAvailable": false
+        "latestTag": "v0.21.0",
+        "latestName": "FigCraft v0.21.0",
+        "latestDate": "2026-12-16T13:18:18Z",
+        "assetCount": 6,
+        "updateAvailable": true
       },
       "status": {
         "http": {
@@ -1458,13 +1456,13 @@
       "apiUrl": "api/v1/apps/windows/filmcraft.json",
       "repository": {
         "host": "github",
-        "stars": 19985,
-        "forks": 7894,
-        "openIssues": 2599,
+        "stars": 19993,
+        "forks": 7895,
+        "openIssues": 2634,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-09-30T13:41:20Z",
-        "pushed": "2026-12-16T13:27:31Z",
+        "pushed": "2026-12-16T18:44:31Z",
         "topics": [
           "art",
           "rust",
@@ -1539,13 +1537,13 @@
       "apiUrl": "api/v1/apps/windows/flameshot.json",
       "repository": {
         "host": "github",
-        "stars": 31919,
+        "stars": 31921,
         "forks": 2179,
-        "openIssues": null,
+        "openIssues": 771,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2017-05-10T19:44:51Z",
-        "pushed": "2026-12-14T19:56:05Z",
+        "pushed": "2026-12-16T11:32:40Z",
         "topics": [
           "capture",
           "cross-platform",
@@ -1562,10 +1560,10 @@
       "store": null,
       "release": {
         "currentVersion": "15.0.0",
-        "latestTag": null,
+        "latestTag": "v15.0.0",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-11-07T16:42:38Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -1583,7 +1581,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -1623,13 +1621,13 @@
       "apiUrl": "api/v1/apps/windows/flectar.json",
       "repository": {
         "host": "github",
-        "stars": 4934,
-        "forks": 335,
-        "openIssues": 144,
+        "stars": 4951,
+        "forks": 336,
+        "openIssues": 150,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-09-03T00:12:32Z",
-        "pushed": "2026-12-16T13:08:12Z",
+        "pushed": "2026-12-16T17:45:08Z",
         "topics": [
           "android",
           "caldav",
@@ -1718,13 +1716,13 @@
       "apiUrl": "api/v1/apps/windows/freecad.json",
       "repository": {
         "host": "github",
-        "stars": 36615,
-        "forks": 6608,
-        "openIssues": null,
+        "stars": 36626,
+        "forks": 6609,
+        "openIssues": 4191,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2012-09-09T08:25:02Z",
-        "pushed": "2026-12-16T00:31:30Z",
+        "pushed": "2026-12-16T18:14:49Z",
         "topics": [
           "3d",
           "3d-printing",
@@ -1748,10 +1746,10 @@
       "store": null,
       "release": {
         "currentVersion": "26.3",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "26.3",
+        "latestName": "FreeCAD 26.3",
+        "latestDate": "2026-12-03T15:07:52Z",
+        "assetCount": 1,
         "updateAvailable": false
       },
       "status": {
@@ -1769,7 +1767,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -1807,13 +1805,13 @@
       "apiUrl": "api/v1/apps/windows/gimp.json",
       "repository": {
         "host": "github",
-        "stars": 6667,
+        "stars": 6666,
         "forks": 939,
-        "openIssues": null,
+        "openIssues": 0,
         "language": "C",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2012-06-03T13:37:45Z",
-        "pushed": "2026-12-16T08:03:57Z",
+        "pushed": "2026-12-16T16:35:43Z",
         "topics": [],
         "archived": false
       },
@@ -1834,13 +1832,11 @@
           "preview": 200,
           "previews": [
             200,
-            200,
-            200,
             200
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -1880,21 +1876,21 @@
         "host": "github",
         "stars": 1459,
         "forks": 225,
-        "openIssues": null,
+        "openIssues": 350,
         "language": "Python",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2011-04-28T20:53:14Z",
-        "pushed": "2026-12-15T08:08:41Z",
+        "pushed": "2026-12-16T08:54:26Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "3.11.5",
-        "latestTag": null,
+        "latestTag": "3.11.5",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2024-12-20T11:38:37Z",
+        "assetCount": 2,
         "updateAvailable": false
       },
       "status": {
@@ -1909,7 +1905,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -1926,7 +1922,7 @@
       "download": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64.msi",
       "label": "MSI · x64",
       "version": "0.20.0",
-      "license": "MIT / Apache-2.0",
+      "license": "Apache-2.0",
       "tags": [
         "Open Source",
         "Free"
@@ -1949,23 +1945,23 @@
       "apiUrl": "api/v1/apps/windows/gridcraft.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 8213,
+        "forks": 3783,
+        "openIssues": 2737,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-07T05:18:16Z",
+        "pushed": "2026-12-16T18:45:52Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "0.20.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.20.0",
+        "latestName": "GridCraft v0.20.0",
+        "latestDate": "2026-11-29T04:23:55Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -2021,13 +2017,13 @@
       "apiUrl": "api/v1/apps/windows/handbrake.json",
       "repository": {
         "host": "github",
-        "stars": 25406,
+        "stars": 25409,
         "forks": 1791,
-        "openIssues": null,
+        "openIssues": 298,
         "language": "C",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2015-08-22T16:32:28Z",
-        "pushed": "2026-12-16T10:47:58Z",
+        "pushed": "2026-12-16T15:21:02Z",
         "topics": [
           "gplv2",
           "multi-platform",
@@ -2038,10 +2034,10 @@
       "store": null,
       "release": {
         "currentVersion": "1.11.2",
-        "latestTag": null,
+        "latestTag": "1.11.2",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-06-07T19:08:25Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -2057,7 +2053,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -2095,12 +2091,12 @@
       "repository": {
         "host": "gitlab",
         "stars": 4035,
-        "forks": 2082,
+        "forks": 2080,
         "openIssues": null,
         "language": null,
         "defaultBranch": null,
         "created": "2017-06-09T14:16:35.615Z",
-        "pushed": "2026-12-16T06:10:30.805Z",
+        "pushed": "2026-12-16T17:44:14.263Z",
         "topics": [
           "C++",
           "GTK4",
@@ -2123,7 +2119,7 @@
       "status": {
         "http": {
           "website": 200,
-          "download": 0,
+          "download": 200,
           "source": 200,
           "preview": 200,
           "previews": [
@@ -2132,9 +2128,7 @@
         },
         "mismatch": false,
         "stale": null,
-        "warnings": [
-          "Download unverified"
-        ]
+        "warnings": []
       }
     },
     {
@@ -2171,13 +2165,13 @@
       "apiUrl": "api/v1/apps/windows/insomnia.json",
       "repository": {
         "host": "github",
-        "stars": 40227,
-        "forks": 2397,
-        "openIssues": null,
+        "stars": 40228,
+        "forks": 2396,
+        "openIssues": 933,
         "language": "TypeScript",
-        "defaultBranch": null,
+        "defaultBranch": "develop",
         "created": "2016-04-23T03:54:26Z",
-        "pushed": "2026-12-16T08:46:59Z",
+        "pushed": "2026-12-16T11:12:41Z",
         "topics": [
           "api",
           "api-client",
@@ -2195,10 +2189,10 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "core@13.5.0",
+        "latestName": "13.5.0 📦",
+        "latestDate": "2026-11-25T08:35:45Z",
+        "assetCount": 4,
         "updateAvailable": false
       },
       "status": {
@@ -2213,7 +2207,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -2251,9 +2245,9 @@
       "apiUrl": "api/v1/apps/windows/jan.json",
       "repository": {
         "host": "github",
-        "stars": 46686,
-        "forks": 3356,
-        "openIssues": 631,
+        "stars": 46690,
+        "forks": 3358,
+        "openIssues": 632,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2023-08-17T02:17:10Z",
@@ -2276,7 +2270,7 @@
         "latestTag": "v0.8.8",
         "latestName": "0.8.8",
         "latestDate": "2026-10-28T03:31:54Z",
-        "assetCount": 3,
+        "assetCount": 2,
         "updateAvailable": false
       },
       "status": {
@@ -2329,13 +2323,13 @@
       "apiUrl": "api/v1/apps/windows/joplin.json",
       "repository": {
         "host": "github",
-        "stars": 57640,
-        "forks": 6546,
-        "openIssues": null,
+        "stars": 57646,
+        "forks": 6549,
+        "openIssues": 684,
         "language": "TypeScript",
-        "defaultBranch": null,
+        "defaultBranch": "dev",
         "created": "2017-01-16T21:49:41Z",
-        "pushed": "2026-12-15T18:58:07Z",
+        "pushed": "2026-12-16T18:32:31Z",
         "topics": [
           "android",
           "dropbox",
@@ -2361,10 +2355,10 @@
       "store": null,
       "release": {
         "currentVersion": "3.7.24",
-        "latestTag": null,
+        "latestTag": "v3.7.24",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-11-19T17:20:16Z",
+        "assetCount": 3,
         "updateAvailable": false
       },
       "status": {
@@ -2375,12 +2369,11 @@
           "preview": 200,
           "previews": [
             200,
-            200,
             200
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -2419,12 +2412,12 @@
       "repository": {
         "host": "gitlab",
         "stars": 1117,
-        "forks": 1071,
+        "forks": 1069,
         "openIssues": null,
         "language": null,
         "defaultBranch": null,
         "created": "2019-11-24T04:57:43.034Z",
-        "pushed": "2026-12-16T11:50:56.359Z",
+        "pushed": "2026-12-16T18:38:28.520Z",
         "topics": [
           "C++",
           "kicad"
@@ -2447,7 +2440,6 @@
           "source": 200,
           "preview": 200,
           "previews": [
-            200,
             200,
             200
           ]
@@ -2490,13 +2482,13 @@
       "apiUrl": "api/v1/apps/windows/kodi.json",
       "repository": {
         "host": "github",
-        "stars": 21629,
-        "forks": 6746,
-        "openIssues": null,
+        "stars": 21633,
+        "forks": 6747,
+        "openIssues": 686,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2011-01-03T21:18:51Z",
-        "pushed": "2026-12-16T07:11:06Z",
+        "pushed": "2026-12-16T18:43:23Z",
         "topics": [
           "android",
           "c-plus-plus",
@@ -2521,9 +2513,9 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
+        "latestTag": "21.3-Omega",
+        "latestName": "v21.3-Omega",
+        "latestDate": "2025-10-31T17:21:33Z",
         "assetCount": 0,
         "updateAvailable": false
       },
@@ -2538,7 +2530,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": [
           "Publisher blocked automated checks (403)"
         ]
@@ -2577,13 +2569,13 @@
       "apiUrl": "api/v1/apps/windows/krita.json",
       "repository": {
         "host": "github",
-        "stars": 10963,
-        "forks": 955,
-        "openIssues": null,
+        "stars": 10964,
+        "forks": 959,
+        "openIssues": 0,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2015-10-09T19:24:19Z",
-        "pushed": "2026-12-16T02:17:30Z",
+        "pushed": "2026-12-16T12:53:53Z",
         "topics": [],
         "archived": false
       },
@@ -2607,7 +2599,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -2648,13 +2640,13 @@
       "apiUrl": "api/v1/apps/windows/libreoffice.json",
       "repository": {
         "host": "github",
-        "stars": 4793,
-        "forks": 1053,
-        "openIssues": null,
+        "stars": 4799,
+        "forks": 1052,
+        "openIssues": 3,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2013-10-31T15:46:52Z",
-        "pushed": "2026-12-16T10:15:23Z",
+        "pushed": "2026-12-16T18:23:13Z",
         "topics": [
           "libreoffice",
           "tdf"
@@ -2685,7 +2677,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -2725,13 +2717,13 @@
       "apiUrl": "api/v1/apps/windows/lightcraft.json",
       "repository": {
         "host": "github",
-        "stars": 17030,
-        "forks": 6361,
-        "openIssues": 1708,
+        "stars": 17034,
+        "forks": 6362,
+        "openIssues": 1701,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-09-30T14:09:27Z",
-        "pushed": "2026-12-16T13:01:52Z",
+        "pushed": "2026-12-16T18:20:02Z",
         "topics": [
           "art",
           "photography",
@@ -2803,11 +2795,11 @@
       "apiUrl": "api/v1/apps/windows/localsend.json",
       "repository": {
         "host": "github",
-        "stars": 104244,
-        "forks": 6080,
-        "openIssues": null,
+        "stars": 104317,
+        "forks": 6086,
+        "openIssues": 1103,
         "language": "Dart",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2022-12-16T00:46:07Z",
         "pushed": "2026-12-14T16:11:33Z",
         "topics": [
@@ -2821,10 +2813,10 @@
       "store": null,
       "release": {
         "currentVersion": "1.19.1",
-        "latestTag": null,
+        "latestTag": "v1.19.1",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-12T13:22:09Z",
+        "assetCount": 5,
         "updateAvailable": false
       },
       "status": {
@@ -2839,7 +2831,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -2880,13 +2872,13 @@
       "apiUrl": "api/v1/apps/windows/losslesscut.json",
       "repository": {
         "host": "github",
-        "stars": 47146,
-        "forks": 2442,
-        "openIssues": null,
+        "stars": 47161,
+        "forks": 2443,
+        "openIssues": 194,
         "language": "TypeScript",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2016-10-30T10:49:56Z",
-        "pushed": "2026-12-16T09:48:16Z",
+        "pushed": "2026-12-16T11:17:47Z",
         "topics": [
           "codec",
           "cut",
@@ -2904,9 +2896,9 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
+        "latestTag": "v3.70.2",
+        "latestName": "3.70.2",
+        "latestDate": "2026-10-28T06:48:01Z",
         "assetCount": 0,
         "updateAvailable": false
       },
@@ -2925,7 +2917,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -2965,23 +2957,23 @@
       "apiUrl": "api/v1/apps/windows/materialcraft.json",
       "repository": {
         "host": "github",
-        "stars": 569,
+        "stars": 571,
         "forks": 285,
-        "openIssues": 181,
+        "openIssues": 182,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-11-01T19:10:23Z",
-        "pushed": "2026-12-16T09:03:38Z",
+        "pushed": "2026-12-16T14:13:03Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "0.5.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.5.0",
+        "latestName": "MaterialCraft v0.5.0",
+        "latestDate": "2026-12-07T12:12:33Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -3035,11 +3027,11 @@
       "apiUrl": "api/v1/apps/windows/mpv.json",
       "repository": {
         "host": "github",
-        "stars": 38614,
-        "forks": 3751,
-        "openIssues": null,
+        "stars": 38630,
+        "forks": 3755,
+        "openIssues": 1248,
         "language": "C",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2012-10-13T08:08:44Z",
         "pushed": "2026-12-15T19:00:54Z",
         "topics": [
@@ -3056,10 +3048,10 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "v0.42.0",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-11-05T00:56:42Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -3073,7 +3065,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -3110,13 +3102,13 @@
       "apiUrl": "api/v1/apps/windows/notepad.json",
       "repository": {
         "host": "github",
-        "stars": 30165,
-        "forks": 5478,
-        "openIssues": null,
+        "stars": 30169,
+        "forks": 5481,
+        "openIssues": 2920,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2015-03-28T00:05:08Z",
-        "pushed": "2026-12-15T03:43:36Z",
+        "pushed": "2026-12-16T17:27:09Z",
         "topics": [
           "editor",
           "notepad",
@@ -3128,10 +3120,10 @@
       "store": null,
       "release": {
         "currentVersion": "8.9.9.1",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v8.9.9.1",
+        "latestName": "Notepad++ release 8.9.9.1",
+        "latestDate": "2026-11-12T01:22:26Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -3145,7 +3137,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -3183,13 +3175,13 @@
       "apiUrl": "api/v1/apps/windows/obs.json",
       "repository": {
         "host": "github",
-        "stars": 81039,
-        "forks": 11598,
-        "openIssues": null,
+        "stars": 81058,
+        "forks": 11603,
+        "openIssues": 1221,
         "language": "C",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2013-10-01T02:40:31Z",
-        "pushed": "2026-12-16T00:43:07Z",
+        "pushed": "2026-12-16T18:37:28Z",
         "topics": [
           "c",
           "c-plus-plus",
@@ -3208,10 +3200,10 @@
       "store": null,
       "release": {
         "currentVersion": "33.0.3",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "33.0.3",
+        "latestName": "OBS Studio 33.0.3",
+        "latestDate": "2026-11-22T02:06:35Z",
+        "assetCount": 5,
         "updateAvailable": false
       },
       "status": {
@@ -3222,14 +3214,11 @@
           "preview": 200,
           "previews": [
             200,
-            200,
-            200,
-            200,
             200
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -3268,13 +3257,13 @@
       "apiUrl": "api/v1/apps/windows/ollama.json",
       "repository": {
         "host": "github",
-        "stars": 190352,
-        "forks": 19642,
-        "openIssues": 5209,
+        "stars": 190388,
+        "forks": 19644,
+        "openIssues": 5212,
         "language": "Go",
         "defaultBranch": "main",
         "created": "2023-06-26T19:39:32Z",
-        "pushed": "2026-12-16T11:23:09Z",
+        "pushed": "2026-12-16T18:46:25Z",
         "topics": [
           "deepseek",
           "gemma",
@@ -3354,13 +3343,13 @@
       "apiUrl": "api/v1/apps/windows/opencode.json",
       "repository": {
         "host": "github",
-        "stars": 233485,
-        "forks": 32064,
-        "openIssues": 4543,
+        "stars": 233558,
+        "forks": 32084,
+        "openIssues": 4552,
         "language": "Rust",
         "defaultBranch": "dev",
         "created": "2025-04-30T20:08:00Z",
-        "pushed": "2026-12-16T13:25:30Z",
+        "pushed": "2026-12-16T18:47:03Z",
         "topics": [],
         "archived": false
       },
@@ -3424,11 +3413,11 @@
       "apiUrl": "api/v1/apps/windows/openshot.json",
       "repository": {
         "host": "github",
-        "stars": 6946,
-        "forks": 877,
-        "openIssues": null,
+        "stars": 6947,
+        "forks": 878,
+        "openIssues": 335,
         "language": "Python",
-        "defaultBranch": null,
+        "defaultBranch": "develop",
         "created": "2015-06-01T08:39:27Z",
         "pushed": "2026-12-12T18:51:17Z",
         "topics": [
@@ -3447,10 +3436,10 @@
       "store": null,
       "release": {
         "currentVersion": "4.3.0",
-        "latestTag": null,
+        "latestTag": "v4.3.0",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-07T23:07:56Z",
+        "assetCount": 2,
         "updateAvailable": false
       },
       "status": {
@@ -3465,7 +3454,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -3505,13 +3494,13 @@
       "apiUrl": "api/v1/apps/windows/pdfcraft.json",
       "repository": {
         "host": "github",
-        "stars": 23573,
-        "forks": 8083,
-        "openIssues": 4414,
+        "stars": 23632,
+        "forks": 8087,
+        "openIssues": 4441,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-09-30T13:39:37Z",
-        "pushed": "2026-12-16T12:30:37Z",
+        "pushed": "2026-12-16T18:32:00Z",
         "topics": [
           "document-processing",
           "documents",
@@ -3587,13 +3576,13 @@
       "apiUrl": "api/v1/apps/windows/photocraft.json",
       "repository": {
         "host": "github",
-        "stars": 84746,
-        "forks": 14720,
-        "openIssues": 6414,
+        "stars": 84774,
+        "forks": 14726,
+        "openIssues": 6422,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-09-30T13:37:48Z",
-        "pushed": "2026-12-16T13:29:10Z",
+        "pushed": "2026-12-16T18:48:27Z",
         "topics": [
           "art",
           "image-editing",
@@ -3667,13 +3656,13 @@
       "apiUrl": "api/v1/apps/windows/powershell.json",
       "repository": {
         "host": "github",
-        "stars": 56547,
-        "forks": 8600,
-        "openIssues": null,
+        "stars": 56553,
+        "forks": 8602,
+        "openIssues": 1776,
         "language": "C#",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2016-01-13T23:41:35Z",
-        "pushed": "2026-12-16T07:32:08Z",
+        "pushed": "2026-12-16T18:26:51Z",
         "topics": [
           "command-line",
           "hacktoberfest",
@@ -3689,10 +3678,10 @@
       "store": null,
       "release": {
         "currentVersion": "7.7.1",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v7.7.1",
+        "latestName": "v7.7.1 Release of PowerShell",
+        "latestDate": "2026-12-08T19:29:32Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -3704,12 +3693,11 @@
           "previews": [
             200,
             200,
-            200,
             200
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -3750,13 +3738,13 @@
       "apiUrl": "api/v1/apps/windows/powertoys.json",
       "repository": {
         "host": "github",
-        "stars": 142385,
-        "forks": 8776,
-        "openIssues": null,
+        "stars": 142416,
+        "forks": 8779,
+        "openIssues": 6632,
         "language": "C",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2019-05-01T17:44:02Z",
-        "pushed": "2026-12-16T08:52:48Z",
+        "pushed": "2026-12-16T18:28:31Z",
         "topics": [
           "advanced-paste",
           "color-picker",
@@ -3776,10 +3764,10 @@
       "store": null,
       "release": {
         "currentVersion": "0.102.3290",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.102.3290",
+        "latestName": "Release v0.102.3290.0",
+        "latestDate": "2026-12-01T04:59:17Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -3797,7 +3785,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -3836,11 +3824,11 @@
       "apiUrl": "api/v1/apps/windows/qbittorrent.json",
       "repository": {
         "host": "github",
-        "stars": 42768,
-        "forks": 5173,
-        "openIssues": null,
+        "stars": 42780,
+        "forks": 5172,
+        "openIssues": 2823,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2012-02-04T09:37:46Z",
         "pushed": "2026-12-14T14:27:25Z",
         "topics": [
@@ -3856,10 +3844,10 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "release-5.3.1",
+        "latestName": "qBittorrent v5.3.1",
+        "latestDate": "2026-11-24T08:51:57Z",
+        "assetCount": 4,
         "updateAvailable": false
       },
       "status": {
@@ -3875,7 +3863,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -3916,13 +3904,13 @@
       "apiUrl": "api/v1/apps/windows/rustdesk.json",
       "repository": {
         "host": "github",
-        "stars": 135689,
-        "forks": 22341,
-        "openIssues": null,
+        "stars": 135791,
+        "forks": 22382,
+        "openIssues": 276,
         "language": "Rust",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2020-09-28T15:36:08Z",
-        "pushed": "2026-12-16T07:03:29Z",
+        "pushed": "2026-12-16T15:55:50Z",
         "topics": [
           "android",
           "anydesk",
@@ -3949,10 +3937,10 @@
       "store": null,
       "release": {
         "currentVersion": "1.5.5",
-        "latestTag": null,
+        "latestTag": "1.5.5",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-08T11:40:02Z",
+        "assetCount": 5,
         "updateAvailable": false
       },
       "status": {
@@ -3970,7 +3958,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -4008,11 +3996,11 @@
       "apiUrl": "api/v1/apps/windows/sharex.json",
       "repository": {
         "host": "github",
-        "stars": 42307,
-        "forks": 4163,
-        "openIssues": null,
+        "stars": 42326,
+        "forks": 4168,
+        "openIssues": 546,
         "language": "C#",
-        "defaultBranch": null,
+        "defaultBranch": "develop",
         "created": "2013-10-08T23:32:10Z",
         "pushed": "2026-12-12T06:26:52Z",
         "topics": [
@@ -4042,10 +4030,10 @@
       "store": null,
       "release": {
         "currentVersion": "22.5.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v22.5.0",
+        "latestName": "ShareX 22.5.0",
+        "latestDate": "2026-11-26T18:27:47Z",
+        "assetCount": 2,
         "updateAvailable": false
       },
       "status": {
@@ -4060,7 +4048,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -4100,11 +4088,11 @@
       "apiUrl": "api/v1/apps/windows/signal.json",
       "repository": {
         "host": "github",
-        "stars": 16797,
+        "stars": 16799,
         "forks": 3210,
-        "openIssues": null,
+        "openIssues": 948,
         "language": "TypeScript",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2014-02-24T19:53:36Z",
         "pushed": "2026-12-10T22:18:37Z",
         "topics": [],
@@ -4113,9 +4101,9 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "v8.38.0",
         "latestName": null,
-        "latestDate": null,
+        "latestDate": "2026-12-10T22:15:17Z",
         "assetCount": 0,
         "updateAvailable": false
       },
@@ -4133,7 +4121,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -4150,7 +4138,7 @@
       "download": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-windows-x64.msi",
       "label": "MSI · x64",
       "version": "0.21.0",
-      "license": "MIT / Apache-2.0",
+      "license": "Apache-2.0",
       "tags": [
         "Open Source",
         "Free"
@@ -4173,23 +4161,23 @@
       "apiUrl": "api/v1/apps/windows/soundcraft.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 4810,
+        "forks": 2759,
+        "openIssues": 1147,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-07T08:31:31Z",
+        "pushed": "2026-12-16T18:07:54Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "0.21.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.21.0",
+        "latestName": "SoundCraft v0.21.0",
+        "latestDate": "2026-11-29T07:39:09Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -4243,11 +4231,11 @@
       "apiUrl": "api/v1/apps/windows/standardnotes.json",
       "repository": {
         "host": "github",
-        "stars": 6763,
-        "forks": 577,
-        "openIssues": null,
+        "stars": 6765,
+        "forks": 578,
+        "openIssues": 101,
         "language": "TypeScript",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2016-12-05T23:31:33Z",
         "pushed": "2026-12-05T04:16:42Z",
         "topics": [
@@ -4265,10 +4253,10 @@
       "store": null,
       "release": {
         "currentVersion": "3.203.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "@standardnotes/desktop@3.203.0",
+        "latestName": "Desktop 3.203.0",
+        "latestDate": "2026-11-02T14:54:13Z",
+        "assetCount": 4,
         "updateAvailable": false
       },
       "status": {
@@ -4278,12 +4266,11 @@
           "source": 200,
           "preview": 200,
           "previews": [
-            200,
             200
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -4324,23 +4311,35 @@
       "apiUrl": "api/v1/apps/windows/stellarium.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 10252,
+        "forks": 1097,
+        "openIssues": 411,
+        "language": "C++",
+        "defaultBranch": "master",
+        "created": "2014-04-13T02:41:56Z",
+        "pushed": "2026-12-16T18:20:39Z",
+        "topics": [
+          "astronomy",
+          "c",
+          "c-plus-plus",
+          "planetarium",
+          "qt5",
+          "qt6",
+          "science",
+          "sky",
+          "stars",
+          "stellarium",
+          "universe"
+        ],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "26.3",
-        "latestTag": null,
+        "latestTag": "v26.3",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-09-28T15:22:29Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -4358,7 +4357,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -4399,11 +4398,11 @@
       "apiUrl": "api/v1/apps/windows/sumatra.json",
       "repository": {
         "host": "github",
-        "stars": 18254,
+        "stars": 18255,
         "forks": 2133,
-        "openIssues": null,
+        "openIssues": 47,
         "language": "C",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2012-10-02T06:59:55Z",
         "pushed": "2026-12-14T17:54:04Z",
         "topics": [
@@ -4418,9 +4417,9 @@
       "store": null,
       "release": {
         "currentVersion": "3.6.1",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
+        "latestTag": "3.6.1rel",
+        "latestName": "3.6.1 release",
+        "latestDate": "2026-04-06T13:47:05Z",
         "assetCount": 0,
         "updateAvailable": false
       },
@@ -4439,7 +4438,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -4476,11 +4475,11 @@
       "apiUrl": "api/v1/apps/windows/syncthing.json",
       "repository": {
         "host": "github",
-        "stars": 91750,
-        "forks": 5679,
-        "openIssues": null,
+        "stars": 91762,
+        "forks": 5681,
+        "openIssues": 416,
         "language": "Go",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2013-11-26T09:48:21Z",
         "pushed": "2026-12-15T01:07:54Z",
         "topics": [
@@ -4494,10 +4493,10 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "v2.2.0",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-08T10:17:33Z",
+        "assetCount": 4,
         "updateAvailable": false
       },
       "status": {
@@ -4511,7 +4510,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -4551,9 +4550,9 @@
       "apiUrl": "api/v1/apps/windows/texturecraft.json",
       "repository": {
         "host": "github",
-        "stars": 905,
+        "stars": 906,
         "forks": 376,
-        "openIssues": 384,
+        "openIssues": 397,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-10-14T18:29:04Z",
@@ -4564,10 +4563,10 @@
       "store": null,
       "release": {
         "currentVersion": "0.7.3",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.7.3",
+        "latestName": "TextureCraft v0.7.3",
+        "latestDate": "2026-12-10T03:14:50Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -4653,7 +4652,6 @@
             200,
             200,
             200,
-            200,
             200
           ]
         },
@@ -4693,11 +4691,11 @@
       "apiUrl": "api/v1/apps/windows/transmission.json",
       "repository": {
         "host": "github",
-        "stars": 15563,
-        "forks": 1525,
-        "openIssues": null,
+        "stars": 15569,
+        "forks": 1526,
+        "openIssues": 952,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2015-05-05T23:53:02Z",
         "pushed": "2026-12-08T02:57:35Z",
         "topics": [],
@@ -4706,10 +4704,10 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "4.1.5",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-08T13:42:58Z",
+        "assetCount": 5,
         "updateAvailable": false
       },
       "status": {
@@ -4719,7 +4717,7 @@
           "source": 200
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": [
           "Publisher blocked automated checks (403)"
         ]
@@ -4761,13 +4759,13 @@
       "apiUrl": "api/v1/apps/windows/vectorcraft.json",
       "repository": {
         "host": "github",
-        "stars": 12585,
-        "forks": 5872,
-        "openIssues": 1424,
+        "stars": 12590,
+        "forks": 5875,
+        "openIssues": 1413,
         "language": "Rust",
         "defaultBranch": "main",
         "created": "2026-09-30T13:43:03Z",
-        "pushed": "2026-12-16T13:28:27Z",
+        "pushed": "2026-12-16T18:34:17Z",
         "topics": [
           "art",
           "rust",
@@ -4781,11 +4779,11 @@
       "store": null,
       "release": {
         "currentVersion": "0.25.3",
-        "latestTag": "v0.25.3",
-        "latestName": "VectorCraft v0.25.3",
-        "latestDate": "2026-12-07T13:53:05Z",
+        "latestTag": "v0.26.0",
+        "latestName": "VectorCraft v0.26.0",
+        "latestDate": "2026-12-16T16:51:40Z",
         "assetCount": 6,
-        "updateAvailable": false
+        "updateAvailable": true
       },
       "status": {
         "http": {
@@ -4843,12 +4841,12 @@
       "repository": {
         "host": "github",
         "stars": 20854,
-        "forks": 6522,
-        "openIssues": null,
+        "forks": 6523,
+        "openIssues": 2,
         "language": "C",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2012-01-29T19:30:36Z",
-        "pushed": "2026-12-16T08:51:43Z",
+        "pushed": "2026-12-16T18:19:54Z",
         "topics": [
           "c",
           "framework",
@@ -4884,7 +4882,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -4921,11 +4919,11 @@
       "apiUrl": "api/v1/apps/windows/vscodium.json",
       "repository": {
         "host": "github",
-        "stars": 34530,
-        "forks": 1964,
-        "openIssues": null,
+        "stars": 34533,
+        "forks": 1965,
+        "openIssues": 149,
         "language": "Shell",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2018-08-13T14:26:58Z",
         "pushed": "2026-12-05T16:36:18Z",
         "topics": [
@@ -4940,10 +4938,10 @@
       "store": null,
       "release": {
         "currentVersion": "1.143.17232",
-        "latestTag": null,
+        "latestTag": "1.143.17232",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-10-28T08:54:31Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -4953,12 +4951,11 @@
           "source": 200,
           "preview": 200,
           "previews": [
-            200,
             200
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -4998,12 +4995,12 @@
       "repository": {
         "host": "gitlab",
         "stars": 1688,
-        "forks": 1898,
+        "forks": 1896,
         "openIssues": null,
         "language": null,
         "defaultBranch": null,
         "created": "2018-08-10T20:58:07.700Z",
-        "pushed": "2026-12-16T11:36:11.162Z",
+        "pushed": "2026-12-16T18:34:50.063Z",
         "topics": [
           "network analysis",
           "packet capture",
@@ -5053,7 +5050,7 @@
       "download": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64.msi",
       "label": "MSI · x64",
       "version": "0.21.0",
-      "license": "MIT / Apache-2.0",
+      "license": "Apache-2.0",
       "tags": [
         "Open Source",
         "Free"
@@ -5076,23 +5073,23 @@
       "apiUrl": "api/v1/apps/windows/wordcraft.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 19381,
+        "forks": 5371,
+        "openIssues": 4310,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-10-07T08:34:24Z",
+        "pushed": "2026-12-16T18:48:58Z",
         "topics": [],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "0.21.0",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.21.0",
+        "latestName": "WordCraft v0.21.0",
+        "latestDate": "2026-12-09T14:37:43Z",
+        "assetCount": 6,
         "updateAvailable": false
       },
       "status": {
@@ -5148,13 +5145,13 @@
       "apiUrl": "api/v1/apps/windows/zed.json",
       "repository": {
         "host": "github",
-        "stars": 97004,
-        "forks": 12155,
-        "openIssues": null,
+        "stars": 97038,
+        "forks": 12157,
+        "openIssues": 2777,
         "language": "Rust",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2021-02-20T03:01:06Z",
-        "pushed": "2026-12-16T02:51:51Z",
+        "pushed": "2026-12-16T18:46:04Z",
         "topics": [
           "gpui",
           "rust-lang",
@@ -5166,10 +5163,10 @@
       "store": null,
       "release": {
         "currentVersion": null,
-        "latestTag": null,
+        "latestTag": "v1.33.0",
         "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestDate": "2026-12-16T17:49:42Z",
+        "assetCount": 4,
         "updateAvailable": false
       },
       "status": {
@@ -5185,7 +5182,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -5222,13 +5219,13 @@
       "apiUrl": "api/v1/apps/windows/zotero.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 16222,
+        "forks": 1212,
+        "openIssues": 1632,
+        "language": "JavaScript",
+        "defaultBranch": "main",
+        "created": "2011-10-27T07:46:48Z",
+        "pushed": "2026-12-16T16:01:16Z",
         "topics": [],
         "archived": false
       },
@@ -5252,7 +5249,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     }

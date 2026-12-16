@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/dbeaver",
   "platform": "windows",
   "icon": "dbeaver",
@@ -34,13 +34,13 @@
   "apiUrl": "api/v1/apps/windows/dbeaver.json",
   "repository": {
     "host": "github",
-    "stars": 52719,
-    "forks": 4504,
-    "openIssues": null,
+    "stars": 52718,
+    "forks": 4506,
+    "openIssues": 3298,
     "language": "Java",
-    "defaultBranch": null,
+    "defaultBranch": "devel",
     "created": "2015-10-21T08:26:28Z",
-    "pushed": "2026-12-16T06:32:09Z",
+    "pushed": "2026-12-16T18:36:53Z",
     "topics": [
       "ai",
       "database",
@@ -66,13 +66,34 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "26.3.0",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-11-30T09:46:10Z",
+    "assetCount": 4,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Changes since 26.2.5:\n                - Security:\n                    - Updated the bundled Java runtime to address the Java4Shell vulnerability, which could allow remote code execution (CVE-2026-114938) (not fixed on Windows ARM64)\n                    - Preserved technical identifiers and message delimiters in sanitized diagnostic archives\n                - AI Assistant:\n                    - Fixed automatic anno…",
+    "assets": [
+      {
+        "name": "dbeaver-ce-26.3.0-windows-aarch64.exe",
+        "size": 113909136,
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-aarch64.exe"
+      },
+      {
+        "name": "dbeaver-ce-26.3.0-windows-aarch64.zip",
+        "size": 125171770,
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-aarch64.zip"
+      },
+      {
+        "name": "dbeaver-ce-26.3.0-windows-x86_64.exe",
+        "size": 116368768,
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.exe"
+      },
+      {
+        "name": "dbeaver-ce-26.3.0-windows-x86_64.zip",
+        "size": 127710595,
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -86,7 +107,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

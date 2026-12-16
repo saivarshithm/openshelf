@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/wireshark",
+  "platform": "macos",
+  "icon": "wireshark",
+  "name": "Wireshark",
+  "category": "Networking",
+  "description": "Inspect network traffic to troubleshoot connection problems.",
+  "notes": null,
+  "website": "https://www.wireshark.org/download.html",
+  "source": "https://gitlab.com/wireshark/wireshark",
+  "download": "https://www.wireshark.org/download.html",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-2.0+",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/wireshark.png",
+  "logo": {
+    "width": 32,
+    "height": 32,
+    "bytes": 1882,
+    "sha256": "ded474bee4632ad63626e3c6eb08d8b0a993bb98fb0a1439dd592c2583acd0cc"
+  },
+  "preview": "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png",
+  "previews": [
+    "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png",
+    "https://www.wireshark.org/assets/img/og-image.png",
+    "https://www.wireshark.org/_astro/wca.C_vSXqTJ_Z2pt6cI.webp"
+  ],
+  "profileUrl": "macos/wireshark.html",
+  "apiUrl": "api/v1/apps/macos/wireshark.json",
+  "repository": {
+    "host": "gitlab",
+    "stars": 1688,
+    "forks": 1896,
+    "openIssues": null,
+    "language": null,
+    "defaultBranch": null,
+    "created": "2018-08-10T20:58:07.700Z",
+    "pushed": "2026-12-16T18:34:50.063Z",
+    "topics": [
+      "network analysis",
+      "packet capture",
+      "protocol analysis",
+      "stratoshark",
+      "tshark",
+      "wireshark"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/mullvad-vpn",
+      "name": "Mullvad VPN",
+      "category": "Networking",
+      "profileUrl": "macos/mullvad-vpn.html",
+      "apiUrl": "api/v1/apps/macos/mullvad-vpn.json"
+    },
+    {
+      "id": "macos/qbittorrent",
+      "name": "qBittorrent",
+      "category": "Networking",
+      "profileUrl": "macos/qbittorrent.html",
+      "apiUrl": "api/v1/apps/macos/qbittorrent.json"
+    },
+    {
+      "id": "macos/transmission",
+      "name": "Transmission",
+      "category": "Networking",
+      "profileUrl": "macos/transmission.html",
+      "apiUrl": "api/v1/apps/macos/transmission.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/wireshark.html",
+      "apiUrl": "api/v1/apps/windows/wireshark.json"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/background-music",
+  "platform": "macos",
+  "icon": "background-music",
+  "name": "Background Music",
+  "category": "Media",
+  "description": "Control per-application audio volume and auto-pause music players on macOS.",
+  "notes": null,
+  "website": "https://github.com/kyleneideck/BackgroundMusic",
+  "source": "https://github.com/kyleneideck/BackgroundMusic",
+  "download": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/BackgroundMusic-0.5.0.pkg",
+  "label": "PKG",
+  "version": "0.5.0",
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/background-music.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 2773,
+    "sha256": "09d3348650fe2f5ac28e7c879d1ae43bf9ae0b3386794bd869453e5ed8b1ec97"
+  },
+  "preview": "https://github.com/kyleneideck/BackgroundMusic/raw/master/Images/README/Screenshot.png",
+  "previews": [
+    "https://github.com/kyleneideck/BackgroundMusic/raw/master/Images/README/Screenshot.png",
+    "https://raw.githubusercontent.com/kyleneideck/BackgroundMusic/HEAD/Images/README/Screenshot.png"
+  ],
+  "profileUrl": "macos/background-music.html",
+  "apiUrl": "api/v1/apps/macos/background-music.json",
+  "repository": {
+    "host": "github",
+    "stars": 19424,
+    "forks": 790,
+    "openIssues": 551,
+    "language": "C++",
+    "defaultBranch": "master",
+    "created": "2016-02-24T07:19:32Z",
+    "pushed": "2026-06-10T08:58:49Z",
+    "topics": [
+      "audio",
+      "audio-utility",
+      "cpp",
+      "macos",
+      "objective-c"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.5.0",
+    "latestTag": "v0.5.0",
+    "latestName": "Background Music v0.5.0",
+    "latestDate": "2026-06-10T08:45:52Z",
+    "assetCount": 3,
+    "updateAvailable": false,
+    "notes": "If you don't know which file to download, you want `BackgroundMusic-0.5.0.pkg` and you can ignore the others.\r\n\r\nChanges since v0.4.3\r\n\r\nNew\r\n* Per-app mute button by @TwelfthFace in #843\r\n* Configurable auto-pause delays, for better YouTube compatibility, by @jackdrowlands in #818\r\n* Improved per-app volume support for Safari, Google Chrome, Microsoft Edge, Brave, Arc Browser, NAVER Whale and Discord. Thanks to @…",
+    "assets": [
+      {
+        "name": "BackgroundMusic-0.5.0.pkg",
+        "size": 806818,
+        "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/BackgroundMusic-0.5.0.pkg"
+      },
+      {
+        "name": "BackgroundMusic-0.5.0.pkg.asc",
+        "size": 833,
+        "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/BackgroundMusic-0.5.0.pkg.asc"
+      },
+      {
+        "name": "build-artifacts-v0.5.0.zip",
+        "size": 9240141,
+        "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/build-artifacts-v0.5.0.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    },
+    {
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+    },
+    {
+      "id": "macos/filmcraft",
+      "name": "FilmCraft",
+      "category": "Media",
+      "profileUrl": "macos/filmcraft.html",
+      "apiUrl": "api/v1/apps/macos/filmcraft.json"
+    }
+  ],
+  "alsoOn": []
+}

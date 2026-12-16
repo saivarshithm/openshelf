@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/filmcraft",
   "platform": "macos",
   "icon": "filmcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg",
   "label": "DMG",
   "version": "0.21.1",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,59 @@
   "apiUrl": "api/v1/apps/macos/filmcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 19993,
+    "forks": 7895,
+    "openIssues": 2634,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-09-30T13:41:20Z",
+    "pushed": "2026-12-16T18:44:31Z",
+    "topics": [
+      "art",
+      "rust",
+      "video",
+      "video-editing",
+      "video-editor",
+      "video-processing"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.21.1",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.21.1",
+    "latestName": "FilmCraft v0.21.1",
+    "latestDate": "2026-12-07T05:12:12Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "A patch release on top of v0.21.0 with one fix.\nFixed\n* **Media goes offline when a project file is copied away from it** (#5568). Since v0.21.0, a project file copied to another folder without its media, such as a template duplicated for each video, opened with every clip offline. Projects now also save where each media and proxy file was, and fall back to that location when the path relative to the project finds…",
+    "assets": [
+      {
+        "name": "filmcraft-0.21.1-macos-universal.dmg",
+        "size": 133997691,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg"
+      },
+      {
+        "name": "filmcraft-cli-0.21.1-macos-universal.zip",
+        "size": 103238382,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-cli-0.21.1-macos-universal.zip"
+      },
+      {
+        "name": "filmcraft-web-0.21.1.zip",
+        "size": 23528275,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-web-0.21.1.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5076,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/SHA256SUMS.txt.asc"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -76,25 +109,25 @@
   },
   "related": [
     {
+      "id": "macos/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    },
+    {
+      "id": "macos/background-music",
+      "name": "Background Music",
+      "category": "Media",
+      "profileUrl": "macos/background-music.html",
+      "apiUrl": "api/v1/apps/macos/background-music.json"
+    },
+    {
       "id": "macos/effectcraft",
       "name": "EffectCraft",
       "category": "Media",
       "profileUrl": "macos/effectcraft.html",
       "apiUrl": "api/v1/apps/macos/effectcraft.json"
-    },
-    {
-      "id": "macos/iina",
-      "name": "IINA",
-      "category": "Media",
-      "profileUrl": "macos/iina.html",
-      "apiUrl": "api/v1/apps/macos/iina.json"
-    },
-    {
-      "id": "macos/soundcraft",
-      "name": "SoundCraft",
-      "category": "Media",
-      "profileUrl": "macos/soundcraft.html",
-      "apiUrl": "api/v1/apps/macos/soundcraft.json"
     }
   ],
   "alsoOn": [

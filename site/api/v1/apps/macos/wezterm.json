@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/wezterm",
+  "platform": "macos",
+  "icon": "wezterm",
+  "name": "WezTerm",
+  "category": "Development",
+  "description": "Configure a GPU-accelerated terminal emulator and multiplexer in Lua.",
+  "notes": null,
+  "website": "https://wezterm.org/",
+  "source": "https://github.com/wezterm/wezterm",
+  "download": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-macos-20240203-110809-5046fc22.zip",
+  "label": "ZIP",
+  "version": "20240203-110809-5046fc22",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/wezterm.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 9259,
+    "sha256": "7271533e691ffa2937c3699c18b058f9dbed63bd9d2efd8ea71594d80fa0e8a9"
+  },
+  "preview": "https://wezterm.org/screenshots/wezterm-vday-screenshot.png",
+  "previews": [
+    "https://wezterm.org/screenshots/wezterm-vday-screenshot.png",
+    "https://wezterm.org/screenshots/two.png",
+    "https://wezterm.org/assets/images/social/index.png",
+    "https://raw.githubusercontent.com/wezterm/wezterm/HEAD/docs/screenshots/two.png"
+  ],
+  "profileUrl": "macos/wezterm.html",
+  "apiUrl": "api/v1/apps/macos/wezterm.json",
+  "repository": {
+    "host": "github",
+    "stars": 29893,
+    "forks": 2003,
+    "openIssues": 2039,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2018-02-07T05:35:46Z",
+    "pushed": "2026-12-15T13:51:25Z",
+    "topics": [
+      "rust",
+      "serial",
+      "serial-port",
+      "terminal",
+      "terminal-emulator",
+      "terminal-emulators"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "20240203-110809-5046fc22",
+    "latestTag": "20240203-110809-5046fc22",
+    "latestName": null,
+    "latestDate": "2024-02-03T18:32:26Z",
+    "assetCount": 2,
+    "updateAvailable": false,
+    "notes": "See https://wezfurlong.org/wezterm/changelog.html#20240203-110809-5046fc22 for the changelog\r\n\r\nIf you're looking for nightly downloads or more detailed installation instructions:\r\n\r\nWindows\r\nmacOS\r\nLinux\r\nFreeBSD",
+    "assets": [
+      {
+        "name": "WezTerm-macos-20240203-110809-5046fc22.zip",
+        "size": 102967427,
+        "url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-macos-20240203-110809-5046fc22.zip"
+      },
+      {
+        "name": "WezTerm-macos-20240203-110809-5046fc22.zip.sha256",
+        "size": 109,
+        "url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-macos-20240203-110809-5046fc22.zip.sha256"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    },
+    {
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "Development",
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
+    },
+    {
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
+      "category": "Development",
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
+    }
+  ],
+  "alsoOn": []
+}

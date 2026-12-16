@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/wordcraft",
   "platform": "windows",
   "icon": "wordcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64.msi",
   "label": "MSI · x64",
   "version": "0.21.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,57 @@
   "apiUrl": "api/v1/apps/windows/wordcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 19381,
+    "forks": 5371,
+    "openIssues": 4310,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-07T08:34:24Z",
+    "pushed": "2026-12-16T18:48:58Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.21.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.21.0",
+    "latestName": "WordCraft v0.21.0",
+    "latestDate": "2026-12-09T14:37:43Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\r\n* Integration batch integration-wordcraft-20261207-2 by @autocraft-bot[bot] in https://github.com/storytold/wordcraft/pull/9961\r\n* #9612: Match the Print Preview sheet outline to its theme by @yoriswind in https://github.com/storytold/wordcraft/pull/9953\r\n* Integration batch integration-wordcraft-20261207-3 by @autocraft-bot[bot] in https://github.com/storytold/wordcraft/pull/9963\r\n* test(cli): the…",
+    "assets": [
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5281,
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/SHA256SUMS.txt.asc"
+      },
+      {
+        "name": "wordcraft-0.21.0-windows-arm64-portable.zip",
+        "size": 166227727,
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-arm64-portable.zip"
+      },
+      {
+        "name": "wordcraft-0.21.0-windows-arm64.msi",
+        "size": 127942656,
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-arm64.msi"
+      },
+      {
+        "name": "wordcraft-0.21.0-windows-x64-portable.zip",
+        "size": 174731870,
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64-portable.zip"
+      },
+      {
+        "name": "wordcraft-0.21.0-windows-x64.msi",
+        "size": 136224768,
+        "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64.msi"
+      }
+    ]
   },
   "status": {
     "http": {

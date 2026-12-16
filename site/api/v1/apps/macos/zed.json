@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/zed",
+  "platform": "macos",
+  "icon": "zed",
+  "name": "Zed",
+  "category": "Development",
+  "description": "Write code in a fast GPU-accelerated editor with collaboration built in.",
+  "notes": null,
+  "website": "https://zed.dev/",
+  "source": "https://github.com/zed-industries/zed",
+  "download": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.dmg",
+  "label": "DMG",
+  "version": "1.33.0",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/zed.png",
+  "logo": {
+    "width": 64,
+    "height": 64,
+    "bytes": 2563,
+    "sha256": "383902e9d4b73f63d63fa460f1958b77569d54b3cfec28d6737f100bf95ffbdb"
+  },
+  "preview": "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png",
+  "previews": [
+    "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png",
+    "https://zed.dev/img/og-download.webp",
+    "https://raw.githubusercontent.com/zed-industries/zed/HEAD/assets/readme/screenshot.png"
+  ],
+  "profileUrl": "macos/zed.html",
+  "apiUrl": "api/v1/apps/macos/zed.json",
+  "repository": {
+    "host": "github",
+    "stars": 97038,
+    "forks": 12157,
+    "openIssues": 2777,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2021-02-20T03:01:06Z",
+    "pushed": "2026-12-16T18:46:04Z",
+    "topics": [
+      "gpui",
+      "rust-lang",
+      "text-editor",
+      "zed"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.33.0",
+    "latestTag": "v1.33.0",
+    "latestName": null,
+    "latestDate": "2026-12-16T17:49:42Z",
+    "assetCount": 2,
+    "updateAvailable": false,
+    "notes": "This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.\nFeatures\nAI\n- Added the `agent.terminal_output_limit_bytes` setting to control how much output the a…",
+    "assets": [
+      {
+        "name": "Zed-aarch64.dmg",
+        "size": 96082832,
+        "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.dmg"
+      },
+      {
+        "name": "Zed-x86_64.dmg",
+        "size": 105911144,
+        "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    },
+    {
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "Development",
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
+    },
+    {
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
+      "category": "Development",
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/zed.html",
+      "apiUrl": "api/v1/apps/windows/zed.json"
+    }
+  ]
+}

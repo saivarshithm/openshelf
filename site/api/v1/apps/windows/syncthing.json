@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/syncthing",
   "platform": "windows",
   "icon": "syncthing",
@@ -33,11 +33,11 @@
   "apiUrl": "api/v1/apps/windows/syncthing.json",
   "repository": {
     "host": "github",
-    "stars": 91750,
-    "forks": 5679,
-    "openIssues": null,
+    "stars": 91762,
+    "forks": 5681,
+    "openIssues": 416,
     "language": "Go",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2013-11-26T09:48:21Z",
     "pushed": "2026-12-15T01:07:54Z",
     "topics": [
@@ -51,13 +51,34 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "v2.2.0",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-08T10:17:33Z",
+    "assetCount": 4,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Security\nv2.2.0 contains a fix for a security issue. In earlier versions of\nSyncthing a trusted peer device could craft requests to receive block data\nrecently sent to a different peer and folder, thereby bypassing folder\nseparation.\nThis release is also available as:\n* APT repository: https://apt.syncthing.net/\n* Docker image: `docker.io/syncthing/syncthing:2.2.0` or `ghcr.io/syncthing/syncthing:2.2.0`\n  (`{docke…",
+    "assets": [
+      {
+        "name": "sha256sum.txt.asc",
+        "size": 11029,
+        "url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/sha256sum.txt.asc"
+      },
+      {
+        "name": "syncthing-windows-386-v2.2.0.zip",
+        "size": 14231835,
+        "url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-windows-386-v2.2.0.zip"
+      },
+      {
+        "name": "syncthing-windows-amd64-v2.2.0.zip",
+        "size": 14614412,
+        "url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-windows-amd64-v2.2.0.zip"
+      },
+      {
+        "name": "syncthing-windows-arm64-v2.2.0.zip",
+        "size": 13219005,
+        "url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-windows-arm64-v2.2.0.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -70,7 +91,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [

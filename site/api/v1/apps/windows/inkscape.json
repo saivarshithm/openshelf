@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/inkscape",
   "platform": "windows",
   "icon": "inkscape",
@@ -34,12 +34,12 @@
   "repository": {
     "host": "gitlab",
     "stars": 4035,
-    "forks": 2082,
+    "forks": 2080,
     "openIssues": null,
     "language": null,
     "defaultBranch": null,
     "created": "2017-06-09T14:16:35.615Z",
-    "pushed": "2026-12-16T06:10:30.805Z",
+    "pushed": "2026-12-16T17:44:14.263Z",
     "topics": [
       "C++",
       "GTK4",
@@ -64,7 +64,7 @@
   "status": {
     "http": {
       "website": 200,
-      "download": 0,
+      "download": 200,
       "source": 200,
       "preview": 200,
       "previews": [
@@ -73,9 +73,7 @@
     },
     "mismatch": false,
     "stale": null,
-    "warnings": [
-      "Download unverified"
-    ]
+    "warnings": []
   },
   "related": [
     {
@@ -100,5 +98,12 @@
       "apiUrl": "api/v1/apps/windows/gimp.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/inkscape.html",
+      "apiUrl": "api/v1/apps/macos/inkscape.json"
+    }
+  ]
 }

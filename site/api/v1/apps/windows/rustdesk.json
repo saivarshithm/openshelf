@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/rustdesk",
   "platform": "windows",
   "icon": "rustdesk",
@@ -37,13 +37,13 @@
   "apiUrl": "api/v1/apps/windows/rustdesk.json",
   "repository": {
     "host": "github",
-    "stars": 135689,
-    "forks": 22341,
-    "openIssues": null,
+    "stars": 135791,
+    "forks": 22382,
+    "openIssues": 276,
     "language": "Rust",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2020-09-28T15:36:08Z",
-    "pushed": "2026-12-16T07:03:29Z",
+    "pushed": "2026-12-16T15:55:50Z",
     "topics": [
       "android",
       "anydesk",
@@ -70,13 +70,39 @@
   "store": null,
   "release": {
     "currentVersion": "1.5.5",
-    "latestTag": null,
+    "latestTag": "1.5.5",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-08T11:40:02Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "| Architecture | Windows | Ubuntu | Mac | Android | Flatpak | iOS | Web |\r\n|--------------|---------|--------|-----|----------|---------|---------|---------|\r\n| x86-64 (64-bit) | EXE &nbsp; MSI | Download | Download | Universal | Download |  | Go |\r\n| AArch64 (ARM64) | EXE &nbsp; MSI | Download | Download | Download | Download |  App Store | |\r\n| ARMv7 (32-bit) |  | Download |  |  Download |  |  |\r\n| RISC-V (64-bi…",
+    "assets": [
+      {
+        "name": "rustdesk-1.5.5-aarch64.exe",
+        "size": 24368152,
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe"
+      },
+      {
+        "name": "rustdesk-1.5.5-aarch64.msi",
+        "size": 24977408,
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.msi"
+      },
+      {
+        "name": "rustdesk-1.5.5-x86-sciter.exe",
+        "size": 13773848,
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86-sciter.exe"
+      },
+      {
+        "name": "rustdesk-1.5.5-x86_64.exe",
+        "size": 26389016,
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe"
+      },
+      {
+        "name": "rustdesk-1.5.5-x86_64.msi",
+        "size": 26865664,
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -93,7 +119,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -119,5 +145,12 @@
       "apiUrl": "api/v1/apps/windows/flameshot.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/rustdesk.html",
+      "apiUrl": "api/v1/apps/macos/rustdesk.json"
+    }
+  ]
 }

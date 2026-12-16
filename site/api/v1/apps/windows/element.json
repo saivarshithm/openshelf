@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/element",
   "platform": "windows",
   "icon": "element",
@@ -37,13 +37,13 @@
   "apiUrl": "api/v1/apps/windows/element.json",
   "repository": {
     "host": "github",
-    "stars": 13709,
+    "stars": 13708,
     "forks": 2867,
-    "openIssues": null,
+    "openIssues": 3675,
     "language": "TypeScript",
-    "defaultBranch": null,
+    "defaultBranch": "develop",
     "created": "2015-07-22T05:32:15Z",
-    "pushed": "2026-12-16T10:39:38Z",
+    "pushed": "2026-12-16T18:48:39Z",
     "topics": [
       "hacktoberfest",
       "matrix"
@@ -53,12 +53,12 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "v1.12.37",
     "latestName": null,
-    "latestDate": null,
+    "latestDate": "2026-12-15T13:33:44Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": null,
+    "notes": "🦖 Deprecations\n* Remove MSC4362 (encrypted state events) (#35286). Contributed by @Half-Shot.\n✨ Features\n* Redesign composer link preview (#35696). Contributed by @ZacksBot.\n* Bump element call component to version 0.30.0 (#36129). Contributed by @toger5.\n* Add EXIF sanitiser for WEBP \\& WAV files (#36070). Contributed by @t3chguy.\n* Add guest decoration to restricted guest users (#36069). Contributed by @florian…",
     "assets": []
   },
   "status": {
@@ -76,7 +76,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -102,5 +102,12 @@
       "apiUrl": "api/v1/apps/windows/thunderbird.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/element.html",
+      "apiUrl": "api/v1/apps/macos/element.json"
+    }
+  ]
 }

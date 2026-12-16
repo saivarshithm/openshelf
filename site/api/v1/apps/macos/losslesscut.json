@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/losslesscut",
+  "platform": "macos",
+  "icon": "losslesscut",
+  "name": "LosslessCut",
+  "category": "Media",
+  "description": "Trim and merge video or audio clips quickly without re-encoding.",
+  "notes": null,
+  "website": "https://mifi.no/losslesscut/",
+  "source": "https://github.com/mifi/lossless-cut",
+  "download": "https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-mac-arm64.dmg",
+  "label": "DMG",
+  "version": "3.70.2",
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/losslesscut.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 7294,
+    "sha256": "1e5a72ed00241bbb3be38c687011ace424666f94fc1c8b91cea244d398419409"
+  },
+  "preview": "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/poster-1000.jpg",
+  "previews": [
+    "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/poster-1000.jpg",
+    "https://static.mifi.no/media/MbXWWcu1zsMAinf4/1000.jpg",
+    "https://static.mifi.no/media/Pyj2ktQ2cfCZV5Lv/300.jpg",
+    "https://static.mifi.no/media/JsdhNV0HgDGbh8kK/300.jpg",
+    "https://static.mifi.no/media/dA_qOIvwYnjEOOfT/poster-1000.jpg"
+  ],
+  "profileUrl": "macos/losslesscut.html",
+  "apiUrl": "api/v1/apps/macos/losslesscut.json",
+  "repository": {
+    "host": "github",
+    "stars": 47161,
+    "forks": 2443,
+    "openIssues": 194,
+    "language": "TypeScript",
+    "defaultBranch": "master",
+    "created": "2016-10-30T10:49:56Z",
+    "pushed": "2026-12-16T11:17:47Z",
+    "topics": [
+      "codec",
+      "cut",
+      "editor",
+      "ffmpeg",
+      "lossless",
+      "losslesscut",
+      "player",
+      "video",
+      "video-editor",
+      "video-files"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.70.2",
+    "latestTag": "v3.70.2",
+    "latestName": "3.70.2",
+    "latestDate": "2026-10-28T06:48:01Z",
+    "assetCount": 3,
+    "updateAvailable": false,
+    "notes": "- (Windows) Fix detecting silent and black scenes, which found nothing in 3.70.0 and 3.70.1 #3174 #3178\r\n- Fix extracting attachments showing an error even though they were extracted, and a warning about unprocessable streams when exporting files with attachments\r\n- (Linux) The arm64 build now includes FFmpeg\r\n- (Linux) Docks show LosslessCut's own icon for the AppImage when its launcher is installed under another…",
+    "assets": [
+      {
+        "name": "LosslessCut-mac-arm64.dmg",
+        "size": 165792537,
+        "url": "https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-mac-arm64.dmg"
+      },
+      {
+        "name": "LosslessCut-mac-universal-DONT-USE-THIS-FILE.pkg",
+        "size": 302919928,
+        "url": "https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-mac-universal-DONT-USE-THIS-FILE.pkg"
+      },
+      {
+        "name": "LosslessCut-mac-x64.dmg",
+        "size": 177945549,
+        "url": "https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-mac-x64.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    },
+    {
+      "id": "macos/background-music",
+      "name": "Background Music",
+      "category": "Media",
+      "profileUrl": "macos/background-music.html",
+      "apiUrl": "api/v1/apps/macos/background-music.json"
+    },
+    {
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/losslesscut.html",
+      "apiUrl": "api/v1/apps/windows/losslesscut.json"
+    }
+  ]
+}

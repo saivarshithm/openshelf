@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/localsend",
   "platform": "windows",
   "icon": "localsend",
@@ -34,11 +34,11 @@
   "apiUrl": "api/v1/apps/windows/localsend.json",
   "repository": {
     "host": "github",
-    "stars": 104244,
-    "forks": 6080,
-    "openIssues": null,
+    "stars": 104317,
+    "forks": 6086,
+    "openIssues": 1103,
     "language": "Dart",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2022-12-16T00:46:07Z",
     "pushed": "2026-12-14T16:11:33Z",
     "topics": [
@@ -52,13 +52,39 @@
   "store": null,
   "release": {
     "currentVersion": "1.19.1",
-    "latestTag": null,
+    "latestTag": "v1.19.1",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-12T13:22:09Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Contains crucial bug fixes and QoL changes for Android TV.\r\n\r\n- feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\r\n- feat(android): draw a focus ring around the focused control on TV (@Tienisto)\r\n- security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\r\n- security: limit the size of JSON request bodies to prevent memory exhaustion (@T…",
+    "assets": [
+      {
+        "name": "LocalSend-1.19.1-windows-arm-64.zip",
+        "size": 24574486,
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-arm-64.zip"
+      },
+      {
+        "name": "LocalSend-1.19.1-windows-x86-64.exe",
+        "size": 19942288,
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe"
+      },
+      {
+        "name": "LocalSend-1.19.1-windows-x86-64.zip",
+        "size": 26125828,
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.zip"
+      },
+      {
+        "name": "LocalSend-CLI-1.19.1-windows-arm-64.exe",
+        "size": 8377568,
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-arm-64.exe"
+      },
+      {
+        "name": "LocalSend-CLI-1.19.1-windows-x86-64.exe",
+        "size": 9809640,
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-x86-64.exe"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -72,7 +98,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/freecad",
   "platform": "windows",
   "icon": "freecad",
@@ -37,13 +37,13 @@
   "apiUrl": "api/v1/apps/windows/freecad.json",
   "repository": {
     "host": "github",
-    "stars": 36615,
-    "forks": 6608,
-    "openIssues": null,
+    "stars": 36626,
+    "forks": 6609,
+    "openIssues": 4191,
     "language": "C++",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2012-09-09T08:25:02Z",
-    "pushed": "2026-12-16T00:31:30Z",
+    "pushed": "2026-12-16T18:14:49Z",
     "topics": [
       "3d",
       "3d-printing",
@@ -67,13 +67,19 @@
   "store": null,
   "release": {
     "currentVersion": "26.3",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "26.3",
+    "latestName": "FreeCAD 26.3",
+    "latestDate": "2026-12-03T15:07:52Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "🎉 **FreeCAD 26.3** is out!\r\n\r\n*This is the first release on our new schedule of three releases per year with calendar-based version numbers, so 26.3 follows 1.1: nothing was skipped and nothing was renamed. The next release will be 27.1.*\r\n\r\nHighlights:\r\n\r\n- **Core**: Multiple documents can be edited at the same time, each with its own tasks and undo/redo stack, recomputes run in the background and are fine-grain…",
+    "assets": [
+      {
+        "name": "FreeCAD_26.3-Windows-x86_64-installer.exe",
+        "size": 451798984,
+        "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -90,7 +96,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/insomnia",
   "platform": "windows",
   "icon": "insomnia",
@@ -34,13 +34,13 @@
   "apiUrl": "api/v1/apps/windows/insomnia.json",
   "repository": {
     "host": "github",
-    "stars": 40227,
-    "forks": 2397,
-    "openIssues": null,
+    "stars": 40228,
+    "forks": 2396,
+    "openIssues": 933,
     "language": "TypeScript",
-    "defaultBranch": null,
+    "defaultBranch": "develop",
     "created": "2016-04-23T03:54:26Z",
-    "pushed": "2026-12-16T08:46:59Z",
+    "pushed": "2026-12-16T11:12:41Z",
     "topics": [
       "api",
       "api-client",
@@ -58,13 +58,34 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "core@13.5.0",
+    "latestName": "13.5.0 📦",
+    "latestDate": "2026-11-25T08:35:45Z",
+    "assetCount": 4,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\n* fix: Request name is applied to request list css  by @cwangsmv in https://github.com/Kong/insomnia/pull/10659\n* fix(ci): apply macOS stapling workaround before packaging app by @notjaywu in https://github.com/Kong/insomnia/pull/10661\n* fix: handle invalid vault tag when there is no args set by @cwangsmv in https://github.com/Kong/insomnia/pull/10663\n* fix: upgrade node-forge to 1.4.2 for CVE-2026-…",
+    "assets": [
+      {
+        "name": "inso-windows-13.5.0.zip",
+        "size": 99924922,
+        "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/inso-windows-13.5.0.zip"
+      },
+      {
+        "name": "Insomnia.Core-13.5.0.exe",
+        "size": 675316416,
+        "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.exe"
+      },
+      {
+        "name": "Insomnia.Core-13.5.0.zip",
+        "size": 390246607,
+        "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.zip"
+      },
+      {
+        "name": "Insomnia.Core-nsis-13.5.0.exe",
+        "size": 575459512,
+        "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-nsis-13.5.0.exe"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -78,7 +99,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -104,5 +125,12 @@
       "apiUrl": "api/v1/apps/windows/dbeaver.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/insomnia.html",
+      "apiUrl": "api/v1/apps/macos/insomnia.json"
+    }
+  ]
 }

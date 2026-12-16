@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/lightcraft",
   "platform": "macos",
   "icon": "lightcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-macos-universal.dmg",
   "label": "DMG",
   "version": "0.23.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,64 @@
   "apiUrl": "api/v1/apps/macos/lightcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 17034,
+    "forks": 6362,
+    "openIssues": 1701,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-09-30T14:09:27Z",
+    "pushed": "2026-12-16T18:20:02Z",
+    "topics": [
+      "art",
+      "photography",
+      "raw",
+      "raw-editor",
+      "raw-processing",
+      "rust"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.23.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.23.0",
+    "latestName": "LightCraft v0.23.0",
+    "latestDate": "2026-12-13T22:58:14Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Before you update\n- **Your library is upgraded and older versions can't open it.** Once v0.23.0 has upgraded a library, v0.22.0 and earlier refuse it. The desktop app keeps a copy of the old library files beside the library as a way back, but changes made after the upgrade are not in that copy; the web version keeps none. See Going back to an older version.\n- **The interface has been rebuilt** on the shared Craft…",
+    "assets": [
+      {
+        "name": "lightcraft-0.23.0-freebsd-aarch64.pkg",
+        "size": 116543965,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-freebsd-aarch64.pkg"
+      },
+      {
+        "name": "lightcraft-0.23.0-freebsd-x86_64.pkg",
+        "size": 122241141,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-freebsd-x86_64.pkg"
+      },
+      {
+        "name": "lightcraft-0.23.0-macos-universal.dmg",
+        "size": 330857924,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-macos-universal.dmg"
+      },
+      {
+        "name": "lightcraft-cli-0.23.0-macos-universal.zip",
+        "size": 162925845,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-cli-0.23.0-macos-universal.zip"
+      },
+      {
+        "name": "lightcraft-web-0.23.0.zip",
+        "size": 92318476,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-web-0.23.0.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5330,
+        "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/SHA256SUMS.txt"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -83,18 +121,18 @@
       "apiUrl": "api/v1/apps/macos/anicraft.json"
     },
     {
-      "id": "macos/photocraft",
-      "name": "PhotoCraft",
+      "id": "macos/darktable",
+      "name": "darktable",
       "category": "Graphics",
-      "profileUrl": "macos/photocraft.html",
-      "apiUrl": "api/v1/apps/macos/photocraft.json"
+      "profileUrl": "macos/darktable.html",
+      "apiUrl": "api/v1/apps/macos/darktable.json"
     },
     {
-      "id": "macos/vectorcraft",
-      "name": "VectorCraft",
+      "id": "macos/gimp",
+      "name": "GIMP",
       "category": "Graphics",
-      "profileUrl": "macos/vectorcraft.html",
-      "apiUrl": "api/v1/apps/macos/vectorcraft.json"
+      "profileUrl": "macos/gimp.html",
+      "apiUrl": "api/v1/apps/macos/gimp.json"
     }
   ],
   "alsoOn": [

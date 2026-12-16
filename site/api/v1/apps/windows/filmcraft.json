@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/filmcraft",
   "platform": "windows",
   "icon": "filmcraft",
@@ -36,13 +36,13 @@
   "apiUrl": "api/v1/apps/windows/filmcraft.json",
   "repository": {
     "host": "github",
-    "stars": 19985,
-    "forks": 7894,
-    "openIssues": 2599,
+    "stars": 19993,
+    "forks": 7895,
+    "openIssues": 2634,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-09-30T13:41:20Z",
-    "pushed": "2026-12-16T13:27:31Z",
+    "pushed": "2026-12-16T18:44:31Z",
     "topics": [
       "art",
       "rust",
@@ -64,34 +64,34 @@
     "notes": "A patch release on top of v0.21.0 with one fix.\nFixed\n* **Media goes offline when a project file is copied away from it** (#5568). Since v0.21.0, a project file copied to another folder without its media, such as a template duplicated for each video, opened with every clip offline. Projects now also save where each media and proxy file was, and fall back to that location when the path relative to the project finds…",
     "assets": [
       {
-        "name": "filmcraft-0.21.1-linux-aarch64.AppImage.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.AppImage.asc"
+        "name": "filmcraft-0.21.1-windows-arm64-portable.zip",
+        "size": 118184973,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-arm64-portable.zip"
       },
       {
-        "name": "filmcraft-0.21.1-linux-aarch64.AppImage.zsync.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.AppImage.zsync.asc"
+        "name": "filmcraft-0.21.1-windows-arm64.msi",
+        "size": 95416320,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-arm64.msi"
       },
       {
-        "name": "filmcraft-0.21.1-linux-aarch64.deb.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.deb.asc"
+        "name": "filmcraft-0.21.1-windows-x64-portable.zip",
+        "size": 122961678,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64-portable.zip"
       },
       {
-        "name": "filmcraft-0.21.1-linux-aarch64.flatpak.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.flatpak.asc"
+        "name": "filmcraft-0.21.1-windows-x64.msi",
+        "size": 100470784,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64.msi"
       },
       {
-        "name": "filmcraft-0.21.1-linux-aarch64.oci.sig",
-        "size": 384,
-        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.oci.sig"
+        "name": "filmcraft-web-0.21.1.zip",
+        "size": 23528275,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-web-0.21.1.zip"
       },
       {
-        "name": "filmcraft-0.21.1-linux-aarch64.pkg.tar.zst.sig",
-        "size": 119,
-        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.pkg.tar.zst.sig"
+        "name": "SHA256SUMS.txt",
+        "size": 5076,
+        "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/SHA256SUMS.txt"
       }
     ]
   },

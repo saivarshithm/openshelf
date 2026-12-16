@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/breezy",
   "platform": "android",
   "icon": "breezy",
@@ -34,26 +34,57 @@
   "apiUrl": "api/v1/apps/android/breezy.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 12369,
+    "forks": 466,
+    "openIssues": 118,
+    "language": "Kotlin",
+    "defaultBranch": "main",
+    "created": "2022-04-16T13:45:06Z",
+    "pushed": "2026-12-16T13:25:52Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "6.2.2",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
-    "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "latestTag": "v6.2.3",
+    "latestName": "Breezy Weather v6.2.3",
+    "latestDate": "2026-12-16T13:27:25Z",
+    "assetCount": 6,
+    "updateAvailable": true,
+    "notes": "**If you don’t know what to do, download and install `breezy-weather-v6.2.3_standard.apk`, or check INSTALL instructions for more details.**\n---\nChecksums\n| Flavor   | Variant     | SHA-256                                |\n|----------|-------------|----------------------------------------|\n| Standard | Universal   | 186c76c6946b66f974cdb3858981d93ac9755e993934429894d1f0ca4760a3ee        |\n| Standard | arm64-v8a…",
+    "assets": [
+      {
+        "name": "breezy-weather-arm64-v8a-v6.2.3_standard.apk",
+        "size": 15850727,
+        "url": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-arm64-v8a-v6.2.3_standard.apk"
+      },
+      {
+        "name": "breezy-weather-armeabi-v7a-v6.2.3_standard.apk",
+        "size": 15101165,
+        "url": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-armeabi-v7a-v6.2.3_standard.apk"
+      },
+      {
+        "name": "breezy-weather-v6.2.3_freenet.apk",
+        "size": 20897130,
+        "url": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-v6.2.3_freenet.apk"
+      },
+      {
+        "name": "breezy-weather-v6.2.3_standard.apk",
+        "size": 21868423,
+        "url": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-v6.2.3_standard.apk"
+      },
+      {
+        "name": "breezy-weather-x86-v6.2.3_standard.apk",
+        "size": 15842517,
+        "url": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-x86-v6.2.3_standard.apk"
+      },
+      {
+        "name": "breezy-weather-x86_64-v6.2.3_standard.apk",
+        "size": 15854814,
+        "url": "https://github.com/breezy-weather/breezy-weather/releases/download/v6.2.3/breezy-weather-x86_64-v6.2.3_standard.apk"
+      }
+    ]
   },
   "status": {
     "http": {

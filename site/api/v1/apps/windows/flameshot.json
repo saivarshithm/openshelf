@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/flameshot",
   "platform": "windows",
   "icon": "flameshot",
@@ -37,13 +37,13 @@
   "apiUrl": "api/v1/apps/windows/flameshot.json",
   "repository": {
     "host": "github",
-    "stars": 31919,
+    "stars": 31921,
     "forks": 2179,
-    "openIssues": null,
+    "openIssues": 771,
     "language": "C++",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2017-05-10T19:44:51Z",
-    "pushed": "2026-12-14T19:56:05Z",
+    "pushed": "2026-12-16T11:32:40Z",
     "topics": [
       "capture",
       "cross-platform",
@@ -60,13 +60,44 @@
   "store": null,
   "release": {
     "currentVersion": "15.0.0",
-    "latestTag": null,
+    "latestTag": "v15.0.0",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-11-07T16:42:38Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\r\nNew Features\r\n* Let the GUI colors be choosen via hex values by @IndolikarQuantifier in https://github.com/flameshot-org/flameshot/pull/4738\r\n* Add arrow style selector by @serebryakov02 in https://github.com/flameshot-org/flameshot/pull/4769\r\n* Increment/decrement circle counter on mouse wheel by @milnadar in https://github.com/flameshot-org/flameshot/pull/4698\r\n* Add keyboard controls to monitor…",
+    "assets": [
+      {
+        "name": "Flameshot-15.0.0-win64.msi",
+        "size": 19062784,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi"
+      },
+      {
+        "name": "flameshot-15.0.0-win64.zip",
+        "size": 55691917,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-15.0.0-win64.zip"
+      },
+      {
+        "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-fedora-43-x86_64.zip",
+        "size": 829991,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-fedora-43-x86_64.zip"
+      },
+      {
+        "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-fedora-44-x86_64.zip",
+        "size": 836056,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-fedora-44-x86_64.zip"
+      },
+      {
+        "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-flatpak-x86_64.zip",
+        "size": 1626723,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-flatpak-x86_64.zip"
+      },
+      {
+        "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-snap-x86_64.zip",
+        "size": 40969669,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-snap-x86_64.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -83,7 +114,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -109,5 +140,12 @@
       "apiUrl": "api/v1/apps/windows/powertoys.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/flameshot.html",
+      "apiUrl": "api/v1/apps/macos/flameshot.json"
+    }
+  ]
 }

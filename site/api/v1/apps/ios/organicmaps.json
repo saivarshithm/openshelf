@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "ios/organicmaps",
   "platform": "ios",
   "icon": "organicmaps",
@@ -38,13 +38,13 @@
   "apiUrl": "api/v1/apps/ios/organicmaps.json",
   "repository": {
     "host": "github",
-    "stars": 16344,
-    "forks": 1792,
-    "openIssues": null,
+    "stars": 16348,
+    "forks": 1793,
+    "openIssues": 3885,
     "language": "C++",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2020-12-27T19:02:26Z",
-    "pushed": "2026-12-16T03:15:41Z",
+    "pushed": "2026-12-16T17:55:51Z",
     "topics": [
       "android",
       "app",
@@ -75,18 +75,18 @@
   },
   "release": {
     "currentVersion": null,
-    "latestTag": "2026.12.02",
+    "latestTag": "2026.12.02-5-android",
     "latestName": null,
-    "latestDate": "2026-12-07T15:46:53Z",
+    "latestDate": "2026-12-02T23:48:55Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": "Tracks & bookmarks\n• NEW! Follow a saved track. Tap “Navigate” and pick your starting point on the map or elevation chart\n• Reverse direction in the planner and see the elevation gain and loss for the section ahead\n• Tap a mapped hiking or cycling route to follow it without saving it first\n• Direction arrows appear only on the selected track or trail\n• Drag along the elevation chart to keep the selected point in v…",
+    "notes": "• Pick a starting point on the map or elevation chart and follow a saved track in either direction\n• Improved address search in the US and Canada. Search is faster everywhere\n• OpenStreetMap data as of December 2\n• Avoid stairs when walking or cycling. Cyclists can also avoid unpaved roads\n• Walking routes mark difficult trails so you can choose to avoid them\n• Improved track recording and GPS recovery\n• Android A…",
     "assets": []
   },
   "status": {
     "http": {
       "website": 200,
-      "download": 200,
+      "download": 429,
       "source": 200,
       "preview": 200,
       "previews": [
@@ -98,8 +98,10 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
-    "warnings": []
+    "stale": null,
+    "warnings": [
+      "Download unverified (429)"
+    ]
   },
   "related": [
     {

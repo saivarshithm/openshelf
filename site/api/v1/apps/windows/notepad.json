@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/notepad",
   "platform": "windows",
   "icon": "notepad",
@@ -33,13 +33,13 @@
   "apiUrl": "api/v1/apps/windows/notepad.json",
   "repository": {
     "host": "github",
-    "stars": 30165,
-    "forks": 5478,
-    "openIssues": null,
+    "stars": 30169,
+    "forks": 5481,
+    "openIssues": 2920,
     "language": "C++",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2015-03-28T00:05:08Z",
-    "pushed": "2026-12-15T03:43:36Z",
+    "pushed": "2026-12-16T17:27:09Z",
     "topics": [
       "editor",
       "notepad",
@@ -51,13 +51,44 @@
   "store": null,
   "release": {
     "currentVersion": "8.9.9.1",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v8.9.9.1",
+    "latestName": "Notepad++ release 8.9.9.1",
+    "latestDate": "2026-11-12T01:22:26Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Release note:\r\nhttps://notepad-plus-plus.org/news/v8991-released/\r\n\r\n\r\nSHA256 Digest:\r\n```\r\ne5ac20348d83693a2816f4ed8e4a3118d5759f258af07c8cec525d1e0cc026e9  npp.8.9.9.1.Installer.arm64.exe\r\n8f6f564e628d35f20fdf0f38fa827f843c29b834c2e16f5e70091acac259df95  npp.8.9.9.1.Installer.exe\r\nce3267f5c4e7e42f847e00f4b20234da6150647203033cdde34a69593efc3152  npp.8.9.9.1.Installer.x64.exe\r\ne3b0607a092ce2604fbdac027db2c9491599…",
+    "assets": [
+      {
+        "name": "npp.8.9.9.1.Installer.arm64.exe",
+        "size": 6717024,
+        "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.arm64.exe"
+      },
+      {
+        "name": "npp.8.9.9.1.Installer.arm64.exe.sig",
+        "size": 594,
+        "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.arm64.exe.sig"
+      },
+      {
+        "name": "npp.8.9.9.1.Installer.exe",
+        "size": 6897152,
+        "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.exe"
+      },
+      {
+        "name": "npp.8.9.9.1.Installer.exe.sig",
+        "size": 594,
+        "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.exe.sig"
+      },
+      {
+        "name": "npp.8.9.9.1.Installer.x64.exe",
+        "size": 7048536,
+        "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe"
+      },
+      {
+        "name": "npp.8.9.9.1.Installer.x64.exe.sig",
+        "size": 594,
+        "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe.sig"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -70,7 +101,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [

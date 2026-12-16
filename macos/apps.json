@@ -595,5 +595,945 @@
       "https://getartcraft.com/images/apps/craft-anything/project-website.webp",
       "https://getartcraft.com/images/apps/craft-anything/project-game.webp"
     ]
+  },
+  {
+    "icon": "obs",
+    "name": "OBS Studio",
+    "category": "Media",
+    "description": "Record your screen or stream live with multiple audio and video sources.",
+    "website": "https://obsproject.com/",
+    "source": "https://github.com/obsproject/obs-studio",
+    "download": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple.dmg",
+    "label": "DMG",
+    "license": "GPL-2.0",
+    "version": "33.0.3",
+    "previews": [
+      "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+      "https://obsproject.com/assets/images/features-new/layouts.png"
+    ]
+  },
+  {
+    "icon": "libreoffice",
+    "name": "LibreOffice",
+    "category": "Productivity",
+    "description": "Write documents, build spreadsheets and create presentations offline.",
+    "website": "https://www.libreoffice.org/",
+    "source": "https://github.com/LibreOffice/core",
+    "download": "https://www.libreoffice.org/download/download-libreoffice/",
+    "label": "Get app",
+    "license": "GPL-3.0",
+    "previews": [
+      "https://www.libreoffice.org/media/screenshot_writer.png",
+      "https://www.libreoffice.org/media/screenshot_writer_hero.png",
+      "https://www.libreoffice.org/media/screenshot_calc.png",
+      "https://www.libreoffice.org/media/screenshot_impress.png",
+      "https://www.libreoffice.org/media/screenshot_draw.png"
+    ]
+  },
+  {
+    "icon": "gimp",
+    "name": "GIMP",
+    "category": "Graphics",
+    "description": "Retouch photos, remove backgrounds and combine images in layers.",
+    "website": "https://www.gimp.org/",
+    "source": "https://github.com/GNOME/gimp",
+    "download": "https://www.gimp.org/downloads/",
+    "label": "Get app",
+    "license": "GPL-3.0",
+    "previews": [
+      "https://www.gimp.org/release-notes/images/3.0-nde-example.jpg",
+      "https://www.gimp.org/images/frontpage/wilber-big.png"
+    ]
+  },
+  {
+    "icon": "audacity",
+    "name": "Audacity",
+    "category": "Media",
+    "description": "Record a podcast, trim audio and clean up background noise.",
+    "website": "https://www.audacityteam.org/",
+    "source": "https://github.com/audacity/audacity",
+    "download": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-arm64.dmg",
+    "label": "DMG",
+    "license": "GPL-3.0",
+    "version": "4.0.2",
+    "previews": [
+      "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp",
+      "https://www.audacityteam.org/_astro/hero-surface-studio-darkened.Bg6vZ4zE_Z1E7Af.webp",
+      "https://www.audacityteam.org/_astro/release-video-thumb.DjjObcFH.webp",
+      "https://www.audacityteam.org/og-image.png"
+    ]
+  },
+  {
+    "icon": "joplin",
+    "name": "Joplin",
+    "category": "Productivity",
+    "description": "Organize Markdown notes, to-do lists and attachments in notebooks.",
+    "website": "https://joplinapp.org/",
+    "source": "https://github.com/laurent22/joplin",
+    "download": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.DMG",
+    "label": "DMG",
+    "license": "AGPL-3.0",
+    "version": "3.7.24",
+    "previews": [
+      "https://joplinapp.org/images/home-top-img-2x.png",
+      "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png"
+    ]
+  },
+  {
+    "icon": "krita",
+    "name": "Krita",
+    "category": "Graphics",
+    "description": "Sketch and paint with customizable brushes and drawing tablet support.",
+    "website": "https://krita.org/en/",
+    "source": "https://github.com/KDE/krita",
+    "download": "https://krita.org/en/download/",
+    "label": "Get app",
+    "license": "GPL-3.0",
+    "previews": [
+      "https://krita.org/images/pages/application-screenshot.webp"
+    ]
+  },
+  {
+    "icon": "handbrake",
+    "name": "HandBrake",
+    "category": "Media",
+    "description": "Convert videos to smaller files and add subtitles.",
+    "website": "https://handbrake.fr/",
+    "source": "https://github.com/HandBrake/HandBrake",
+    "download": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2.dmg",
+    "label": "DMG",
+    "license": "GPL-2.0",
+    "version": "1.11.2",
+    "previews": [
+      "https://handbrake.fr/img/slides/slide1_mac.png",
+      "https://handbrake.fr/img/slides/slide2_mac.png",
+      "https://handbrake.fr/img/slides/slide3_mac.png"
+    ]
+  },
+  {
+    "icon": "qbittorrent",
+    "name": "qBittorrent",
+    "category": "Networking",
+    "description": "Download torrents with sequential playback and an integrated search filter.",
+    "website": "https://www.qbittorrent.org/",
+    "source": "https://github.com/qbittorrent/qBittorrent",
+    "download": "https://www.qbittorrent.org/download",
+    "label": "Get app",
+    "license": "GPL-2.0",
+    "previews": [
+      "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+      "https://www.qbittorrent.org/img/qb_banner.webp",
+      "https://www.qbittorrent.org/img/QBt-download-150.webp"
+    ]
+  },
+  {
+    "icon": "inkscape",
+    "name": "Inkscape",
+    "category": "Graphics",
+    "description": "Draw scalable vector logos, icons and illustrations.",
+    "website": "https://inkscape.org/",
+    "source": "https://gitlab.com/inkscape/inkscape",
+    "download": "https://inkscape.org/release/",
+    "label": "Get app",
+    "license": "GPL-2.0",
+    "previews": [
+      "https://media.inkscape.org/media/resources/thumb/Outline_Overlay_Preview_6QGNTJ9.png"
+    ]
+  },
+  {
+    "icon": "vscodium",
+    "name": "VSCodium",
+    "category": "Development",
+    "description": "Edit code with extensions in a community-built VS Code distribution.",
+    "website": "https://vscodium.com/",
+    "source": "https://github.com/VSCodium/vscodium",
+    "download": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.arm64.1.143.17232.dmg",
+    "label": "DMG",
+    "license": "MIT",
+    "version": "1.143.17232",
+    "previews": [
+      "https://vscodium.com/img/vscodium.png"
+    ]
+  },
+  {
+    "icon": "losslesscut",
+    "name": "LosslessCut",
+    "category": "Media",
+    "description": "Trim and merge video or audio clips quickly without re-encoding.",
+    "website": "https://mifi.no/losslesscut/",
+    "source": "https://github.com/mifi/lossless-cut",
+    "download": "https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-mac-arm64.dmg",
+    "label": "DMG",
+    "license": "GPL-2.0",
+    "version": "3.70.2",
+    "previews": [
+      "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/poster-1000.jpg",
+      "https://static.mifi.no/media/MbXWWcu1zsMAinf4/1000.jpg",
+      "https://static.mifi.no/media/Pyj2ktQ2cfCZV5Lv/300.jpg",
+      "https://static.mifi.no/media/JsdhNV0HgDGbh8kK/300.jpg",
+      "https://static.mifi.no/media/dA_qOIvwYnjEOOfT/poster-1000.jpg"
+    ]
+  },
+  {
+    "icon": "element",
+    "name": "Element",
+    "category": "Communication",
+    "description": "Chat and hold encrypted voice or video calls over Matrix.",
+    "website": "https://element.io/",
+    "source": "https://github.com/element-hq/element-web",
+    "download": "https://element.io/download",
+    "label": "Get app",
+    "license": "AGPL-3.0",
+    "previews": [
+      "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/672265b5ef7ae4699700a4f2_app-desktop-crop.webp",
+      "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/68ee72d6b3f79f8a8bcf1cb7_element-pro-app.png",
+      "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66321434f6d0130675494cd8_mobile-light.webp",
+      "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66603f672a6ab9f22d544152_cyber-essentials-plus.webp",
+      "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/66c31f0d655c34817b90a308_ISOMark_27001-2022.png"
+    ]
+  },
+  {
+    "icon": "signal",
+    "name": "Signal Desktop",
+    "category": "Communication",
+    "description": "Send end-to-end encrypted messages and files linked to your phone.",
+    "website": "https://signal.org/",
+    "source": "https://github.com/signalapp/Signal-Desktop",
+    "download": "https://signal.org/download/",
+    "label": "Get app",
+    "license": "AGPL-3.0",
+    "previews": [
+      "https://signal.org/assets/images/screenshots/download-desktop-windows.png",
+      "https://signal.org/assets/images/screenshots/download-mobile.png",
+      "https://signal.org/assets/images/screenshots/download-desktop-mac.png",
+      "https://signal.org/assets/images/og/og-image.png"
+    ]
+  },
+  {
+    "icon": "zed",
+    "name": "Zed",
+    "category": "Development",
+    "description": "Write code in a fast GPU-accelerated editor with collaboration built in.",
+    "website": "https://zed.dev/",
+    "source": "https://github.com/zed-industries/zed",
+    "download": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.dmg",
+    "label": "DMG",
+    "license": "GPL-3.0",
+    "version": "1.33.0",
+    "previews": [
+      "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png",
+      "https://zed.dev/img/og-download.webp",
+      "https://raw.githubusercontent.com/zed-industries/zed/HEAD/assets/readme/screenshot.png"
+    ]
+  },
+  {
+    "icon": "flameshot",
+    "name": "Flameshot",
+    "category": "Utilities",
+    "description": "Capture screenshots and annotate them with arrows, text and blur.",
+    "website": "https://flameshot.org/",
+    "source": "https://github.com/flameshot-org/flameshot",
+    "download": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-arm64.dmg",
+    "label": "DMG",
+    "license": "GPL-3.0",
+    "version": "15.0.0",
+    "previews": [
+      "https://flameshot.org/img/in-app-screenshot-editing.jpg",
+      "https://flameshot.org/img/flameshot-hero.jpg",
+      "https://flameshot.org/img/customizable-appearance.jpg",
+      "https://flameshot.org/img/simple-and-easy-to-use.jpg",
+      "https://flameshot.org/img/cli.jpg"
+    ]
+  },
+  {
+    "icon": "rustdesk",
+    "name": "RustDesk",
+    "category": "Utilities",
+    "description": "Connect to another computer to provide remote support.",
+    "website": "https://rustdesk.com/",
+    "source": "https://github.com/rustdesk/rustdesk",
+    "download": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg",
+    "label": "DMG",
+    "license": "AGPL-3.0",
+    "version": "1.5.5",
+    "previews": [
+      "https://rustdesk.com/main.png",
+      "https://rustdesk.com/_astro/unattended-remote-access-wayland-og.BOcMxzVY.webp",
+      "https://rustdesk.com/_astro/rustdesk-vs-screenconnect-og.DvSpcom6.webp",
+      "https://rustdesk.com/_astro/default.BnGe5sEj_Mm9fb.webp",
+      "https://rustdesk.com/remote.jpg"
+    ]
+  },
+  {
+    "icon": "standardnotes",
+    "name": "Standard Notes",
+    "category": "Productivity",
+    "description": "Keep an encrypted notebook in sync across your devices.",
+    "website": "https://standardnotes.com/",
+    "source": "https://github.com/standardnotes/app",
+    "download": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.dmg",
+    "label": "DMG",
+    "license": "AGPL-3.0",
+    "version": "3.203.0",
+    "previews": [
+      "https://standardnotes.com/static/292c6ba50c69a3ae4f8b1883e7f505f6/1f7f6/vault-wide.jpg"
+    ]
+  },
+  {
+    "icon": "transmission",
+    "name": "Transmission",
+    "category": "Networking",
+    "description": "Download torrents and schedule bandwidth limits in a lightweight native client.",
+    "website": "https://transmissionbt.com/",
+    "source": "https://github.com/transmission/transmission",
+    "download": "https://transmissionbt.com/download",
+    "label": "Get app",
+    "license": "GPL-2.0"
+  },
+  {
+    "icon": "calibre",
+    "name": "calibre",
+    "category": "Productivity",
+    "description": "Organize an ebook collection, convert formats and send books to a reader.",
+    "website": "https://calibre-ebook.com/",
+    "source": "https://github.com/kovidgoyal/calibre",
+    "download": "https://calibre-ebook.com/download_osx",
+    "label": "Get app",
+    "license": "GPL-3.0",
+    "previews": [
+      "https://manual.calibre-ebook.com/_images/search.png",
+      "https://raw.githubusercontent.com/kovidgoyal/calibre/master/resources/images/lt.png"
+    ]
+  },
+  {
+    "icon": "mpv",
+    "name": "mpv",
+    "category": "Media",
+    "description": "Play videos with custom keyboard shortcuts and subtitle settings.",
+    "website": "https://mpv.io/",
+    "source": "https://github.com/mpv-player/mpv",
+    "download": "https://mpv.io/installation/",
+    "label": "Get app",
+    "license": "GPL-2.0 / LGPL-2.1",
+    "previews": [
+      "https://mpv.io/images/mpv-screenshot-0935decb.png"
+    ]
+  },
+  {
+    "icon": "insomnia",
+    "name": "Insomnia",
+    "category": "Development",
+    "description": "Build and test API requests in reusable collections.",
+    "website": "https://insomnia.rest/",
+    "source": "https://github.com/Kong/insomnia",
+    "download": "https://insomnia.rest/download",
+    "label": "Get app",
+    "license": "Apache-2.0",
+    "previews": [
+      "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png",
+      "https://insomnia.rest/images/open-graph-insomnia.png"
+    ]
+  },
+  {
+    "icon": "kodi",
+    "name": "Kodi",
+    "category": "Media",
+    "description": "Browse a library of movies, TV shows and music from your couch.",
+    "website": "https://kodi.tv/",
+    "source": "https://github.com/xbmc/xbmc",
+    "download": "https://kodi.tv/download/macos/",
+    "label": "Get app",
+    "license": "GPL-2.0",
+    "previews": [
+      "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/banner.png"
+    ]
+  },
+  {
+    "icon": "wireshark",
+    "name": "Wireshark",
+    "category": "Networking",
+    "description": "Inspect network traffic to troubleshoot connection problems.",
+    "website": "https://www.wireshark.org/download.html",
+    "source": "https://gitlab.com/wireshark/wireshark",
+    "download": "https://www.wireshark.org/download.html",
+    "label": "Get app",
+    "license": "GPL-2.0",
+    "previews": [
+      "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png",
+      "https://www.wireshark.org/assets/img/og-image.png",
+      "https://www.wireshark.org/_astro/wca.C_vSXqTJ_Z2pt6cI.webp"
+    ]
+  },
+  {
+    "icon": "alacritty",
+    "name": "Alacritty",
+    "category": "Development",
+    "description": "Run a command shell in a GPU-accelerated terminal.",
+    "website": "https://alacritty.org/",
+    "source": "https://github.com/alacritty/alacritty",
+    "download": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0.dmg",
+    "label": "DMG",
+    "license": "Apache-2.0",
+    "version": "0.17.0",
+    "previews": [
+      "https://alacritty.org/alacritty_example.png",
+      "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png"
+    ]
+  },
+  {
+    "icon": "vlc",
+    "name": "VLC media player",
+    "category": "Media",
+    "description": "Play videos, music and DVDs without hunting for extra codecs.",
+    "website": "https://www.videolan.org/vlc/",
+    "source": "https://github.com/videolan/vlc",
+    "download": "https://www.videolan.org/vlc/download-macosx.html",
+    "label": "Get app",
+    "license": "GPL-2.0",
+    "previews": [
+      "https://images.videolan.org/vlc/screenshots/3.0.0/3.0.17-windows11-fitted.jpg",
+      "https://images.videolan.org/vlc/screenshots/android/playback-medium.jpg",
+      "https://images.videolan.org/images/screenshots/skins.png",
+      "https://images.videolan.org/vlc/screenshots/1.0.0/tm_VLC_Gnome.jpg",
+      "https://images.videolan.org/vlc/screenshots/1.0.0/tm_vlc_101_w7_2.jpg"
+    ]
+  },
+  {
+    "icon": "netnewswire",
+    "name": "NetNewsWire",
+    "category": "Productivity",
+    "description": "Follow RSS feeds, save stories and read articles offline on your Mac.",
+    "website": "https://netnewswire.com/",
+    "source": "https://github.com/Ranchero-Software/NetNewsWire",
+    "download": "https://netnewswire.com/",
+    "label": "Get app",
+    "license": "MIT",
+    "previews": [
+      "https://netnewswire.com/images/nnw7.0-ios-screenshots/iPad13-Dark.png",
+      "https://netnewswire.com/images/appstore.png",
+      "https://netnewswire.com/images/NNW7-Light.png"
+    ]
+  },
+  {
+    "icon": "codeedit",
+    "name": "CodeEdit",
+    "category": "Development",
+    "description": "Edit code and browse projects in a fast native Swift IDE built for macOS.",
+    "website": "https://www.codeedit.app/",
+    "source": "https://github.com/CodeEditApp/CodeEdit",
+    "download": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.6/CodeEdit.dmg",
+    "label": "DMG",
+    "license": "MIT",
+    "previews": [
+      "https://www.codeedit.app/social-preview.jpg",
+      "https://private-user-images.githubusercontent.com/806104/277774171-a9379df0-ab26-4ef8-98a9-2e2b4bd8c7b4.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc0NDY5OTYsIm5iZiI6MTc5NzQ0NjY5NiwicGF0aCI6Ii84MDYxMDQvMjc3Nzc0MTcxLWE5Mzc5ZGYwLWFiMjYtNGVmOC05OGE5LTJlMmI0YmQ4YzdiNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIxNlQxODQ0NTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZDE4MzBlOGQ5OTA2YTQ3ZDBhMDk0NDEzZmI0OGQyMmU5OGY2NDY1N2E2YmVkODM2NzRmZWU0ZmNlNmEzODAyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.4uZH35ObPaHP0FLYi_1bKJu6NkXzxVemPgrqr8eo3tk",
+      "https://user-images.githubusercontent.com/806104/194004176-3143d19f-1ad9-449c-bd41-8c4f9998f44b.png",
+      "https://user-images.githubusercontent.com/806104/162766170-60f3b95a-ca30-4015-a3e3-a605df78b98a.png",
+      "https://user-images.githubusercontent.com/806104/162766594-eff7f985-31a9-48c5-9e58-139794fefa10.png"
+    ]
+  },
+  {
+    "icon": "iterm2",
+    "name": "iTerm2",
+    "category": "Development",
+    "description": "Split terminal panes, search output and customize profiles natively on macOS.",
+    "website": "https://iterm2.com/",
+    "source": "https://github.com/gnachman/iTerm2",
+    "download": "https://iterm2.com/downloads.html",
+    "label": "Get app",
+    "license": "GPL-2.0"
+  },
+  {
+    "icon": "kitty",
+    "name": "kitty",
+    "category": "Development",
+    "description": "Run a GPU-accelerated, scriptable terminal emulator with tabs and layouts.",
+    "website": "https://sw.kovidgoyal.net/kitty/",
+    "source": "https://github.com/kovidgoyal/kitty",
+    "download": "https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.dmg",
+    "label": "DMG",
+    "license": "GPL-3.0",
+    "version": "0.51.1",
+    "previews": [
+      "https://sw.kovidgoyal.net/kitty/_images/social_previews/summary_index_f767dd9c.png"
+    ]
+  },
+  {
+    "icon": "wezterm",
+    "name": "WezTerm",
+    "category": "Development",
+    "description": "Configure a GPU-accelerated terminal emulator and multiplexer in Lua.",
+    "website": "https://wezterm.org/",
+    "source": "https://github.com/wezterm/wezterm",
+    "download": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-macos-20240203-110809-5046fc22.zip",
+    "label": "ZIP",
+    "license": "MIT",
+    "version": "20240203-110809-5046fc22",
+    "previews": [
+      "https://wezterm.org/screenshots/wezterm-vday-screenshot.png",
+      "https://wezterm.org/screenshots/two.png",
+      "https://wezterm.org/assets/images/social/index.png",
+      "https://raw.githubusercontent.com/wezterm/wezterm/HEAD/docs/screenshots/two.png"
+    ]
+  },
+  {
+    "icon": "utm",
+    "name": "UTM",
+    "category": "Utilities",
+    "description": "Run virtual machines and emulate operating systems on Apple Silicon and Intel Macs.",
+    "website": "https://mac.getutm.app/",
+    "source": "https://github.com/utmapp/UTM",
+    "download": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.dmg",
+    "label": "DMG",
+    "license": "Apache-2.0",
+    "previews": [
+      "https://getutm.app/assets/img/og.jpg",
+      "https://getutm.app/assets/img/windows11.webp",
+      "https://getutm.app/assets/img/ubuntu.webp",
+      "https://getutm.app/assets/img/macos9.webp",
+      "https://getutm.app/assets/img/macos.webp"
+    ]
+  },
+  {
+    "icon": "podman-desktop",
+    "name": "Podman Desktop",
+    "category": "Development",
+    "description": "Manage containers, pods and Kubernetes environments through a local desktop UI.",
+    "website": "https://podman-desktop.io/",
+    "source": "https://github.com/podman-desktop/podman-desktop",
+    "download": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-arm64.dmg",
+    "label": "DMG",
+    "license": "Apache-2.0",
+    "version": "1.31.0",
+    "previews": [
+      "https://podman-desktop.io/img/banner_podman-desktop.png",
+      "https://podman-desktop.io/img/features/homepage.webp",
+      "https://podman-desktop.io/img/features/containers.png",
+      "https://podman-desktop.io/img/features/kubernetes.png",
+      "https://static1.xdaimages.com/wordpress%2Fwp-content%2Fauthors%2F66963136cc077-ayush-pande.jpg?q=50&fit=crop&w=360&h=360&dpr=1.5"
+    ]
+  },
+  {
+    "icon": "sequel-ace",
+    "name": "Sequel Ace",
+    "category": "Development",
+    "description": "Browse schemas, run queries and manage MySQL and MariaDB databases natively.",
+    "website": "https://sequel-ace.com/",
+    "source": "https://github.com/Sequel-Ace/Sequel-Ace",
+    "download": "https://github.com/Sequel-Ace/Sequel-Ace/releases/download/production/6.1.0-20117/Sequel-Ace-6.1.0.zip",
+    "label": "ZIP",
+    "license": "MIT",
+    "version": "6.1.0",
+    "previews": [
+      "https://sequel-ace.com/images/download_on_mas.png",
+      "https://private-user-images.githubusercontent.com/10710367/556168238-1ed88ef5-c89d-4dca-95d5-0a567aa1409b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc0NDcwMjIsIm5iZiI6MTc5NzQ0NjcyMiwicGF0aCI6Ii8xMDcxMDM2Ny81NTYxNjgyMzgtMWVkODhlZjUtYzg5ZC00ZGNhLTk1ZDUtMGE1NjdhYTE0MDliLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjE2VDE4NDUyMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdlMjFlMDRmYTgyZjJlMmFkODg4YjRlOWMzMTBhNTk1Zjc0YzMzZmZhMjFiOGE1MGRiOTkwZDNhMzJmNDM0ZDUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.KIVOrZcQyP0wuZF1H2BZrFYjm6OYOqIOBwT6FSk7hEQ"
+    ]
+  },
+  {
+    "icon": "beekeeper-studio",
+    "name": "Beekeeper Studio",
+    "category": "Development",
+    "description": "Query PostgreSQL, MySQL, SQLite and SQL Server databases in a clean editor.",
+    "website": "https://www.beekeeperstudio.io/",
+    "source": "https://github.com/beekeeper-studio/beekeeper-studio",
+    "download": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64-mac.zip",
+    "label": "ZIP",
+    "license": "GPL-3.0",
+    "version": "6.3.5",
+    "previews": [
+      "https://www.beekeeperstudio.io/assets/img/screenshots/main-dark-4a9d553efc2856d03967ef19a6da61a030bf1b3bba584c4faf720d00262ad5fd1c405821e62dc220cca2579f95d7f56a1048ca02690a52aac44312e44b66b7f8.png",
+      "https://www.beekeeperstudio.io/assets/43756b70158e-33cf13e6e9de5f658669fd416974a7e296196ee104882b677a3e2e3d48a53acf154788c342e5b4f844cb7063cb0c539a815ba519684b33796624cf1f3245d781.webp",
+      "https://www.beekeeperstudio.io/assets/efd3fe4285fb-932ed2089f08f02e9c613198b26d6a060ef21afd6de1df773039c903951571707fed6d90157cc314cbd941b70632814de8c43545aa89607e588376ca78d68380.webp",
+      "https://www.beekeeperstudio.io/assets/cf0ab999ca1c-c9e3badc57a76c26c9e5cf32707ae241e4bf72daf4e4569358465f3fe570084eb8726b49a77de5dafaab4e5e2ecb5f05580e66f801668027114fc1f6a09d3f37.webp",
+      "https://www.beekeeperstudio.io/assets/686072a8a8b5-29c428a4d39b449c3d7d7db93961e1bf7b5365e686bac95f056968038bf6454a5019f9c5a9f81afed563c72476847105eacc6eec6aecc9935bc72f43689b40b6.webp"
+    ]
+  },
+  {
+    "icon": "sqlitebrowser",
+    "name": "DB Browser for SQLite",
+    "category": "Development",
+    "description": "Inspect tables, edit records and run SQL queries on SQLite database files.",
+    "website": "https://sqlitebrowser.org/",
+    "source": "https://github.com/sqlitebrowser/sqlitebrowser",
+    "download": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-arm64.zip",
+    "label": "ZIP",
+    "license": "MPL-2.0 / GPL-3.0",
+    "version": "3.13.1",
+    "previews": [
+      "https://github.com/sqlitebrowser/sqlitebrowser/raw/master/images/sqlitebrowser.png"
+    ]
+  },
+  {
+    "icon": "hexfiend",
+    "name": "Hex Fiend",
+    "category": "Development",
+    "description": "Inspect and edit massive binary files quickly in a native hex editor.",
+    "website": "https://ridiculousfish.com/hexfiend/",
+    "source": "https://github.com/HexFiend/HexFiend",
+    "download": "https://github.com/HexFiend/HexFiend/releases/download/v2.18.1/Hex_Fiend_2.18.1.dmg",
+    "label": "DMG",
+    "license": "BSD-2-Clause",
+    "version": "2.18.1",
+    "previews": [
+      "https://raw.githubusercontent.com/HexFiend/HexFiend/HEAD/docs/screenshot.png?raw=true"
+    ]
+  },
+  {
+    "icon": "aerospace",
+    "name": "AeroSpace",
+    "category": "Utilities",
+    "description": "Organize macOS windows automatically into keyboard-driven i3-style workspaces.",
+    "website": "https://nikitabobko.github.io/AeroSpace/",
+    "source": "https://github.com/nikitabobko/AeroSpace",
+    "download": "https://github.com/nikitabobko/AeroSpace/releases/download/v0.22.2-Beta/AeroSpace-v0.22.2-Beta.zip",
+    "label": "ZIP",
+    "license": "MIT",
+    "version": "0.22.2-Beta"
+  },
+  {
+    "icon": "loop",
+    "name": "Loop",
+    "category": "Utilities",
+    "description": "Resize and snap windows cleanly with a radial menu and keyboard shortcuts.",
+    "website": "https://github.com/MrKai77/Loop",
+    "source": "https://github.com/mrkai77/Loop",
+    "download": "https://github.com/mrkai77/Loop/releases/download/1.4.2/Loop.zip",
+    "label": "ZIP",
+    "license": "GPL-3.0"
+  },
+  {
+    "icon": "amethyst",
+    "name": "Amethyst",
+    "category": "Utilities",
+    "description": "Tile and cycle windows automatically across macOS spaces using keyboard shortcuts.",
+    "website": "https://ianyh.com/amethyst/",
+    "source": "https://github.com/ianyh/Amethyst",
+    "download": "https://github.com/ianyh/Amethyst/releases/download/v0.25.1/Amethyst.zip",
+    "label": "ZIP",
+    "license": "MIT",
+    "previews": [
+      "https://ianyh.com/amethyst/images/windows.png",
+      "https://raw.githubusercontent.com/ianyh/Amethyst/v0.24.3/docs/images/accessibility-permission.png",
+      "https://raw.githubusercontent.com/ianyh/Amethyst/v0.24.3/docs/images/auto-rearranage.png",
+      "https://raw.githubusercontent.com/ianyh/Amethyst/HEAD/docs/images/accessibility-permission.png",
+      "https://raw.githubusercontent.com/ianyh/Amethyst/HEAD/docs/images/auto-rearranage.png"
+    ]
+  },
+  {
+    "icon": "ice",
+    "name": "Ice",
+    "category": "Utilities",
+    "description": "Hide, search and organize crowded macOS menu bar items cleanly.",
+    "website": "https://icemenubar.app/",
+    "source": "https://github.com/jordanbaird/Ice",
+    "download": "https://github.com/jordanbaird/Ice/releases/download/0.11.12/Ice.zip",
+    "label": "ZIP",
+    "license": "GPL-3.0",
+    "previews": [
+      "https://icemenubar.app/gallery/Ice%20Cube.png?ts=1737648866",
+      "https://icemenubar.app/gallery_gen/f90734b4b6fa729a803d1274df1f9446_350x350_fit.png?ts=1737648866",
+      "https://icemenubar.app/gallery/ice-bar.png?ts=1737648866",
+      "https://icemenubar.app/gallery/menu-bar-layout.png?ts=1737648866",
+      "https://icemenubar.app/gallery_gen/9cbecc66aaa1868a8402127a38355784_fit.png?ts=1737648866"
+    ]
+  },
+  {
+    "icon": "monitorcontrol",
+    "name": "MonitorControl",
+    "category": "Utilities",
+    "description": "Adjust brightness, contrast and volume on external displays with native keys.",
+    "website": "https://github.com/MonitorControl/MonitorControl",
+    "source": "https://github.com/MonitorControl/MonitorControl",
+    "download": "https://github.com/MonitorControl/MonitorControl/releases/download/v4.4.0/MonitorControl.4.4.0.dmg",
+    "label": "DMG",
+    "license": "MIT",
+    "version": "4.4.0",
+    "previews": [
+      "https://github.com/MonitorControl/MonitorControl/raw/main/.github/screenshot.png",
+      "https://github.com/MonitorControl/MonitorControl/raw/main/.github/pref_1.png",
+      "https://github.com/MonitorControl/MonitorControl/raw/main/.github/pref_2.png",
+      "https://github.com/MonitorControl/MonitorControl/raw/main/.github/pref_3.png",
+      "https://github.com/MonitorControl/MonitorControl/raw/main/.github/pref_4.png"
+    ]
+  },
+  {
+    "icon": "linearmouse",
+    "name": "LinearMouse",
+    "category": "Utilities",
+    "description": "Customize mouse acceleration, scroll direction and button bindings per device.",
+    "website": "https://linearmouse.app/",
+    "source": "https://github.com/linearmouse/linearmouse",
+    "download": "https://github.com/linearmouse/linearmouse/releases/download/v0.13.0/LinearMouse.dmg",
+    "label": "DMG",
+    "license": "MIT",
+    "previews": [
+      "https://linearmouse.app/hero/screenshots/buttons.png",
+      "https://linearmouse.app/hero/screenshots/buttons-dark.png",
+      "https://linearmouse.app/features/feature-1.png",
+      "https://linearmouse.app/features/feature-1-dark.png",
+      "https://linearmouse.app/features/feature-2.png"
+    ]
+  },
+  {
+    "icon": "karabiner-elements",
+    "name": "Karabiner-Elements",
+    "category": "Utilities",
+    "description": "Remap keys and build custom keyboard rules across external and built-in keyboards.",
+    "website": "https://karabiner-elements.pqrs.org/",
+    "source": "https://github.com/pqrs-org/Karabiner-Elements",
+    "download": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/v17.0.0/Karabiner-Elements-17.0.0.dmg",
+    "label": "DMG",
+    "license": "Unlicense",
+    "version": "17.0.0"
+  },
+  {
+    "icon": "hammerspoon",
+    "name": "Hammerspoon",
+    "category": "Utilities",
+    "description": "Automate macOS windows, hotkeys and system events using Lua scripts.",
+    "website": "https://www.hammerspoon.org/",
+    "source": "https://github.com/Hammerspoon/hammerspoon",
+    "download": "https://github.com/Hammerspoon/hammerspoon/releases/download/1.1.1/Hammerspoon-1.1.1.zip",
+    "label": "ZIP",
+    "license": "MIT",
+    "version": "1.1.1",
+    "previews": [
+      "https://www.hammerspoon.org/images/hammerspoon.png"
+    ]
+  },
+  {
+    "icon": "keepingyouawake",
+    "name": "KeepingYouAwake",
+    "category": "Utilities",
+    "description": "Prevent your Mac from sleeping on demand from the menu bar.",
+    "website": "https://keepingyouawake.app/",
+    "source": "https://github.com/newmarcel/KeepingYouAwake",
+    "download": "https://github.com/newmarcel/KeepingYouAwake/releases/download/1.6.8/KeepingYouAwake-1.6.8.zip",
+    "label": "ZIP",
+    "license": "MIT",
+    "version": "1.6.8",
+    "previews": [
+      "https://keepingyouawake.app/screenshot@2x.a4259f34.jpg",
+      "https://raw.githubusercontent.com/newmarcel/KeepingYouAwake/HEAD/Extras/Screenshot@2x.jpg"
+    ]
+  },
+  {
+    "icon": "latest",
+    "name": "Latest",
+    "category": "Utilities",
+    "description": "Check installed macOS apps and Sparkle feeds for available updates in one view.",
+    "website": "https://max.codes/latest/",
+    "source": "https://github.com/mangerlahn/Latest",
+    "download": "https://github.com/mangerlahn/Latest/releases/download/0.11/Latest.dmg",
+    "label": "DMG",
+    "license": "GPL-3.0",
+    "previews": [
+      "https://max.codes/latest/img/app.png",
+      "https://max.codes/latest/img/touchbar.png",
+      "https://raw.githubusercontent.com/mangerlahn/Latest/HEAD/latest.png"
+    ]
+  },
+  {
+    "icon": "macpacker",
+    "name": "MacPacker",
+    "category": "Files",
+    "description": "Preview inside archives and extract compressed files without cluttering Finder.",
+    "website": "https://macpacker.app/",
+    "source": "https://github.com/MacPacker/MacPacker",
+    "download": "https://github.com/MacPacker/MacPacker/releases/download/v1.4.0/MacPacker_v1.4.0.dmg",
+    "label": "DMG",
+    "license": "GPL-3.0",
+    "version": "1.4.0",
+    "previews": [
+      "https://macpacker.app/img/en/shot-preview.webp",
+      "https://macpacker.app/img/en/shot-extract.webp",
+      "https://macpacker.app/img/en/shot-compress.webp",
+      "https://macpacker.app/og.jpg",
+      "https://macpacker.app/img/en/stage-window.webp"
+    ]
+  },
+  {
+    "icon": "keepassxc",
+    "name": "KeePassXC",
+    "category": "Security",
+    "description": "Store passwords, TOTP codes and passkeys offline in encrypted local databases.",
+    "website": "https://keepassxc.org/",
+    "source": "https://github.com/keepassxreboot/keepassxc",
+    "download": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-arm64.dmg",
+    "label": "DMG",
+    "license": "GPL-3.0",
+    "version": "2.8.0",
+    "previews": [
+      "https://keepassxc.org//assets/img/anssi-cspn-security-visa.png"
+    ]
+  },
+  {
+    "icon": "appflowy",
+    "name": "AppFlowy",
+    "category": "Productivity",
+    "description": "Build notes, wikis and project boards in a local-first workspace.",
+    "website": "https://www.appflowy.io/",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy",
+    "download": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-arm64.dmg",
+    "label": "DMG",
+    "license": "AGPL-3.0",
+    "version": "0.15.3",
+    "previews": [
+      "https://appflowy.com/_next/static/media/vibrant-community.763a3641.webp",
+      "https://appflowy.com/_next/static/media/og-image.838814e7.png",
+      "https://appflowy.com/_next/static/media/project-tracking.330c2889.webp",
+      "https://appflowy.com/_next/static/media/ai-search.0b06a7cb.webp",
+      "https://appflowy.com/_next/static/media/knowledge-base.c1a47744.webp"
+    ]
+  },
+  {
+    "icon": "miaoyan",
+    "name": "MiaoYan",
+    "category": "Productivity",
+    "description": "Write Markdown notes stored as local files with split preview and presentation mode.",
+    "website": "https://miaoyan.app/",
+    "source": "https://github.com/tw93/MiaoYan",
+    "download": "https://github.com/tw93/MiaoYan/releases/download/V4.14.0/MiaoYan.dmg",
+    "label": "DMG",
+    "license": "MIT",
+    "previews": [
+      "https://miaoyan.app/assets/shots/en-preview-1400.webp",
+      "https://miaoyan.app/assets/shots/og-en.jpg",
+      "https://miaoyan.app/assets/shots/en-edit-1400.webp",
+      "https://miaoyan.app/assets/shots/en-split-1400.webp",
+      "https://miaoyan.app/assets/shots/en-dark-1400.webp"
+    ]
+  },
+  {
+    "icon": "darktable",
+    "name": "darktable",
+    "category": "Graphics",
+    "description": "Develop RAW photos, manage color profiles and organize large photography libraries.",
+    "website": "https://www.darktable.org/",
+    "source": "https://github.com/darktable-org/darktable",
+    "download": "https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-arm64.dmg",
+    "label": "DMG",
+    "license": "GPL-3.0",
+    "version": "5.6.2",
+    "previews": [
+      "https://www.darktable.org/images/screenshot_lighttable.jpg",
+      "https://www.darktable.org/images/lede-home.jpg",
+      "https://raw.githubusercontent.com/darktable-org/darktable/HEAD/.github/screenshot_lighttable.jpg"
+    ]
+  },
+  {
+    "icon": "rawtherapee",
+    "name": "RawTherapee",
+    "category": "Graphics",
+    "description": "Process RAW camera images with non-destructive tone, sharpening and color controls.",
+    "website": "https://rawtherapee.com/",
+    "source": "https://github.com/RawTherapee/RawTherapee",
+    "download": "https://rawtherapee.com/downloads/",
+    "label": "Get app",
+    "license": "GPL-3.0",
+    "previews": [
+      "https://rawtherapee.com/images/carousel/100_rt59_provence_local_maskxxx.jpg",
+      "https://rawtherapee.com/images/carousel/101_rt57_drosera_rotundifolia.jpg",
+      "https://rawtherapee.com/images/carousel/102_rt57_ilya_varivchenko_rt10-50x65-dsc01954_1920x1080.jpg",
+      "https://rawtherapee.com/images/carousel/103_rt57_henke_art.jpg",
+      "https://rawtherapee.com/images/carousel/104_rt57_amanita_muscaria.jpg"
+    ]
+  },
+  {
+    "icon": "pika",
+    "name": "Pika",
+    "category": "Design & 3D",
+    "description": "Pick screen colors and check WCAG contrast ratios directly on macOS.",
+    "website": "https://superhighfives.com/pika",
+    "source": "https://github.com/superhighfives/pika",
+    "download": "https://github.com/superhighfives/pika/releases/download/2.1.1/Pika-2.1.1.dmg",
+    "label": "DMG",
+    "license": "MIT",
+    "version": "2.1.1",
+    "previews": [
+      "https://superhighfives.com/assets/pika-screenshot-light@2x.jpg",
+      "https://superhighfives.com/assets/ogimage-pika.jpg",
+      "https://superhighfives.com/assets/pika-features/zoom.webp",
+      "https://superhighfives.com/assets/pika-features/accessibility-light.webp",
+      "https://superhighfives.com/assets/pika-features/editable-light.webp"
+    ]
+  },
+  {
+    "icon": "upscayl",
+    "name": "Upscayl",
+    "category": "Graphics",
+    "description": "Upscale and sharpen low-resolution images locally using open-source AI models.",
+    "website": "https://upscayl.org/",
+    "source": "https://github.com/upscayl/upscayl",
+    "download": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg",
+    "label": "DMG",
+    "license": "AGPL-3.0",
+    "version": "2.15.0",
+    "previews": [
+      "https://upscayl.org/home/desktop-screenshot-2.webp",
+      "https://upscayl.org/og-image.webp",
+      "https://upscayl.org/home/comparison/image-4.webp",
+      "https://upscayl.org/home/comparison/image-4-upscayl.webp",
+      "https://upscayl.org/home/ring.png"
+    ]
+  },
+  {
+    "icon": "shotcut",
+    "name": "Shotcut",
+    "category": "Media",
+    "description": "Edit multitrack video timelines, filters and audio offline across formats.",
+    "website": "https://www.shotcut.org/",
+    "source": "https://github.com/mltframework/shotcut",
+    "download": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-macos-26.11.15.dmg",
+    "label": "DMG",
+    "license": "GPL-3.0",
+    "version": "26.11.15",
+    "previews": [
+      "https://www.shotcut.org/assets/img/screenshots/Shotcut-18.11.18.png",
+      "https://www.shotcut.org/assets/img/clients/client01.png"
+    ]
+  },
+  {
+    "icon": "background-music",
+    "name": "Background Music",
+    "category": "Media",
+    "description": "Control per-application audio volume and auto-pause music players on macOS.",
+    "website": "https://github.com/kyleneideck/BackgroundMusic",
+    "source": "https://github.com/kyleneideck/BackgroundMusic",
+    "download": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/BackgroundMusic-0.5.0.pkg",
+    "label": "PKG",
+    "license": "GPL-2.0",
+    "version": "0.5.0",
+    "previews": [
+      "https://github.com/kyleneideck/BackgroundMusic/raw/master/Images/README/Screenshot.png",
+      "https://raw.githubusercontent.com/kyleneideck/BackgroundMusic/HEAD/Images/README/Screenshot.png"
+    ]
+  },
+  {
+    "icon": "etcher",
+    "name": "balenaEtcher",
+    "category": "Files",
+    "description": "Flash OS images safely onto SD cards and USB drives with verification.",
+    "website": "https://etcher.balena.io/",
+    "source": "https://github.com/balena-io/etcher",
+    "download": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-arm64.dmg",
+    "label": "DMG",
+    "license": "Apache-2.0",
+    "version": "2.1.12"
+  },
+  {
+    "icon": "mullvad-vpn",
+    "name": "Mullvad VPN",
+    "category": "Networking",
+    "description": "Connect through an audited WireGuard and OpenVPN client with privacy-first accounts.",
+    "website": "https://mullvad.net/",
+    "source": "https://github.com/mullvad/mullvadvpn-app",
+    "download": "https://mullvad.net/en/download/vpn/macos",
+    "label": "Get app",
+    "license": "GPL-3.0",
+    "previews": [
+      "https://media.mullvad.net/web/desktop-2024.png?width=395",
+      "https://media.mullvad.net/web/browser.png?width=600&height=517"
+    ]
   }
 ]

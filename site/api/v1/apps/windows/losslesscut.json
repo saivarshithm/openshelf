@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/losslesscut",
   "platform": "windows",
   "icon": "losslesscut",
@@ -37,13 +37,13 @@
   "apiUrl": "api/v1/apps/windows/losslesscut.json",
   "repository": {
     "host": "github",
-    "stars": 47146,
-    "forks": 2442,
-    "openIssues": null,
+    "stars": 47161,
+    "forks": 2443,
+    "openIssues": 194,
     "language": "TypeScript",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2016-10-30T10:49:56Z",
-    "pushed": "2026-12-16T09:48:16Z",
+    "pushed": "2026-12-16T11:17:47Z",
     "topics": [
       "codec",
       "cut",
@@ -61,12 +61,12 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
+    "latestTag": "v3.70.2",
+    "latestName": "3.70.2",
+    "latestDate": "2026-10-28T06:48:01Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": null,
+    "notes": "- (Windows) Fix detecting silent and black scenes, which found nothing in 3.70.0 and 3.70.1 #3174 #3178\r\n- Fix extracting attachments showing an error even though they were extracted, and a warning about unprocessable streams when exporting files with attachments\r\n- (Linux) The arm64 build now includes FFmpeg\r\n- (Linux) Docks show LosslessCut's own icon for the AppImage when its launcher is installed under another…",
     "assets": []
   },
   "status": {
@@ -84,7 +84,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -110,5 +110,12 @@
       "apiUrl": "api/v1/apps/windows/filmcraft.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/losslesscut.html",
+      "apiUrl": "api/v1/apps/macos/losslesscut.json"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "ios/nextcloud",
   "platform": "ios",
   "icon": "nextcloud",
@@ -38,13 +38,13 @@
   "apiUrl": "api/v1/apps/ios/nextcloud.json",
   "repository": {
     "host": "github",
-    "stars": 2585,
-    "forks": 1060,
-    "openIssues": null,
+    "stars": 2584,
+    "forks": 1061,
+    "openIssues": 992,
     "language": "Swift",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2016-12-01T11:50:14Z",
-    "pushed": "2026-12-16T08:21:28Z",
+    "pushed": "2026-12-16T17:29:27Z",
     "topics": [
       "hacktoberfest",
       "ios",
@@ -60,17 +60,17 @@
   "release": {
     "currentVersion": null,
     "latestTag": "35.3.1",
-    "latestName": null,
-    "latestDate": "2026-12-10T22:44:57Z",
+    "latestName": "Version 35.3.1",
+    "latestDate": "2026-12-10T07:43:33Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": "We keep the app up to date with the latest server improvements, along with fixes and performance enhancements.",
+    "notes": "What's Changed\r\n* fix: make photo editing available from the viewer menu by @mvanhorn in https://github.com/nextcloud/ios/pull/4411\r\n* feat: verify issue triage fixes before closing and ask reporters to confirm likely fixes by @mpivchev in https://github.com/nextcloud/ios/pull/4510\r\n* fix: update LucidBanner to 0.9.0 and dismiss banners by token by @marinofaggiana in https://github.com/nextcloud/ios/pull/4511\r\n* f…",
     "assets": []
   },
   "status": {
     "http": {
       "website": 200,
-      "download": 200,
+      "download": 429,
       "source": 200,
       "preview": 200,
       "previews": [
@@ -82,8 +82,10 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
-    "warnings": []
+    "stale": null,
+    "warnings": [
+      "Download unverified (429)"
+    ]
   },
   "related": [
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/alttab",
   "platform": "macos",
   "icon": "alttab",
@@ -35,8 +35,8 @@
   "apiUrl": "api/v1/apps/macos/alttab.json",
   "repository": {
     "host": "github",
-    "stars": 16657,
-    "forks": 958,
+    "stars": 16656,
+    "forks": 959,
     "openIssues": 44,
     "language": "Swift",
     "defaultBranch": "master",
@@ -98,25 +98,25 @@
   },
   "related": [
     {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    },
+    {
       "id": "macos/artcraft-launcher",
       "name": "ArtCraft Launcher",
       "category": "Utilities",
       "profileUrl": "macos/artcraft-launcher.html",
       "apiUrl": "api/v1/apps/macos/artcraft-launcher.json"
-    },
-    {
-      "id": "macos/rectangle",
-      "name": "Rectangle",
-      "category": "Utilities",
-      "profileUrl": "macos/rectangle.html",
-      "apiUrl": "api/v1/apps/macos/rectangle.json"
-    },
-    {
-      "id": "macos/stats",
-      "name": "Stats",
-      "category": "Utilities",
-      "profileUrl": "macos/stats.html",
-      "apiUrl": "api/v1/apps/macos/stats.json"
     }
   ],
   "alsoOn": []

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/deckcraft",
   "platform": "windows",
   "icon": "deckcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi",
   "label": "MSI · x64",
   "version": "0.20.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,57 @@
   "apiUrl": "api/v1/apps/windows/deckcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 5194,
+    "forks": 2957,
+    "openIssues": 1150,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-07T05:27:21Z",
+    "pushed": "2026-12-16T17:59:31Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.20.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.20.0",
+    "latestName": "DeckCraft v0.20.0",
+    "latestDate": "2026-11-28T20:55:59Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\n* Use the shared nightly launcher template by @skylartaylor in https://github.com/storytold/deckcraft/pull/2367\n* Switch on supervised nightlies on the nightly-signer branch by @skylartaylor in https://github.com/storytold/deckcraft/pull/2371\n* DeckCraft: move to craft-libs next (minimal port) by @aiongg in https://github.com/storytold/deckcraft/pull/2346\n* Nightly: stop blocking a refused launch on…",
+    "assets": [
+      {
+        "name": "deckcraft-0.20.0-windows-arm64-portable.zip",
+        "size": 107117314,
+        "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64-portable.zip"
+      },
+      {
+        "name": "deckcraft-0.20.0-windows-arm64.msi",
+        "size": 84258816,
+        "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-arm64.msi"
+      },
+      {
+        "name": "deckcraft-0.20.0-windows-x64-portable.zip",
+        "size": 111137479,
+        "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64-portable.zip"
+      },
+      {
+        "name": "deckcraft-0.20.0-windows-x64.msi",
+        "size": 87953408,
+        "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi"
+      },
+      {
+        "name": "deckcraft-web-0.20.0.zip",
+        "size": 14201850,
+        "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-web-0.20.0.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5076,
+        "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/SHA256SUMS.txt"
+      }
+    ]
   },
   "status": {
     "http": {

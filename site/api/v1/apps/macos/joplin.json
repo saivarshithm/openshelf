@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/joplin",
+  "platform": "macos",
+  "icon": "joplin",
+  "name": "Joplin",
+  "category": "Productivity",
+  "description": "Organize Markdown notes, to-do lists and attachments in notebooks.",
+  "notes": null,
+  "website": "https://joplinapp.org/",
+  "source": "https://github.com/laurent22/joplin",
+  "download": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.DMG",
+  "label": "DMG",
+  "version": "3.7.24",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/joplin.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 13974,
+    "sha256": "73a99920dfe68e646f9ba4fedfc2ab55cfdbc6943a6ad90aa27748d678684f7a"
+  },
+  "preview": "https://joplinapp.org/images/home-top-img-2x.png",
+  "previews": [
+    "https://joplinapp.org/images/home-top-img-2x.png",
+    "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png"
+  ],
+  "profileUrl": "macos/joplin.html",
+  "apiUrl": "api/v1/apps/macos/joplin.json",
+  "repository": {
+    "host": "github",
+    "stars": 57646,
+    "forks": 6549,
+    "openIssues": 684,
+    "language": "TypeScript",
+    "defaultBranch": "dev",
+    "created": "2017-01-16T21:49:41Z",
+    "pushed": "2026-12-16T18:32:31Z",
+    "topics": [
+      "android",
+      "dropbox",
+      "electron",
+      "enex-files",
+      "evernote",
+      "javascript",
+      "joplin",
+      "nextcloud",
+      "nodejs",
+      "note-taking",
+      "notesnook",
+      "obsidian",
+      "onedrive",
+      "react-native",
+      "standardnotes",
+      "synchronisation",
+      "web-clipper",
+      "webdav"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "3.7.24",
+    "latestTag": "v3.7.24",
+    "latestName": null,
+    "latestDate": "2026-11-19T17:20:16Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "- Improved: Add a first-class OpenAI provider using the Responses API (#16864) (#16450 by @Rygaa)\r\n- Improved: Create the application authorisation ID in one place (79d954a)\r\n- Improved: Prioritize local changes to sync info over values with unchanged far-future remote timestamps (2624b35 by Henry Heino)\r\n- Improved: Sync/E2EE: Avoid propagating share/publish status until an item has decrypted (b6692eb by Henry He…",
+    "assets": [
+      {
+        "name": "Joplin-3.7.24-arm64.DMG",
+        "size": 212067439,
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.DMG"
+      },
+      {
+        "name": "Joplin-3.7.24-arm64.pkg",
+        "size": 211736094,
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.pkg"
+      },
+      {
+        "name": "Joplin-3.7.24-arm64.zip",
+        "size": 203584207,
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.zip"
+      },
+      {
+        "name": "Joplin-3.7.24-mac.zip",
+        "size": 200831136,
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-mac.zip"
+      },
+      {
+        "name": "Joplin-3.7.24.dmg",
+        "size": 209105237,
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24.dmg"
+      },
+      {
+        "name": "Joplin-3.7.24.pkg",
+        "size": 208920001,
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24.pkg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/appflowy",
+      "name": "AppFlowy",
+      "category": "Productivity",
+      "profileUrl": "macos/appflowy.html",
+      "apiUrl": "api/v1/apps/macos/appflowy.json"
+    },
+    {
+      "id": "macos/calibre",
+      "name": "calibre",
+      "category": "Productivity",
+      "profileUrl": "macos/calibre.html",
+      "apiUrl": "api/v1/apps/macos/calibre.json"
+    },
+    {
+      "id": "macos/deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/joplin.html",
+      "apiUrl": "api/v1/apps/windows/joplin.json"
+    }
+  ]
+}

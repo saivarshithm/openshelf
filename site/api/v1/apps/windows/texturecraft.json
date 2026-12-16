@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/texturecraft",
   "platform": "windows",
   "icon": "texturecraft",
@@ -36,9 +36,9 @@
   "apiUrl": "api/v1/apps/windows/texturecraft.json",
   "repository": {
     "host": "github",
-    "stars": 905,
+    "stars": 906,
     "forks": 376,
-    "openIssues": 384,
+    "openIssues": 397,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-10-14T18:29:04Z",
@@ -49,13 +49,44 @@
   "store": null,
   "release": {
     "currentVersion": "0.7.3",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.7.3",
+    "latestName": "TextureCraft v0.7.3",
+    "latestDate": "2026-12-10T03:14:50Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\n* Large projects open about 8x as fast by @vangel76 in https://github.com/storytold/texturecraft/pull/994\n* Show GPU cache usage in the status bar by @vangel76 in https://github.com/storytold/texturecraft/pull/996\n* Small-heap Vulkan GPUs no longer crash, a GPU driver reset saves and restarts, and seam-padded sets composite on the GPU by @vangel76 in https://github.com/storytold/texturecraft/pull/10…",
+    "assets": [
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5379,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/SHA256SUMS.txt.asc"
+      },
+      {
+        "name": "texturecraft-0.7.3-windows-arm64-portable.zip",
+        "size": 69724814,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-arm64-portable.zip"
+      },
+      {
+        "name": "texturecraft-0.7.3-windows-arm64.msi",
+        "size": 54431744,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-arm64.msi"
+      },
+      {
+        "name": "texturecraft-0.7.3-windows-x64-portable.zip",
+        "size": 73726110,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64-portable.zip"
+      },
+      {
+        "name": "texturecraft-0.7.3-windows-x64.msi",
+        "size": 58998784,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi"
+      }
+    ]
   },
   "status": {
     "http": {

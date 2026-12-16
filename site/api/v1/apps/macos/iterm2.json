@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/iterm2",
+  "platform": "macos",
+  "icon": "iterm2",
+  "name": "iTerm2",
+  "category": "Development",
+  "description": "Split terminal panes, search output and customize profiles natively on macOS.",
+  "notes": null,
+  "website": "https://iterm2.com/",
+  "source": "https://github.com/gnachman/iTerm2",
+  "download": "https://iterm2.com/downloads.html",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/iterm2.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 8790,
+    "sha256": "0b2a690a83f4473f04b7fd54a0171be3eacd1735ea208a68951889ef5763eafc"
+  },
+  "preview": null,
+  "previews": [],
+  "profileUrl": "macos/iterm2.html",
+  "apiUrl": "api/v1/apps/macos/iterm2.json",
+  "repository": {
+    "host": "github",
+    "stars": 18379,
+    "forks": 1599,
+    "openIssues": 81,
+    "language": "Swift",
+    "defaultBranch": "master",
+    "created": "2011-04-07T00:46:28Z",
+    "pushed": "2026-12-16T08:16:42Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    },
+    {
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "Development",
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
+    },
+    {
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
+      "category": "Development",
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
+    }
+  ],
+  "alsoOn": []
+}

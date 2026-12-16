@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/mochy",
   "platform": "android",
   "icon": "mochy",
@@ -34,13 +34,13 @@
   "apiUrl": "api/v1/apps/android/mochy.json",
   "repository": {
     "host": "github",
-    "stars": 8112,
-    "forks": 286,
-    "openIssues": null,
+    "stars": 8224,
+    "forks": 289,
+    "openIssues": 223,
     "language": "Kotlin",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2026-06-15T12:13:15Z",
-    "pushed": "2026-12-16T05:34:28Z",
+    "pushed": "2026-12-16T17:50:24Z",
     "topics": [
       "music",
       "music-player",
@@ -53,13 +53,24 @@
   "store": null,
   "release": {
     "currentVersion": "10.3.1",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "mochy-10.3.1",
+    "latestName": "Mochy 10.3.1",
+    "latestDate": "2026-12-16T05:34:29Z",
+    "assetCount": 2,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Mochy 10.3.1, THIS RELEASE IS FOR TESTING, IF YOU ARE IN 10.3.0 UPDATE TO THIS, IF YOU ARE IN VERSION BELOW IT, DONT UPDATE FOR NOW\r\n\r\nchanges\r\n- Fixed major bugs in 10.3.0\r\n\r\nWhat's Changed\r\n* Fix search results overlapping the source chips by @Ichiro786 in https://github.com/realidkroo/Mochy-Music/pull/615\r\n* perf: replace per-row download flows with snapshot map and optimize home scroll by @adam-adrian in https…",
+    "assets": [
+      {
+        "name": "app-arm64-foss-release.apk",
+        "size": 42512258,
+        "url": "https://github.com/realidkroo/Mochy-Music/releases/download/mochy-10.3.1/app-arm64-foss-release.apk"
+      },
+      {
+        "name": "app-universal-foss-release.apk",
+        "size": 55197881,
+        "url": "https://github.com/realidkroo/Mochy-Music/releases/download/mochy-10.3.1/app-universal-foss-release.apk"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -73,7 +84,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

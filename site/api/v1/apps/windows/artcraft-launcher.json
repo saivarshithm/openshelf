@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/artcraft-launcher",
   "platform": "windows",
   "icon": "artcraft-launcher",
@@ -34,13 +34,13 @@
   "apiUrl": "api/v1/apps/windows/artcraft-launcher.json",
   "repository": {
     "host": "github",
-    "stars": 6098,
-    "forks": 1654,
-    "openIssues": 998,
+    "stars": 6103,
+    "forks": 1657,
+    "openIssues": 1001,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-10-09T23:21:59Z",
-    "pushed": "2026-12-16T11:07:49Z",
+    "pushed": "2026-12-16T13:54:41Z",
     "topics": [],
     "archived": false
   },
@@ -55,34 +55,34 @@
     "notes": "What's Changed\r\n* fix(native): allow ASSETS.md in macOS and Linux nightly archives by @DreamCatchedStudios in https://github.com/storytold/craft-launcher/pull/1745\r\n* feat(catalog): onboard NoteCraft as a community app by @dylanmtaylor in https://github.com/storytold/craft-launcher/pull/1744\r\n* fix(i18n): update NoteCraft tagline translations to match catalog by @dylanmtaylor in https://github.com/storytold/craft-…",
     "assets": [
       {
-        "name": "artcraft-launcher-0.21.0-linux-aarch64.AppImage.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.AppImage.asc"
+        "name": "artcraft-launcher-0.21.0-windows-arm64-portable.zip",
+        "size": 19363301,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-arm64-portable.zip"
       },
       {
-        "name": "artcraft-launcher-0.21.0-linux-aarch64.AppImage.zsync.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.AppImage.zsync.asc"
+        "name": "artcraft-launcher-0.21.0-windows-arm64.msi",
+        "size": 16351232,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-arm64.msi"
       },
       {
-        "name": "artcraft-launcher-0.21.0-linux-aarch64.deb.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.deb.asc"
+        "name": "artcraft-launcher-0.21.0-windows-x64-portable.zip",
+        "size": 20534769,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-x64-portable.zip"
       },
       {
-        "name": "artcraft-launcher-0.21.0-linux-aarch64.flatpak.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.flatpak.asc"
+        "name": "artcraft-launcher-0.21.0-windows-x64.msi",
+        "size": 17756160,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-x64.msi"
       },
       {
-        "name": "artcraft-launcher-0.21.0-linux-aarch64.oci.sig",
-        "size": 389,
-        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.oci.sig"
+        "name": "artcraft-launcher-web-0.21.0.zip",
+        "size": 5721833,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-web-0.21.0.zip"
       },
       {
-        "name": "artcraft-launcher-0.21.0-linux-aarch64.pkg.tar.zst.sig",
-        "size": 119,
-        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-aarch64.pkg.tar.zst.sig"
+        "name": "SHA256SUMS.txt",
+        "size": 5775,
+        "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/SHA256SUMS.txt"
       }
     ]
   },

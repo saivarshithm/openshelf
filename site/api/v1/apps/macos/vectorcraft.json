@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/vectorcraft",
   "platform": "macos",
   "icon": "vectorcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-macos-universal.dmg",
   "label": "DMG",
   "version": "0.25.3",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,64 @@
   "apiUrl": "api/v1/apps/macos/vectorcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 12590,
+    "forks": 5875,
+    "openIssues": 1413,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-09-30T13:43:03Z",
+    "pushed": "2026-12-16T18:34:17Z",
+    "topics": [
+      "art",
+      "rust",
+      "rust-lang",
+      "svg",
+      "svg-editor",
+      "vector-graphics"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.25.3",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
-    "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "latestTag": "v0.26.0",
+    "latestName": "VectorCraft v0.26.0",
+    "latestDate": "2026-12-16T16:51:40Z",
+    "assetCount": 6,
+    "updateAvailable": true,
+    "notes": "What's Changed\n* Retire Simplify and Smooth strips after File Revert by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/9646\n* Require fresh Package approval after File Revert by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/9641\n* Keep Expand approval off restored artwork by @dotCooCoo in https://github.com/storytold/vectorcraft/pull/9647\n* Keep 3D effect previews in their opening drawin…",
+    "assets": [
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5379,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/SHA256SUMS.txt.asc"
+      },
+      {
+        "name": "vectorcraft-0.26.0-freebsd-aarch64.pkg",
+        "size": 189436043,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-freebsd-aarch64.pkg"
+      },
+      {
+        "name": "vectorcraft-0.26.0-freebsd-x86_64.pkg",
+        "size": 207943973,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-freebsd-x86_64.pkg"
+      },
+      {
+        "name": "vectorcraft-0.26.0-macos-universal.dmg",
+        "size": 581198050,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-macos-universal.dmg"
+      },
+      {
+        "name": "vectorcraft-cli-0.26.0-macos-universal.zip",
+        "size": 206137811,
+        "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-cli-0.26.0-macos-universal.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -83,18 +121,18 @@
       "apiUrl": "api/v1/apps/macos/anicraft.json"
     },
     {
-      "id": "macos/lightcraft",
-      "name": "LightCraft",
+      "id": "macos/darktable",
+      "name": "darktable",
       "category": "Graphics",
-      "profileUrl": "macos/lightcraft.html",
-      "apiUrl": "api/v1/apps/macos/lightcraft.json"
+      "profileUrl": "macos/darktable.html",
+      "apiUrl": "api/v1/apps/macos/darktable.json"
     },
     {
-      "id": "macos/photocraft",
-      "name": "PhotoCraft",
+      "id": "macos/gimp",
+      "name": "GIMP",
       "category": "Graphics",
-      "profileUrl": "macos/photocraft.html",
-      "apiUrl": "api/v1/apps/macos/photocraft.json"
+      "profileUrl": "macos/gimp.html",
+      "apiUrl": "api/v1/apps/macos/gimp.json"
     }
   ],
   "alsoOn": [

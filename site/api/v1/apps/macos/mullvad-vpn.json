@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/mullvad-vpn",
+  "platform": "macos",
+  "icon": "mullvad-vpn",
+  "name": "Mullvad VPN",
+  "category": "Networking",
+  "description": "Connect through an audited WireGuard and OpenVPN client with privacy-first accounts.",
+  "notes": null,
+  "website": "https://mullvad.net/",
+  "source": "https://github.com/mullvad/mullvadvpn-app",
+  "download": "https://mullvad.net/en/download/vpn/macos",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/mullvad-vpn.png",
+  "logo": {
+    "width": 180,
+    "height": 180,
+    "bytes": 10769,
+    "sha256": "6844666cf3367fa1ecc0aa05b3764330b04e04488ccd056c08b3eb4fbc7e2102"
+  },
+  "preview": "https://media.mullvad.net/web/desktop-2024.png?width=395",
+  "previews": [
+    "https://media.mullvad.net/web/desktop-2024.png?width=395",
+    "https://media.mullvad.net/web/browser.png?width=600&height=517"
+  ],
+  "profileUrl": "macos/mullvad-vpn.html",
+  "apiUrl": "api/v1/apps/macos/mullvad-vpn.json",
+  "repository": {
+    "host": "github",
+    "stars": 7883,
+    "forks": 586,
+    "openIssues": 170,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2017-12-19T08:59:42Z",
+    "pushed": "2026-12-16T16:36:45Z",
+    "topics": [
+      "android",
+      "electron",
+      "gotatun",
+      "ios",
+      "nodejs",
+      "rust",
+      "vpn",
+      "wireguard"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "android/2026.14",
+    "latestName": null,
+    "latestDate": "2026-12-16T13:59:33Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "Here is a list of all changes since last stable release android/2026.13:\r\nFixed\r\n- Fix a regression where rate-limited login attempts incorrectly showed the “Too many devices”\r\n  screen instead of the rate-limit message.\r\n- Fix an issue where the account number could get cut off on small screens.",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/qbittorrent",
+      "name": "qBittorrent",
+      "category": "Networking",
+      "profileUrl": "macos/qbittorrent.html",
+      "apiUrl": "api/v1/apps/macos/qbittorrent.json"
+    },
+    {
+      "id": "macos/transmission",
+      "name": "Transmission",
+      "category": "Networking",
+      "profileUrl": "macos/transmission.html",
+      "apiUrl": "api/v1/apps/macos/transmission.json"
+    },
+    {
+      "id": "macos/wireshark",
+      "name": "Wireshark",
+      "category": "Networking",
+      "profileUrl": "macos/wireshark.html",
+      "apiUrl": "api/v1/apps/macos/wireshark.json"
+    }
+  ],
+  "alsoOn": []
+}

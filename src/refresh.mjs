@@ -27,7 +27,7 @@ export function platformAssets(assets, os) {
     if (/(?:^|[-_])(?:checksums?|sha(?:256|512)(?:sums?)?)(?:\.txt)?$/.test(file)) return true
     const n = file.replace(/\.(?:sha256|sha512|checksum)s?$/, '')
     if (os === 'windows') return /\.(exe|msi|msixbundle|zip)$/i.test(n) && !/(mac|darwin|linux|ubuntu|appimage|dmg|apk|deb|rpm)/i.test(n)
-    if (os === 'macos') return /\.(dmg|pkg|zip)$/i.test(n) && !/(win32|win64|windows|linux|ubuntu|exe|msi|apk|deb|rpm)/i.test(n)
+    if (os === 'macos') return /\.(dmg|pkg|zip)$/i.test(n) && !/(win32|win64|windows|win[_-]|linux|ubuntu|exe|msi|apk|deb|rpm)/i.test(n)
     if (os === 'android') return /\.apk$/i.test(n)
     if (os === 'ios') return /\.ipa$/i.test(n)
     return false

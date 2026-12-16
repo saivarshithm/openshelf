@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/texturecraft",
   "platform": "macos",
   "icon": "texturecraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg",
   "label": "DMG",
   "version": "0.7.3",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,57 @@
   "apiUrl": "api/v1/apps/macos/texturecraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 906,
+    "forks": 376,
+    "openIssues": 397,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-14T18:29:04Z",
+    "pushed": "2026-12-16T11:09:03Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.7.3",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.7.3",
+    "latestName": "TextureCraft v0.7.3",
+    "latestDate": "2026-12-10T03:14:50Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\n* Large projects open about 8x as fast by @vangel76 in https://github.com/storytold/texturecraft/pull/994\n* Show GPU cache usage in the status bar by @vangel76 in https://github.com/storytold/texturecraft/pull/996\n* Small-heap Vulkan GPUs no longer crash, a GPU driver reset saves and restarts, and seam-padded sets composite on the GPU by @vangel76 in https://github.com/storytold/texturecraft/pull/10…",
+    "assets": [
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5379,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/SHA256SUMS.txt.asc"
+      },
+      {
+        "name": "texturecraft-0.7.3-freebsd-aarch64.pkg",
+        "size": 53553704,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-aarch64.pkg"
+      },
+      {
+        "name": "texturecraft-0.7.3-freebsd-x86_64.pkg",
+        "size": 56765396,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-freebsd-x86_64.pkg"
+      },
+      {
+        "name": "texturecraft-0.7.3-macos-universal.dmg",
+        "size": 137871157,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-macos-universal.dmg"
+      },
+      {
+        "name": "texturecraft-cli-0.7.3-macos-universal.zip",
+        "size": 28866820,
+        "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-cli-0.7.3-macos-universal.zip"
+      }
+    ]
   },
   "status": {
     "http": {

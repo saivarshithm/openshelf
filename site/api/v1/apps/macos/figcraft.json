@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/figcraft",
   "platform": "macos",
   "icon": "figcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-macos-universal.dmg",
   "label": "DMG",
   "version": "0.20.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,61 @@
   "apiUrl": "api/v1/apps/macos/figcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 6068,
+    "forks": 2128,
+    "openIssues": 309,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-09T16:02:13Z",
+    "pushed": "2026-12-16T17:18:23Z",
+    "topics": [
+      "design",
+      "rust",
+      "tools"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.20.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
-    "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "latestTag": "v0.21.0",
+    "latestName": "FigCraft v0.21.0",
+    "latestDate": "2026-12-16T13:18:18Z",
+    "assetCount": 6,
+    "updateAvailable": true,
+    "notes": "What's Changed\r\n* M1: a Cmd/Ctrl-marquee selects the layers wholly inside it, at the highest level by @aleksei-suholita in https://github.com/storytold/figcraft/pull/3075\r\n* M4: flattening drops per-side stroke weights a vector can't draw (#3086) by @bflatastic in https://github.com/storytold/figcraft/pull/3089\r\n* M12: \"+\" handles beside a selected mind map node add a child (#2226) by @bflatastic in https://github…",
+    "assets": [
+      {
+        "name": "figcraft-0.21.0-freebsd-aarch64.pkg",
+        "size": 103393188,
+        "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-freebsd-aarch64.pkg"
+      },
+      {
+        "name": "figcraft-0.21.0-freebsd-x86_64.pkg",
+        "size": 109247464,
+        "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-freebsd-x86_64.pkg"
+      },
+      {
+        "name": "figcraft-0.21.0-macos-universal.dmg",
+        "size": 289009111,
+        "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-macos-universal.dmg"
+      },
+      {
+        "name": "figcraft-cli-0.21.0-macos-universal.zip",
+        "size": 122560796,
+        "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-cli-0.21.0-macos-universal.zip"
+      },
+      {
+        "name": "figcraft-web-0.21.0.zip",
+        "size": 14905529,
+        "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-web-0.21.0.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5678,
+        "url": "https://github.com/storytold/figcraft/releases/download/v0.21.0/SHA256SUMS.txt"
+      }
+    ]
   },
   "status": {
     "http": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/kicad",
   "platform": "windows",
   "icon": "kicad",
@@ -35,12 +35,12 @@
   "repository": {
     "host": "gitlab",
     "stars": 1117,
-    "forks": 1071,
+    "forks": 1069,
     "openIssues": null,
     "language": null,
     "defaultBranch": null,
     "created": "2019-11-24T04:57:43.034Z",
-    "pushed": "2026-12-16T11:50:56.359Z",
+    "pushed": "2026-12-16T18:38:28.520Z",
     "topics": [
       "C++",
       "kicad"
@@ -65,7 +65,6 @@
       "source": 200,
       "preview": 200,
       "previews": [
-        200,
         200,
         200
       ]

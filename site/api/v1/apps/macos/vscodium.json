@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/vscodium",
+  "platform": "macos",
+  "icon": "vscodium",
+  "name": "VSCodium",
+  "category": "Development",
+  "description": "Edit code with extensions in a community-built VS Code distribution.",
+  "notes": null,
+  "website": "https://vscodium.com/",
+  "source": "https://github.com/VSCodium/vscodium",
+  "download": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.arm64.1.143.17232.dmg",
+  "label": "DMG",
+  "version": "1.143.17232",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/vscodium.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 2714,
+    "sha256": "8422767d121a2ec3d002c7eec8918183b78db52dc35c8386968a9d2daf26286d"
+  },
+  "preview": "https://vscodium.com/img/vscodium.png",
+  "previews": [
+    "https://vscodium.com/img/vscodium.png"
+  ],
+  "profileUrl": "macos/vscodium.html",
+  "apiUrl": "api/v1/apps/macos/vscodium.json",
+  "repository": {
+    "host": "github",
+    "stars": 34533,
+    "forks": 1965,
+    "openIssues": 149,
+    "language": "Shell",
+    "defaultBranch": "master",
+    "created": "2018-08-13T14:26:58Z",
+    "pushed": "2026-12-05T16:36:18Z",
+    "topics": [
+      "editor",
+      "floss",
+      "ide",
+      "open-source-licensing",
+      "vscode"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.143.17232",
+    "latestTag": "1.143.17232",
+    "latestName": null,
+    "latestDate": "2026-10-28T08:54:31Z",
+    "assetCount": 6,
+    "updateAvailable": false,
+    "notes": "update vscode to 1.143.1\nWhat's Changed\n* fix: replace removed variable with correct variable by @daiyam in https://github.com/VSCodium/vscodium/pull/3094\n**Full Changelog**: https://github.com/VSCodium/vscodium/compare/1.143.17183...1.143.17232\nx86 64bits\n   \n      Windows\n      User Installer\n      VSCodiumUserSetup-x64-1.143.17232.exe\n   \n   \n      System Installer\n      VSCodiumSetup-x64-1.143.17232.exe…",
+    "assets": [
+      {
+        "name": "VSCodium-1.143.17232-src.zip",
+        "size": 11178490,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-src.zip"
+      },
+      {
+        "name": "VSCodium-1.143.17232-src.zip.sha256",
+        "size": 95,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-src.zip.sha256"
+      },
+      {
+        "name": "VSCodium.arm64.1.143.17232.dmg",
+        "size": 206610884,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.arm64.1.143.17232.dmg"
+      },
+      {
+        "name": "VSCodium.arm64.1.143.17232.dmg.sha256",
+        "size": 97,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.arm64.1.143.17232.dmg.sha256"
+      },
+      {
+        "name": "VSCodium.x64.1.143.17232.dmg",
+        "size": 213871511,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.x64.1.143.17232.dmg"
+      },
+      {
+        "name": "VSCodium.x64.1.143.17232.dmg.sha256",
+        "size": 95,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.x64.1.143.17232.dmg.sha256"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    },
+    {
+      "id": "macos/beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "Development",
+      "profileUrl": "macos/beekeeper-studio.html",
+      "apiUrl": "api/v1/apps/macos/beekeeper-studio.json"
+    },
+    {
+      "id": "macos/codeedit",
+      "name": "CodeEdit",
+      "category": "Development",
+      "profileUrl": "macos/codeedit.html",
+      "apiUrl": "api/v1/apps/macos/codeedit.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/vscodium.html",
+      "apiUrl": "api/v1/apps/windows/vscodium.json"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/anicraft",
   "platform": "windows",
   "icon": "anicraft",
@@ -36,9 +36,9 @@
   "apiUrl": "api/v1/apps/windows/anicraft.json",
   "repository": {
     "host": "github",
-    "stars": 679,
+    "stars": 681,
     "forks": 282,
-    "openIssues": 295,
+    "openIssues": 296,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-10-14T17:14:25Z",
@@ -57,34 +57,34 @@
     "notes": "What's Changed\n* feat(export): animated PNG and animated WebP export (M4) by @tanish2k09 in https://github.com/storytold/anicraft/pull/184\n* feat(timeline): per-layer onion, outline mode, layer height, Layer Properties, frame view (M1) by @tanish2k09 in https://github.com/storytold/anicraft/pull/177\n* feat(shell): Test Movie in its own window, and opening documents on macOS (M8) by @tanish2k09 in https://github.co…",
     "assets": [
       {
-        "name": "anicraft-0.3.0-linux-aarch64.AppImage.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.AppImage.asc"
+        "name": "anicraft-0.3.0-windows-arm64-portable.zip",
+        "size": 33644175,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-arm64-portable.zip"
       },
       {
-        "name": "anicraft-0.3.0-linux-aarch64.AppImage.zsync.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.AppImage.zsync.asc"
+        "name": "anicraft-0.3.0-windows-arm64-symbols.zip",
+        "size": 4729073,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-arm64-symbols.zip"
       },
       {
-        "name": "anicraft-0.3.0-linux-aarch64.deb.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.deb.asc"
+        "name": "anicraft-0.3.0-windows-arm64.msi",
+        "size": 26714112,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-arm64.msi"
       },
       {
-        "name": "anicraft-0.3.0-linux-aarch64.flatpak.asc",
-        "size": 228,
-        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.flatpak.asc"
+        "name": "anicraft-0.3.0-windows-x64-portable.zip",
+        "size": 35927992,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64-portable.zip"
       },
       {
-        "name": "anicraft-0.3.0-linux-aarch64.oci.sig",
-        "size": 384,
-        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.oci.sig"
+        "name": "anicraft-0.3.0-windows-x64-symbols.zip",
+        "size": 5017371,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64-symbols.zip"
       },
       {
-        "name": "anicraft-0.3.0-linux-aarch64.pkg.tar.zst.sig",
-        "size": 119,
-        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.pkg.tar.zst.sig"
+        "name": "anicraft-0.3.0-windows-x64.msi",
+        "size": 29470720,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64.msi"
       }
     ]
   },

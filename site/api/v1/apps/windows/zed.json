@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/zed",
   "platform": "windows",
   "icon": "zed",
@@ -35,13 +35,13 @@
   "apiUrl": "api/v1/apps/windows/zed.json",
   "repository": {
     "host": "github",
-    "stars": 97004,
-    "forks": 12155,
-    "openIssues": null,
+    "stars": 97038,
+    "forks": 12157,
+    "openIssues": 2777,
     "language": "Rust",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2021-02-20T03:01:06Z",
-    "pushed": "2026-12-16T02:51:51Z",
+    "pushed": "2026-12-16T18:46:04Z",
     "topics": [
       "gpui",
       "rust-lang",
@@ -53,13 +53,34 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "v1.33.0",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-16T17:49:42Z",
+    "assetCount": 4,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.\nFeatures\nAI\n- Added the `agent.terminal_output_limit_bytes` setting to control how much output the a…",
+    "assets": [
+      {
+        "name": "Zed-aarch64.exe",
+        "size": 62748832,
+        "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.exe"
+      },
+      {
+        "name": "zed-remote-server-windows-aarch64.zip",
+        "size": 38861810,
+        "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-remote-server-windows-aarch64.zip"
+      },
+      {
+        "name": "zed-remote-server-windows-x86_64.zip",
+        "size": 42687541,
+        "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-remote-server-windows-x86_64.zip"
+      },
+      {
+        "name": "Zed-x86_64.exe",
+        "size": 71222488,
+        "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.exe"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -74,7 +95,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -100,5 +121,12 @@
       "apiUrl": "api/v1/apps/windows/dbeaver.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/zed.html",
+      "apiUrl": "api/v1/apps/macos/zed.json"
+    }
+  ]
 }

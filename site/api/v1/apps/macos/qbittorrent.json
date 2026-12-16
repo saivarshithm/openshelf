@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/qbittorrent",
+  "platform": "macos",
+  "icon": "qbittorrent",
+  "name": "qBittorrent",
+  "category": "Networking",
+  "description": "Download torrents with sequential playback and an integrated search filter.",
+  "notes": null,
+  "website": "https://www.qbittorrent.org/",
+  "source": "https://github.com/qbittorrent/qBittorrent",
+  "download": "https://www.qbittorrent.org/download",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/qbittorrent.png",
+  "logo": {
+    "width": 64,
+    "height": 64,
+    "bytes": 5092,
+    "sha256": "f22794e2af98cfc41f4503f61898e5fb32ea0d273b8fe14db0b7c07eda1cafdd"
+  },
+  "preview": "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+  "previews": [
+    "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+    "https://www.qbittorrent.org/img/qb_banner.webp",
+    "https://www.qbittorrent.org/img/QBt-download-150.webp"
+  ],
+  "profileUrl": "macos/qbittorrent.html",
+  "apiUrl": "api/v1/apps/macos/qbittorrent.json",
+  "repository": {
+    "host": "github",
+    "stars": 42780,
+    "forks": 5172,
+    "openIssues": 2823,
+    "language": "C++",
+    "defaultBranch": "master",
+    "created": "2012-02-04T09:37:46Z",
+    "pushed": "2026-12-14T14:27:25Z",
+    "topics": [
+      "bittorrent",
+      "bittorrent-client",
+      "c-plus-plus",
+      "crossplatform",
+      "torrent",
+      "torrent-client"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "release-5.3.1",
+    "latestName": "qBittorrent v5.3.1",
+    "latestDate": "2026-11-24T08:51:57Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "- BUGFIX: Don't try to obtain pieces info when no metadata is available (glassez) #25070\n- BUGFIX: Add mnemonic for Plugins menu item (vafada) #25111\n- BUGFIX: Preserve encoded plus signs in HTTP queries (zepx) #25114\n- BUGFIX: Treat a lockfile that names our own PID as stale (ghz-max) #25128\n- BUGFIX: Correctly update item-by-path mapping on folder renamed (glassez) #25135\n- BUGFIX: Fix unexpected drop behavior w…",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/mullvad-vpn",
+      "name": "Mullvad VPN",
+      "category": "Networking",
+      "profileUrl": "macos/mullvad-vpn.html",
+      "apiUrl": "api/v1/apps/macos/mullvad-vpn.json"
+    },
+    {
+      "id": "macos/transmission",
+      "name": "Transmission",
+      "category": "Networking",
+      "profileUrl": "macos/transmission.html",
+      "apiUrl": "api/v1/apps/macos/transmission.json"
+    },
+    {
+      "id": "macos/wireshark",
+      "name": "Wireshark",
+      "category": "Networking",
+      "profileUrl": "macos/wireshark.html",
+      "apiUrl": "api/v1/apps/macos/wireshark.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/qbittorrent.html",
+      "apiUrl": "api/v1/apps/windows/qbittorrent.json"
+    }
+  ]
+}

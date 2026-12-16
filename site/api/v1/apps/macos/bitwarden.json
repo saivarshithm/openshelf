@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/bitwarden",
   "platform": "macos",
   "icon": "bitwarden",
@@ -38,26 +38,51 @@
   "apiUrl": "api/v1/apps/macos/bitwarden.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 14449,
+    "forks": 2327,
+    "openIssues": 1673,
+    "language": "TypeScript",
+    "defaultBranch": "main",
+    "created": "2016-03-09T23:14:01Z",
+    "pushed": "2026-12-16T18:46:36Z",
+    "topics": [
+      "angular",
+      "bitwarden",
+      "browser-extension",
+      "chrome",
+      "cli",
+      "desktop",
+      "electron",
+      "firefox",
+      "javascript",
+      "nodejs",
+      "safari",
+      "typescript",
+      "webextension"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "2026.11.1",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
-    "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "latestTag": "web-v2026.11.4",
+    "latestName": "Web v2026.11.4",
+    "latestDate": "2026-12-15T22:42:00Z",
+    "assetCount": 2,
+    "updateAvailable": true,
+    "notes": "What's Changed\r\n- Hide the Privileged Controls audit log from provider users\r\n\r\n⚙️ Maintenance\r\n* Cherry-pick web version bump to 2026.11.4 to hotfix-rc-web by @connerbw in https://github.com/bitwarden/clients/pull/25683\r\n🎨 Other\r\n* [PM-48975] Cherry-pick Hide PAM audit log from provider users to hotfix-rc-web by @connerbw in https://github.com/bitwarden/clients/pull/25678\r\n\r\n\r\n**Full Changelog**: https://github.…",
+    "assets": [
+      {
+        "name": "web-2026.11.4-selfhosted-COMMERCIAL.zip",
+        "size": 57674968,
+        "url": "https://github.com/bitwarden/clients/releases/download/web-v2026.11.4/web-2026.11.4-selfhosted-COMMERCIAL.zip"
+      },
+      {
+        "name": "web-2026.11.4-selfhosted-open-source.zip",
+        "size": 54827848,
+        "url": "https://github.com/bitwarden/clients/releases/download/web-v2026.11.4/web-2026.11.4-selfhosted-open-source.zip"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -79,25 +104,25 @@
   },
   "related": [
     {
-      "id": "macos/alttab",
-      "name": "AltTab",
+      "id": "macos/keepassxc",
+      "name": "KeePassXC",
+      "category": "Security",
+      "profileUrl": "macos/keepassxc.html",
+      "apiUrl": "api/v1/apps/macos/keepassxc.json"
+    },
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
       "category": "Utilities",
-      "profileUrl": "macos/alttab.html",
-      "apiUrl": "api/v1/apps/macos/alttab.json"
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
     },
     {
-      "id": "macos/anicraft",
-      "name": "AniCraft",
-      "category": "Graphics",
-      "profileUrl": "macos/anicraft.html",
-      "apiUrl": "api/v1/apps/macos/anicraft.json"
-    },
-    {
-      "id": "macos/anki",
-      "name": "Anki",
-      "category": "Education",
-      "profileUrl": "macos/anki.html",
-      "apiUrl": "api/v1/apps/macos/anki.json"
+      "id": "macos/alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
     }
   ],
   "alsoOn": [

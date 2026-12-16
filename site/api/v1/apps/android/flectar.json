@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/flectar",
   "platform": "android",
   "icon": "flectar",
@@ -36,26 +36,58 @@
   "apiUrl": "api/v1/apps/android/flectar.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 4951,
+    "forks": 336,
+    "openIssues": 150,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-09-03T00:12:32Z",
+    "pushed": "2026-12-16T17:45:08Z",
+    "topics": [
+      "android",
+      "caldav",
+      "calendar",
+      "contacts",
+      "cross-platform",
+      "desktop-app",
+      "email",
+      "email-client",
+      "groupware",
+      "imap",
+      "ios",
+      "jmap",
+      "lightweight",
+      "linux",
+      "macos",
+      "mail-client",
+      "rust",
+      "slint",
+      "smtp",
+      "windows"
+    ],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.1.0-beta.1",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.1.0-beta.1",
+    "latestName": "0.1.0-beta.1",
+    "latestDate": "2026-12-03T22:38:06Z",
+    "assetCount": 2,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Beta 1 is the first beta of Flectar Mail. It brings Flectar Mail Sync to keep your setup the same on every device, tabs and windows for everything you have open, a far more capable composer, rules, search, translation and opt-in AI, new platforms, and fixes for the security issues described below.\nThis release includes 2,173 commits since alpha 7. Here are the changes you'll notice most.\nYour setup on every device…",
+    "assets": [
+      {
+        "name": "flectar-mail-0.1.0-beta.1-android-arm64.apk",
+        "size": 54458811,
+        "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-android-arm64.apk"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 2056,
+        "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/SHA256SUMS"
+      }
+    ]
   },
   "status": {
     "http": {

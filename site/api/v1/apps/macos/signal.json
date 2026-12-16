@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/signal",
+  "platform": "macos",
+  "icon": "signal",
+  "name": "Signal Desktop",
+  "category": "Communication",
+  "description": "Send end-to-end encrypted messages and files linked to your phone.",
+  "notes": null,
+  "website": "https://signal.org/",
+  "source": "https://github.com/signalapp/Signal-Desktop",
+  "download": "https://signal.org/download/",
+  "label": "Get app",
+  "version": null,
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/signal.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1579,
+    "sha256": "53ee26f9ae0d2d0ffa8c673f62073473871528f3b677b4c3db677f8099346e11"
+  },
+  "preview": "https://signal.org/assets/images/screenshots/download-desktop-windows.png",
+  "previews": [
+    "https://signal.org/assets/images/screenshots/download-desktop-windows.png",
+    "https://signal.org/assets/images/screenshots/download-mobile.png",
+    "https://signal.org/assets/images/screenshots/download-desktop-mac.png",
+    "https://signal.org/assets/images/og/og-image.png"
+  ],
+  "profileUrl": "macos/signal.html",
+  "apiUrl": "api/v1/apps/macos/signal.json",
+  "repository": {
+    "host": "github",
+    "stars": 16799,
+    "forks": 3210,
+    "openIssues": 948,
+    "language": "TypeScript",
+    "defaultBranch": "main",
+    "created": "2014-02-24T19:53:36Z",
+    "pushed": "2026-12-10T22:18:37Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "v8.38.0",
+    "latestName": null,
+    "latestDate": "2026-12-10T22:15:17Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "- Handful of bug fixes to keep your app running smoothly. More exciting changes on the horizon!",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/element",
+      "name": "Element",
+      "category": "Communication",
+      "profileUrl": "macos/element.html",
+      "apiUrl": "api/v1/apps/macos/element.json"
+    },
+    {
+      "id": "macos/flectar",
+      "name": "Flectar Mail",
+      "category": "Communication",
+      "profileUrl": "macos/flectar.html",
+      "apiUrl": "api/v1/apps/macos/flectar.json"
+    },
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/signal.html",
+      "apiUrl": "api/v1/apps/windows/signal.json"
+    }
+  ]
+}

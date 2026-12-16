@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "ios/netnewswire",
   "platform": "ios",
   "icon": "netnewswire",
@@ -40,9 +40,9 @@
     "host": "github",
     "stars": 10619,
     "forks": 803,
-    "openIssues": null,
+    "openIssues": 600,
     "language": "Swift",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2017-05-21T17:59:23Z",
     "pushed": "2026-12-16T04:25:30Z",
     "topics": [
@@ -62,12 +62,12 @@
   },
   "release": {
     "currentVersion": null,
-    "latestTag": "7.3.1",
-    "latestName": null,
-    "latestDate": "2026-11-23T20:33:02Z",
+    "latestTag": "iOS-7.3.1-7244",
+    "latestName": "NetNewsWire 7.3.1 (7244) for iOS",
+    "latestDate": "2026-11-22T19:34:51Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": "NetNewsWire 7.3.1 improves iPhone Duo support and fixes a bug importing themes while on the settings screen.",
+    "notes": "Changes since 7.3:\r\n\r\n- Moved the Reader View button into the vertical row of buttons on Duo\r\n- Moved the next-unread button to right below the next and previous buttons on Duo, when the buttons are in a vertical row — easier to reach with your thumb\r\n- Stopped refreshing Reddit feeds, since Reddit no longer offers RSS feeds\r\n- Updated the Tiqoe Dark theme — styles for primary images, enclosures, and captions, and…",
     "assets": []
   },
   "status": {
@@ -85,7 +85,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -111,5 +111,12 @@
       "apiUrl": "api/v1/apps/ios/flectar.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/netnewswire.html",
+      "apiUrl": "api/v1/apps/macos/netnewswire.json"
+    }
+  ]
 }

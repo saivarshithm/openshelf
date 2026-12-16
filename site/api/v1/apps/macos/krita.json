@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/krita",
+  "platform": "macos",
+  "icon": "krita",
+  "name": "Krita",
+  "category": "Graphics",
+  "description": "Sketch and paint with customizable brushes and drawing tablet support.",
+  "notes": null,
+  "website": "https://krita.org/en/",
+  "source": "https://github.com/KDE/krita",
+  "download": "https://krita.org/en/download/",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/krita.png",
+  "logo": {
+    "width": 114,
+    "height": 117,
+    "bytes": 9180,
+    "sha256": "398847476f62a263ab6bd84632d1ab2afbe8b86a2894f063d355a5a15b559792"
+  },
+  "preview": "https://krita.org/images/pages/application-screenshot.webp",
+  "previews": [
+    "https://krita.org/images/pages/application-screenshot.webp"
+  ],
+  "profileUrl": "macos/krita.html",
+  "apiUrl": "api/v1/apps/macos/krita.json",
+  "repository": {
+    "host": "github",
+    "stars": 10964,
+    "forks": 959,
+    "openIssues": 0,
+    "language": "C++",
+    "defaultBranch": "master",
+    "created": "2015-10-09T19:24:19Z",
+    "pushed": "2026-12-16T12:53:53Z",
+    "topics": [],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": null,
+    "latestName": null,
+    "latestDate": null,
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": null,
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/anicraft",
+      "name": "AniCraft",
+      "category": "Graphics",
+      "profileUrl": "macos/anicraft.html",
+      "apiUrl": "api/v1/apps/macos/anicraft.json"
+    },
+    {
+      "id": "macos/darktable",
+      "name": "darktable",
+      "category": "Graphics",
+      "profileUrl": "macos/darktable.html",
+      "apiUrl": "api/v1/apps/macos/darktable.json"
+    },
+    {
+      "id": "macos/gimp",
+      "name": "GIMP",
+      "category": "Graphics",
+      "profileUrl": "macos/gimp.html",
+      "apiUrl": "api/v1/apps/macos/gimp.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/krita.html",
+      "apiUrl": "api/v1/apps/windows/krita.json"
+    }
+  ]
+}

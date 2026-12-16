@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
-  "totalLogos": 88,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "totalLogos": 120,
   "missing": [],
   "invalid": [],
   "lowResCount": 11,
@@ -32,10 +32,23 @@
       "lowRes": false
     },
     {
+      "icon": "aerospace",
+      "path": "icons/aerospace.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 1024,
+      "height": 1024,
+      "bytes": 377772,
+      "sha256": "b8db3aa6871ad33d5070bf89b568587c233bbf9b57e7644e618d77864a23e562",
+      "lowRes": false
+    },
+    {
       "icon": "alacritty",
       "path": "icons/alacritty.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 64,
       "height": 64,
@@ -53,6 +66,18 @@
       "height": 180,
       "bytes": 11992,
       "sha256": "1ec9a8a5ed519b7ac4870d4ab5f663d9135411a9e9cbb71c4d53e84159dd7521",
+      "lowRes": false
+    },
+    {
+      "icon": "amethyst",
+      "path": "icons/amethyst.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 12482,
+      "sha256": "678ac174c9ce8867413f08fb69960e9cb200420f2d1fb066e818f963f762f002",
       "lowRes": false
     },
     {
@@ -94,6 +119,18 @@
       "lowRes": false
     },
     {
+      "icon": "appflowy",
+      "path": "icons/appflowy.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 9205,
+      "sha256": "d1a91e49062f949537e3796936359a6cfd202f1f146e28906fd8ada39d687262",
+      "lowRes": false
+    },
+    {
       "icon": "arke",
       "path": "icons/arke.png",
       "platforms": [
@@ -122,12 +159,37 @@
       "icon": "audacity",
       "path": "icons/audacity.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
       "bytes": 1908,
       "sha256": "98204654cea8493ac2fee5f13a9683979a7e6818f47e0d0be3ec5559fa24a176",
+      "lowRes": false
+    },
+    {
+      "icon": "background-music",
+      "path": "icons/background-music.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 2773,
+      "sha256": "09d3348650fe2f5ac28e7c879d1ae43bf9ae0b3386794bd869453e5ed8b1ec97",
+      "lowRes": false
+    },
+    {
+      "icon": "beekeeper-studio",
+      "path": "icons/beekeeper-studio.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 192,
+      "height": 192,
+      "bytes": 7632,
+      "sha256": "6d348fd8629564f2af40154aa9cdeb120000999ca8366906de65c0a67f22463c",
       "lowRes": false
     },
     {
@@ -174,12 +236,25 @@
       "icon": "calibre",
       "path": "icons/calibre.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
       "bytes": 2629,
       "sha256": "5fc00233213a2a2a4037c3da6fe521c7b360bbd6c9b7e9700f67a9c891ff4f65",
+      "lowRes": false
+    },
+    {
+      "icon": "codeedit",
+      "path": "icons/codeedit.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 56105,
+      "sha256": "900e90f847de4fea68a42e284d79d8bbdd9f40e6c4728a7807e879371c119331",
       "lowRes": false
     },
     {
@@ -205,6 +280,18 @@
       "height": 256,
       "bytes": 41035,
       "sha256": "2e9ac7807d28a03cb95e598c259db6a67217ca28ec52b967fae6a2e4e7710094",
+      "lowRes": false
+    },
+    {
+      "icon": "darktable",
+      "path": "icons/darktable.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 38139,
+      "sha256": "39c9089b3707d551cf7564021f051339a607418915665a2d61993cd52cec3353",
       "lowRes": false
     },
     {
@@ -274,7 +361,8 @@
       "icon": "element",
       "path": "icons/element.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
@@ -293,6 +381,18 @@
       "height": 1024,
       "bytes": 18297,
       "sha256": "28dae52a7b324f0270622c0693608bd1c75f428a95d86fb284eef081034e2c78",
+      "lowRes": false
+    },
+    {
+      "icon": "etcher",
+      "path": "icons/etcher.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 759,
+      "sha256": "6456efa01717b01da79d7c5ace953fb2a4d0e2275c67da4b8d08399ba9f81de8",
       "lowRes": false
     },
     {
@@ -325,7 +425,8 @@
       "icon": "flameshot",
       "path": "icons/flameshot.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
@@ -388,7 +489,8 @@
       "icon": "gimp",
       "path": "icons/gimp.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 32,
       "height": 32,
@@ -422,16 +524,53 @@
       "lowRes": false
     },
     {
+      "icon": "hammerspoon",
+      "path": "icons/hammerspoon.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 20233,
+      "sha256": "b8b9b27199fe97d4135fb717b91eef3966f5d5d026899ea9e8ea6c02f618e3f0",
+      "lowRes": false
+    },
+    {
       "icon": "handbrake",
       "path": "icons/handbrake.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 32,
       "height": 32,
       "bytes": 3114,
       "sha256": "9cdeb3f66e0c0511e9886c9bb2745c37b6262df023005d4771f1eeefa4dd46e5",
       "lowRes": true
+    },
+    {
+      "icon": "hexfiend",
+      "path": "icons/hexfiend.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 77710,
+      "sha256": "84a2d5b87313d37f73c2c593f1da14cb30eabf4fc3ffb69c10bc940e5bebdafd",
+      "lowRes": false
+    },
+    {
+      "icon": "ice",
+      "path": "icons/ice.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 14208,
+      "sha256": "572afa892261650712bb77e7e6430592cbae49d5524f8b9c9d92e2ea9a0a325f",
+      "lowRes": false
     },
     {
       "icon": "iina",
@@ -449,7 +588,8 @@
       "icon": "inkscape",
       "path": "icons/inkscape.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
@@ -461,12 +601,25 @@
       "icon": "insomnia",
       "path": "icons/insomnia.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 48,
       "height": 48,
       "bytes": 2202,
       "sha256": "0d2c4ba326f7402406446da659a4db20e462d359ae615745d67db99f860756bb",
+      "lowRes": false
+    },
+    {
+      "icon": "iterm2",
+      "path": "icons/iterm2.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 8790,
+      "sha256": "0b2a690a83f4473f04b7fd54a0171be3eacd1735ea208a68951889ef5763eafc",
       "lowRes": false
     },
     {
@@ -486,12 +639,49 @@
       "icon": "joplin",
       "path": "icons/joplin.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
       "bytes": 13974,
       "sha256": "73a99920dfe68e646f9ba4fedfc2ab55cfdbc6943a6ad90aa27748d678684f7a",
+      "lowRes": false
+    },
+    {
+      "icon": "karabiner-elements",
+      "path": "icons/karabiner-elements.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 13437,
+      "sha256": "4e240d66b4b2b4360ccf797d15baa7d2162679b14a069188adc0c2d74b3f1258",
+      "lowRes": false
+    },
+    {
+      "icon": "keepassxc",
+      "path": "icons/keepassxc.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 192,
+      "height": 192,
+      "bytes": 20491,
+      "sha256": "5c158d0d96e10d865710b8bf17be15e6872fb04da358efe9962cae43da58232b",
+      "lowRes": false
+    },
+    {
+      "icon": "keepingyouawake",
+      "path": "icons/keepingyouawake.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 1024,
+      "height": 1024,
+      "bytes": 44198,
+      "sha256": "e2acb94cde18e1863c6b5375ca7027129f47525c0f2131a9d5c87d3d442d486d",
       "lowRes": false
     },
     {
@@ -504,6 +694,18 @@
       "height": 128,
       "bytes": 1527,
       "sha256": "288044ee6e5ab59845109c4f633b804543aa81afe7e5083aaadf4112dfaede6a",
+      "lowRes": false
+    },
+    {
+      "icon": "kitty",
+      "path": "icons/kitty.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 8352,
+      "sha256": "238d24e2730c94e9aaed76d25140bb3e2ade241ec313cc0b29d206e46cbfdabe",
       "lowRes": false
     },
     {
@@ -524,7 +726,8 @@
       "icon": "kodi",
       "path": "icons/kodi.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
@@ -536,7 +739,8 @@
       "icon": "krita",
       "path": "icons/krita.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 114,
       "height": 117,
@@ -545,10 +749,23 @@
       "lowRes": false
     },
     {
+      "icon": "latest",
+      "path": "icons/latest.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 90076,
+      "sha256": "25f8acd62e6e886bd0e546652c98103c63d8c98a1c6fa22cd71787b041cc22f2",
+      "lowRes": false
+    },
+    {
       "icon": "libreoffice",
       "path": "icons/libreoffice.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 32,
       "height": 32,
@@ -570,6 +787,18 @@
       "lowRes": false
     },
     {
+      "icon": "linearmouse",
+      "path": "icons/linearmouse.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 7594,
+      "sha256": "4c695a9a549ed92bf5fe3d8dd84b0e31995ddb697b17480d112509b988e5b55e",
+      "lowRes": false
+    },
+    {
       "icon": "localsend",
       "path": "icons/localsend.png",
       "platforms": [
@@ -585,10 +814,23 @@
       "lowRes": false
     },
     {
+      "icon": "loop",
+      "path": "icons/loop.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 21557,
+      "sha256": "2835755248f8d24411e250b55c940a7507ab7c88a5faed137f4312ae36969c7c",
+      "lowRes": false
+    },
+    {
       "icon": "losslesscut",
       "path": "icons/losslesscut.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 180,
       "height": 180,
@@ -606,6 +848,18 @@
       "height": 256,
       "bytes": 39457,
       "sha256": "4b82c48761c3c5bdc0b0b4df0fad3a95f0fc62a3775d5ec5764c6198f9da0a3c",
+      "lowRes": false
+    },
+    {
+      "icon": "macpacker",
+      "path": "icons/macpacker.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 512,
+      "height": 512,
+      "bytes": 110405,
+      "sha256": "03de33ba7e1471a2d2164217d761681f3d16243822dd94d1c351644ede64b3ca",
       "lowRes": false
     },
     {
@@ -634,6 +888,18 @@
       "lowRes": false
     },
     {
+      "icon": "miaoyan",
+      "path": "icons/miaoyan.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 11349,
+      "sha256": "149978dd8ea5a02b2cbb545fc57c57f1d272ec66289c02b3a3517b86ad9a76e3",
+      "lowRes": false
+    },
+    {
       "icon": "mochy",
       "path": "icons/mochy.png",
       "platforms": [
@@ -646,10 +912,23 @@
       "lowRes": false
     },
     {
+      "icon": "monitorcontrol",
+      "path": "icons/monitorcontrol.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 15534,
+      "sha256": "985bfdbfd316d515c84ccf2fba18da2f741f9a994b45d3b5cb9d9c2f857b84cd",
+      "lowRes": false
+    },
+    {
       "icon": "mpv",
       "path": "icons/mpv.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 32,
       "height": 32,
@@ -658,9 +937,22 @@
       "lowRes": true
     },
     {
+      "icon": "mullvad-vpn",
+      "path": "icons/mullvad-vpn.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 10769,
+      "sha256": "6844666cf3367fa1ecc0aa05b3764330b04e04488ccd056c08b3eb4fbc7e2102",
+      "lowRes": false
+    },
+    {
       "icon": "netnewswire",
       "path": "icons/netnewswire.png",
       "platforms": [
+        "macos",
         "ios"
       ],
       "width": 1024,
@@ -709,7 +1001,8 @@
       "icon": "obs",
       "path": "icons/obs.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 96,
       "height": 96,
@@ -810,6 +1103,30 @@
       "lowRes": false
     },
     {
+      "icon": "pika",
+      "path": "icons/pika.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 50927,
+      "sha256": "712ec5d3e9c134170186fd069bf0a4b2abca3acffe1ea43452709f1e93ce578f",
+      "lowRes": false
+    },
+    {
+      "icon": "podman-desktop",
+      "path": "icons/podman-desktop.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 34187,
+      "sha256": "e43fad600cf286831b2f7f3691e35cb08e71b73efb061378ec3c5629352d78c7",
+      "lowRes": false
+    },
+    {
       "icon": "powershell",
       "path": "icons/powershell.png",
       "platforms": [
@@ -837,12 +1154,25 @@
       "icon": "qbittorrent",
       "path": "icons/qbittorrent.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 64,
       "height": 64,
       "bytes": 5092,
       "sha256": "f22794e2af98cfc41f4503f61898e5fb32ea0d273b8fe14db0b7c07eda1cafdd",
+      "lowRes": false
+    },
+    {
+      "icon": "rawtherapee",
+      "path": "icons/rawtherapee.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 32873,
+      "sha256": "dc534857dfb46aa1e125651bc9efa20f10c3551de1d485552de46184c474f815",
       "lowRes": false
     },
     {
@@ -861,12 +1191,25 @@
       "icon": "rustdesk",
       "path": "icons/rustdesk.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
       "bytes": 6062,
       "sha256": "a616453569885ec2f1e67ea39e13633d07e9ddb17f78bf5d779d8238990c4b5e",
+      "lowRes": false
+    },
+    {
+      "icon": "sequel-ace",
+      "path": "icons/sequel-ace.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 28228,
+      "sha256": "0d41611bce7ac926000b7628ec50175f4708980cac03870aefdf8064e3f67925",
       "lowRes": false
     },
     {
@@ -882,10 +1225,23 @@
       "lowRes": false
     },
     {
+      "icon": "shotcut",
+      "path": "icons/shotcut.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 123,
+      "height": 123,
+      "bytes": 3934,
+      "sha256": "83c1fe4ed43bbb1555aa0f59c2132537db1c0d01540d40fe425520ee1fef891b",
+      "lowRes": false
+    },
+    {
       "icon": "signal",
       "path": "icons/signal.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
@@ -907,10 +1263,23 @@
       "lowRes": false
     },
     {
+      "icon": "sqlitebrowser",
+      "path": "icons/sqlitebrowser.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 14637,
+      "sha256": "ae930f2c612729081a95fb50762f0f9a94222308e13708895ac289337053d339",
+      "lowRes": false
+    },
+    {
       "icon": "standardnotes",
       "path": "icons/standardnotes.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 75,
       "height": 75,
@@ -995,12 +1364,37 @@
       "icon": "transmission",
       "path": "icons/transmission.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
       "bytes": 3282,
       "sha256": "2d78b658658b8b28701cacabff9e0fe1972d9491603b66b13ca91b95037ab84f",
+      "lowRes": false
+    },
+    {
+      "icon": "upscayl",
+      "path": "icons/upscayl.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 9618,
+      "sha256": "4abaf72769e3d0c2f6642085f5137c1ac401f9e4defc9a7a8bf288cd502dd6fb",
+      "lowRes": false
+    },
+    {
+      "icon": "utm",
+      "path": "icons/utm.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 33966,
+      "sha256": "d71cb8e549b27647b81ecfeb89e78413838f1538f2083b35ed20677f1b74eef8",
       "lowRes": false
     },
     {
@@ -1020,7 +1414,8 @@
       "icon": "vlc",
       "path": "icons/vlc.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
@@ -1032,12 +1427,25 @@
       "icon": "vscodium",
       "path": "icons/vscodium.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 128,
       "height": 128,
       "bytes": 2714,
       "sha256": "8422767d121a2ec3d002c7eec8918183b78db52dc35c8386968a9d2daf26286d",
+      "lowRes": false
+    },
+    {
+      "icon": "wezterm",
+      "path": "icons/wezterm.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 9259,
+      "sha256": "7271533e691ffa2937c3699c18b058f9dbed63bd9d2efd8ea71594d80fa0e8a9",
       "lowRes": false
     },
     {
@@ -1056,7 +1464,8 @@
       "icon": "wireshark",
       "path": "icons/wireshark.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 32,
       "height": 32,
@@ -1081,7 +1490,8 @@
       "icon": "zed",
       "path": "icons/zed.png",
       "platforms": [
-        "windows"
+        "windows",
+        "macos"
       ],
       "width": 64,
       "height": 64,

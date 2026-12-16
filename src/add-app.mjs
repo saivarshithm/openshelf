@@ -52,7 +52,7 @@ export function pickReleaseAsset(assets, os) {
     if (!extRe.test(n)) return false
     if (/(sha256|sha512|\.sig$|\.asc$|\.blockmap$|symbols|debug)/i.test(n)) return false
     if (os === 'windows' && /(arm64|linux|mac|darwin|ubuntu)/i.test(n)) return false
-    if (os === 'macos' && /(win32|win64|windows|linux|\.exe$|\.msi$|\.apk$)/i.test(n)) return false
+    if (os === 'macos' && /(win32|win64|windows|win[_-]|linux|ubuntu|appimage|\.exe$|\.msi$|\.apk$)/i.test(n)) return false
     return true
   })
   if (!filtered.length) return null

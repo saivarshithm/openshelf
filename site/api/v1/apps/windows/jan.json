@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/jan",
   "platform": "windows",
   "icon": "jan",
@@ -34,9 +34,9 @@
   "apiUrl": "api/v1/apps/windows/jan.json",
   "repository": {
     "host": "github",
-    "stars": 46686,
-    "forks": 3356,
-    "openIssues": 631,
+    "stars": 46690,
+    "forks": 3358,
+    "openIssues": 632,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2023-08-17T02:17:10Z",
@@ -59,15 +59,10 @@
     "latestTag": "v0.8.8",
     "latestName": "0.8.8",
     "latestDate": "2026-10-28T03:31:54Z",
-    "assetCount": 3,
+    "assetCount": 2,
     "updateAvailable": false,
     "notes": "Jan v0.8.8: security fixes, llama.cpp 0.7.0, and Trusted Hosts for the local API\nA security update to v0.8.7. We recommend updating. Your data and settings carry over; a few behaviours change, listed under **What you might notice**.\nSecurity\n- **Links in chat open in your browser.** Links in model replies, tool results, model cards and release notes now always open in your system browser, never inside Jan's window…",
     "assets": [
-      {
-        "name": "jan-dependency-tarballs-v0.8.8.sha256",
-        "size": 192,
-        "url": "https://github.com/janhq/jan/releases/download/v0.8.8/jan-dependency-tarballs-v0.8.8.sha256"
-      },
       {
         "name": "Jan_0.8.8_arm64-setup.exe",
         "size": 335580368,

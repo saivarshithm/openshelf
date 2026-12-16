@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/stats",
   "platform": "macos",
   "icon": "stats",
@@ -37,11 +37,11 @@
   "apiUrl": "api/v1/apps/macos/stats.json",
   "repository": {
     "host": "github",
-    "stars": 44062,
+    "stars": 44070,
     "forks": 1702,
-    "openIssues": null,
+    "openIssues": 21,
     "language": "Swift",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2019-05-29T19:24:56Z",
     "pushed": "2026-12-15T18:53:01Z",
     "topics": [
@@ -65,13 +65,19 @@
   "store": null,
   "release": {
     "currentVersion": "3.1.4",
-    "latestTag": null,
+    "latestTag": "v3.1.4",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-13T10:55:13Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Bug fixes\r\n- fix: fixed the Fastest fan reading (#3792)\r\n- fix: fixed excess menu bar space when the Clock displays shorter text (#3799)\r\n- fix: fixed widget overlapping when changed width in combined modules (#3790)\r\n- fix: hid unavailable temperature and frequency readings in the CPU popup (#3789)\r\n- fix: fixed duplicate Stats instances after an update at login (#3774)\r\n- fix: reclaimed disk space from stale Lev…",
+    "assets": [
+      {
+        "name": "Stats.dmg",
+        "size": 8850946,
+        "url": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -88,10 +94,17 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
     {
       "id": "macos/alttab",
       "name": "AltTab",
@@ -100,18 +113,11 @@
       "apiUrl": "api/v1/apps/macos/alttab.json"
     },
     {
-      "id": "macos/artcraft-launcher",
-      "name": "ArtCraft Launcher",
+      "id": "macos/amethyst",
+      "name": "Amethyst",
       "category": "Utilities",
-      "profileUrl": "macos/artcraft-launcher.html",
-      "apiUrl": "api/v1/apps/macos/artcraft-launcher.json"
-    },
-    {
-      "id": "macos/rectangle",
-      "name": "Rectangle",
-      "category": "Utilities",
-      "profileUrl": "macos/rectangle.html",
-      "apiUrl": "api/v1/apps/macos/rectangle.json"
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
     }
   ],
   "alsoOn": []

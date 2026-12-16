@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/standardnotes",
   "platform": "windows",
   "icon": "standardnotes",
@@ -33,11 +33,11 @@
   "apiUrl": "api/v1/apps/windows/standardnotes.json",
   "repository": {
     "host": "github",
-    "stars": 6763,
-    "forks": 577,
-    "openIssues": null,
+    "stars": 6765,
+    "forks": 578,
+    "openIssues": 101,
     "language": "TypeScript",
-    "defaultBranch": null,
+    "defaultBranch": "main",
     "created": "2016-12-05T23:31:33Z",
     "pushed": "2026-12-05T04:16:42Z",
     "topics": [
@@ -55,13 +55,34 @@
   "store": null,
   "release": {
     "currentVersion": "3.203.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "@standardnotes/desktop@3.203.0",
+    "latestName": "Desktop 3.203.0",
+    "latestDate": "2026-11-02T14:54:13Z",
+    "assetCount": 4,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Web Changes\r\nFeatures\r\n\r\n*  Introduces localization with support for multiple languages (#3073) (b2f812b)\r\n\r\nDesktop Changes\r\n*  Version bump only for package @standardnotes/desktop",
+    "assets": [
+      {
+        "name": "SHA256SUMS",
+        "size": 1725,
+        "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/SHA256SUMS"
+      },
+      {
+        "name": "standard-notes-3.203.0-win-ia32.exe",
+        "size": 118622744,
+        "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win-ia32.exe"
+      },
+      {
+        "name": "standard-notes-3.203.0-win-x64.exe",
+        "size": 123761616,
+        "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win-x64.exe"
+      },
+      {
+        "name": "standard-notes-3.203.0-win.exe",
+        "size": 241504256,
+        "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win.exe"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -70,12 +91,11 @@
       "source": 200,
       "preview": 200,
       "previews": [
-        200,
         200
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -101,5 +121,12 @@
       "apiUrl": "api/v1/apps/windows/gridcraft.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/standardnotes.html",
+      "apiUrl": "api/v1/apps/macos/standardnotes.json"
+    }
+  ]
 }

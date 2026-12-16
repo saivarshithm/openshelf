@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/kiwix",
   "platform": "macos",
   "icon": "kiwix",
@@ -38,14 +38,23 @@
   "apiUrl": "api/v1/apps/macos/kiwix.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
-    "topics": [],
+    "stars": 845,
+    "forks": 125,
+    "openIssues": 74,
+    "language": "Swift",
+    "defaultBranch": "main",
+    "created": "2015-08-12T19:05:29Z",
+    "pushed": "2026-12-13T22:18:11Z",
+    "topics": [
+      "ios",
+      "ipados",
+      "kiwix",
+      "macos",
+      "offline",
+      "swift",
+      "wikipedia",
+      "zim"
+    ],
     "archived": false
   },
   "store": {
@@ -56,10 +65,10 @@
     "currentVersion": null,
     "latestTag": "3.19.0",
     "latestName": null,
-    "latestDate": "2026-11-22T21:10:57Z",
+    "latestDate": "2026-11-22T11:29:02Z",
     "assetCount": 0,
     "updateAvailable": false,
-    "notes": "- Updated dependencies\n- Improved content discovery\n- Fix closing active tab on iPad\n- Fix a migration crash\n- Support for iPhone Duo\n- Fix downloads that were cancelled in force quitting the app\n- Fix remaining free-space calculation for downloads\n- Improved visibility of icons in dark mode\n- Localization updates",
+    "notes": "What's Changed\r\n- Update swift-systems dependency (@BPerlakiH #1809)\r\n- Remove New section (@BPerlakiH #1776)\r\n- Rename categories to explore (@BPerlakiH #1814)\r\n- Update Defaults package (@BPerlakiH #1816)\r\n- Update app version to 3.19.0 (@BPerlakiH #1819)\r\n- Increase time-out for download time on iPad tests (@BPerlakiH #1823)\r\n- Fix iPad closing active tab (@BPerlakiH #1821)\r\n- Rename Opened to Library (@BPerlak…",
     "assets": []
   },
   "status": {
@@ -72,12 +81,11 @@
         200,
         200,
         200,
-        200,
         200
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -96,11 +104,11 @@
       "apiUrl": "api/v1/apps/macos/zotero.json"
     },
     {
-      "id": "macos/alttab",
-      "name": "AltTab",
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
       "category": "Utilities",
-      "profileUrl": "macos/alttab.html",
-      "apiUrl": "api/v1/apps/macos/alttab.json"
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
     }
   ],
   "alsoOn": [

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/materialcraft",
   "platform": "windows",
   "icon": "materialcraft",
@@ -36,26 +36,57 @@
   "apiUrl": "api/v1/apps/windows/materialcraft.json",
   "repository": {
     "host": "github",
-    "stars": 569,
+    "stars": 571,
     "forks": 285,
-    "openIssues": 181,
+    "openIssues": 182,
     "language": "Rust",
     "defaultBranch": "main",
     "created": "2026-11-01T19:10:23Z",
-    "pushed": "2026-12-16T09:03:38Z",
+    "pushed": "2026-12-16T14:13:03Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.5.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.5.0",
+    "latestName": "MaterialCraft v0.5.0",
+    "latestDate": "2026-12-07T12:12:33Z",
+    "assetCount": 6,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\n* Alpha in the 3D view; select, delete, swap and reroute wires by @RafaelMendes1407 in https://github.com/storytold/materialcraft/pull/36\n* Levels: histogram editor with range handles by @RafaelMendes1407 in https://github.com/storytold/materialcraft/pull/37\n* feat(i18n): add complete Arabic (ar) UI localization and font fallbacks by @test-bit-sys in https://github.com/storytold/materialcraft/pull/3…",
+    "assets": [
+      {
+        "name": "materialcraft-0.5.0-windows-arm64-portable.zip",
+        "size": 85735461,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-arm64-portable.zip"
+      },
+      {
+        "name": "materialcraft-0.5.0-windows-arm64.msi",
+        "size": 72392704,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-arm64.msi"
+      },
+      {
+        "name": "materialcraft-0.5.0-windows-x64-portable.zip",
+        "size": 89748471,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-x64-portable.zip"
+      },
+      {
+        "name": "materialcraft-0.5.0-windows-x64.msi",
+        "size": 77135872,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-x64.msi"
+      },
+      {
+        "name": "materialcraft-web-0.5.0.zip",
+        "size": 30465277,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-web-0.5.0.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5217,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/SHA256SUMS.txt"
+      }
+    ]
   },
   "status": {
     "http": {

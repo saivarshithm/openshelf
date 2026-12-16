@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/opencode",
   "platform": "android",
   "icon": "opencode",
@@ -37,26 +37,32 @@
   "apiUrl": "api/v1/apps/android/opencode.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 233558,
+    "forks": 32085,
+    "openIssues": 4553,
+    "language": "Rust",
+    "defaultBranch": "dev",
+    "created": "2025-04-30T20:08:00Z",
+    "pushed": "2026-12-16T18:49:41Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
+    "latestTag": "v2.5.1",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-12-09T20:39:51Z",
+    "assetCount": 1,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Highlights\n- **Faster desktop tab strip**: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. (#69411)\n- **Model picker follows other clients**: The composer's model and agent pickers update when another client changes the session's model or agent. (#69482)\nCore\nImprovements\n- Report Claude Agent plan limits as quota errors with their reset time…",
+    "assets": [
+      {
+        "name": "SHA256SUMS",
+        "size": 2544,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.5.1/SHA256SUMS"
+      }
+    ]
   },
   "status": {
     "http": {

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/keepingyouawake",
+  "platform": "macos",
+  "icon": "keepingyouawake",
+  "name": "KeepingYouAwake",
+  "category": "Utilities",
+  "description": "Prevent your Mac from sleeping on demand from the menu bar.",
+  "notes": null,
+  "website": "https://keepingyouawake.app/",
+  "source": "https://github.com/newmarcel/KeepingYouAwake",
+  "download": "https://github.com/newmarcel/KeepingYouAwake/releases/download/1.6.8/KeepingYouAwake-1.6.8.zip",
+  "label": "ZIP",
+  "version": "1.6.8",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/keepingyouawake.png",
+  "logo": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 44198,
+    "sha256": "e2acb94cde18e1863c6b5375ca7027129f47525c0f2131a9d5c87d3d442d486d"
+  },
+  "preview": "https://keepingyouawake.app/screenshot@2x.a4259f34.jpg",
+  "previews": [
+    "https://keepingyouawake.app/screenshot@2x.a4259f34.jpg",
+    "https://raw.githubusercontent.com/newmarcel/KeepingYouAwake/HEAD/Extras/Screenshot@2x.jpg"
+  ],
+  "profileUrl": "macos/keepingyouawake.html",
+  "apiUrl": "api/v1/apps/macos/keepingyouawake.json",
+  "repository": {
+    "host": "github",
+    "stars": 7117,
+    "forks": 288,
+    "openIssues": 38,
+    "language": "Objective-C",
+    "defaultBranch": "main",
+    "created": "2014-10-19T15:52:33Z",
+    "pushed": "2026-08-15T11:38:08Z",
+    "topics": [
+      "caffeine",
+      "macos",
+      "menubar",
+      "objective-c",
+      "utility"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.6.8",
+    "latestTag": "1.6.8",
+    "latestName": "1.6.8: macOS 26 Tahoe App Icon",
+    "latestDate": "2025-09-12T11:27:32Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "- added a light/dark/clear app icon for macOS 26 Tahoe",
+    "assets": [
+      {
+        "name": "KeepingYouAwake-1.6.8.zip",
+        "size": 4510061,
+        "url": "https://github.com/newmarcel/KeepingYouAwake/releases/download/1.6.8/KeepingYouAwake-1.6.8.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    }
+  ],
+  "alsoOn": []
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/audacity",
+  "platform": "macos",
+  "icon": "audacity",
+  "name": "Audacity",
+  "category": "Media",
+  "description": "Record a podcast, trim audio and clean up background noise.",
+  "notes": null,
+  "website": "https://www.audacityteam.org/",
+  "source": "https://github.com/audacity/audacity",
+  "download": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-arm64.dmg",
+  "label": "DMG",
+  "version": "4.0.2",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/audacity.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1908,
+    "sha256": "98204654cea8493ac2fee5f13a9683979a7e6818f47e0d0be3ec5559fa24a176"
+  },
+  "preview": "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp",
+  "previews": [
+    "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp",
+    "https://www.audacityteam.org/_astro/hero-surface-studio-darkened.Bg6vZ4zE_Z1E7Af.webp",
+    "https://www.audacityteam.org/_astro/release-video-thumb.DjjObcFH.webp",
+    "https://www.audacityteam.org/og-image.png"
+  ],
+  "profileUrl": "macos/audacity.html",
+  "apiUrl": "api/v1/apps/macos/audacity.json",
+  "repository": {
+    "host": "github",
+    "stars": 19353,
+    "forks": 2786,
+    "openIssues": 2016,
+    "language": "C++",
+    "defaultBranch": "master",
+    "created": "2015-03-26T10:46:17Z",
+    "pushed": "2026-12-16T13:50:40Z",
+    "topics": [
+      "audio",
+      "cross-platform",
+      "editor",
+      "gplv2",
+      "qt-application",
+      "qt-qml",
+      "wxwidgets-applications"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "4.0.2",
+    "latestTag": "Audacity-4.0.2",
+    "latestName": "Audacity 4.0.2",
+    "latestDate": "2026-11-02T10:01:34Z",
+    "assetCount": 4,
+    "updateAvailable": false,
+    "notes": "While we work hard to add new features and bring back missing ones in the upcoming 4.1, this patch release fixes many crashes and project corruption issues.\r\n\r\n- #12544 Fixed project corruption when loading projects that contain empty clips.\r\n- #12123 Fixed duplicate .aup4 extensions and errors when replacing projects during Save As.\r\n- #12436 Fixed project corruption when copying between projects.\r\n- #12436 Fixed…",
+    "assets": [
+      {
+        "name": "audacity-macOS-4.0.2-arm64.dmg",
+        "size": 50030766,
+        "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-arm64.dmg"
+      },
+      {
+        "name": "audacity-macOS-4.0.2-universal.dmg",
+        "size": 91997209,
+        "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-universal.dmg"
+      },
+      {
+        "name": "audacity-macOS-4.0.2-x86_64.dmg",
+        "size": 54394541,
+        "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-x86_64.dmg"
+      },
+      {
+        "name": "CHECKSUMS.txt",
+        "size": 1632,
+        "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/CHECKSUMS.txt"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/background-music",
+      "name": "Background Music",
+      "category": "Media",
+      "profileUrl": "macos/background-music.html",
+      "apiUrl": "api/v1/apps/macos/background-music.json"
+    },
+    {
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+    },
+    {
+      "id": "macos/filmcraft",
+      "name": "FilmCraft",
+      "category": "Media",
+      "profileUrl": "macos/filmcraft.html",
+      "apiUrl": "api/v1/apps/macos/filmcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/audacity.html",
+      "apiUrl": "api/v1/apps/windows/audacity.json"
+    }
+  ]
+}

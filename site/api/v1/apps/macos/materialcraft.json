@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/materialcraft",
   "platform": "macos",
   "icon": "materialcraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-macos-universal.dmg",
   "label": "DMG",
   "version": "0.5.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,52 @@
   "apiUrl": "api/v1/apps/macos/materialcraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 571,
+    "forks": 285,
+    "openIssues": 182,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-11-01T19:10:23Z",
+    "pushed": "2026-12-16T14:13:03Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.5.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.5.0",
+    "latestName": "MaterialCraft v0.5.0",
+    "latestDate": "2026-12-07T12:12:33Z",
+    "assetCount": 5,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\n* Alpha in the 3D view; select, delete, swap and reroute wires by @RafaelMendes1407 in https://github.com/storytold/materialcraft/pull/36\n* Levels: histogram editor with range handles by @RafaelMendes1407 in https://github.com/storytold/materialcraft/pull/37\n* feat(i18n): add complete Arabic (ar) UI localization and font fallbacks by @test-bit-sys in https://github.com/storytold/materialcraft/pull/3…",
+    "assets": [
+      {
+        "name": "materialcraft-0.5.0-macos-universal.dmg",
+        "size": 174794187,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-macos-universal.dmg"
+      },
+      {
+        "name": "materialcraft-cli-0.5.0-macos-universal.zip",
+        "size": 58554220,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-cli-0.5.0-macos-universal.zip"
+      },
+      {
+        "name": "materialcraft-web-0.5.0.zip",
+        "size": 30465277,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-web-0.5.0.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5217,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/SHA256SUMS.txt.asc"
+      }
+    ]
   },
   "status": {
     "http": {

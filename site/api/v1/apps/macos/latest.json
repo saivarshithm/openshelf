@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/latest",
+  "platform": "macos",
+  "icon": "latest",
+  "name": "Latest",
+  "category": "Utilities",
+  "description": "Check installed macOS apps and Sparkle feeds for available updates in one view.",
+  "notes": null,
+  "website": "https://max.codes/latest/",
+  "source": "https://github.com/mangerlahn/Latest",
+  "download": "https://github.com/mangerlahn/Latest/releases/download/0.11/Latest.dmg",
+  "label": "DMG",
+  "version": null,
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/latest.png",
+  "logo": {
+    "width": 256,
+    "height": 256,
+    "bytes": 90076,
+    "sha256": "25f8acd62e6e886bd0e546652c98103c63d8c98a1c6fa22cd71787b041cc22f2"
+  },
+  "preview": "https://max.codes/latest/img/app.png",
+  "previews": [
+    "https://max.codes/latest/img/app.png",
+    "https://max.codes/latest/img/touchbar.png",
+    "https://raw.githubusercontent.com/mangerlahn/Latest/HEAD/latest.png"
+  ],
+  "profileUrl": "macos/latest.html",
+  "apiUrl": "api/v1/apps/macos/latest.json",
+  "repository": {
+    "host": "github",
+    "stars": 4886,
+    "forks": 157,
+    "openIssues": 161,
+    "language": "Swift",
+    "defaultBranch": "main",
+    "created": "2017-02-21T13:49:32Z",
+    "pushed": "2026-07-18T07:25:39Z",
+    "topics": [
+      "app",
+      "cocoa",
+      "macos",
+      "swift",
+      "updater"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "0.11",
+    "latestName": "Version 0.11",
+    "latestDate": "2025-06-12T21:28:23Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "New features\r\n- Select custom locations to check for apps\r\n- Latest now clearly distinguishes between apps with full support and those with limited support. The latter are not shown by default, but can be enabled in Settings.\r\n- Added an Open action to the File menu. (thanks @Recouse!)\r\n\r\nFixes\r\n- Fixed a hang when opening other apps from Latest (thanks @cprecioso!)\r\n- Fixed a crash when open Latest without having…",
+    "assets": [
+      {
+        "name": "Latest.dmg",
+        "size": 3994508,
+        "url": "https://github.com/mangerlahn/Latest/releases/download/0.11/Latest.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    }
+  ],
+  "alsoOn": []
+}

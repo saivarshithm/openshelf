@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "label": "iOS",
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "count": 12,
   "categories": [
     {
@@ -86,32 +86,46 @@
       "apiUrl": "api/v1/apps/ios/bitwarden.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 14449,
+        "forks": 2327,
+        "openIssues": 1673,
+        "language": "TypeScript",
+        "defaultBranch": "main",
+        "created": "2016-03-09T23:14:01Z",
+        "pushed": "2026-12-16T18:46:36Z",
+        "topics": [
+          "angular",
+          "bitwarden",
+          "browser-extension",
+          "chrome",
+          "cli",
+          "desktop",
+          "electron",
+          "firefox",
+          "javascript",
+          "nodejs",
+          "safari",
+          "typescript",
+          "webextension"
+        ],
         "archived": false
       },
       "store": {
         "rating": 4.8,
-        "ratingCount": 38282
+        "ratingCount": 38207
       },
       "release": {
         "currentVersion": null,
-        "latestTag": "2026.12.0",
-        "latestName": null,
-        "latestDate": "2026-12-11T14:38:23Z",
+        "latestTag": "web-v2026.11.4",
+        "latestName": "Web v2026.11.4",
+        "latestDate": "2026-12-15T22:42:00Z",
         "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
-          "download": 200,
+          "download": 429,
           "source": 200,
           "preview": 200,
           "previews": [
@@ -124,7 +138,9 @@
         },
         "mismatch": false,
         "stale": null,
-        "warnings": []
+        "warnings": [
+          "Download unverified (429)"
+        ]
       }
     },
     {
@@ -167,14 +183,32 @@
       "apiUrl": "api/v1/apps/ios/ente.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 31111,
+        "forks": 1998,
+        "openIssues": 203,
+        "language": "Dart",
+        "defaultBranch": "main",
+        "created": "2022-11-01T06:10:25Z",
+        "pushed": "2026-12-16T18:43:45Z",
+        "topics": [
+          "2fa",
+          "android",
+          "authy",
+          "e2ee",
+          "encryption",
+          "end-to-end-encryption",
+          "flutter",
+          "golang",
+          "google-photos",
+          "google-photos-alternative",
+          "ios",
+          "opensource",
+          "photos",
+          "privacy",
+          "privacy-tools",
+          "typescript",
+          "zero-knowledge"
+        ],
         "archived": false
       },
       "store": {
@@ -183,16 +217,16 @@
       },
       "release": {
         "currentVersion": null,
-        "latestTag": "1.3.72",
+        "latestTag": "photos-v1.3.72",
         "latestName": null,
-        "latestDate": "2026-12-14T09:02:26Z",
-        "assetCount": 0,
+        "latestDate": "2026-12-14T08:58:41Z",
+        "assetCount": 1,
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
-          "download": 200,
+          "download": 429,
           "source": 200,
           "preview": 200,
           "previews": [
@@ -205,7 +239,9 @@
         },
         "mismatch": false,
         "stale": null,
-        "warnings": []
+        "warnings": [
+          "Download unverified (429)"
+        ]
       }
     },
     {
@@ -244,23 +280,44 @@
       "apiUrl": "api/v1/apps/ios/flectar.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 4951,
+        "forks": 336,
+        "openIssues": 150,
+        "language": "Rust",
+        "defaultBranch": "main",
+        "created": "2026-09-03T00:12:32Z",
+        "pushed": "2026-12-16T17:45:08Z",
+        "topics": [
+          "android",
+          "caldav",
+          "calendar",
+          "contacts",
+          "cross-platform",
+          "desktop-app",
+          "email",
+          "email-client",
+          "groupware",
+          "imap",
+          "ios",
+          "jmap",
+          "lightweight",
+          "linux",
+          "macos",
+          "mail-client",
+          "rust",
+          "slint",
+          "smtp",
+          "windows"
+        ],
         "archived": false
       },
       "store": null,
       "release": {
         "currentVersion": "0.1.0-beta.1",
-        "latestTag": null,
-        "latestName": null,
-        "latestDate": null,
-        "assetCount": 0,
+        "latestTag": "v0.1.0-beta.1",
+        "latestName": "0.1.0-beta.1",
+        "latestDate": "2026-12-03T22:38:06Z",
+        "assetCount": 2,
         "updateAvailable": false
       },
       "status": {
@@ -319,14 +376,23 @@
       "apiUrl": "api/v1/apps/ios/kiwix.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 845,
+        "forks": 125,
+        "openIssues": 74,
+        "language": "Swift",
+        "defaultBranch": "main",
+        "created": "2015-08-12T19:05:29Z",
+        "pushed": "2026-12-13T22:18:11Z",
+        "topics": [
+          "ios",
+          "ipados",
+          "kiwix",
+          "macos",
+          "offline",
+          "swift",
+          "wikipedia",
+          "zim"
+        ],
         "archived": false
       },
       "store": {
@@ -337,7 +403,7 @@
         "currentVersion": null,
         "latestTag": "3.19.0",
         "latestName": null,
-        "latestDate": "2026-11-22T21:10:57Z",
+        "latestDate": "2026-11-22T11:29:02Z",
         "assetCount": 0,
         "updateAvailable": false
       },
@@ -351,12 +417,11 @@
             200,
             200,
             200,
-            200,
             200
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16T10:49:42.448Z",
+        "stale": null,
         "warnings": []
       }
     },
@@ -399,14 +464,19 @@
       "apiUrl": "api/v1/apps/ios/localsend.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
-        "topics": [],
+        "stars": 104317,
+        "forks": 6086,
+        "openIssues": 1103,
+        "language": "Dart",
+        "defaultBranch": "main",
+        "created": "2022-12-16T00:46:07Z",
+        "pushed": "2026-12-14T16:11:33Z",
+        "topics": [
+          "dart",
+          "file-sharing",
+          "flutter",
+          "flutter-apps"
+        ],
         "archived": false
       },
       "store": {
@@ -415,16 +485,16 @@
       },
       "release": {
         "currentVersion": null,
-        "latestTag": "1.19.1",
+        "latestTag": "v1.19.1",
         "latestName": null,
-        "latestDate": "2026-12-12T03:44:07Z",
+        "latestDate": "2026-12-12T13:22:09Z",
         "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
-          "download": 200,
+          "download": 429,
           "source": 200,
           "preview": 200,
           "previews": [
@@ -433,7 +503,9 @@
         },
         "mismatch": false,
         "stale": null,
-        "warnings": []
+        "warnings": [
+          "Download unverified (429)"
+        ]
       }
     },
     {
@@ -476,9 +548,9 @@
         "host": "github",
         "stars": 2287,
         "forks": 314,
-        "openIssues": null,
+        "openIssues": 348,
         "language": "Swift",
-        "defaultBranch": null,
+        "defaultBranch": "develop",
         "created": "2021-01-25T11:01:58Z",
         "pushed": "2026-12-16T04:20:08Z",
         "topics": [
@@ -493,16 +565,16 @@
       },
       "release": {
         "currentVersion": null,
-        "latestTag": "2026.09",
+        "latestTag": "2026.08",
         "latestName": null,
-        "latestDate": "2026-12-14T12:45:14Z",
+        "latestDate": "2026-11-19T14:32:48Z",
         "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
-          "download": 200,
+          "download": 429,
           "source": 200,
           "preview": 200,
           "previews": [
@@ -514,8 +586,10 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
-        "warnings": []
+        "stale": null,
+        "warnings": [
+          "Download unverified (429)"
+        ]
       }
     },
     {
@@ -558,9 +632,9 @@
         "host": "github",
         "stars": 10619,
         "forks": 803,
-        "openIssues": null,
+        "openIssues": 600,
         "language": "Swift",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2017-05-21T17:59:23Z",
         "pushed": "2026-12-16T04:25:30Z",
         "topics": [
@@ -580,9 +654,9 @@
       },
       "release": {
         "currentVersion": null,
-        "latestTag": "7.3.1",
-        "latestName": null,
-        "latestDate": "2026-11-23T20:33:02Z",
+        "latestTag": "iOS-7.3.1-7244",
+        "latestName": "NetNewsWire 7.3.1 (7244) for iOS",
+        "latestDate": "2026-11-22T19:34:51Z",
         "assetCount": 0,
         "updateAvailable": false
       },
@@ -601,7 +675,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -643,13 +717,13 @@
       "apiUrl": "api/v1/apps/ios/nextcloud.json",
       "repository": {
         "host": "github",
-        "stars": 2585,
-        "forks": 1060,
-        "openIssues": null,
+        "stars": 2584,
+        "forks": 1061,
+        "openIssues": 992,
         "language": "Swift",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2016-12-01T11:50:14Z",
-        "pushed": "2026-12-16T08:21:28Z",
+        "pushed": "2026-12-16T17:29:27Z",
         "topics": [
           "hacktoberfest",
           "ios",
@@ -665,15 +739,15 @@
       "release": {
         "currentVersion": null,
         "latestTag": "35.3.1",
-        "latestName": null,
-        "latestDate": "2026-12-10T22:44:57Z",
+        "latestName": "Version 35.3.1",
+        "latestDate": "2026-12-10T07:43:33Z",
         "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
-          "download": 200,
+          "download": 429,
           "source": 200,
           "preview": 200,
           "previews": [
@@ -685,8 +759,10 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
-        "warnings": []
+        "stale": null,
+        "warnings": [
+          "Download unverified (429)"
+        ]
       }
     },
     {
@@ -728,13 +804,13 @@
       "apiUrl": "api/v1/apps/ios/opencode.json",
       "repository": {
         "host": "github",
-        "stars": null,
-        "forks": null,
-        "openIssues": null,
-        "language": null,
-        "defaultBranch": null,
-        "created": null,
-        "pushed": null,
+        "stars": 233558,
+        "forks": 32085,
+        "openIssues": 4553,
+        "language": "Rust",
+        "defaultBranch": "dev",
+        "created": "2025-04-30T20:08:00Z",
+        "pushed": "2026-12-16T18:49:41Z",
         "topics": [],
         "archived": false
       },
@@ -744,16 +820,16 @@
       },
       "release": {
         "currentVersion": null,
-        "latestTag": "1.0.3",
+        "latestTag": "v2.5.1",
         "latestName": null,
-        "latestDate": "2026-12-15T19:49:13Z",
-        "assetCount": 0,
+        "latestDate": "2026-12-09T20:39:51Z",
+        "assetCount": 1,
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
-          "download": 200,
+          "download": 429,
           "source": 200,
           "preview": 200,
           "previews": [
@@ -766,7 +842,9 @@
         },
         "mismatch": false,
         "stale": null,
-        "warnings": []
+        "warnings": [
+          "Download unverified (429)"
+        ]
       }
     },
     {
@@ -807,13 +885,13 @@
       "apiUrl": "api/v1/apps/ios/opengym.json",
       "repository": {
         "host": "github",
-        "stars": 26808,
-        "forks": 3676,
-        "openIssues": null,
+        "stars": 26843,
+        "forks": 3685,
+        "openIssues": 401,
         "language": "JavaScript",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2026-07-18T20:41:24Z",
-        "pushed": "2026-12-16T04:07:30Z",
+        "pushed": "2026-12-16T17:25:53Z",
         "topics": [
           "apple-watch",
           "bodyweight",
@@ -844,10 +922,10 @@
       },
       "release": {
         "currentVersion": null,
-        "latestTag": "1.4.7",
+        "latestTag": "v1.4.7",
         "latestName": null,
-        "latestDate": "2026-12-14T20:41:14Z",
-        "assetCount": 0,
+        "latestDate": "2026-12-13T21:27:01Z",
+        "assetCount": 1,
         "updateAvailable": false
       },
       "status": {
@@ -865,7 +943,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     },
@@ -907,13 +985,13 @@
       "apiUrl": "api/v1/apps/ios/organicmaps.json",
       "repository": {
         "host": "github",
-        "stars": 16344,
-        "forks": 1792,
-        "openIssues": null,
+        "stars": 16348,
+        "forks": 1793,
+        "openIssues": 3885,
         "language": "C++",
-        "defaultBranch": null,
+        "defaultBranch": "master",
         "created": "2020-12-27T19:02:26Z",
-        "pushed": "2026-12-16T03:15:41Z",
+        "pushed": "2026-12-16T17:55:51Z",
         "topics": [
           "android",
           "app",
@@ -944,16 +1022,16 @@
       },
       "release": {
         "currentVersion": null,
-        "latestTag": "2026.12.02",
+        "latestTag": "2026.12.02-5-android",
         "latestName": null,
-        "latestDate": "2026-12-07T15:46:53Z",
+        "latestDate": "2026-12-02T23:48:55Z",
         "assetCount": 0,
         "updateAvailable": false
       },
       "status": {
         "http": {
           "website": 200,
-          "download": 200,
+          "download": 429,
           "source": 200,
           "preview": 200,
           "previews": [
@@ -965,8 +1043,10 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
-        "warnings": []
+        "stale": null,
+        "warnings": [
+          "Download unverified (429)"
+        ]
       }
     },
     {
@@ -1009,9 +1089,9 @@
         "host": "github",
         "stars": 3489,
         "forks": 959,
-        "openIssues": null,
+        "openIssues": 29,
         "language": "Swift",
-        "defaultBranch": null,
+        "defaultBranch": "main",
         "created": "2013-10-25T14:36:56Z",
         "pushed": "2026-12-15T23:41:41Z",
         "topics": [
@@ -1027,9 +1107,9 @@
       },
       "release": {
         "currentVersion": null,
-        "latestTag": "2026.12.15",
-        "latestName": null,
-        "latestDate": "2026-12-15T22:32:33Z",
+        "latestTag": "releases/2026.12.15",
+        "latestName": "Release 2026.12.15",
+        "latestDate": "2026-12-15T22:34:20Z",
         "assetCount": 0,
         "updateAvailable": false
       },
@@ -1048,7 +1128,7 @@
           ]
         },
         "mismatch": false,
-        "stale": "2026-12-16",
+        "stale": null,
         "warnings": []
       }
     }

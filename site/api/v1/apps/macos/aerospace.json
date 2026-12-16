@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/aerospace",
+  "platform": "macos",
+  "icon": "aerospace",
+  "name": "AeroSpace",
+  "category": "Utilities",
+  "description": "Organize macOS windows automatically into keyboard-driven i3-style workspaces.",
+  "notes": null,
+  "website": "https://nikitabobko.github.io/AeroSpace/",
+  "source": "https://github.com/nikitabobko/AeroSpace",
+  "download": "https://github.com/nikitabobko/AeroSpace/releases/download/v0.22.2-Beta/AeroSpace-v0.22.2-Beta.zip",
+  "label": "ZIP",
+  "version": "0.22.2-Beta",
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/aerospace.png",
+  "logo": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 377772,
+    "sha256": "b8db3aa6871ad33d5070bf89b568587c233bbf9b57e7644e618d77864a23e562"
+  },
+  "preview": null,
+  "previews": [],
+  "profileUrl": "macos/aerospace.html",
+  "apiUrl": "api/v1/apps/macos/aerospace.json",
+  "repository": {
+    "host": "github",
+    "stars": 24133,
+    "forks": 876,
+    "openIssues": 264,
+    "language": "Swift",
+    "defaultBranch": "main",
+    "created": "2023-05-21T20:20:17Z",
+    "pushed": "2026-12-16T13:01:36Z",
+    "topics": [
+      "apple",
+      "i3",
+      "i3wm",
+      "mac",
+      "macos",
+      "swift",
+      "tiling",
+      "tiling-window-manager",
+      "window-manager"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "0.22.2-Beta",
+    "latestTag": "v0.22.2-Beta",
+    "latestName": null,
+    "latestDate": "2026-12-15T12:53:14Z",
+    "assetCount": 1,
+    "updateAvailable": false,
+    "notes": "Adapt to macOS 27.3 new permission model\r\n\r\nRefs:\r\n- https://github.com/nikitabobko/AeroSpace/discussions/2403\r\n- https://developer.apple.com/news/?id=oqng0zjk\r\n- https://support.apple.com/en-us/149699",
+    "assets": [
+      {
+        "name": "AeroSpace-v0.22.2-Beta.zip",
+        "size": 6063149,
+        "url": "https://github.com/nikitabobko/AeroSpace/releases/download/v0.22.2-Beta/AeroSpace-v0.22.2-Beta.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    },
+    {
+      "id": "macos/artcraft-launcher",
+      "name": "ArtCraft Launcher",
+      "category": "Utilities",
+      "profileUrl": "macos/artcraft-launcher.html",
+      "apiUrl": "api/v1/apps/macos/artcraft-launcher.json"
+    }
+  ],
+  "alsoOn": []
+}

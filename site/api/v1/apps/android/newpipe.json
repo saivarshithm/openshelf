@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "android/newpipe",
   "platform": "android",
   "icon": "newpipe",
@@ -37,13 +37,13 @@
   "apiUrl": "api/v1/apps/android/newpipe.json",
   "repository": {
     "host": "github",
-    "stars": 41458,
-    "forks": 4110,
-    "openIssues": null,
+    "stars": 41461,
+    "forks": 4115,
+    "openIssues": 1445,
     "language": "Java",
-    "defaultBranch": null,
+    "defaultBranch": "dev",
     "created": "2015-09-03T23:39:26Z",
-    "pushed": "2026-12-15T10:43:11Z",
+    "pushed": "2026-12-16T14:40:51Z",
     "topics": [
       "4k",
       "android",
@@ -62,13 +62,24 @@
   "store": null,
   "release": {
     "currentVersion": "0.29.3",
-    "latestTag": null,
+    "latestTag": "v0.29.3",
     "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestDate": "2026-11-10T09:52:10Z",
+    "assetCount": 2,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "This is a hotfix update which resolves recent problems with Bandcamp and SoundCloud.\r\n\r\n[SoundCloud] Fixed not being able to extract streams by adding support for aac_96k audio streams\r\n[Bandcamp] Bypass client verification\r\n[Bandcamp] Fixed search when using a non-English content language",
+    "assets": [
+      {
+        "name": "NewPipe_v0.29.3.apk",
+        "size": 16980865,
+        "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk"
+      },
+      {
+        "name": "NewPipe_v0.29.3_apksigner31.apk",
+        "size": 16980865,
+        "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3_apksigner31.apk"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -85,7 +96,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [

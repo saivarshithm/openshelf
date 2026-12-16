@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/qbittorrent",
   "platform": "windows",
   "icon": "qbittorrent",
@@ -35,11 +35,11 @@
   "apiUrl": "api/v1/apps/windows/qbittorrent.json",
   "repository": {
     "host": "github",
-    "stars": 42768,
-    "forks": 5173,
-    "openIssues": null,
+    "stars": 42780,
+    "forks": 5172,
+    "openIssues": 2823,
     "language": "C++",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2012-02-04T09:37:46Z",
     "pushed": "2026-12-14T14:27:25Z",
     "topics": [
@@ -55,13 +55,34 @@
   "store": null,
   "release": {
     "currentVersion": null,
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "release-5.3.1",
+    "latestName": "qBittorrent v5.3.1",
+    "latestDate": "2026-11-24T08:51:57Z",
+    "assetCount": 4,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "- BUGFIX: Don't try to obtain pieces info when no metadata is available (glassez) #25070\n- BUGFIX: Add mnemonic for Plugins menu item (vafada) #25111\n- BUGFIX: Preserve encoded plus signs in HTTP queries (zepx) #25114\n- BUGFIX: Treat a lockfile that names our own PID as stale (ghz-max) #25128\n- BUGFIX: Correctly update item-by-path mapping on folder renamed (glassez) #25135\n- BUGFIX: Fix unexpected drop behavior w…",
+    "assets": [
+      {
+        "name": "qbittorrent_5.3.1_lt12_x64_setup.exe",
+        "size": 43732690,
+        "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent_5.3.1_lt12_x64_setup.exe"
+      },
+      {
+        "name": "qbittorrent_5.3.1_lt12_x64_setup.exe.asc",
+        "size": 887,
+        "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent_5.3.1_lt12_x64_setup.exe.asc"
+      },
+      {
+        "name": "qbittorrent_5.3.1_x64_setup.exe",
+        "size": 50567475,
+        "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent_5.3.1_x64_setup.exe"
+      },
+      {
+        "name": "qbittorrent_5.3.1_x64_setup.exe.asc",
+        "size": 887,
+        "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent_5.3.1_x64_setup.exe.asc"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -76,7 +97,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16T10:49:42.448Z",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -102,5 +123,12 @@
       "apiUrl": "api/v1/apps/windows/7zip.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/qbittorrent.html",
+      "apiUrl": "api/v1/apps/macos/qbittorrent.json"
+    }
+  ]
 }

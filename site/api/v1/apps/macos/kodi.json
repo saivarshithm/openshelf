@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/kodi",
+  "platform": "macos",
+  "icon": "kodi",
+  "name": "Kodi",
+  "category": "Media",
+  "description": "Browse a library of movies, TV shows and music from your couch.",
+  "notes": null,
+  "website": "https://kodi.tv/",
+  "source": "https://github.com/xbmc/xbmc",
+  "download": "https://kodi.tv/download/macos/",
+  "label": "Get app",
+  "version": null,
+  "license": "GPL-2.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/kodi.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 1111,
+    "sha256": "1ac3dad3be7ae04ead87cb00a51fd95f4654d38a6d812eb3b6182a66ee5e55be"
+  },
+  "preview": "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/banner.png",
+  "previews": [
+    "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/banner.png"
+  ],
+  "profileUrl": "macos/kodi.html",
+  "apiUrl": "api/v1/apps/macos/kodi.json",
+  "repository": {
+    "host": "github",
+    "stars": 21633,
+    "forks": 6747,
+    "openIssues": 686,
+    "language": "C++",
+    "defaultBranch": "master",
+    "created": "2011-01-03T21:18:51Z",
+    "pushed": "2026-12-16T18:43:23Z",
+    "topics": [
+      "android",
+      "c-plus-plus",
+      "entertainment-hub",
+      "hacktoberfest",
+      "home-theater",
+      "ios",
+      "kodi",
+      "linux",
+      "macos",
+      "media-center",
+      "media-player",
+      "multimedia",
+      "python",
+      "windows-desktop",
+      "windows-uwp",
+      "xbmc",
+      "xml"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "21.3-Omega",
+    "latestName": "v21.3-Omega",
+    "latestDate": "2025-10-31T17:21:33Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "Release Summary\r\n\r\nMajor user-facing changes include:\r\n\r\n**Video**\r\n\r\n* Added HDR support on Xbox One\r\n* Fixed Blu-ray playback on Linux\r\n* Fixed audio/subtitle issues when resuming Blu-rays\r\n* Fixed handling of HDR10 light metadata changes\r\n* Fixed subtitle selection for ISO 639-1 (two-letter) language codes\r\n\r\n**Library/Sources and Management**\r\n\r\n* Improved speed of video library rescans\r\n* Fixed multi-episode…",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 403,
+      "download": 403,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": [
+      "Publisher blocked automated checks (403)"
+    ]
+  },
+  "related": [
+    {
+      "id": "macos/audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "profileUrl": "macos/audacity.html",
+      "apiUrl": "api/v1/apps/macos/audacity.json"
+    },
+    {
+      "id": "macos/background-music",
+      "name": "Background Music",
+      "category": "Media",
+      "profileUrl": "macos/background-music.html",
+      "apiUrl": "api/v1/apps/macos/background-music.json"
+    },
+    {
+      "id": "macos/effectcraft",
+      "name": "EffectCraft",
+      "category": "Media",
+      "profileUrl": "macos/effectcraft.html",
+      "apiUrl": "api/v1/apps/macos/effectcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/kodi.html",
+      "apiUrl": "api/v1/apps/windows/kodi.json"
+    }
+  ]
+}

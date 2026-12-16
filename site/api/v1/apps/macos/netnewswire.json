@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/netnewswire",
+  "platform": "macos",
+  "icon": "netnewswire",
+  "name": "NetNewsWire",
+  "category": "Productivity",
+  "description": "Follow RSS feeds, save stories and read articles offline on your Mac.",
+  "notes": null,
+  "website": "https://netnewswire.com/",
+  "source": "https://github.com/Ranchero-Software/NetNewsWire",
+  "download": "https://netnewswire.com/",
+  "label": "Get app",
+  "version": null,
+  "license": "MIT",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/netnewswire.png",
+  "logo": {
+    "width": 1024,
+    "height": 1024,
+    "bytes": 698468,
+    "sha256": "3578bc4fa7bc278d8b840b7fc862352af66ae30005efe0298f165b0f7a72d86c"
+  },
+  "preview": "https://netnewswire.com/images/nnw7.0-ios-screenshots/iPad13-Dark.png",
+  "previews": [
+    "https://netnewswire.com/images/nnw7.0-ios-screenshots/iPad13-Dark.png",
+    "https://netnewswire.com/images/appstore.png",
+    "https://netnewswire.com/images/NNW7-Light.png"
+  ],
+  "profileUrl": "macos/netnewswire.html",
+  "apiUrl": "api/v1/apps/macos/netnewswire.json",
+  "repository": {
+    "host": "github",
+    "stars": 10619,
+    "forks": 803,
+    "openIssues": 600,
+    "language": "Swift",
+    "defaultBranch": "main",
+    "created": "2017-05-21T17:59:23Z",
+    "pushed": "2026-12-16T04:25:30Z",
+    "topics": [
+      "feed-reader",
+      "ios",
+      "json-feed",
+      "macos",
+      "rss",
+      "rss-feed-reader",
+      "rss-reader"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": null,
+    "latestTag": "iOS-7.3.1-7244",
+    "latestName": "NetNewsWire 7.3.1 (7244) for iOS",
+    "latestDate": "2026-11-22T19:34:51Z",
+    "assetCount": 0,
+    "updateAvailable": false,
+    "notes": "Changes since 7.3:\r\n\r\n- Moved the Reader View button into the vertical row of buttons on Duo\r\n- Moved the next-unread button to right below the next and previous buttons on Duo, when the buttons are in a vertical row — easier to reach with your thumb\r\n- Stopped refreshing Reddit feeds, since Reddit no longer offers RSS feeds\r\n- Updated the Tiqoe Dark theme — styles for primary images, enclosures, and captions, and…",
+    "assets": []
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/appflowy",
+      "name": "AppFlowy",
+      "category": "Productivity",
+      "profileUrl": "macos/appflowy.html",
+      "apiUrl": "api/v1/apps/macos/appflowy.json"
+    },
+    {
+      "id": "macos/calibre",
+      "name": "calibre",
+      "category": "Productivity",
+      "profileUrl": "macos/calibre.html",
+      "apiUrl": "api/v1/apps/macos/calibre.json"
+    },
+    {
+      "id": "macos/deckcraft",
+      "name": "DeckCraft",
+      "category": "Productivity",
+      "profileUrl": "macos/deckcraft.html",
+      "apiUrl": "api/v1/apps/macos/deckcraft.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "ios",
+      "label": "iOS",
+      "profileUrl": "ios/netnewswire.html",
+      "apiUrl": "api/v1/apps/ios/netnewswire.json"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "macos/anicraft",
   "platform": "macos",
   "icon": "anicraft",
@@ -13,7 +13,7 @@
   "download": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-macos-universal.dmg",
   "label": "DMG",
   "version": "0.3.0",
-  "license": "MIT / Apache-2.0",
+  "license": "Apache-2.0",
   "tags": [
     "Open Source",
     "Free"
@@ -36,26 +36,47 @@
   "apiUrl": "api/v1/apps/macos/anicraft.json",
   "repository": {
     "host": "github",
-    "stars": null,
-    "forks": null,
-    "openIssues": null,
-    "language": null,
-    "defaultBranch": null,
-    "created": null,
-    "pushed": null,
+    "stars": 681,
+    "forks": 282,
+    "openIssues": 296,
+    "language": "Rust",
+    "defaultBranch": "main",
+    "created": "2026-10-14T17:14:25Z",
+    "pushed": "2026-12-16T11:08:24Z",
     "topics": [],
     "archived": false
   },
   "store": null,
   "release": {
     "currentVersion": "0.3.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.3.0",
+    "latestName": "AniCraft v0.3.0",
+    "latestDate": "2026-11-28T08:56:06Z",
+    "assetCount": 4,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "What's Changed\n* feat(export): animated PNG and animated WebP export (M4) by @tanish2k09 in https://github.com/storytold/anicraft/pull/184\n* feat(timeline): per-layer onion, outline mode, layer height, Layer Properties, frame view (M1) by @tanish2k09 in https://github.com/storytold/anicraft/pull/177\n* feat(shell): Test Movie in its own window, and opening documents on macOS (M8) by @tanish2k09 in https://github.co…",
+    "assets": [
+      {
+        "name": "anicraft-0.3.0-macos-universal.dmg",
+        "size": 68429994,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-macos-universal.dmg"
+      },
+      {
+        "name": "anicraft-cli-0.3.0-macos-universal.zip",
+        "size": 24326370,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-cli-0.3.0-macos-universal.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 5105,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/SHA256SUMS.txt"
+      },
+      {
+        "name": "SHA256SUMS.txt.asc",
+        "size": 228,
+        "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/SHA256SUMS.txt.asc"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -76,25 +97,25 @@
   },
   "related": [
     {
-      "id": "macos/lightcraft",
-      "name": "LightCraft",
+      "id": "macos/darktable",
+      "name": "darktable",
       "category": "Graphics",
-      "profileUrl": "macos/lightcraft.html",
-      "apiUrl": "api/v1/apps/macos/lightcraft.json"
+      "profileUrl": "macos/darktable.html",
+      "apiUrl": "api/v1/apps/macos/darktable.json"
     },
     {
-      "id": "macos/photocraft",
-      "name": "PhotoCraft",
+      "id": "macos/gimp",
+      "name": "GIMP",
       "category": "Graphics",
-      "profileUrl": "macos/photocraft.html",
-      "apiUrl": "api/v1/apps/macos/photocraft.json"
+      "profileUrl": "macos/gimp.html",
+      "apiUrl": "api/v1/apps/macos/gimp.json"
     },
     {
-      "id": "macos/vectorcraft",
-      "name": "VectorCraft",
+      "id": "macos/inkscape",
+      "name": "Inkscape",
       "category": "Graphics",
-      "profileUrl": "macos/vectorcraft.html",
-      "apiUrl": "api/v1/apps/macos/vectorcraft.json"
+      "profileUrl": "macos/inkscape.html",
+      "apiUrl": "api/v1/apps/macos/inkscape.json"
     }
   ],
   "alsoOn": [

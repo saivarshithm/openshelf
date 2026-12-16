@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/rustdesk",
+  "platform": "macos",
+  "icon": "rustdesk",
+  "name": "RustDesk",
+  "category": "Utilities",
+  "description": "Connect to another computer to provide remote support.",
+  "notes": null,
+  "website": "https://rustdesk.com/",
+  "source": "https://github.com/rustdesk/rustdesk",
+  "download": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg",
+  "label": "DMG",
+  "version": "1.5.5",
+  "license": "AGPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/rustdesk.png",
+  "logo": {
+    "width": 128,
+    "height": 128,
+    "bytes": 6062,
+    "sha256": "a616453569885ec2f1e67ea39e13633d07e9ddb17f78bf5d779d8238990c4b5e"
+  },
+  "preview": "https://rustdesk.com/main.png",
+  "previews": [
+    "https://rustdesk.com/main.png",
+    "https://rustdesk.com/_astro/unattended-remote-access-wayland-og.BOcMxzVY.webp",
+    "https://rustdesk.com/_astro/rustdesk-vs-screenconnect-og.DvSpcom6.webp",
+    "https://rustdesk.com/_astro/default.BnGe5sEj_Mm9fb.webp",
+    "https://rustdesk.com/remote.jpg"
+  ],
+  "profileUrl": "macos/rustdesk.html",
+  "apiUrl": "api/v1/apps/macos/rustdesk.json",
+  "repository": {
+    "host": "github",
+    "stars": 135791,
+    "forks": 22382,
+    "openIssues": 276,
+    "language": "Rust",
+    "defaultBranch": "master",
+    "created": "2020-09-28T15:36:08Z",
+    "pushed": "2026-12-16T15:55:50Z",
+    "topics": [
+      "android",
+      "anydesk",
+      "dart",
+      "flatpak",
+      "flutter",
+      "flutter-apps",
+      "ios",
+      "linux",
+      "macos",
+      "p2p",
+      "rdp",
+      "remote-control",
+      "remote-desktop",
+      "rust",
+      "rust-lang",
+      "teamviewer",
+      "vnc",
+      "wayland",
+      "windows"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.5.5",
+    "latestTag": "1.5.5",
+    "latestName": null,
+    "latestDate": "2026-12-08T11:40:02Z",
+    "assetCount": 2,
+    "updateAvailable": false,
+    "notes": "| Architecture | Windows | Ubuntu | Mac | Android | Flatpak | iOS | Web |\r\n|--------------|---------|--------|-----|----------|---------|---------|---------|\r\n| x86-64 (64-bit) | EXE &nbsp; MSI | Download | Download | Universal | Download |  | Go |\r\n| AArch64 (ARM64) | EXE &nbsp; MSI | Download | Download | Download | Download |  App Store | |\r\n| ARMv7 (32-bit) |  | Download |  |  Download |  |  |\r\n| RISC-V (64-bi…",
+    "assets": [
+      {
+        "name": "rustdesk-1.5.5-aarch64.dmg",
+        "size": 31416044,
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg"
+      },
+      {
+        "name": "rustdesk-1.5.5-x86_64.dmg",
+        "size": 38140478,
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.dmg"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    },
+    {
+      "id": "macos/alttab",
+      "name": "AltTab",
+      "category": "Utilities",
+      "profileUrl": "macos/alttab.html",
+      "apiUrl": "api/v1/apps/macos/alttab.json"
+    },
+    {
+      "id": "macos/amethyst",
+      "name": "Amethyst",
+      "category": "Utilities",
+      "profileUrl": "macos/amethyst.html",
+      "apiUrl": "api/v1/apps/macos/amethyst.json"
+    }
+  ],
+  "alsoOn": [
+    {
+      "platform": "windows",
+      "label": "Windows",
+      "profileUrl": "windows/rustdesk.html",
+      "apiUrl": "api/v1/apps/windows/rustdesk.json"
+    }
+  ]
+}

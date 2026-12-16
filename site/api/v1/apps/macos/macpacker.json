@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16T18:48:53.181Z",
+  "id": "macos/macpacker",
+  "platform": "macos",
+  "icon": "macpacker",
+  "name": "MacPacker",
+  "category": "Files",
+  "description": "Preview inside archives and extract compressed files without cluttering Finder.",
+  "notes": null,
+  "website": "https://macpacker.app/",
+  "source": "https://github.com/MacPacker/MacPacker",
+  "download": "https://github.com/MacPacker/MacPacker/releases/download/v1.4.0/MacPacker_v1.4.0.dmg",
+  "label": "DMG",
+  "version": "1.4.0",
+  "license": "GPL-3.0",
+  "tags": [
+    "Open Source",
+    "Free"
+  ],
+  "logoUrl": "icons/macpacker.png",
+  "logo": {
+    "width": 512,
+    "height": 512,
+    "bytes": 110405,
+    "sha256": "03de33ba7e1471a2d2164217d761681f3d16243822dd94d1c351644ede64b3ca"
+  },
+  "preview": "https://macpacker.app/img/en/shot-preview.webp",
+  "previews": [
+    "https://macpacker.app/img/en/shot-preview.webp",
+    "https://macpacker.app/img/en/shot-extract.webp",
+    "https://macpacker.app/img/en/shot-compress.webp",
+    "https://macpacker.app/og.jpg",
+    "https://macpacker.app/img/en/stage-window.webp"
+  ],
+  "profileUrl": "macos/macpacker.html",
+  "apiUrl": "api/v1/apps/macos/macpacker.json",
+  "repository": {
+    "host": "github",
+    "stars": 1750,
+    "forks": 63,
+    "openIssues": 84,
+    "language": "Swift",
+    "defaultBranch": "main",
+    "created": "2023-09-20T16:17:33Z",
+    "pushed": "2026-12-16T16:43:06Z",
+    "topics": [
+      "7z",
+      "7zip",
+      "appkit",
+      "archive",
+      "archive-manager-tools",
+      "archiver",
+      "compression",
+      "decompression",
+      "developer-tools",
+      "extractor",
+      "finder-extension",
+      "gzip",
+      "macos",
+      "macpacker",
+      "nested-archives",
+      "quick-look",
+      "rar",
+      "swiftui",
+      "tar",
+      "zip"
+    ],
+    "archived": false
+  },
+  "store": null,
+  "release": {
+    "currentVersion": "1.4.0",
+    "latestTag": "v1.4.0",
+    "latestName": null,
+    "latestDate": "2026-12-10T14:43:24Z",
+    "assetCount": 2,
+    "updateAvailable": false,
+    "notes": "New Features\n* Browse archives as a tree\n* Edit files in an archive with any text editor\n* Show the password in the save options\nBug Fixes\n* Files in a tar.gz inside an archive won't open\n* Opened files might vanish when space runs low\n* Files added to an archive won't open until saved\n* Disk images and packages in archives open empty\n* Reject text files mislabeled as ZIP\n* No warning that encrypted 7z won't open…",
+    "assets": [
+      {
+        "name": "MacPacker_v1.4.0.dmg",
+        "size": 16362814,
+        "url": "https://github.com/MacPacker/MacPacker/releases/download/v1.4.0/MacPacker_v1.4.0.dmg"
+      },
+      {
+        "name": "MacPacker_v1.4.0.zip",
+        "size": 15235385,
+        "url": "https://github.com/MacPacker/MacPacker/releases/download/v1.4.0/MacPacker_v1.4.0.zip"
+      }
+    ]
+  },
+  "status": {
+    "http": {
+      "website": 200,
+      "download": 200,
+      "source": 200,
+      "preview": 200,
+      "previews": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "mismatch": false,
+    "stale": null,
+    "warnings": []
+  },
+  "related": [
+    {
+      "id": "macos/etcher",
+      "name": "balenaEtcher",
+      "category": "Files",
+      "profileUrl": "macos/etcher.html",
+      "apiUrl": "api/v1/apps/macos/etcher.json"
+    },
+    {
+      "id": "macos/localsend",
+      "name": "LocalSend",
+      "category": "Files",
+      "profileUrl": "macos/localsend.html",
+      "apiUrl": "api/v1/apps/macos/localsend.json"
+    },
+    {
+      "id": "macos/aerospace",
+      "name": "AeroSpace",
+      "category": "Utilities",
+      "profileUrl": "macos/aerospace.html",
+      "apiUrl": "api/v1/apps/macos/aerospace.json"
+    }
+  ],
+  "alsoOn": []
+}

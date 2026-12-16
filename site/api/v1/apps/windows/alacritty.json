@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:29:18.447Z",
+  "checkedAt": "2026-12-16T18:48:53.181Z",
   "id": "windows/alacritty",
   "platform": "windows",
   "icon": "alacritty",
@@ -34,11 +34,11 @@
   "apiUrl": "api/v1/apps/windows/alacritty.json",
   "repository": {
     "host": "github",
-    "stars": 66486,
-    "forks": 3737,
-    "openIssues": null,
+    "stars": 66487,
+    "forks": 3738,
+    "openIssues": 346,
     "language": "Rust",
-    "defaultBranch": null,
+    "defaultBranch": "master",
     "created": "2016-02-18T05:02:30Z",
     "pushed": "2026-12-10T19:02:47Z",
     "topics": [
@@ -58,13 +58,24 @@
   "store": null,
   "release": {
     "currentVersion": "0.17.0",
-    "latestTag": null,
-    "latestName": null,
-    "latestDate": null,
-    "assetCount": 0,
+    "latestTag": "v0.17.0",
+    "latestName": "Alacritty Version 0.17.0",
+    "latestDate": "2026-04-06T19:24:18Z",
+    "assetCount": 2,
     "updateAvailable": false,
-    "notes": null,
-    "assets": []
+    "notes": "Packaging\r\n\r\n- Fixed invalid logo SVG attributes\r\n- New `alacritty-escapes(7)` manpage\r\n- Removed broken flash capability from terminfo\r\n\r\nAdded\r\n\r\n- Ability to bind `WheelUp` and `WheelDown` in `mouse.bindings`\r\n- Support TOML 1.1 syntax\r\n- `window.resize_increments` support on Wayland\r\n\r\nChanged\r\n\r\n- Don't highlight hints on hover when the mouse cursor is hidden\r\n- IME is disabled in Vi mode on X11\r\n- Require ex…",
+    "assets": [
+      {
+        "name": "Alacritty-v0.17.0-installer.msi",
+        "size": 2396160,
+        "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi"
+      },
+      {
+        "name": "Alacritty-v0.17.0-portable.exe",
+        "size": 6003200,
+        "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-portable.exe"
+      }
+    ]
   },
   "status": {
     "http": {
@@ -78,7 +89,7 @@
       ]
     },
     "mismatch": false,
-    "stale": "2026-12-16",
+    "stale": null,
     "warnings": []
   },
   "related": [
@@ -104,5 +115,12 @@
       "apiUrl": "api/v1/apps/windows/insomnia.json"
     }
   ],
-  "alsoOn": []
+  "alsoOn": [
+    {
+      "platform": "macos",
+      "label": "macOS",
+      "profileUrl": "macos/alacritty.html",
+      "apiUrl": "api/v1/apps/macos/alacritty.json"
+    }
+  ]
 }

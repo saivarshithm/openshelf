@@ -99,10 +99,12 @@ async function fetchPngCandidate(url, request) {
 export async function fetchLogo(app, destPath, request = fetch) {
   const candidates = []
   try {
-    const page = await request(app.website, {headers: {'User-Agent': UA, Accept: 'text/html'}, signal: AbortSignal.timeout(10000)})
-    if (page.ok && page.headers.get('content-type')?.includes('text/html')) {
-      const html = await page.text()
-      candidates.push(...extractPngLinks(html, page.url || app.website))
+    if (new URL(app.website).hostname !== 'github.com') {
+      const page = await request(app.website, {headers: {'User-Agent': UA, Accept: 'text/html'}, signal: AbortSignal.timeout(10000)})
+      if (page.ok && page.headers.get('content-type')?.includes('text/html')) {
+        const html = await page.text()
+        candidates.push(...extractPngLinks(html, page.url || app.website))
+      }
     }
   } catch { /* fall through to repo/favicon candidates */ }
 
