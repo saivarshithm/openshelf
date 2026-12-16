@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import {readFileSync, existsSync} from 'node:fs'
 import {resolve,dirname} from 'node:path'
 import {catalogs,validate,warnings,blockedDownload,appTags,previewsList,appStoreId} from '../src/catalog.mjs'
-import {refresh} from '../src/refresh.mjs'
+import {refresh,platformAssets} from '../src/refresh.mjs'
 import {inspectPngBuffer, extractPngLinks, verifyAllLogos, fetchLogo} from '../src/logos.mjs'
 import {extractPreviewCandidates, isValidPreviewImage, discoverPreviews} from '../src/previews.mjs'
 import {parseIssueBody} from '../src/parse-issue.mjs'
@@ -12,6 +12,13 @@ import {inferLabel, pickReleaseAsset, enrichFromSource} from '../src/add-app.mjs
 const root = process.env.CHECK_PUBLISH ? '_site/' : 'site/'
 const read = file => readFileSync(root+file,'utf8')
 const app = catalogs.windows[0]
+test('release signatures follow their package platform and shared checksums remain available',()=>{
+  const names = ['sky-win64.exe','sky-win64.exe.asc','sky.AppImage.asc','sky.dmg.sig','sky.apk.sha256','SHA256SUMS.asc','sky-checksums.txt']
+  const files = os=>platformAssets(names.map(name=>({name})),os).map(a=>a.name)
+  assert.deepEqual(files('windows'),[names[0],names[1],...names.slice(5)])
+  assert.deepEqual(files('macos'),[names[3],...names.slice(5)])
+  assert.deepEqual(files('android'),[names[4],...names.slice(5)])
+})
 test('contributors are available without a client-side API request',()=>{
   const page = read('contributors.html')
   const readme = readFileSync('README.md','utf8')

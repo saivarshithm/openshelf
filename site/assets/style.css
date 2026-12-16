@@ -987,7 +987,7 @@ details summary {
   align-items: center;
 }
 
-details[open] {
+.summary > details[open] {
   position: absolute;
   z-index: 15;
   right: 0;
@@ -1501,6 +1501,9 @@ article .notice, .notice {
 }
 
 .assetsBox summary {
+  display: list-item;
+  line-height: 1.5;
+  padding-block: 5px;
   cursor: pointer;
   font-weight: 600;
   font-size: 14px;
@@ -1528,6 +1531,7 @@ article .notice, .notice {
 }
 
 .assetList a {
+  min-width: 0;
   overflow-wrap: anywhere;
   font-family: var(--mono);
 }
