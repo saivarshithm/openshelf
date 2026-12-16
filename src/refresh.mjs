@@ -1,7 +1,9 @@
 // Only run against reviewed data on the default branch. No requests on PR builds.
 import {writeFileSync} from 'node:fs'
 import {pathToFileURL} from 'node:url'
-import {catalogs, github, json, isFile} from './catalog.mjs'
+import {catalogs, github, gitlab, json, isFile} from './catalog.mjs'
+
+const UA = 'OpenShelf-LinkCheck/1.0 (+https://github.com/saivarshithm/openshelf)'
 
 export async function refresh(data,previous,request = fetch) {
 const apps = {}
@@ -11,7 +13,13 @@ const checkedAt = new Date().toISOString()
 
 async function inspect(url) {
   try {
-    const response = await request(url,{method:'HEAD', signal:AbortSignal.timeout(12000)})
+    let response = await request(url,{method:'HEAD', headers:{'User-Agent':UA, Accept:'*/*'}, signal:AbortSignal.timeout(12000)})
+    if (response.status === 403 || response.status === 405) {
+      await response.body?.cancel?.()
+      response = await request(url,{method:'GET', headers:{'User-Agent':UA, Accept:'*/*', Range:'bytes=0-0'}, signal:AbortSignal.timeout(12000)})
+    }
+    await response.body?.cancel?.()
+    if (response.url && !response.url.startsWith('https://')) return {code:0, downgrade:true}
     return {code:response.status, html:response.headers.get('content-type')?.includes('text/html')}
   } catch { return {code:0} }
 }
@@ -25,9 +33,10 @@ async function worker() {
     const key = app.os+'/'+app.icon
     const old = previous.apps[key]
     const repo = github(app.source)
+    const gl = gitlab(app.source)
     const info = {source:app.source,website:app.website,download:app.download,stars:null,http:{}}
     if (repo) {
-      const headers = process.env.GITHUB_TOKEN ? {Authorization:'Bearer '+process.env.GITHUB_TOKEN} : {}
+      const headers = process.env.GITHUB_TOKEN ? {Authorization:'Bearer '+process.env.GITHUB_TOKEN, 'User-Agent':UA} : {'User-Agent':UA}
       try {
         const r = await request('https://api.github.com/repos/'+repo,{headers,signal:AbortSignal.timeout(10000)})
         if (!r.ok) throw Error('API '+r.status)
@@ -36,7 +45,8 @@ async function worker() {
         info.stars = data.stargazers_count
         info.archived = data.archived
         info.forks = data.forks_count
-        info.license = data.license?.spdx_id === 'NOASSERTION' ? null : data.license?.spdx_id
+        const spdx = data.license?.spdx_id
+        info.license = (!spdx || spdx === 'NOASSERTION') ? (app.license || null) : spdx
         info.language = data.language
         info.created = data.created_at
         info.pushed = data.pushed_at
@@ -46,21 +56,50 @@ async function worker() {
           for (const field of ['stars','forks','license','language','topics','created','pushed','archived']) info[field]=old[field]
           info.stale = old.stale || previous.checkedAt
         }
+        if (!info.license && app.license) info.license = app.license
       }
       if (app.download.startsWith(app.source+'/releases/download/')) {
         try {
           const latest = await request('https://api.github.com/repos/'+repo+'/releases/latest',{headers,signal:AbortSignal.timeout(10000)})
           if (latest.ok) {
             const release = await latest.json()
-            info.newRelease = !release.assets.some(asset=>asset.browser_download_url===app.download)
+            if (release.tag_name) info.latestTag = release.tag_name
+            if (release.published_at) info.latestDate = release.published_at
+            info.newRelease = !release.assets?.some(asset=>asset.browser_download_url===app.download)
           }
         } catch { /* Keep the reviewed download unchanged. */ }
       }
+    } else if (gl) {
+      try {
+        const apiBase = 'https://'+gl.host+'/api/v4/projects/'+encodeURIComponent(gl.project)
+        const r = await request(apiBase+'?license=true',{headers:{'User-Agent':UA},signal:AbortSignal.timeout(10000)})
+        if (!r.ok) throw Error('GitLab API '+r.status)
+        const data = await r.json()
+        if (Number.isSafeInteger(data.star_count)) info.stars = data.star_count
+        if (Number.isSafeInteger(data.forks_count)) info.forks = data.forks_count
+        info.archived = Boolean(data.archived)
+        info.license = data.license?.key?.toUpperCase() || app.license || null
+        info.created = data.created_at
+        info.pushed = data.last_activity_at
+        info.topics = Array.isArray(data.topics) ? data.topics : data.tag_list
+      } catch {
+        if (old?.source === app.source) {
+          for (const field of ['stars','forks','license','language','topics','created','pushed','archived']) info[field]=old[field]
+          info.stale = old.stale || previous.checkedAt
+        }
+        if (!info.license && app.license) info.license = app.license
+      }
+    } else if (app.license) {
+      info.license = app.license
     }
     for (const key of ['website','download','source']) {
       const result = await check(app[key])
       info.http[key] = result.code
       if (key === 'download' && result.html && isFile(app) && result.code === 200) info.mismatch = true
+    }
+    if (app.preview) {
+      const previewResult = await check(app.preview)
+      info.http.preview = previewResult.code
     }
     apps[key] = info
   }

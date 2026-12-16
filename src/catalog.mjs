@@ -8,6 +8,12 @@ export function validate(apps, os) {
   for (const app of apps) {
     if (app.preview && (!/^https:\/\//.test(app.preview) || !URL.canParse(app.preview) ||
       new URL(app.preview).username || new URL(app.preview).password)) throw Error('Invalid preview for '+app.name)
+    if (app.license !== undefined && (typeof app.license !== 'string' || !app.license.trim() || /[<>|\r\n\[\]"]/.test(app.license)))
+      throw Error('Invalid license for '+app.name)
+    for (const flag of ['openSource','free','paid']) {
+      if (app[flag] !== undefined && typeof app[flag] !== 'boolean')
+        throw Error('Invalid '+flag+' flag for '+app.name)
+    }
     for (const key of ['name','description','category','label','icon','website','source','download']) {
       const value = app[key]
       if (typeof value !== 'string' || !value.trim() || /[<>|\r\n\[\]"]/.test(value))
@@ -18,7 +24,7 @@ export function validate(apps, os) {
       if (url.protocol !== 'https:' || url.username || url.password || /[\s()\\]/.test(app[key]))
         throw Error('Invalid '+key+' link for '+app.name)
       if (key === 'download' && /^(www\.)?github\.com$/.test(url.hostname) &&
-        (!app.download.startsWith(app.source+'/releases/download/') || !/\.(exe|zip|msi|msixbundle|apk|dmg)$/i.test(url.pathname)))
+        (!app.download.startsWith(app.source+'/releases/download/') || !/\.(exe|zip|msi|msixbundle|apk|dmg|ipa|pkg|appimage)$/i.test(url.pathname)))
         throw Error('Expected a release file for '+app.name)
     }
     const host = new URL(app.download).hostname
@@ -46,6 +52,17 @@ export const featured = os => os === 'windows'
 export const favorite = (os,app) => os === 'windows' && picks.includes(app.icon)
 export const isFile = app => !['App Store','Google Play','Get app'].includes(app.label)
 export const github = source => /^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)$/.exec(source)?.[1]
+export const gitlab = source => {
+  const m = /^https:\/\/(gitlab\.com|invent\.kde\.org)\/(.+?)\/?$/.exec(source)
+  return m ? {host: m[1], project: m[2]} : null
+}
+export function appTags(app) {
+  const tags = []
+  if (app.openSource !== false) tags.push({id: 'open-source', label: 'Open Source', icon: 'code'})
+  if (app.free !== false) tags.push({id: 'free', label: 'Free', icon: 'tag-free'})
+  if (app.paid) tags.push({id: 'paid', label: 'Paid', icon: 'tag-paid'})
+  return tags
+}
 export const blockedDownload = (app, info) => info?.download === app.download &&
   (info.mismatch || [404,410].includes(info.http.download))
 export function warnings(app, info) {

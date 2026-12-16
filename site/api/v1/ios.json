@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "platform": "ios",
+  "label": "iOS",
+  "checkedAt": "2026-12-16",
+  "count": 6,
+  "categories": [
+    {
+      "name": "Files",
+      "count": 1
+    },
+    {
+      "name": "Fitness",
+      "count": 1
+    },
+    {
+      "name": "News",
+      "count": 1
+    },
+    {
+      "name": "Reference",
+      "count": 1
+    },
+    {
+      "name": "Social",
+      "count": 1
+    },
+    {
+      "name": "Travel",
+      "count": 1
+    }
+  ],
+  "apps": [
+    {
+      "id": "ios/opengym",
+      "platform": "ios",
+      "icon": "opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "description": "Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.",
+      "website": "https://opengym.ch/",
+      "source": "https://github.com/DuarteSantos8/openGym",
+      "download": "https://apps.apple.com/app/id6822275400",
+      "label": "App Store",
+      "version": null,
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/opengym.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 337,
+        "sha256": "a9f9a4927675688f0fda9d5760d1fba9b8212b43fe83f26c408d844e10986949"
+      },
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/47/17/da47176a-48e9-7c3e-5119-1c820fd8396a/01-circuit-145.png/320x480bb.jpg",
+      "profileUrl": "ios/opengym.html",
+      "repository": {
+        "host": "github",
+        "stars": 26808,
+        "forks": 3676,
+        "language": "JavaScript",
+        "created": "2026-07-18T20:41:24Z",
+        "pushed": "2026-12-16T04:07:30Z",
+        "topics": [
+          "apple-watch",
+          "bodyweight",
+          "docker",
+          "fitness",
+          "fitness-tracker",
+          "gym",
+          "health",
+          "ios",
+          "mcp",
+          "nodejs",
+          "passkeys",
+          "progressive-web-applications",
+          "pwa",
+          "react",
+          "self-hosted",
+          "self-hosting",
+          "vite",
+          "webauthn",
+          "weightlifting",
+          "workout-tracker"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "ios/netnewswire",
+      "platform": "ios",
+      "icon": "netnewswire",
+      "name": "NetNewsWire",
+      "category": "News",
+      "description": "Follow RSS feeds, save stories and read downloaded articles offline on iPhone or iPad.",
+      "website": "https://netnewswire.com/",
+      "source": "https://github.com/Ranchero-Software/NetNewsWire",
+      "download": "https://apps.apple.com/app/id1480640210",
+      "label": "App Store",
+      "version": null,
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/netnewswire.png",
+      "logo": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 698468,
+        "sha256": "3578bc4fa7bc278d8b840b7fc862352af66ae30005efe0298f165b0f7a72d86c"
+      },
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6a/da/d56ada2f-3563-24ee-83b2-827cc42af926/Max-Feeds-Dark.png/320x480bb.jpg",
+      "profileUrl": "ios/netnewswire.html",
+      "repository": {
+        "host": "github",
+        "stars": 10619,
+        "forks": 803,
+        "language": "Swift",
+        "created": "2017-05-21T17:59:23Z",
+        "pushed": "2026-12-16T04:25:30Z",
+        "topics": [
+          "feed-reader",
+          "ios",
+          "json-feed",
+          "macos",
+          "rss",
+          "rss-feed-reader",
+          "rss-reader"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "ios/wikipedia",
+      "platform": "ios",
+      "icon": "wikipedia",
+      "name": "Wikipedia",
+      "category": "Reference",
+      "description": "Save articles to reading lists, switch languages and look up nearby places.",
+      "website": "https://www.wikipedia.org/",
+      "source": "https://github.com/wikimedia/wikipedia-ios",
+      "download": "https://apps.apple.com/app/id324715238",
+      "label": "App Store",
+      "version": null,
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/wikipedia.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1294,
+        "sha256": "f48ec470e852199e1b30c2ba6a753851ef950d4f0a3c45fdcb2fdc650a05fd22"
+      },
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/76/19/5c761999-3337-dccc-7eea-8e956fae3692/5.5in_01.png/392x696bb.png",
+      "profileUrl": "ios/wikipedia.html",
+      "repository": {
+        "host": "github",
+        "stars": 3489,
+        "forks": 959,
+        "language": "Swift",
+        "created": "2013-10-25T14:36:56Z",
+        "pushed": "2026-12-15T23:41:41Z",
+        "topics": [
+          "objective-c",
+          "swift",
+          "wikipedia"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "ios/organicmaps",
+      "platform": "ios",
+      "icon": "organicmaps",
+      "name": "Organic Maps",
+      "category": "Travel",
+      "description": "Download maps before a trip and get walking, cycling or driving directions offline.",
+      "website": "https://organicmaps.app/",
+      "source": "https://github.com/organicmaps/organicmaps",
+      "download": "https://apps.apple.com/app/id1567437057",
+      "label": "App Store",
+      "version": null,
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/organicmaps.png",
+      "logo": {
+        "width": 48,
+        "height": 48,
+        "bytes": 2714,
+        "sha256": "cbfdd63c2d8b73fbeb94f7e6e1b30b67db7ad5443c62cbdc0f48d435011e9e9a"
+      },
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg",
+      "profileUrl": "ios/organicmaps.html",
+      "repository": {
+        "host": "github",
+        "stars": 16344,
+        "forks": 1792,
+        "language": "C++",
+        "created": "2020-12-27T19:02:26Z",
+        "pushed": "2026-12-16T03:15:41Z",
+        "topics": [
+          "android",
+          "app",
+          "cpp",
+          "cyclists",
+          "hacktoberfest",
+          "hikers",
+          "ios",
+          "java",
+          "maps",
+          "mobile",
+          "mobile-app",
+          "navigation",
+          "objective-c",
+          "offline",
+          "offline-maps",
+          "openstreetmap",
+          "privacy",
+          "routing",
+          "tourists",
+          "travelers"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "ios/mastodon",
+      "platform": "ios",
+      "icon": "mastodon",
+      "name": "Mastodon",
+      "category": "Social",
+      "description": "Follow people across servers, browse timelines and post photos from your phone.",
+      "website": "https://joinmastodon.org/",
+      "source": "https://github.com/mastodon/mastodon-ios",
+      "download": "https://apps.apple.com/us/app/mastodon/id1571998974",
+      "label": "App Store",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/mastodon.png",
+      "logo": {
+        "width": 32,
+        "height": 32,
+        "bytes": 1591,
+        "sha256": "c8869f56104cefffbc0f0b4184761dbc6fc51c538cef2de0871f1bb8475a31f3"
+      },
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ce/9b/11/ce9b1176-4e57-20aa-ee7e-4db7441a33af/ca26048c-f678-4f6c-a777-a1d9f9d3509c_5.5_inch_iPhone_Slice_0.png/392x696bb.png",
+      "profileUrl": "ios/mastodon.html",
+      "repository": {
+        "host": "github",
+        "stars": 2287,
+        "forks": 314,
+        "language": "Swift",
+        "created": "2021-01-25T11:01:58Z",
+        "pushed": "2026-12-16T04:20:08Z",
+        "topics": [
+          "ios",
+          "mastodon"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "ios/nextcloud",
+      "platform": "ios",
+      "icon": "nextcloud",
+      "name": "Nextcloud",
+      "category": "Files",
+      "description": "Back up camera photos and browse files on your own Nextcloud server.",
+      "website": "https://nextcloud.com/",
+      "source": "https://github.com/nextcloud/ios",
+      "download": "https://apps.apple.com/app/id1125420102",
+      "label": "App Store",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/nextcloud.png",
+      "logo": {
+        "width": 32,
+        "height": 32,
+        "bytes": 1092,
+        "sha256": "98fb45595eaf2dd02e931f788307103a7bcf1a36ee9e40b4a1353b00b08e27cb"
+      },
+      "preview": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/e2/d8/d5e2d821-6e53-6374-f9fb-6bacf6af9847/iPhone-cover.png/320x480bb.jpg",
+      "profileUrl": "ios/nextcloud.html",
+      "repository": {
+        "host": "github",
+        "stars": 2585,
+        "forks": 1060,
+        "language": "Swift",
+        "created": "2016-12-01T11:50:14Z",
+        "pushed": "2026-12-16T08:21:28Z",
+        "topics": [
+          "hacktoberfest",
+          "ios",
+          "nextcloud",
+          "open-source"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    }
+  ]
+}

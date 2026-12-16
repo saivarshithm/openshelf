@@ -1,11 +1,12 @@
 import {home,profile} from './pages.mjs'
+import {writeApiFiles} from './api.mjs'
 import {readFileSync, writeFileSync, mkdirSync, cpSync} from 'node:fs'
-import {platforms, catalogs, json, warnings, isFile, github, blockedDownload, favorite, featured} from './catalog.mjs'
+import {platforms, catalogs, json, warnings, isFile, github, blockedDownload, favorite, featured, appTags} from './catalog.mjs'
 
 const read = file => readFileSync(file,'utf8')
 const template = read('src/templates/template.html')
 const snapshot = json('data/snapshot.json')
-const esc = value => value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`
 const entries = Object.entries(platforms)
 const compact = n => new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format(n)
@@ -23,26 +24,36 @@ function render(path,title,content,os='',description=title+' on OpenShelf, an in
   const fields = {tabs,title:esc(title),description:esc(description),os,base,content,peopleState}
   write(path, template.replace(/{{(\w+)}}/g,(_,key)=>fields[key]))
 }
-const tag = (app,os) => ['ios','android'].includes(os) && isFile(app)
 function card(app,os,base) {
-  const {name,source,website,category,description,download,label} = app
+  const {name,source,category,description,download,label} = app
   const info = snapshot.apps[os+'/'+app.icon]
   const stars = info?.source === source ? info.stars : null
   const count = Number.isSafeInteger(stars)
   const issues = warnings(app,info)
   const repo = github(source)
   const blocked = blockedDownload(app, info)
+  const license = info?.license || app.license || ''
+  const topics = Array.isArray(info?.topics) ? info.topics.join(' ') : ''
+  const tags = appTags(app)
+  const tagHtml = tags.map(t=>`<span class="tag">${icon(t.icon)}${esc(t.label)}</span>`).join('')
+  const favHtml = favorite(os,app) ? `<span class="tag tagFavorite" title="Awesome Windows editor’s favorite">${icon('star')}Favorite</span>` : ''
   const tooltip = count ? stars.toLocaleString('en')+' GitHub stars as of '+(info.stale||snapshot.checkedAt).slice(0,10) : 'Star count unavailable'
-  return `<article id="app-${app.icon}" data-category="${esc(category)}" data-stars="${count?stars:-1}" data-name="${esc(name)}">
-    <div class="identity"><a class="logo" href="${app.icon}.html" aria-label="${esc(name)} details"><img src="${base}icons/${app.icon}.png" width="48" height="48" alt=""></a>
-      <div><h2><a href="${app.icon}.html">${esc(name)}</a></h2><div class="category">${esc(category)} ${favorite(os,app)?'<span class="favorite" title="Awesome Windows editor’s favorite">★ Favorite</span>':''} ${tag(app,os)?`<a href="${base}terms.html#distribution" class="tag">Outside store</a>`:''}</div></div>
+  return `<article id="app-${app.icon}" data-category="${esc(category)}" data-stars="${count?stars:-1}" data-name="${esc(name)}" data-tags="${esc(tags.map(t=>t.id).join(' '))}" data-search="${esc([name,category,description,license,topics,tags.map(t=>t.label).join(' ')].join(' ').toLowerCase())}">
+    <div class="identity">
+      <a class="logo logoFrame" href="${app.icon}.html" aria-label="${esc(name)} details"><img src="${base}icons/${app.icon}.png" width="44" height="44" alt=""></a>
+      <div class="titleBlock">
+        <h2><a href="${app.icon}.html">${esc(name)}</a></h2>
+        <div class="category">${esc(category)}</div>
+      </div>
       ${repo?`<a class="stars" href="${esc(source)}/stargazers" title="${tooltip}" aria-label="${tooltip}">${icon('star')}<span>${count?compact(stars):'—'}${info?.stale?'*':''}</span></a>`:''}
     </div>
-    <p>${esc(description)}</p>
+    <p class="cardDesc">${esc(description)}</p>
+    <div class="tagRow cardTags">${tagHtml}${favHtml}</div>
     ${issues.length?`<p class="notice">${esc(issues.join('. '))}</p>`:''}
-    <a class="readMore" href="${app.icon}.html">App info ${icon("external")}</a>
-    <div class="actions"><a href="${esc(source)}" class="source" aria-label="${esc(name)} source code">${icon('code')}Source</a>
-    ${blocked?'<span>Link unavailable</span>':`<a class="download" href="${esc(download)}" aria-label="${esc(name)} · ${esc(label.replace(' · ',' '))}">${icon(isFile(app)?'down':'external')}${label==='Get app'?'Download page':esc(label.replace(' · ',' '))}</a>`}</div>
+    <div class="actions">
+      <div class="actionLinks"><a class="readMore" href="${app.icon}.html">App info ${icon("external")}</a><a href="${esc(source)}" class="source" aria-label="${esc(name)} source code">${icon('code')}Source</a></div>
+      ${blocked?'<span class="unavailable">Link unavailable</span>':`<a class="download" href="${esc(download)}" aria-label="${esc(name)} · ${esc(label.replace(' · ',' '))}">${icon(isFile(app)?'down':'external')}${label==='Get app'?'Download page':esc(label.replace(' · ',' '))}</a>`}
+    </div>
   </article>`
 }
 
@@ -65,23 +76,29 @@ for (const [os,platform] of entries) {
     <select id="filter" aria-label="Category"><option value="">All categories</option>${categories.map(c=>'<option>'+esc(c)+'</option>').join('')}</select>
     <label class="sort">${icon('sort')}<select id="order" aria-label="Sort apps"><option value="featured">Featured</option><option value="stars">Most stars</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label>
     </div>
-    <div class="summary"><output id="count">${apps.length} apps</output>
+    <div class="summary"><output id="count" aria-live="polite">${apps.length} apps</output>
     <details><summary>Checked ${snapshot.checkedAt.slice(0,10)} / GitHub stars</summary>
-    <p>Link checks use HTTP headers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
-    <button id="refresh">${icon('refreshIcon')}Refresh GitHub stars</button><output id="result"></output></details></div>
+    <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
+    <button type="button" id="refresh">${icon('refreshIcon')}Refresh GitHub stars</button><output id="result"></output></details></div>
     <div id="grid">${apps.map(a=>card(a,os,base)).join('\n')}</div>
-    <div hidden id="empty"><h2>No matching apps</h2><button id="clear">Clear search and filters</button></div>
+    <div hidden id="empty"><h2>No matching apps</h2><p>Try clearing your search terms or switching category filters.</p><button type="button" id="clear">Clear search and filters</button></div>
     <p class="hint">Check device compatibility on the app’s website before downloading. <a href="${base}terms.html#distribution">Download policies</a></p>`,os,intro[os])
   }
   if (!publish) {
     let md = '# '+platform+' apps\n\n'+intro[os]+' [All platforms](../README.md) · [Download policies](../docs/TERMS.md)\n\n'
-    md += '![Open source](../docs/badges/oss.svg) links to the source code. '
-    if(os==='windows') md += '![Favorite](../docs/badges/star.svg) marks picks from [Awesome Windows](https://github.com/0PandaDEV/awesome-windows), independent of GitHub stars. '
-    md += '![Paid](../docs/badges/paid.svg) marks a paid distribution option where applicable.\n\n'
+    md += '![Open source](../docs/badges/oss.svg) Open Source · ![Free](../docs/badges/free.svg) Free · ![Paid](../docs/badges/paid.svg) Paid'
+    if(os==='windows') md += ' · ![Favorite](../docs/badges/star.svg) [Awesome Windows](https://github.com/0PandaDEV/awesome-windows) favorite'
+    md += '\n\n'
     for (const category of categories) {
-      md += '## '+category+'\n\n| Logo | Website | What it does | Install | Code |\n|---|---|---|---|---|\n'
+      md += '## '+category+'\n\n| Logo | Website | What it does | Install | Tags |\n|---|---|---|---|---|\n'
       for (const a of apps.filter(a=>a.category===category).sort((a,b)=>a.name.localeCompare(b.name,'en'))) {
-        md += `| <img src="../site/icons/${a.icon}.png" width="32" alt=""> | [${a.name}](${a.website})${favorite(os,a)?' ![Favorite](../docs/badges/star.svg)':''} | ${a.description} | [${a.label}](${a.download})${tag(a,os)?' · Outside store':''}${a.paid?' ![Paid](../docs/badges/paid.svg)':''} | [![Open source](../docs/badges/oss.svg)](${a.source}) |\n`
+        const badges = [
+          a.openSource !== false ? `[![Open source](../docs/badges/oss.svg)](${a.source})` : '',
+          a.free !== false ? '![Free](../docs/badges/free.svg)' : '',
+          a.paid ? '![Paid](../docs/badges/paid.svg)' : '',
+          favorite(os,a) ? '![Favorite](../docs/badges/star.svg)' : ''
+        ].filter(Boolean).join(' ')
+        md += `| <img src="../site/icons/${a.icon}.png" width="32" alt=""> | [${a.name}](${a.website}) | ${a.description} | [${a.label}](${a.download}) | ${badges} |\n`
       }
       md+='\n'
     }
@@ -93,6 +110,7 @@ const profiles = json('data/contributors.json').map(login=>{
   return `<li><a href="https://github.com/${login}"><img width="60" height="60" loading="eager" alt="" src="https://github.com/${login}.png?size=120">@${login} ${icon('external')}</a></li>`
 })
 render('contributors.html','Contributors',read('src/templates/people.html').replace('<!--authors-->',profiles.join('')))
+render('404.html','Page not found',`<section class="document notFound"><h1>Page not found</h1><p>That shelf or app entry could not be found. Browse one of the platform directories below or return to the homepage.</p><div class="buttons"><a class="primary" href="index.html">Back to OpenShelf</a>${entries.map(([id,label])=>`<a class="outline" href="${id}/index.html">${icon(id)}${label}</a>`).join('')}</div></section>`)
 for(const page of ['terms','privacy','copyright']) {
   const [title,...text] = read('docs/'+page.toUpperCase()+'.md').trim().split(/\r?\n\r?\n/)
   const html = text.map(raw=>{
@@ -101,3 +119,4 @@ for(const page of ['terms','privacy','copyright']) {
   }).join('\n')
   render(page+'.html',title.slice(2),'<section class="document"><h1>'+title.slice(2)+'</h1>'+html+'</section>')
 }
+writeApiFiles(out, snapshot, out+'icons')

@@ -8,6 +8,7 @@
     "icon": "firefox",
     "download": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US",
     "label": "EXE · x64",
+    "license": "MPL-2.0",
     "preview": "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg"
   },
   {
@@ -31,6 +32,7 @@
     "icon": "7zip",
     "download": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
     "label": "EXE · x64",
+    "license": "LGPL-2.1",
     "version": "26.06"
   },
   {
@@ -54,6 +56,7 @@
     "icon": "blender",
     "download": "https://www.blender.org/download/",
     "label": "Get app",
+    "license": "GPL-3.0",
     "preview": "https://code.blender.org/wp-content/uploads/2018/12/springrg.jpg"
   },
   {
@@ -76,6 +79,7 @@
     "icon": "keepassxc",
     "download": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
     "label": "MSI · x64",
+    "license": "GPL-3.0",
     "version": "2.8.0",
     "preview": "https://keepassxc.org/assets/img/screenshots/thumbs/welcome_screen.png"
   },
@@ -88,6 +92,7 @@
     "icon": "gimp",
     "download": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
     "label": "EXE",
+    "license": "GPL-3.0",
     "version": "3.2.8",
     "preview": "https://www.gimp.org/release-notes/images/3.0-nde-example.jpg"
   },
@@ -112,6 +117,7 @@
     "icon": "notepad",
     "download": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
     "label": "EXE · x64",
+    "license": "GPL-3.0",
     "version": "8.9.9.1"
   },
   {
@@ -135,6 +141,7 @@
     "icon": "audacity",
     "download": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
     "label": "MSI · x64",
+    "license": "GPL-3.0",
     "version": "4.0.2",
     "preview": "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp"
   },
@@ -159,6 +166,7 @@
     "icon": "joplin",
     "download": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe",
     "label": "EXE · x64",
+    "license": "AGPL-3.0",
     "version": "3.7.24",
     "preview": "https://joplinapp.org/images/home-top-img-2x.png"
   },
@@ -182,6 +190,7 @@
     "icon": "thunderbird",
     "download": "https://download.mozilla.org/?product=thunderbird-latest-SSL&os=win64&lang=en-US",
     "label": "EXE · x64",
+    "license": "MPL-2.0",
     "preview": "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.webp"
   },
   {
@@ -193,6 +202,7 @@
     "icon": "handbrake",
     "download": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
     "label": "EXE · x64",
+    "license": "GPL-2.0",
     "version": "1.11.2",
     "preview": "https://handbrake.fr/img/slides/slide1_mac.png"
   },
@@ -217,6 +227,7 @@
     "icon": "qbittorrent",
     "download": "https://www.qbittorrent.org/download",
     "label": "Get app",
+    "license": "GPL-2.0",
     "preview": "https://www.qbittorrent.org/img/screenshots/linux/1.webp"
   },
   {
@@ -228,6 +239,7 @@
     "icon": "inkscape",
     "download": "https://inkscape.org/release/",
     "label": "Get app",
+    "license": "GPL-2.0",
     "preview": "https://media.inkscape.org/media/resources/thumb/Outline_Overlay_Preview_6QGNTJ9.png"
   },
   {
@@ -239,6 +251,7 @@
     "icon": "digikam",
     "download": "https://www.digikam.org/download/",
     "label": "Get app",
+    "license": "GPL-2.0",
     "preview": "https://www.digikam.org/img/content/main/main.webp"
   },
   {
@@ -340,6 +353,7 @@
     "icon": "zed",
     "download": "https://zed.dev/download",
     "label": "Get app",
+    "license": "GPL-3.0",
     "preview": "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png"
   },
   {
@@ -375,7 +389,7 @@
     "icon": "standardnotes",
     "download": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win-x64.exe",
     "label": "EXE · x64",
-    "version": "403.203.0",
+    "version": "3.203.0",
     "preview": "https://standardnotes.com/static/292c6ba50c69a3ae4f8b1883e7f505f6/1f7f6/vault-wide.jpg"
   },
   {
@@ -386,7 +400,8 @@
     "source": "https://github.com/transmission/transmission",
     "icon": "transmission",
     "download": "https://transmissionbt.com/download",
-    "label": "Get app"
+    "label": "Get app",
+    "license": "GPL-2.0"
   },
   {
     "name": "calibre",
@@ -408,6 +423,7 @@
     "icon": "mpv",
     "download": "https://mpv.io/installation/",
     "label": "Get app",
+    "license": "GPL-2.0 / LGPL-2.1",
     "preview": "https://mpv.io/images/mpv-screenshot-0935decb.png"
   },
   {
@@ -419,6 +435,7 @@
     "icon": "kicad",
     "download": "https://kicad-downloads.s3.cern.ch/windows/stable/kicad-10.0.9-x86_64.exe",
     "label": "EXE · x64",
+    "license": "GPL-3.0",
     "version": "10.0.9",
     "preview": "https://www.kicad.org/img/frontpage/kicad_pcbnew_thumb.png"
   },
@@ -464,6 +481,7 @@
     "icon": "wireshark",
     "download": "https://2.na.dl.wireshark.org/win64/Wireshark-5.0.0-x64.exe",
     "label": "EXE · x64",
+    "license": "GPL-2.0",
     "version": "5.0.0",
     "preview": "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png"
   },
@@ -500,6 +518,7 @@
     "icon": "openshot",
     "download": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe",
     "label": "EXE · x64",
+    "license": "GPL-3.0",
     "version": "4.3.0",
     "preview": "https://cdn.openshot.org/images/gallery/color-view-with-lut-720.webp"
   }

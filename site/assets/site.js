@@ -7,33 +7,59 @@ function setupDirectory() {
   const filter = $('#filter')
   const sort = $('#order')
   function show() {
-    const query = search.value.trim().toLowerCase().split(/\s+/)
+    const rawQuery = search.value.trim().toLowerCase()
+    const words = rawQuery ? rawQuery.split(/\s+/) : []
     const sorted = [...cards]
     if (sort.value === 'stars') sorted.sort((a,b)=>Number(b.dataset.stars)-Number(a.dataset.stars))
     if (['az','za'].includes(sort.value)) sorted.sort((a,b)=>
       a.dataset.name.localeCompare(b.dataset.name,'en')*(sort.value === 'az'?1:-1))
     let count = 0
     for (const card of sorted) {
-      const content = card.textContent.toLowerCase()
+      const searchable = (card.dataset.search || '') + ' ' + card.textContent.toLowerCase()
       card.hidden = (filter.value && filter.value !== card.dataset.category) ||
-        !query.every(word => content.includes(word))
+        !words.every(word => searchable.includes(word))
       if (!card.hidden) count++
     }
     $('#grid').append(...sorted)
     $('#count').textContent = count+(count===1?' app':' apps')
     $('#empty').hidden = count !== 0
   }
+  function syncHash() {
+    const q = search.value.trim()
+    const target = q ? '#q='+encodeURIComponent(q) : location.pathname+location.search
+    if (location.protocol !== 'file:') history.replaceState(null,'',target)
+  }
   if (location.hash.startsWith('#q=')) search.value = new URLSearchParams(location.hash.slice(1)).get('q') || ''
-  search.oninput = filter.onchange = sort.onchange = show
+  let ignoreNextSlash = false
+  search.addEventListener('beforeinput', e => {
+    if (ignoreNextSlash && e.data === '/') {
+      e.preventDefault()
+      ignoreNextSlash = false
+    }
+  })
+  search.oninput = () => {
+    if (ignoreNextSlash && search.value.startsWith('/')) {
+      search.value = search.value.slice(1)
+      ignoreNextSlash = false
+    }
+    show()
+    syncHash()
+  }
+  filter.onchange = sort.onchange = show
   $('#clear').onclick = () => {
     search.value = filter.value = ''
     show()
+    syncHash()
     search.focus()
   }
   document.addEventListener('keydown', e => {
-    if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !$('dialog[open]') && e.target !== search) {
+    const tag = e.target?.tagName
+    if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !$('dialog[open]') &&
+      tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT' && !e.target?.isContentEditable) {
       e.preventDefault()
+      ignoreNextSlash = true
       search.focus()
+      setTimeout(() => { ignoreNextSlash = false }, 80)
     }
   })
   $('#refresh').onclick = async () => {
@@ -71,7 +97,7 @@ function setupDirectory() {
   show()
 }
 
-$('#about').onclick = () => $('#info').showModal()
+document.querySelectorAll('.aboutTrigger').forEach(b => b.onclick = () => $('#info').showModal())
 document.querySelectorAll('.close').forEach(b => b.onclick = () => b.closest('dialog').close())
 document.querySelectorAll('.suggest').forEach(b => b.onclick = () => {
   $('#info').close()
@@ -116,11 +142,14 @@ function applyTheme(dark) {
   document.documentElement.classList.toggle('dark',dark)
   theme.setAttribute('aria-pressed',String(dark))
 }
-try { applyTheme(sessionStorage.getItem('theme')==='dark') } catch {}
+try {
+  const saved = localStorage.getItem('openshelf-theme') || sessionStorage.getItem('theme')
+  applyTheme(saved === 'dark')
+} catch {}
 theme.onclick = () => {
   const dark = !document.documentElement.classList.contains('dark')
   applyTheme(dark)
-  try { sessionStorage.setItem('theme',dark?'dark':'light') } catch {}
+  try { localStorage.setItem('openshelf-theme',dark?'dark':'light') } catch {}
 }
 if ($('#find')) {
   const picker = $('#find select')

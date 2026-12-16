@@ -4,7 +4,7 @@ Effective 16 December 2026. These terms cover browsing and contributing to OpenS
 
 ## Distribution
 
-The Outside store tag describes the linked mobile download. It means the link delivers a file outside Google Play or Apple’s App Store. It says nothing about a store approval decision, whether another distribution option exists, or the safety of the app.
+Direct mobile or desktop package links (such as `.apk`, `.ipa`, `.exe`, `.msi`, or `.dmg` files) deliver an installer directly from the publisher or its official release host rather than through Google Play or Apple’s App Store. Direct distribution says nothing about a store approval decision, whether another distribution option exists, or the safety of the app.
 
 An APK is an Android package. Android may require permission for a particular installation source and may block installation. Check the publisher, permissions and any published signing information. Do not ignore security warnings. Direct installs may need manual updates. See [Android’s download guidance](https://support.google.com/android/answer/9457058).
 

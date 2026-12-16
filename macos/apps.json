@@ -20,6 +20,7 @@
     "source": "https://github.com/rxhanson/Rectangle",
     "download": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
     "label": "DMG",
+    "license": "MIT",
     "version": "2.0.6",
     "preview": "https://rectangleapp.com/assets/images/shortcutScreenshot.jpg"
   },
@@ -44,6 +45,7 @@
     "source": "https://github.com/coteditor/CotEditor",
     "download": "https://apps.apple.com/us/app/coteditor/id1024640650",
     "label": "App Store",
+    "license": "Apache-2.0",
     "preview": "https://raw.githubusercontent.com/coteditor/CotEditor/main/screenshot@2x.png"
   },
   {

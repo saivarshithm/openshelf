@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16",
+  "counts": {
+    "outdated": 0,
+    "broken": 0,
+    "blocked": 3,
+    "unchecked": 0
+  },
+  "outdated": [],
+  "broken": [],
+  "blocked": [
+    {
+      "id": "windows/blender",
+      "name": "Blender",
+      "platform": "windows",
+      "warnings": [
+        "Publisher blocked automated checks (403)"
+      ],
+      "http": {
+        "website": 403,
+        "source": 200,
+        "download": 403
+      }
+    },
+    {
+      "id": "windows/transmission",
+      "name": "Transmission",
+      "platform": "windows",
+      "warnings": [
+        "Publisher blocked automated checks (403)"
+      ],
+      "http": {
+        "website": 403,
+        "source": 200,
+        "download": 403
+      }
+    },
+    {
+      "id": "windows/kodi",
+      "name": "Kodi",
+      "platform": "windows",
+      "warnings": [
+        "Publisher blocked automated checks (403)"
+      ],
+      "http": {
+        "website": 403,
+        "source": 200,
+        "download": 403
+      }
+    }
+  ],
+  "unchecked": []
+}

@@ -1,0 +1,2746 @@
+{
+  "schemaVersion": 1,
+  "platform": "windows",
+  "label": "Windows",
+  "checkedAt": "2026-12-16",
+  "count": 44,
+  "categories": [
+    {
+      "name": "Development",
+      "count": 7
+    },
+    {
+      "name": "Files",
+      "count": 2
+    },
+    {
+      "name": "Graphics",
+      "count": 7
+    },
+    {
+      "name": "Internet",
+      "count": 8
+    },
+    {
+      "name": "Media",
+      "count": 9
+    },
+    {
+      "name": "Productivity",
+      "count": 5
+    },
+    {
+      "name": "Security",
+      "count": 1
+    },
+    {
+      "name": "Utilities",
+      "count": 5
+    }
+  ],
+  "apps": [
+    {
+      "id": "windows/obs",
+      "platform": "windows",
+      "icon": "obs",
+      "name": "OBS Studio",
+      "category": "Media",
+      "description": "Record your screen or stream live with multiple audio and video sources.",
+      "website": "https://obsproject.com/",
+      "source": "https://github.com/obsproject/obs-studio",
+      "download": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+      "label": "EXE · x64",
+      "version": "33.0.3",
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": true,
+      "logoUrl": "icons/obs.png",
+      "logo": {
+        "width": 96,
+        "height": 96,
+        "bytes": 14348,
+        "sha256": "4f5ccfda11695bfe3a45556387406427de5914c1c41378443899362195b1c7d1"
+      },
+      "preview": "https://obsproject.com/assets/images/features-new/hero_32_1_1.png",
+      "profileUrl": "windows/obs.html",
+      "repository": {
+        "host": "github",
+        "stars": 81036,
+        "forks": 11597,
+        "language": "C",
+        "created": "2013-10-01T02:40:31Z",
+        "pushed": "2026-12-16T00:43:07Z",
+        "topics": [
+          "c",
+          "c-plus-plus",
+          "directshow",
+          "facebook-live",
+          "ffmpeg",
+          "game-capture",
+          "live-streaming",
+          "screen-capture",
+          "twitch-tv",
+          "video-recording",
+          "youtube-live"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "33.0.3",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/sharex",
+      "platform": "windows",
+      "icon": "sharex",
+      "name": "ShareX",
+      "category": "Utilities",
+      "description": "Capture screenshots, annotate them and record short GIFs.",
+      "website": "https://getsharex.com/",
+      "source": "https://github.com/ShareX/ShareX",
+      "download": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
+      "label": "EXE · x64",
+      "version": "22.5.0",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": true,
+      "logoUrl": "icons/sharex.png",
+      "logo": {
+        "width": 48,
+        "height": 48,
+        "bytes": 3185,
+        "sha256": "d3cf84fa09f51767142e2ed9a6335f4a930124009b1d4cae0ce502f3f39d266d"
+      },
+      "preview": "https://getsharex.com/img/ShareX_Screenshot.png",
+      "profileUrl": "windows/sharex.html",
+      "repository": {
+        "host": "github",
+        "stars": 42304,
+        "forks": 4163,
+        "language": "C#",
+        "created": "2013-10-08T23:32:10Z",
+        "pushed": "2026-12-12T06:26:52Z",
+        "topics": [
+          "avalonia",
+          "capture",
+          "color-picker",
+          "csharp",
+          "dropbox",
+          "file-sharing",
+          "file-upload",
+          "ftp",
+          "gif",
+          "gif-recorder",
+          "image-annotation",
+          "ocr",
+          "productivity",
+          "region-capture",
+          "screen-capture",
+          "screen-recorder",
+          "screenshot",
+          "share",
+          "sharex",
+          "url-shortener"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "22.5.0",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/zed",
+      "platform": "windows",
+      "icon": "zed",
+      "name": "Zed",
+      "category": "Development",
+      "description": "Edit code with teammates in a shared workspace.",
+      "website": "https://zed.dev/download",
+      "source": "https://github.com/zed-industries/zed",
+      "download": "https://zed.dev/download",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": true,
+      "logoUrl": "icons/zed.png",
+      "logo": {
+        "width": 64,
+        "height": 64,
+        "bytes": 2563,
+        "sha256": "383902e9d4b73f63d63fa460f1958b77569d54b3cfec28d6737f100bf95ffbdb"
+      },
+      "preview": "https://raw.githubusercontent.com/zed-industries/zed/main/assets/readme/screenshot.png",
+      "profileUrl": "windows/zed.html",
+      "repository": {
+        "host": "github",
+        "stars": 97004,
+        "forks": 12155,
+        "language": "Rust",
+        "created": "2021-02-20T03:01:06Z",
+        "pushed": "2026-12-16T02:51:51Z",
+        "topics": [
+          "gpui",
+          "rust-lang",
+          "text-editor",
+          "zed"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/libreoffice",
+      "platform": "windows",
+      "icon": "libreoffice",
+      "name": "LibreOffice",
+      "category": "Productivity",
+      "description": "Write documents, build spreadsheets and create presentations offline.",
+      "website": "https://www.libreoffice.org/",
+      "source": "https://github.com/LibreOffice/core",
+      "download": "https://www.libreoffice.org/download/download-libreoffice/",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": true,
+      "logoUrl": "icons/libreoffice.png",
+      "logo": {
+        "width": 32,
+        "height": 32,
+        "bytes": 547,
+        "sha256": "6bae3ab1352d722e5833fae1e33bdcc817d3d1d04eab4cf5aac05d5de4829027"
+      },
+      "preview": "https://www.libreoffice.org/media/screenshot_writer.png",
+      "profileUrl": "windows/libreoffice.html",
+      "repository": {
+        "host": "github",
+        "stars": 4793,
+        "forks": 1053,
+        "language": "C++",
+        "created": "2013-10-31T15:46:52Z",
+        "pushed": "2026-12-16T08:38:07Z",
+        "topics": [
+          "libreoffice",
+          "tdf"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/mpv",
+      "platform": "windows",
+      "icon": "mpv",
+      "name": "mpv",
+      "category": "Media",
+      "description": "Play videos with custom keyboard shortcuts and subtitle settings.",
+      "website": "https://mpv.io/installation/",
+      "source": "https://github.com/mpv-player/mpv",
+      "download": "https://mpv.io/installation/",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-2.0 / LGPL-2.1",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": true,
+      "logoUrl": "icons/mpv.png",
+      "logo": {
+        "width": 32,
+        "height": 32,
+        "bytes": 1802,
+        "sha256": "a7058267de1657f7654d6e8db8e0f3b673263d7ab1d68dde2ada7c5245852631"
+      },
+      "preview": "https://mpv.io/images/mpv-screenshot-0935decb.png",
+      "profileUrl": "windows/mpv.html",
+      "repository": {
+        "host": "github",
+        "stars": 38614,
+        "forks": 3751,
+        "language": "C",
+        "created": "2012-10-13T08:08:44Z",
+        "pushed": "2026-12-15T19:00:54Z",
+        "topics": [
+          "audio",
+          "c",
+          "ffmpeg",
+          "mplayer",
+          "mpv",
+          "multimedia",
+          "video"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/vscodium",
+      "platform": "windows",
+      "icon": "vscodium",
+      "name": "VSCodium",
+      "category": "Development",
+      "description": "Write and debug code in a community build of the VS Code editor.",
+      "website": "https://vscodium.com/",
+      "source": "https://github.com/VSCodium/vscodium",
+      "download": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
+      "label": "EXE · x64",
+      "version": "1.143.17232",
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": true,
+      "logoUrl": "icons/vscodium.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 2714,
+        "sha256": "8422767d121a2ec3d002c7eec8918183b78db52dc35c8386968a9d2daf26286d"
+      },
+      "preview": "https://vscodium.com/img/vscodium.png",
+      "profileUrl": "windows/vscodium.html",
+      "repository": {
+        "host": "github",
+        "stars": 34530,
+        "forks": 1964,
+        "language": "Shell",
+        "created": "2018-08-13T14:26:58Z",
+        "pushed": "2026-12-05T16:36:18Z",
+        "topics": [
+          "editor",
+          "floss",
+          "ide",
+          "open-source-licensing",
+          "vscode"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "1.143.17232",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/firefox",
+      "platform": "windows",
+      "icon": "firefox",
+      "name": "Firefox",
+      "category": "Internet",
+      "description": "Browse the web with tracker blocking, extensions and synced tabs.",
+      "website": "https://www.firefox.com/",
+      "source": "https://github.com/mozilla-firefox/firefox",
+      "download": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US",
+      "label": "EXE · x64",
+      "version": null,
+      "license": "MPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/firefox.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 4872,
+        "sha256": "745b5c9f538e9fff2bfe259b4d0e89d60c9d19ed9f422b4076b8fd0fa3959df5"
+      },
+      "preview": "https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg",
+      "profileUrl": "windows/firefox.html",
+      "repository": {
+        "host": "github",
+        "stars": 14149,
+        "forks": 1931,
+        "language": "JavaScript",
+        "created": "2024-07-30T01:51:51Z",
+        "pushed": "2026-12-16T08:44:05Z",
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/vlc",
+      "platform": "windows",
+      "icon": "vlc",
+      "name": "VLC media player",
+      "category": "Media",
+      "description": "Play videos, music and DVDs without hunting for extra codecs.",
+      "website": "https://www.videolan.org/vlc/",
+      "source": "https://github.com/videolan/vlc",
+      "download": "https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
+      "label": "EXE · x64",
+      "version": "3.0.24",
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/vlc.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 3537,
+        "sha256": "24e829d7fd98b0a6f2a44a3e08bcf2c0c3f44b81fa536309025cd660415fbb78"
+      },
+      "preview": "https://images.videolan.org/vlc/screenshots/3.0.0/3.0.17-windows11-fitted.jpg",
+      "profileUrl": "windows/vlc.html",
+      "repository": {
+        "host": "github",
+        "stars": 20854,
+        "forks": 6522,
+        "language": "C",
+        "created": "2012-01-29T19:30:36Z",
+        "pushed": "2026-12-16T08:51:43Z",
+        "topics": [
+          "c",
+          "framework",
+          "gplv2",
+          "lgpl",
+          "multimedia",
+          "open-source",
+          "vlc"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "3.0.24",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/7zip",
+      "platform": "windows",
+      "icon": "7zip",
+      "name": "7-Zip",
+      "category": "Utilities",
+      "description": "Compress files and unpack ZIP, RAR and 7z archives.",
+      "website": "https://www.7-zip.org/",
+      "source": "https://github.com/ip7z/7zip",
+      "download": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
+      "label": "EXE · x64",
+      "version": "26.06",
+      "license": "LGPL-2.1",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/7zip.png",
+      "logo": {
+        "width": 16,
+        "height": 16,
+        "bytes": 157,
+        "sha256": "83337e7224788c201b6813e4bc64bd6686b170521afd20fa81213e13d6bf9a6b"
+      },
+      "preview": null,
+      "profileUrl": "windows/7zip.html",
+      "repository": {
+        "host": "github",
+        "stars": 4826,
+        "forks": 543,
+        "language": "C++",
+        "created": "2022-03-05T12:25:21Z",
+        "pushed": "2026-11-07T11:22:53Z",
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "26.06",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/blender",
+      "platform": "windows",
+      "icon": "blender",
+      "name": "Blender",
+      "category": "Graphics",
+      "description": "Model 3D objects, animate characters and render scenes.",
+      "website": "https://www.blender.org/",
+      "source": "https://github.com/blender/blender",
+      "download": "https://www.blender.org/download/",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/blender.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1406,
+        "sha256": "39b32f2d40451eb40890d79b505c389e8ba63c17be0205d85983fa2e915c4636"
+      },
+      "preview": "https://code.blender.org/wp-content/uploads/2018/12/springrg.jpg",
+      "profileUrl": "windows/blender.html",
+      "repository": {
+        "host": "github",
+        "stars": 23749,
+        "forks": 3904,
+        "language": "C++",
+        "created": "2019-10-09T12:47:28Z",
+        "pushed": "2026-12-16T08:35:50Z",
+        "topics": [
+          "3d",
+          "animation",
+          "b3d",
+          "computer-graphics",
+          "modeling",
+          "rendering"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 403,
+          "source": 200,
+          "download": 403
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": [
+          "Publisher blocked automated checks (403)"
+        ]
+      }
+    },
+    {
+      "id": "windows/keepassxc",
+      "platform": "windows",
+      "icon": "keepassxc",
+      "name": "KeePassXC",
+      "category": "Security",
+      "description": "Keep passwords in an encrypted vault on your own device.",
+      "website": "https://keepassxc.org/",
+      "source": "https://github.com/keepassxreboot/keepassxc",
+      "download": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
+      "label": "MSI · x64",
+      "version": "2.8.0",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/keepassxc.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 3697,
+        "sha256": "6454781e6cb313ca437ee59ad7435c9f359605094edeeb5f63a32ccffc725a93"
+      },
+      "preview": "https://keepassxc.org/assets/img/screenshots/thumbs/welcome_screen.png",
+      "profileUrl": "windows/keepassxc.html",
+      "repository": {
+        "host": "github",
+        "stars": 30639,
+        "forks": 2151,
+        "language": "C++",
+        "created": "2016-02-28T15:52:40Z",
+        "pushed": "2026-12-15T23:25:27Z",
+        "topics": [
+          "cross-platform",
+          "hacktoberfest",
+          "keepass",
+          "keepassxc",
+          "linux",
+          "macos",
+          "password",
+          "password-manager",
+          "privacy",
+          "security",
+          "windows",
+          "yubikey"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "2.8.0",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/gimp",
+      "platform": "windows",
+      "icon": "gimp",
+      "name": "GIMP",
+      "category": "Graphics",
+      "description": "Retouch photos, remove backgrounds and combine images in layers.",
+      "website": "https://www.gimp.org/",
+      "source": "https://github.com/GNOME/gimp",
+      "download": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
+      "label": "EXE",
+      "version": "3.2.8",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/gimp.png",
+      "logo": {
+        "width": 32,
+        "height": 32,
+        "bytes": 1591,
+        "sha256": "a23e34d0078e57f1f397750d85ed064779a9d7c0cae4d133555f724a5ad32125"
+      },
+      "preview": "https://www.gimp.org/release-notes/images/3.0-nde-example.jpg",
+      "profileUrl": "windows/gimp.html",
+      "repository": {
+        "host": "github",
+        "stars": 6666,
+        "forks": 938,
+        "language": "C",
+        "created": "2012-06-03T13:37:45Z",
+        "pushed": "2026-12-16T08:03:57Z",
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "3.2.8",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/notepad",
+      "platform": "windows",
+      "icon": "notepad",
+      "name": "Notepad++",
+      "category": "Development",
+      "description": "Edit text and source code with tabs, syntax highlighting and regular expressions.",
+      "website": "https://notepad-plus-plus.org/",
+      "source": "https://github.com/notepad-plus-plus/notepad-plus-plus",
+      "download": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
+      "label": "EXE · x64",
+      "version": "8.9.9.1",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/notepad.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 7954,
+        "sha256": "431a96f9e0a7bffd0a65c52dddd4210bbd70a9dcc2fc9211fbe621600543168f"
+      },
+      "preview": null,
+      "profileUrl": "windows/notepad.html",
+      "repository": {
+        "host": "github",
+        "stars": 30164,
+        "forks": 5480,
+        "language": "C++",
+        "created": "2015-03-28T00:05:08Z",
+        "pushed": "2026-12-15T03:43:36Z",
+        "topics": [
+          "editor",
+          "notepad",
+          "notepad-official",
+          "windows"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "8.9.9.1",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/localsend",
+      "platform": "windows",
+      "icon": "localsend",
+      "name": "LocalSend",
+      "category": "Files",
+      "description": "Send files between nearby phones and computers over Wi-Fi.",
+      "website": "https://localsend.org/",
+      "source": "https://github.com/localsend/localsend",
+      "download": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
+      "label": "EXE · x64",
+      "version": "1.19.1",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/localsend.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 940,
+        "sha256": "189f97f0f346d64aaa4c28ed9dae200170208a2793b87f501cd1f6fc95bbc087"
+      },
+      "preview": "https://localsend.org/img/hero-desktop.webp",
+      "profileUrl": "windows/localsend.html",
+      "repository": {
+        "host": "github",
+        "stars": 104224,
+        "forks": 6080,
+        "language": "Dart",
+        "created": "2022-12-16T00:46:07Z",
+        "pushed": "2026-12-14T16:11:33Z",
+        "topics": [
+          "dart",
+          "file-sharing",
+          "flutter",
+          "flutter-apps"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "1.19.1",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/audacity",
+      "platform": "windows",
+      "icon": "audacity",
+      "name": "Audacity",
+      "category": "Media",
+      "description": "Record a podcast, trim audio and clean up background noise.",
+      "website": "https://www.audacityteam.org/",
+      "source": "https://github.com/audacity/audacity",
+      "download": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
+      "label": "MSI · x64",
+      "version": "4.0.2",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/audacity.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1908,
+        "sha256": "98204654cea8493ac2fee5f13a9683979a7e6818f47e0d0be3ec5559fa24a176"
+      },
+      "preview": "https://www.audacityteam.org/_astro/soap-voice-clean-capture.DrXB60fs_12nd0E.webp",
+      "profileUrl": "windows/audacity.html",
+      "repository": {
+        "host": "github",
+        "stars": 19352,
+        "forks": 2786,
+        "language": "C++",
+        "created": "2015-03-26T10:46:17Z",
+        "pushed": "2026-12-16T08:33:17Z",
+        "topics": [
+          "audio",
+          "cross-platform",
+          "editor",
+          "gplv2",
+          "qt-application",
+          "qt-qml",
+          "wxwidgets-applications"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "4.0.2",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/powertoys",
+      "platform": "windows",
+      "icon": "powertoys",
+      "name": "PowerToys",
+      "category": "Utilities",
+      "description": "Arrange windows in custom layouts and rename files in batches.",
+      "website": "https://learn.microsoft.com/en-us/windows/powertoys/",
+      "source": "https://github.com/microsoft/PowerToys",
+      "download": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe",
+      "label": "EXE · x64",
+      "version": "0.102.3290",
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/powertoys.png",
+      "logo": {
+        "width": 144,
+        "height": 144,
+        "bytes": 3852,
+        "sha256": "5c59f98a5710a1dc44124af21e06ce4d83ecb07f18b48f300d7622895aaa8a03"
+      },
+      "preview": "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/readme/pt-hero.dark.png",
+      "profileUrl": "windows/powertoys.html",
+      "repository": {
+        "host": "github",
+        "stars": 142371,
+        "forks": 8775,
+        "language": "C",
+        "created": "2019-05-01T17:44:02Z",
+        "pushed": "2026-12-16T08:52:48Z",
+        "topics": [
+          "advanced-paste",
+          "color-picker",
+          "command-palette",
+          "desktop",
+          "fancyzones",
+          "keyboard-manager",
+          "microsoft-powertoys",
+          "powerrename",
+          "powertoys",
+          "windows",
+          "windows-10",
+          "windows-11"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "0.102.3290",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/joplin",
+      "platform": "windows",
+      "icon": "joplin",
+      "name": "Joplin",
+      "category": "Productivity",
+      "description": "Organize Markdown notes, to-do lists and attachments in notebooks.",
+      "website": "https://joplinapp.org/",
+      "source": "https://github.com/laurent22/joplin",
+      "download": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe",
+      "label": "EXE · x64",
+      "version": "3.7.24",
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/joplin.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 13974,
+        "sha256": "73a99920dfe68e646f9ba4fedfc2ab55cfdbc6943a6ad90aa27748d678684f7a"
+      },
+      "preview": "https://joplinapp.org/images/home-top-img-2x.png",
+      "profileUrl": "windows/joplin.html",
+      "repository": {
+        "host": "github",
+        "stars": 57640,
+        "forks": 6544,
+        "language": "TypeScript",
+        "created": "2017-01-16T21:49:41Z",
+        "pushed": "2026-12-15T18:58:07Z",
+        "topics": [
+          "android",
+          "dropbox",
+          "electron",
+          "enex-files",
+          "evernote",
+          "javascript",
+          "joplin",
+          "nextcloud",
+          "nodejs",
+          "note-taking",
+          "notesnook",
+          "obsidian",
+          "onedrive",
+          "react-native",
+          "standardnotes",
+          "synchronisation",
+          "web-clipper",
+          "webdav"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "3.7.24",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/krita",
+      "platform": "windows",
+      "icon": "krita",
+      "name": "Krita",
+      "category": "Graphics",
+      "description": "Sketch and paint with customizable brushes and drawing tablet support.",
+      "website": "https://krita.org/en/",
+      "source": "https://github.com/KDE/krita",
+      "download": "https://krita.org/en/download/",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/krita.png",
+      "logo": {
+        "width": 114,
+        "height": 117,
+        "bytes": 9180,
+        "sha256": "398847476f62a263ab6bd84632d1ab2afbe8b86a2894f063d355a5a15b559792"
+      },
+      "preview": "https://krita.org/images/pages/application-screenshot.webp",
+      "profileUrl": "windows/krita.html",
+      "repository": {
+        "host": "github",
+        "stars": 10959,
+        "forks": 955,
+        "language": "C++",
+        "created": "2015-10-09T19:24:19Z",
+        "pushed": "2026-12-16T02:17:30Z",
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/thunderbird",
+      "platform": "windows",
+      "icon": "thunderbird",
+      "name": "Thunderbird",
+      "category": "Internet",
+      "description": "Manage email accounts, calendars and contacts in one place.",
+      "website": "https://www.thunderbird.net/",
+      "source": "https://searchfox.org/comm-central/source/",
+      "download": "https://download.mozilla.org/?product=thunderbird-latest-SSL&os=win64&lang=en-US",
+      "label": "EXE · x64",
+      "version": null,
+      "license": "MPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/thunderbird.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 3281,
+        "sha256": "9e10b755be7a7f7da545e4e177fd7c0f10e6185fc25a14509c3ff49c1ee61c45"
+      },
+      "preview": "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.webp",
+      "profileUrl": "windows/thunderbird.html",
+      "repository": {
+        "host": "other",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/handbrake",
+      "platform": "windows",
+      "icon": "handbrake",
+      "name": "HandBrake",
+      "category": "Media",
+      "description": "Convert videos to smaller files and add subtitles.",
+      "website": "https://handbrake.fr/",
+      "source": "https://github.com/HandBrake/HandBrake",
+      "download": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
+      "label": "EXE · x64",
+      "version": "1.11.2",
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/handbrake.png",
+      "logo": {
+        "width": 32,
+        "height": 32,
+        "bytes": 3114,
+        "sha256": "9cdeb3f66e0c0511e9886c9bb2745c37b6262df023005d4771f1eeefa4dd46e5"
+      },
+      "preview": "https://handbrake.fr/img/slides/slide1_mac.png",
+      "profileUrl": "windows/handbrake.html",
+      "repository": {
+        "host": "github",
+        "stars": 25405,
+        "forks": 1791,
+        "language": "C",
+        "created": "2015-08-22T16:32:28Z",
+        "pushed": "2026-12-16T07:44:15Z",
+        "topics": [
+          "gplv2",
+          "multi-platform",
+          "video-transcoding"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "1.11.2",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/sumatra",
+      "platform": "windows",
+      "icon": "sumatra",
+      "name": "SumatraPDF",
+      "category": "Productivity",
+      "description": "Read PDFs, ebooks and comics in a lightweight viewer.",
+      "website": "https://www.sumatrapdfreader.org/free-pdf-reader",
+      "source": "https://github.com/sumatrapdfreader/sumatrapdf",
+      "download": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
+      "label": "EXE · x64",
+      "version": "3.6.1",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/sumatra.png",
+      "logo": {
+        "width": 48,
+        "height": 48,
+        "bytes": 3072,
+        "sha256": "a85d38dab2b178fab12d7597ffc85aa5746fc0d3aab8197eb81d0c3683fd566b"
+      },
+      "preview": "https://files.sumatrapdfreader.org/assets/sumatrapdf/home-page-193b.png",
+      "profileUrl": "windows/sumatra.html",
+      "repository": {
+        "host": "github",
+        "stars": 18250,
+        "forks": 2133,
+        "language": "C",
+        "created": "2012-10-02T06:59:55Z",
+        "pushed": "2026-12-14T17:54:04Z",
+        "topics": [
+          "c",
+          "c-plus-plus",
+          "pdf",
+          "pdf-viewer",
+          "win32"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "3.6.1",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/qbittorrent",
+      "platform": "windows",
+      "icon": "qbittorrent",
+      "name": "qBittorrent",
+      "category": "Internet",
+      "description": "Download and share torrents with bandwidth limits and scheduling.",
+      "website": "https://www.qbittorrent.org/",
+      "source": "https://github.com/qbittorrent/qBittorrent",
+      "download": "https://www.qbittorrent.org/download",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/qbittorrent.png",
+      "logo": {
+        "width": 64,
+        "height": 64,
+        "bytes": 5092,
+        "sha256": "f22794e2af98cfc41f4503f61898e5fb32ea0d273b8fe14db0b7c07eda1cafdd"
+      },
+      "preview": "https://www.qbittorrent.org/img/screenshots/linux/1.webp",
+      "profileUrl": "windows/qbittorrent.html",
+      "repository": {
+        "host": "github",
+        "stars": 42764,
+        "forks": 5173,
+        "language": "C++",
+        "created": "2012-02-04T09:37:46Z",
+        "pushed": "2026-12-14T14:27:25Z",
+        "topics": [
+          "bittorrent",
+          "bittorrent-client",
+          "c-plus-plus",
+          "crossplatform",
+          "torrent",
+          "torrent-client"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/inkscape",
+      "platform": "windows",
+      "icon": "inkscape",
+      "name": "Inkscape",
+      "category": "Graphics",
+      "description": "Draw scalable illustrations, icons and diagrams in SVG.",
+      "website": "https://inkscape.org/",
+      "source": "https://gitlab.com/inkscape/inkscape",
+      "download": "https://inkscape.org/release/",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/inkscape.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 4040,
+        "sha256": "36a9584e95d928a292494efb6717c4f1ef1a9e096abbec1f55418ea52112c6a4"
+      },
+      "preview": "https://media.inkscape.org/media/resources/thumb/Outline_Overlay_Preview_6QGNTJ9.png",
+      "profileUrl": "windows/inkscape.html",
+      "repository": {
+        "host": "gitlab",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/digikam",
+      "platform": "windows",
+      "icon": "digikam",
+      "name": "digiKam",
+      "category": "Graphics",
+      "description": "Sort large photo libraries by date, tags and faces.",
+      "website": "https://www.digikam.org/",
+      "source": "https://invent.kde.org/graphics/digikam",
+      "download": "https://www.digikam.org/download/",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/digikam.png",
+      "logo": {
+        "width": 32,
+        "height": 32,
+        "bytes": 2645,
+        "sha256": "91e33f96d30b153c18a3a010f92776b03e08652b3943029de83497804eaba0aa"
+      },
+      "preview": "https://www.digikam.org/img/content/main/main.webp",
+      "profileUrl": "windows/digikam.html",
+      "repository": {
+        "host": "gitlab",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/freecad",
+      "platform": "windows",
+      "icon": "freecad",
+      "name": "FreeCAD",
+      "category": "Graphics",
+      "description": "Design precise 3D parts and prepare technical drawings.",
+      "website": "https://www.freecad.org/",
+      "source": "https://github.com/FreeCAD/FreeCAD",
+      "download": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe",
+      "label": "EXE · x64",
+      "version": "26.3",
+      "license": "LGPL-2.1",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/freecad.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1063,
+        "sha256": "f5f6e150cb117d12b8da4a5a3e24bc8b34b560fb2e26453a5f64827dfaaf614e"
+      },
+      "preview": "https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/.github/images/partdesign.jpg",
+      "profileUrl": "windows/freecad.html",
+      "repository": {
+        "host": "github",
+        "stars": 36613,
+        "forks": 6608,
+        "language": "C++",
+        "created": "2012-09-09T08:25:02Z",
+        "pushed": "2026-12-16T00:31:30Z",
+        "topics": [
+          "3d",
+          "3d-printing",
+          "architecture",
+          "bim",
+          "cad",
+          "cam",
+          "civil-engineering",
+          "coin",
+          "engineering",
+          "fem",
+          "freecad",
+          "linux",
+          "macos",
+          "mechanical-engineering",
+          "opencascade",
+          "windows"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "26.3",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/syncthing",
+      "platform": "windows",
+      "icon": "syncthing",
+      "name": "Syncthing",
+      "category": "Files",
+      "description": "Keep folders in sync directly between your devices.",
+      "website": "https://syncthing.net/",
+      "source": "https://github.com/syncthing/syncthing",
+      "download": "https://syncthing.net/downloads/",
+      "label": "Get app",
+      "version": null,
+      "license": "MPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/syncthing.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 4044,
+        "sha256": "28ea0efc15fd2fa4bbc4416df8152d5ecdc7c41e25fe84ef9469ef25c3032954"
+      },
+      "preview": "https://docs.syncthing.net/_images/gs1.png",
+      "profileUrl": "windows/syncthing.html",
+      "repository": {
+        "host": "github",
+        "stars": 91749,
+        "forks": 5679,
+        "language": "Go",
+        "created": "2013-11-26T09:48:21Z",
+        "pushed": "2026-12-15T01:07:54Z",
+        "topics": [
+          "go",
+          "p2p",
+          "peer-to-peer",
+          "synchronization"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/losslesscut",
+      "platform": "windows",
+      "icon": "losslesscut",
+      "name": "LosslessCut",
+      "category": "Media",
+      "description": "Trim video clips and join segments without re-encoding the footage.",
+      "website": "https://mifi.no/losslesscut/",
+      "source": "https://github.com/mifi/lossless-cut",
+      "download": "https://mifi.no/losslesscut/",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/losslesscut.png",
+      "logo": {
+        "width": 180,
+        "height": 180,
+        "bytes": 7294,
+        "sha256": "1e5a72ed00241bbb3be38c687011ace424666f94fc1c8b91cea244d398419409"
+      },
+      "preview": "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/poster-1000.jpg",
+      "profileUrl": "windows/losslesscut.html",
+      "repository": {
+        "host": "github",
+        "stars": 47141,
+        "forks": 2443,
+        "language": "TypeScript",
+        "created": "2016-10-30T10:49:56Z",
+        "pushed": "2026-12-15T21:55:55Z",
+        "topics": [
+          "codec",
+          "cut",
+          "editor",
+          "ffmpeg",
+          "lossless",
+          "losslesscut",
+          "player",
+          "video",
+          "video-editor",
+          "video-files"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/brave",
+      "platform": "windows",
+      "icon": "brave",
+      "name": "Brave",
+      "category": "Internet",
+      "description": "Browse with built-in controls for ads, trackers and site permissions.",
+      "website": "https://brave.com/download/",
+      "source": "https://github.com/brave/brave-browser",
+      "download": "https://brave.com/download/",
+      "label": "Get app",
+      "version": null,
+      "license": "MPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/brave.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 2570,
+        "sha256": "0d4b6720230009245e68dcecc85ff1e28bdb03e7211c14c91334bb6da153aab8"
+      },
+      "preview": "https://brave.com/home-assets/images/desktop-brave-allrecipes.png",
+      "profileUrl": "windows/brave.html",
+      "repository": {
+        "host": "github",
+        "stars": 24498,
+        "forks": 3322,
+        "language": null,
+        "created": "2017-11-09T23:44:38Z",
+        "pushed": "2026-12-16T04:57:33Z",
+        "topics": [
+          "brave",
+          "browser",
+          "chromium",
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/element",
+      "platform": "windows",
+      "icon": "element",
+      "name": "Element",
+      "category": "Internet",
+      "description": "Join Matrix rooms and make group calls from your desktop.",
+      "website": "https://element.io/download",
+      "source": "https://github.com/element-hq/element-web",
+      "download": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe",
+      "label": "EXE · x64",
+      "version": null,
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/element.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1271,
+        "sha256": "b6a400aa43cce467eed5fba70503bcc2a34f87b918dada5e8c86aea0baedcea8"
+      },
+      "preview": "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/672265b5ef7ae4699700a4f2_app-desktop-crop.webp",
+      "profileUrl": "windows/element.html",
+      "repository": {
+        "host": "github",
+        "stars": 13709,
+        "forks": 2867,
+        "language": "TypeScript",
+        "created": "2015-07-22T05:32:15Z",
+        "pushed": "2026-12-16T08:37:42Z",
+        "topics": [
+          "hacktoberfest",
+          "matrix"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/signal",
+      "platform": "windows",
+      "icon": "signal",
+      "name": "Signal Desktop",
+      "category": "Internet",
+      "description": "Link your phone to send private messages and make calls from Windows.",
+      "website": "https://signal.org/download/",
+      "source": "https://github.com/signalapp/Signal-Desktop",
+      "download": "https://signal.org/download/windows/",
+      "label": "Get app",
+      "version": null,
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/signal.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1579,
+        "sha256": "53ee26f9ae0d2d0ffa8c673f62073473871528f3b677b4c3db677f8099346e11"
+      },
+      "preview": "https://signal.org/assets/images/screenshots/download-desktop-windows.png",
+      "profileUrl": "windows/signal.html",
+      "repository": {
+        "host": "github",
+        "stars": 16797,
+        "forks": 3210,
+        "language": "TypeScript",
+        "created": "2014-02-24T19:53:36Z",
+        "pushed": "2026-12-10T22:18:37Z",
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/dbeaver",
+      "platform": "windows",
+      "icon": "dbeaver",
+      "name": "DBeaver Community",
+      "category": "Development",
+      "description": "Explore database tables, write SQL queries and export results.",
+      "website": "https://dbeaver.io/download/",
+      "source": "https://github.com/dbeaver/dbeaver",
+      "download": "https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe",
+      "label": "EXE · x64",
+      "version": null,
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/dbeaver.png",
+      "logo": {
+        "width": 32,
+        "height": 32,
+        "bytes": 1511,
+        "sha256": "987507199f92314786a2f8965b91a2385e3e2457ceb6b627e101b557531046b5"
+      },
+      "preview": "https://dbeaver.io/product/dbeaver-sql-editor.png",
+      "profileUrl": "windows/dbeaver.html",
+      "repository": {
+        "host": "github",
+        "stars": 52719,
+        "forks": 4504,
+        "language": "Java",
+        "created": "2015-10-21T08:26:28Z",
+        "pushed": "2026-12-16T06:32:09Z",
+        "topics": [
+          "ai",
+          "database",
+          "databricks",
+          "db2",
+          "dbeaver",
+          "erd",
+          "gui",
+          "java",
+          "jdbc",
+          "mysql",
+          "nosql",
+          "oracle",
+          "postgresql",
+          "redshift",
+          "snowflake",
+          "sql",
+          "sqlite",
+          "sqlserver"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/flameshot",
+      "platform": "windows",
+      "icon": "flameshot",
+      "name": "Flameshot",
+      "category": "Utilities",
+      "description": "Select a screen region and add arrows or blur details before sharing.",
+      "website": "https://flameshot.org/",
+      "source": "https://github.com/flameshot-org/flameshot",
+      "download": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi",
+      "label": "MSI · x64",
+      "version": "15.0.0",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/flameshot.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1702,
+        "sha256": "218c4194e86402aaa356f44a31f3583bf7d34d921a95ad6d8743353ae7958ec8"
+      },
+      "preview": "https://flameshot.org/img/in-app-screenshot-editing.jpg",
+      "profileUrl": "windows/flameshot.html",
+      "repository": {
+        "host": "github",
+        "stars": 31919,
+        "forks": 2179,
+        "language": "C++",
+        "created": "2017-05-10T19:44:51Z",
+        "pushed": "2026-12-14T19:56:05Z",
+        "topics": [
+          "capture",
+          "cross-platform",
+          "free-software",
+          "gnu-linux",
+          "gui",
+          "hacktoberfest",
+          "image-editing",
+          "qt",
+          "screenshot"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "15.0.0",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/rustdesk",
+      "platform": "windows",
+      "icon": "rustdesk",
+      "name": "RustDesk",
+      "category": "Utilities",
+      "description": "Connect to another computer to provide remote support.",
+      "website": "https://rustdesk.com/",
+      "source": "https://github.com/rustdesk/rustdesk",
+      "download": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe",
+      "label": "EXE · x64",
+      "version": "1.5.5",
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/rustdesk.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 6062,
+        "sha256": "a616453569885ec2f1e67ea39e13633d07e9ddb17f78bf5d779d8238990c4b5e"
+      },
+      "preview": "https://rustdesk.com/main.png",
+      "profileUrl": "windows/rustdesk.html",
+      "repository": {
+        "host": "github",
+        "stars": 135689,
+        "forks": 22341,
+        "language": "Rust",
+        "created": "2020-09-28T15:36:08Z",
+        "pushed": "2026-12-16T07:03:29Z",
+        "topics": [
+          "android",
+          "anydesk",
+          "dart",
+          "flatpak",
+          "flutter",
+          "flutter-apps",
+          "ios",
+          "linux",
+          "macos",
+          "p2p",
+          "rdp",
+          "remote-control",
+          "remote-desktop",
+          "rust",
+          "rust-lang",
+          "teamviewer",
+          "vnc",
+          "wayland",
+          "windows"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "1.5.5",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/standardnotes",
+      "platform": "windows",
+      "icon": "standardnotes",
+      "name": "Standard Notes",
+      "category": "Productivity",
+      "description": "Keep an encrypted notebook in sync across your devices.",
+      "website": "https://standardnotes.com/download",
+      "source": "https://github.com/standardnotes/app",
+      "download": "https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win-x64.exe",
+      "label": "EXE · x64",
+      "version": "3.203.0",
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/standardnotes.png",
+      "logo": {
+        "width": 75,
+        "height": 75,
+        "bytes": 1677,
+        "sha256": "cfe53ea100dc1e470772c1b322414dcf522e7ed1a6fdc0b292add4d31387f6e7"
+      },
+      "preview": "https://standardnotes.com/static/292c6ba50c69a3ae4f8b1883e7f505f6/1f7f6/vault-wide.jpg",
+      "profileUrl": "windows/standardnotes.html",
+      "repository": {
+        "host": "github",
+        "stars": 6763,
+        "forks": 577,
+        "language": "TypeScript",
+        "created": "2016-12-05T23:31:33Z",
+        "pushed": "2026-12-05T04:16:42Z",
+        "topics": [
+          "encrypted",
+          "evernote",
+          "markdown",
+          "note-taking",
+          "notes",
+          "privacy",
+          "secure",
+          "snippets"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "3.203.0",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/transmission",
+      "platform": "windows",
+      "icon": "transmission",
+      "name": "Transmission",
+      "category": "Internet",
+      "description": "Download torrents and schedule bandwidth limits.",
+      "website": "https://transmissionbt.com/download",
+      "source": "https://github.com/transmission/transmission",
+      "download": "https://transmissionbt.com/download",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/transmission.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 3282,
+        "sha256": "2d78b658658b8b28701cacabff9e0fe1972d9491603b66b13ca91b95037ab84f"
+      },
+      "preview": null,
+      "profileUrl": "windows/transmission.html",
+      "repository": {
+        "host": "github",
+        "stars": 15563,
+        "forks": 1525,
+        "language": "C++",
+        "created": "2015-05-05T23:53:02Z",
+        "pushed": "2026-12-08T02:57:35Z",
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 403,
+          "source": 200,
+          "download": 403
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": [
+          "Publisher blocked automated checks (403)"
+        ]
+      }
+    },
+    {
+      "id": "windows/calibre",
+      "platform": "windows",
+      "icon": "calibre",
+      "name": "calibre",
+      "category": "Productivity",
+      "description": "Organize an ebook collection, convert formats and send books to a reader.",
+      "website": "https://calibre-ebook.com/download_windows",
+      "source": "https://github.com/kovidgoyal/calibre",
+      "download": "https://calibre-ebook.com/dist/win64",
+      "label": "MSI · x64",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/calibre.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 2629,
+        "sha256": "5fc00233213a2a2a4037c3da6fe521c7b360bbd6c9b7e9700f67a9c891ff4f65"
+      },
+      "preview": "https://manual.calibre-ebook.com/_images/search.png",
+      "profileUrl": "windows/calibre.html",
+      "repository": {
+        "host": "github",
+        "stars": 26761,
+        "forks": 2804,
+        "language": "Python",
+        "created": "2013-05-28T10:03:23Z",
+        "pushed": "2026-12-15T13:02:36Z",
+        "topics": [
+          "calibre",
+          "ebook",
+          "ebook-formats",
+          "ebook-manager",
+          "ebook-reader",
+          "ebooks",
+          "epub",
+          "epub-generation",
+          "kindle",
+          "python"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/kicad",
+      "platform": "windows",
+      "icon": "kicad",
+      "name": "KiCad",
+      "category": "Graphics",
+      "description": "Draw electronic schematics and lay out printed circuit boards.",
+      "website": "https://www.kicad.org/download/windows/",
+      "source": "https://gitlab.com/kicad/code/kicad",
+      "download": "https://kicad-downloads.s3.cern.ch/windows/stable/kicad-10.0.9-x86_64.exe",
+      "label": "EXE · x64",
+      "version": "10.0.9",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/kicad.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1527,
+        "sha256": "288044ee6e5ab59845109c4f633b804543aa81afe7e5083aaadf4112dfaede6a"
+      },
+      "preview": "https://www.kicad.org/img/frontpage/kicad_pcbnew_thumb.png",
+      "profileUrl": "windows/kicad.html",
+      "repository": {
+        "host": "gitlab",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "10.0.9",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/insomnia",
+      "platform": "windows",
+      "icon": "insomnia",
+      "name": "Insomnia",
+      "category": "Development",
+      "description": "Build and test API requests in reusable collections.",
+      "website": "https://insomnia.rest/download",
+      "source": "https://github.com/Kong/insomnia",
+      "download": "https://insomnia.rest/download",
+      "label": "Get app",
+      "version": null,
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/insomnia.png",
+      "logo": {
+        "width": 48,
+        "height": 48,
+        "bytes": 2202,
+        "sha256": "0d2c4ba326f7402406446da659a4db20e462d359ae615745d67db99f860756bb"
+      },
+      "preview": "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png",
+      "profileUrl": "windows/insomnia.html",
+      "repository": {
+        "host": "github",
+        "stars": 40227,
+        "forks": 2397,
+        "language": "TypeScript",
+        "created": "2016-04-23T03:54:26Z",
+        "pushed": "2026-12-16T08:46:59Z",
+        "topics": [
+          "api",
+          "api-client",
+          "api-design",
+          "curl",
+          "electron-app",
+          "graphql",
+          "grpc",
+          "http-client",
+          "rest-api",
+          "websockets"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/kodi",
+      "platform": "windows",
+      "icon": "kodi",
+      "name": "Kodi",
+      "category": "Media",
+      "description": "Browse a library of movies, TV shows and music from your couch.",
+      "website": "https://kodi.tv/download/windows/",
+      "source": "https://github.com/xbmc/xbmc",
+      "download": "https://kodi.tv/download/windows/",
+      "label": "Get app",
+      "version": null,
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/kodi.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1111,
+        "sha256": "1ac3dad3be7ae04ead87cb00a51fd95f4654d38a6d812eb3b6182a66ee5e55be"
+      },
+      "preview": null,
+      "profileUrl": "windows/kodi.html",
+      "repository": {
+        "host": "github",
+        "stars": 21629,
+        "forks": 6746,
+        "language": "C++",
+        "created": "2011-01-03T21:18:51Z",
+        "pushed": "2026-12-16T07:11:06Z",
+        "topics": [
+          "android",
+          "c-plus-plus",
+          "entertainment-hub",
+          "hacktoberfest",
+          "home-theater",
+          "ios",
+          "kodi",
+          "linux",
+          "macos",
+          "media-center",
+          "media-player",
+          "multimedia",
+          "python",
+          "windows-desktop",
+          "windows-uwp",
+          "xbmc",
+          "xml"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 403,
+          "source": 200,
+          "download": 403
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": [
+          "Publisher blocked automated checks (403)"
+        ]
+      }
+    },
+    {
+      "id": "windows/gpodder",
+      "platform": "windows",
+      "icon": "gpodder",
+      "name": "gPodder",
+      "category": "Media",
+      "description": "Subscribe to podcasts and download episodes for offline listening.",
+      "website": "https://gpodder.github.io/",
+      "source": "https://github.com/gpodder/gpodder",
+      "download": "https://github.com/gpodder/gpodder/releases/download/3.11.5/windows-gpodder-3.11.5-installer.exe",
+      "label": "EXE",
+      "version": "3.11.5",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/gpodder.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 3562,
+        "sha256": "9675243029be2fbb2df34e21054c24b19934e2b11c4573f3a210a14b62a18f8a"
+      },
+      "preview": "https://gpodder.github.io/assets/screenshot-2022-03-24-crop.png",
+      "profileUrl": "windows/gpodder.html",
+      "repository": {
+        "host": "github",
+        "stars": 1459,
+        "forks": 225,
+        "language": "Python",
+        "created": "2011-04-28T20:53:14Z",
+        "pushed": "2026-12-15T08:08:41Z",
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "3.11.5",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/wireshark",
+      "platform": "windows",
+      "icon": "wireshark",
+      "name": "Wireshark",
+      "category": "Internet",
+      "description": "Inspect network traffic to troubleshoot connection problems.",
+      "website": "https://www.wireshark.org/download.html",
+      "source": "https://gitlab.com/wireshark/wireshark",
+      "download": "https://2.na.dl.wireshark.org/win64/Wireshark-5.0.0-x64.exe",
+      "label": "EXE · x64",
+      "version": "5.0.0",
+      "license": "GPL-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/wireshark.png",
+      "logo": {
+        "width": 32,
+        "height": 32,
+        "bytes": 1882,
+        "sha256": "ded474bee4632ad63626e3c6eb08d8b0a993bb98fb0a1439dd592c2583acd0cc"
+      },
+      "preview": "https://www.wireshark.org/docs/wsug_html_chunked/images/ws-main.png",
+      "profileUrl": "windows/wireshark.html",
+      "repository": {
+        "host": "gitlab",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "5.0.0",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/alacritty",
+      "platform": "windows",
+      "icon": "alacritty",
+      "name": "Alacritty",
+      "category": "Development",
+      "description": "Run a command shell in a GPU-accelerated terminal.",
+      "website": "https://alacritty.org/",
+      "source": "https://github.com/alacritty/alacritty",
+      "download": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi",
+      "label": "MSI · x64",
+      "version": "0.17.0",
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/alacritty.png",
+      "logo": {
+        "width": 64,
+        "height": 64,
+        "bytes": 3612,
+        "sha256": "60527e638bb4365c2e022ddc4d1296cc870e9ec2c85694dc4bb780cda449e999"
+      },
+      "preview": "https://alacritty.org/alacritty_example.png",
+      "profileUrl": "windows/alacritty.html",
+      "repository": {
+        "host": "github",
+        "stars": 66486,
+        "forks": 3737,
+        "language": "Rust",
+        "created": "2016-02-18T05:02:30Z",
+        "pushed": "2026-12-10T19:02:47Z",
+        "topics": [
+          "bsd",
+          "gpu",
+          "linux",
+          "macos",
+          "opengl",
+          "rust",
+          "terminal",
+          "terminal-emulators",
+          "vte",
+          "windows"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "0.17.0",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/powershell",
+      "platform": "windows",
+      "icon": "powershell",
+      "name": "PowerShell",
+      "category": "Development",
+      "description": "Automate repetitive Windows tasks with scripts and commands.",
+      "website": "https://learn.microsoft.com/powershell/",
+      "source": "https://github.com/PowerShell/PowerShell",
+      "download": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1.msixbundle",
+      "label": "MSIX bundle",
+      "version": "7.7.1",
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/powershell.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 9494,
+        "sha256": "1734e52435cf6cdddef2b340039986a8487fdd1ceaed44d1b93b39293e4a9dd4"
+      },
+      "preview": "https://learn.microsoft.com/en-us/powershell/docs-conceptual/learn/ps101/media/figure1-3.jpg?view=powershell-7.6",
+      "profileUrl": "windows/powershell.html",
+      "repository": {
+        "host": "github",
+        "stars": 56547,
+        "forks": 8600,
+        "language": "C#",
+        "created": "2016-01-13T23:41:35Z",
+        "pushed": "2026-12-16T07:32:08Z",
+        "topics": [
+          "command-line",
+          "hacktoberfest",
+          "linux",
+          "macos",
+          "netcore",
+          "powershell",
+          "shell",
+          "windows"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "7.7.1",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "windows/openshot",
+      "platform": "windows",
+      "icon": "openshot",
+      "name": "OpenShot",
+      "category": "Media",
+      "description": "Arrange video clips, titles and transitions on a timeline.",
+      "website": "https://www.openshot.org/download/",
+      "source": "https://github.com/OpenShot/openshot-qt",
+      "download": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe",
+      "label": "EXE · x64",
+      "version": "4.3.0",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/openshot.png",
+      "logo": {
+        "width": 64,
+        "height": 56,
+        "bytes": 6205,
+        "sha256": "773cd57097b1b7ceebd6338e5b4be26b64f52c6e714fc19ebd06a4a4d004d836"
+      },
+      "preview": "https://cdn.openshot.org/images/gallery/color-view-with-lut-720.webp",
+      "profileUrl": "windows/openshot.html",
+      "repository": {
+        "host": "github",
+        "stars": 6946,
+        "forks": 877,
+        "language": "Python",
+        "created": "2015-06-01T08:39:27Z",
+        "pushed": "2026-12-12T18:51:17Z",
+        "topics": [
+          "c-plus-plus",
+          "ffmpeg",
+          "gplv3",
+          "openshot",
+          "python",
+          "qt5",
+          "video",
+          "video-editing",
+          "video-production"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "4.3.0",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    }
+  ]
+}

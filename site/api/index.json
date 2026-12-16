@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "project": "OpenShelf",
+  "url": "https://saivarshithm.dev/openshelf/",
+  "checkedAt": "2026-12-16",
+  "endpoints": {
+    "catalog": "api/v1/catalog.json",
+    "categories": "api/v1/categories.json",
+    "updates": "api/v1/updates.json",
+    "logos": "api/v1/logos.json",
+    "platforms": {
+      "windows": "api/v1/windows.json",
+      "macos": "api/v1/macos.json",
+      "ios": "api/v1/ios.json",
+      "android": "api/v1/android.json"
+    }
+  }
+}

@@ -2,8 +2,11 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync, existsSync} from 'node:fs'
 import {resolve,dirname} from 'node:path'
-import {catalogs,validate,isFile,warnings,blockedDownload} from '../src/catalog.mjs'
+import {catalogs,validate,warnings,blockedDownload,appTags} from '../src/catalog.mjs'
 import {refresh} from '../src/refresh.mjs'
+import {inspectPngBuffer, extractPngLinks, verifyAllLogos, fetchLogo} from '../src/logos.mjs'
+import {parseIssueBody} from '../src/parse-issue.mjs'
+import {inferLabel, pickReleaseAsset, enrichFromSource} from '../src/add-app.mjs'
 
 const root = process.env.CHECK_PUBLISH ? '_site/' : 'site/'
 const read = file => readFileSync(root+file,'utf8')
@@ -40,6 +43,30 @@ test('an API outage keeps previous stars and a missing file loses its button',as
   assert.ok(!blockedDownload({...app,download:'https://example.org/new'},info))
   await assert.rejects(refresh({windows:[app]},previous,async()=>{throw Error('offline')}),/Network unavailable/)
 })
+test('refresh supports GitLab metadata and falls back to Range GET when HEAD returns 403',async()=>{
+  const glApp = catalogs.windows.find(a=>a.icon==='inkscape')
+  const request = async (url, opts={}) => {
+    if (url.includes('gitlab.com/api/v4/projects/')) {
+      return new Response(JSON.stringify({
+        star_count: 1234,
+        forks_count: 456,
+        archived: false,
+        created_at: '2015-01-01T00:00:00Z',
+        last_activity_at: '2026-12-01T00:00:00Z',
+        topics: ['svg','vector'],
+        license: {key: 'gpl-2.0'}
+      }), {status: 200, headers: {'content-type': 'application/json'}})
+    }
+    if (opts.method === 'HEAD' && url === glApp.website) return new Response(null, {status: 403})
+    return new Response(null, {status: 200})
+  }
+  const snapshot = await refresh({windows:[glApp]}, {checkedAt:'2026-10-01',apps:{}}, request)
+  const info = snapshot.apps['windows/inkscape']
+  assert.equal(info.stars, 1234)
+  assert.equal(info.forks, 456)
+  assert.equal(info.license, 'GPL-2.0')
+  assert.equal(info.http.website, 200)
+})
 test('reject a direct mobile file labeled as a store listing',()=>{
   assert.throws(()=>validate([{...catalogs.android[0],label:'Google Play'}],'android'),/Store label/)
 })
@@ -53,23 +80,106 @@ test('distinguish missing, blocked, and unchecked links',()=>{
   assert.match(warnings(app,info).join(' '),/blocked.*missing/)
   assert.match(warnings({...app,website:'https://example.org/'},info)[0],/Not checked/)
 })
+test('every catalog entry has a verified license or snapshot license and valid version',()=>{
+  const snapshot = JSON.parse(readFileSync('data/snapshot.json','utf8'))
+  for (const [os, apps] of Object.entries(catalogs)) {
+    for (const a of apps) {
+      const snap = snapshot.apps[os+'/'+a.icon]
+      assert.ok(a.license || snap?.license, 'Missing license for '+os+'/'+a.icon)
+      if (a.version && a.download.includes('/releases/download/')) {
+        assert.ok(a.download.includes(a.version), 'Version mismatch in download URL for '+os+'/'+a.icon)
+      }
+      const tags = appTags(a).map(t=>t.label)
+      assert.ok(tags.includes('Open Source'))
+    }
+  }
+})
 for(const [os,apps] of Object.entries(catalogs)){
-  test(os+' listings match catalog and tag only direct mobile files',()=>{
+  test(os+' listings match catalog and use unified Open Source / Free / Paid tags',()=>{
     const page = read(os+'/index.html')
+    const guide = readFileSync(os+'/README.md','utf8')
     assert.equal(page.match(/<article /g)?.length, apps.length)
-    assert.equal(page.match(/class="tag"/g)?.length || 0,['ios','android'].includes(os)?apps.filter(isFile).length:0)
+    assert.ok(!page.includes('Outside store'))
+    assert.ok(!guide.includes('Outside store'))
+    assert.ok(guide.includes('badges/free.svg'))
+    assert.ok(guide.includes('badges/oss.svg'))
     for(const a of apps) {
       assert.ok(page.includes('data-name="'+a.name+'"'))
       assert.equal(readFileSync(root+'icons/'+a.icon+'.png').toString('hex',0,8),'89504e470d0a1a0a')
+  const profileHtml = read(os+'/'+a.icon+'.html')
+      assert.ok(!profileHtml.includes('Outside store'))
+      assert.ok(profileHtml.includes('>Open Source<'))
+      assert.ok(!profileHtml.includes('>See source<'))
     }
   })
 }
-for(const path of ['index.html','contributors.html','terms.html','copyright.html','privacy.html',...Object.keys(catalogs).map(os=>os+'/index.html'),...Object.entries(catalogs).flatMap(([os,apps])=>apps.map(a=>os+'/'+a.icon+'.html'))]){
-  test(path+' has unique IDs and working internal links',()=>{
+test('static JSON API files exist and reflect catalog, updates and logos',()=>{
+  const apiIndex = JSON.parse(read('api/index.json'))
+  const catalogApi = JSON.parse(read('api/v1/catalog.json'))
+  const updatesApi = JSON.parse(read('api/v1/updates.json'))
+  const logosApi = JSON.parse(read('api/v1/logos.json'))
+  const categoriesApi = JSON.parse(read('api/v1/categories.json'))
+  assert.equal(apiIndex.schemaVersion, 1)
+  assert.equal(catalogApi.totalApps, Object.values(catalogs).reduce((n, list)=>n+list.length, 0))
+  assert.ok(Array.isArray(updatesApi.outdated) && Array.isArray(updatesApi.broken))
+  assert.equal(logosApi.missing.length, 0)
+  assert.equal(logosApi.invalid.length, 0)
+  assert.ok(categoriesApi.categories.length > 0)
+  for (const os of Object.keys(catalogs)) {
+    const plat = JSON.parse(read(`api/v1/${os}.json`))
+    assert.equal(plat.count, catalogs[os].length)
+    assert.equal(plat.apps.length, catalogs[os].length)
+  }
+})
+test('logo verifier and PNG link extractor validate headers and extract highest size',async()=>{
+  const report = verifyAllLogos(catalogs, root+'icons')
+  assert.equal(report.missing.length, 0)
+  assert.equal(report.invalid.length, 0)
+  assert.equal(inspectPngBuffer(Buffer.from('not-a-png')), null)
+  const links = extractPngLinks('<link rel="icon" sizes="32x32" href="/a.png"><link rel="apple-touch-icon" sizes="180x180" href="/b.png">', 'https://example.org/')
+  assert.deepEqual(links, ['https://example.org/b.png', 'https://example.org/a.png'])
+  const validPng = readFileSync(root+'icons/obs.png')
+  const fetched = await fetchLogo({website:'https://obsproject.com/', source:'https://github.com/obsproject/obs-studio'}, null, async url => {
+    if (url === 'https://obsproject.com/') return new Response('<link rel="icon" sizes="128x128" href="/logo.png">', {status:200, headers:{'content-type':'text/html'}})
+    return new Response(validPng, {status:200, headers:{'content-type':'image/png'}})
+  })
+  assert.ok(fetched && fetched.width > 0 && fetched.sha256.length === 64)
+})
+test('issue parser and add-app helpers infer labels, pick release assets, and enrich metadata',async()=>{
+  const parsed = parseIssueBody(`
+**App and platform**
+IINA for macOS
+**Official website**
+https://iina.io/
+**Source code and license**
+https://github.com/iina/iina (GPL-3.0)
+**Official installer, store listing or download page**
+https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg
+**What does it help you do?**
+Play videos cleanly on macOS.
+  `)
+  assert.equal(parsed.platform, 'macos')
+  assert.equal(parsed.name, 'IINA')
+  assert.equal(parsed.license, 'GPL-3.0')
+  assert.equal(inferLabel('https://example.org/app-x64.msi'), 'MSI · x64')
+  assert.equal(inferLabel('https://apps.apple.com/app/id123'), 'App Store')
+  const picked = pickReleaseAsset([{name:'app-linux.tar.gz'},{name:'app-win-x64.exe'},{name:'app-arm64.exe'}], 'windows')
+  assert.equal(picked?.name, 'app-win-x64.exe')
+  const enriched = await enrichFromSource({platform:'macos', source:'https://github.com/example/macapp'}, async url => {
+    if (url.endsWith('/releases/latest')) return new Response(JSON.stringify({tag_name:'v2.1.0', assets:[{name:'MacApp.dmg', browser_download_url:'https://github.com/example/macapp/releases/download/v2.1.0/MacApp.dmg'}]}), {status:200})
+    return new Response(JSON.stringify({name:'MacApp', description:'Tidy tool', homepage:'https://macapp.example', license:{spdx_id:'MIT'}}), {status:200})
+  })
+  assert.equal(enriched.label, 'DMG')
+  assert.equal(enriched.version, '2.1.0')
+  assert.equal(enriched.license, 'MIT')
+})
+for(const path of ['index.html','404.html','contributors.html','terms.html','copyright.html','privacy.html',...Object.keys(catalogs).map(os=>os+'/index.html'),...Object.entries(catalogs).flatMap(([os,apps])=>apps.map(a=>os+'/'+a.icon+'.html'))]){
+  test(path+' has unique IDs, CSP-safe markup, and working internal links',()=>{
     const page = read(path)
     const ids = [...page.matchAll(/ id="([^"]+)"/g)].map(m=>m[1])
     assert.equal(ids.length,new Set(ids).size)
     assert.ok(!page.includes('{{'))
+    assert.ok(!/ style="/i.test(page), 'Inline style attribute violates CSP')
     for(const [,url] of page.matchAll(/(?:src|href)="([^"]+)"/g)) {
       if (url.startsWith('https://')) continue
       const [file,fragment]=url.split('#')

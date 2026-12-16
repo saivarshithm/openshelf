@@ -4,7 +4,7 @@ Effective 16 December 2026. This notice covers the OpenShelf directory. The apps
 
 ## Browsing and search
 
-OpenShelf sets no analytics or advertising cookies, loads no tracking scripts and stores no search history. Search, sorting, category filters and the suggested device on the homepage run in your browser. The app icons and initial star counts are served with the page. A theme choice is saved in session storage for the current tab. Your browser may cache files or remember form inputs.
+OpenShelf sets no analytics or advertising cookies, loads no tracking scripts and stores no search history. Search, sorting, category filters and the suggested device on the homepage run in your browser. The app icons and initial star counts are served with the page. A theme choice is saved in local browser storage so your preference persists cleanly. Your browser may cache files or remember form inputs.
 
 App profiles with previews load images from third-party project, documentation or store hosts. The host receives your IP address and request details. The site requests images without a referring URL. The directory grid uses local app icons.
 

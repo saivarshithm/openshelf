@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16",
+  "categories": [
+    {
+      "category": "Development",
+      "count": 8,
+      "platforms": {
+        "windows": 7,
+        "macos": 1
+      }
+    },
+    {
+      "category": "Files",
+      "count": 3,
+      "platforms": {
+        "windows": 2,
+        "ios": 1
+      }
+    },
+    {
+      "category": "Fitness",
+      "count": 2,
+      "platforms": {
+        "ios": 1,
+        "android": 1
+      }
+    },
+    {
+      "category": "Graphics",
+      "count": 8,
+      "platforms": {
+        "windows": 7,
+        "android": 1
+      }
+    },
+    {
+      "category": "Internet",
+      "count": 8,
+      "platforms": {
+        "windows": 8
+      }
+    },
+    {
+      "category": "Media",
+      "count": 13,
+      "platforms": {
+        "windows": 9,
+        "macos": 1,
+        "android": 3
+      }
+    },
+    {
+      "category": "News",
+      "count": 1,
+      "platforms": {
+        "ios": 1
+      }
+    },
+    {
+      "category": "Productivity",
+      "count": 6,
+      "platforms": {
+        "windows": 5,
+        "macos": 1
+      }
+    },
+    {
+      "category": "Reference",
+      "count": 1,
+      "platforms": {
+        "ios": 1
+      }
+    },
+    {
+      "category": "Security",
+      "count": 2,
+      "platforms": {
+        "windows": 1,
+        "android": 1
+      }
+    },
+    {
+      "category": "Social",
+      "count": 1,
+      "platforms": {
+        "ios": 1
+      }
+    },
+    {
+      "category": "Travel",
+      "count": 1,
+      "platforms": {
+        "ios": 1
+      }
+    },
+    {
+      "category": "Utilities",
+      "count": 8,
+      "platforms": {
+        "windows": 5,
+        "macos": 2,
+        "android": 1
+      }
+    }
+  ]
+}

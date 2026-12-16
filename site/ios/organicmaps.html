@@ -8,11 +8,10 @@
 <title>Organic Maps for iOS · OpenShelf</title>
 <link rel="stylesheet" href="../assets/style.css">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
-<link rel="stylesheet" href="../assets/shelf.css">
 <script defer src="../assets/site.js"></script>
 </head>
 <body data-platform="ios">
-<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
 <defs>
 <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
 <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
@@ -27,24 +26,27 @@
 <symbol id="ios" viewBox="0 0 24 24"><rect x="6" y="1.5" width="12" height="21" rx="3"/><path d="M10 4h4m-3 16h2"/></symbol>
 <symbol id="android" viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0ZM7 8 4 3m13 5 3-5M7 13v.5m10-.5v.5"/></symbol>
 <symbol id="refreshIcon" viewBox="0 0 24 24"><path d="M21 4v6h-6M3 20v-6h6M21 10A9 9 0 0 0 4 8m-1 6a9 9 0 0 0 17 2"/></symbol>
+<symbol id="tag-free" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+<symbol id="tag-paid" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
 </defs></svg>
 <header><nav>
 <a class="brand" href="../index.html">OpenShelf</a>
 <div class="platforms"><a href="../windows/index.html" ><svg aria-hidden="true"><use href="#windows"/></svg>Windows</a><a href="../macos/index.html" ><svg aria-hidden="true"><use href="#macos"/></svg>macOS</a><a href="../ios/index.html" aria-current="page"><svg aria-hidden="true"><use href="#ios"/></svg>iOS</a><a href="../android/index.html" ><svg aria-hidden="true"><use href="#android"/></svg>Android</a></div>
 <a class="peopleLink"  href="../contributors.html">Contributors</a>
-<button id="about">About</button>
+<button id="about" class="aboutTrigger">About</button>
 <button id="theme" aria-label="Toggle dark theme" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg></button>
 <button class="primary suggest"><svg><use href="#plus"/></svg>Suggest an app</button>
 </nav></header>
 <main><div class="profile">
-    <div class="strip"><a href="index.html">← All iOS apps</a><button id="share">Copy link</button></div>
-    <section class="overview"><img src="../icons/organicmaps.png" alt=""><div><div class="category">iOS / Travel <a class="tag" href="https://github.com/organicmaps/organicmaps">Open source</a>  </div>
+    <div class="strip"><a href="index.html">← All iOS apps</a><button type="button" id="share">Copy link</button></div>
+    <section class="overview"><span class="logoFrame profileLogo"><img src="../icons/organicmaps.png" alt=""></span><div><div class="category">iOS / Travel</div>
+      <div class="tagRow"><a class="tag" href="https://github.com/organicmaps/organicmaps"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</a><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
       <h1>Organic Maps</h1><p>Download maps before a trip and get walking, cycling or driving directions offline.</p>
       <div class="buttons"><a class="primary" href="https://apps.apple.com/app/id1567437057"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
       <a class="outline" href="https://github.com/organicmaps/organicmaps"><svg aria-hidden="true"><use href="#code"/></svg>Source</a><a class="outline" href="https://organicmaps.app/">Website <svg aria-hidden="true"><use href="#external"/></svg></a></div>
       </div></section>
     <div class="infoGrid"><div class="mainInfo">
-      <dl class="stats"><div><dt>Stars</dt><dd>16,344</dd></div><div><dt>Forks</dt><dd>1,792</dd></div><div><dt>Last push</dt><dd>2026-12-16</dd></div><div><dt>Language</dt><dd>C++</dd></div></dl>
+      <dl class="stats"><div><dt>Stars</dt><dd>16,344</dd></div><div><dt>Forks</dt><dd>1,792</dd></div><div><dt>License</dt><dd>Apache-2.0</dd></div><div><dt>Last push</dt><dd>2026-12-16</dd></div><div><dt>Language</dt><dd>C++</dd></div></dl>
       <h2>Preview</h2><figure class="preview"><a href="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg" target="_blank" rel="noopener noreferrer"><img decoding="async" referrerpolicy="no-referrer" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg" alt="Organic Maps project preview"></a>
       <figcaption>Project image from is1-ssl.mzstatic.com. Interface may vary by version and platform.</figcaption></figure>
       <h2>Installation</h2><p>App Store for iOS. Check availability and system requirements in the store.</p>
@@ -54,13 +56,14 @@
     <aside><h2>Information</h2>
       <dl><div><dt>Platform</dt><dd>iOS</dd></div><div><dt>Category</dt><dd>Travel</dd></div><div><dt>Download</dt><dd>App Store</dd></div><div><dt>Created</dt><dd>2020-12-27</dd></div><div><dt>Data as of</dt><dd>2026-12-16</dd></div>
       <div><dt>Repository</dt><dd><a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a></dd></div>
-      <div><dt>License</dt><dd><a href="https://github.com/organicmaps/organicmaps">See source</a></dd></div></dl>
+      </dl>
+
       <h2>Topics</h2><p class="topics">android, app, cpp, cyclists, hacktoberfest, hikers</p>
       <a class="correction" hidden>Report outdated information</a>
     </aside></div>
-    <div class="strip">More for iOS</div><div class="related"><a href="opengym.html"><img width="36" height="36" alt="" src="../icons/opengym.png">openGym <svg aria-hidden="true"><use href="#external"/></svg></a><a href="netnewswire.html"><img width="36" height="36" alt="" src="../icons/netnewswire.png">NetNewsWire <svg aria-hidden="true"><use href="#external"/></svg></a><a href="wikipedia.html"><img width="36" height="36" alt="" src="../icons/wikipedia.png">Wikipedia <svg aria-hidden="true"><use href="#external"/></svg></a></div>
+    <div class="strip">More for iOS</div><div class="related"><a href="opengym.html"><span class="logoFrame relatedLogo"><img width="36" height="36" alt="" src="../icons/opengym.png"></span><span>openGym</span> <svg aria-hidden="true"><use href="#external"/></svg></a><a href="netnewswire.html"><span class="logoFrame relatedLogo"><img width="36" height="36" alt="" src="../icons/netnewswire.png"></span><span>NetNewsWire</span> <svg aria-hidden="true"><use href="#external"/></svg></a><a href="wikipedia.html"><span class="logoFrame relatedLogo"><img width="36" height="36" alt="" src="../icons/wikipedia.png"></span><span>Wikipedia</span> <svg aria-hidden="true"><use href="#external"/></svg></a></div>
   </div></main>
-<footer><strong>OpenShelf</strong><a href="../contributors.html">Contributors</a><a href="../terms.html">Terms &amp; policies</a><a href="../privacy.html">Privacy</a><a href="../copyright.html">Copyright</a><a class="repo" hidden>GitHub</a><a class="report" hidden>Report a problem</a></footer>
+<footer><strong>OpenShelf</strong><a href="../contributors.html">Contributors</a><button type="button" class="footerLink aboutTrigger">About</button><a href="../terms.html">Terms &amp; policies</a><a href="../privacy.html">Privacy</a><a href="../copyright.html">Copyright</a><a class="repo" hidden>GitHub</a><a class="report" hidden>Report a problem</a></footer>
 <dialog id="info" aria-labelledby="title"><button class="close" aria-label="Close">×</button>
 <h2 id="title">About the directory</h2>
 <p>OpenShelf is an independent guide to free, open-source apps. Select an app name for its profile, publisher website and download options.</p>

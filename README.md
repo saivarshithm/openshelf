@@ -1,6 +1,6 @@
 # OpenShelf
 
-[Browse OpenShelf](https://saivarshithm.github.io/openshelf/) · [Suggest an app](https://github.com/saivarshithm/openshelf/issues/new?template=suggest.md)
+[Browse OpenShelf](https://saivarshithm.dev/openshelf/) · [Suggest an app](https://github.com/saivarshithm/openshelf/issues/new?template=suggest.md)
 
 Find free, open-source software for your device. Each platform has a separate illustrated directory, catalog and app guide. Start with the platform you use.
 
@@ -13,25 +13,36 @@ Find free, open-source software for your device. Each platform has a separate il
 
 Every platform guide includes logos, descriptions, publisher websites, installation options and source links. On the website you can search within one platform, filter by category, sort by GitHub stars and check download types.
 
-**Outside store** identifies a mobile package linked directly from its publisher. It does not mean the store rejected the app. Review the [download policies](docs/TERMS.md) before installing.
+Applications are labeled consistently with **Open Source**, **Free** and **Paid** tags across the website and Markdown tables. Direct publisher packages (such as `.apk`, `.exe`, `.msi`, `.dmg` and `.ipa` installers) are listed alongside store listings; review the [download policies](docs/TERMS.md) before installing.
 
 ## Windows favorites
 
 These six apps are marked as personal favorites in [Awesome Windows](https://github.com/0PandaDEV/awesome-windows). Open a profile for installation options, source links and app details.
 
-![Favorite](docs/badges/star.svg) Favorite · ![Open source](docs/badges/oss.svg) Open source · ![Paid](docs/badges/paid.svg) Paid option, when applicable
+![Favorite](docs/badges/star.svg) Favorite · ![Open source](docs/badges/oss.svg) Open Source · ![Free](docs/badges/free.svg) Free · ![Paid](docs/badges/paid.svg) Paid option, when applicable
 
 | <img src="site/icons/obs.png" width="42" alt=""> | <img src="site/icons/sharex.png" width="42" alt=""> | <img src="site/icons/zed.png" width="42" alt=""> | <img src="site/icons/libreoffice.png" width="42" alt=""> | <img src="site/icons/mpv.png" width="42" alt=""> | <img src="site/icons/vscodium.png" width="42" alt=""> |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [OBS Studio](https://saivarshithm.github.io/openshelf/windows/obs.html) | [ShareX](https://saivarshithm.github.io/openshelf/windows/sharex.html) | [Zed](https://saivarshithm.github.io/openshelf/windows/zed.html) | [LibreOffice](https://saivarshithm.github.io/openshelf/windows/libreoffice.html) | [mpv](https://saivarshithm.github.io/openshelf/windows/mpv.html) | [VSCodium](https://saivarshithm.github.io/openshelf/windows/vscodium.html) |
+| [OBS Studio](https://saivarshithm.dev/openshelf/windows/obs.html) | [ShareX](https://saivarshithm.dev/openshelf/windows/sharex.html) | [Zed](https://saivarshithm.dev/openshelf/windows/zed.html) | [LibreOffice](https://saivarshithm.dev/openshelf/windows/libreoffice.html) | [mpv](https://saivarshithm.dev/openshelf/windows/mpv.html) | [VSCodium](https://saivarshithm.dev/openshelf/windows/vscodium.html) |
 
 ## Repository map
 
 - Each platform folder holds its catalog and generated app guide.
-- `src/` holds page templates, the builder and scheduled refresh code.
-- `site/` holds the browsable pages, icons and shared assets.
-- `data/` holds the offline snapshots. `tests/` covers both builds.
+- `src/` holds page templates, the static builder, JSON API exporter (`api.mjs`), logo verifier/fetcher (`logos.mjs`), reviewed app scaffolder (`add-app.mjs`, `parse-issue.mjs`), and scheduled refresh code.
+- `site/` holds the browsable pages, icons, shared assets, and static JSON API (`site/api/v1/`).
+- `data/` holds the offline snapshots. `tests/` covers both builds and automation tools.
 - `docs/` holds policies, badges and maintenance notes.
+
+## JSON API
+
+OpenShelf publishes read-only JSON feeds alongside the website for updates, logos and catalog integrations:
+
+- `api/index.json` — API discovery index
+- `api/v1/catalog.json` — full directory catalog with repository stats, licenses, tags and release info
+- `api/v1/windows.json`, `api/v1/macos.json`, `api/v1/ios.json`, `api/v1/android.json` — per-platform catalogs
+- `api/v1/categories.json` — categories and app counts
+- `api/v1/updates.json` — outdated release alerts, archived repos and link-check status
+- `api/v1/logos.json` — verified PNG logo manifest (dimensions and SHA-256 checksums)
 
 ## Preview
 

@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16",
+  "totalLogos": 61,
+  "missing": [],
+  "invalid": [],
+  "lowResCount": 11,
+  "orphans": [],
+  "logos": [
+    {
+      "icon": "7zip",
+      "path": "icons/7zip.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 16,
+      "height": 16,
+      "bytes": 157,
+      "sha256": "83337e7224788c201b6813e4bc64bd6686b170521afd20fa81213e13d6bf9a6b",
+      "lowRes": true
+    },
+    {
+      "icon": "aegis",
+      "path": "icons/aegis.png",
+      "platforms": [
+        "android"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1913,
+      "sha256": "b165f8693a0fa238a7f811d4ffe2041ef397fc27c5ace14d424d03b18bc6563e",
+      "lowRes": false
+    },
+    {
+      "icon": "alacritty",
+      "path": "icons/alacritty.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 64,
+      "height": 64,
+      "bytes": 3612,
+      "sha256": "60527e638bb4365c2e022ddc4d1296cc870e9ec2c85694dc4bb780cda449e999",
+      "lowRes": false
+    },
+    {
+      "icon": "antennapod",
+      "path": "icons/antennapod.png",
+      "platforms": [
+        "android"
+      ],
+      "width": 48,
+      "height": 48,
+      "bytes": 4257,
+      "sha256": "b7b86f10b0d182e293b85973d291263dc1bd68127d2ae912fd67351d8c7dcc19",
+      "lowRes": false
+    },
+    {
+      "icon": "audacity",
+      "path": "icons/audacity.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1908,
+      "sha256": "98204654cea8493ac2fee5f13a9683979a7e6818f47e0d0be3ec5559fa24a176",
+      "lowRes": false
+    },
+    {
+      "icon": "blender",
+      "path": "icons/blender.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1406,
+      "sha256": "39b32f2d40451eb40890d79b505c389e8ba63c17be0205d85983fa2e915c4636",
+      "lowRes": false
+    },
+    {
+      "icon": "brave",
+      "path": "icons/brave.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 2570,
+      "sha256": "0d4b6720230009245e68dcecc85ff1e28bdb03e7211c14c91334bb6da153aab8",
+      "lowRes": false
+    },
+    {
+      "icon": "calibre",
+      "path": "icons/calibre.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 2629,
+      "sha256": "5fc00233213a2a2a4037c3da6fe521c7b360bbd6c9b7e9700f67a9c891ff4f65",
+      "lowRes": false
+    },
+    {
+      "icon": "coteditor",
+      "path": "icons/coteditor.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 32,
+      "height": 32,
+      "bytes": 1879,
+      "sha256": "0fca42d32cb7040a9093f90f7c37e9c721e3a3423d3c40eb378c136115e969f1",
+      "lowRes": true
+    },
+    {
+      "icon": "dbeaver",
+      "path": "icons/dbeaver.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 32,
+      "height": 32,
+      "bytes": 1511,
+      "sha256": "987507199f92314786a2f8965b91a2385e3e2457ceb6b627e101b557531046b5",
+      "lowRes": true
+    },
+    {
+      "icon": "digikam",
+      "path": "icons/digikam.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 32,
+      "height": 32,
+      "bytes": 2645,
+      "sha256": "91e33f96d30b153c18a3a010f92776b03e08652b3943029de83497804eaba0aa",
+      "lowRes": true
+    },
+    {
+      "icon": "element",
+      "path": "icons/element.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1271,
+      "sha256": "b6a400aa43cce467eed5fba70503bcc2a34f87b918dada5e8c86aea0baedcea8",
+      "lowRes": false
+    },
+    {
+      "icon": "fdroid",
+      "path": "icons/fdroid.png",
+      "platforms": [
+        "android"
+      ],
+      "width": 48,
+      "height": 48,
+      "bytes": 2423,
+      "sha256": "63a9b2a7278c7c5929c5977a1e29419eabd89237beb6c00fb9a6b300da2e7473",
+      "lowRes": false
+    },
+    {
+      "icon": "firefox",
+      "path": "icons/firefox.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 4872,
+      "sha256": "745b5c9f538e9fff2bfe259b4d0e89d60c9d19ed9f422b4076b8fd0fa3959df5",
+      "lowRes": false
+    },
+    {
+      "icon": "flameshot",
+      "path": "icons/flameshot.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1702,
+      "sha256": "218c4194e86402aaa356f44a31f3583bf7d34d921a95ad6d8743353ae7958ec8",
+      "lowRes": false
+    },
+    {
+      "icon": "fossify",
+      "path": "icons/fossify.png",
+      "platforms": [
+        "android"
+      ],
+      "width": 48,
+      "height": 48,
+      "bytes": 4068,
+      "sha256": "03c40d054a5283e86ce066f5248e35184e8f681009ca479d20af37354edc75e9",
+      "lowRes": false
+    },
+    {
+      "icon": "freecad",
+      "path": "icons/freecad.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1063,
+      "sha256": "f5f6e150cb117d12b8da4a5a3e24bc8b34b560fb2e26453a5f64827dfaaf614e",
+      "lowRes": false
+    },
+    {
+      "icon": "gimp",
+      "path": "icons/gimp.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 32,
+      "height": 32,
+      "bytes": 1591,
+      "sha256": "a23e34d0078e57f1f397750d85ed064779a9d7c0cae4d133555f724a5ad32125",
+      "lowRes": true
+    },
+    {
+      "icon": "gpodder",
+      "path": "icons/gpodder.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 3562,
+      "sha256": "9675243029be2fbb2df34e21054c24b19934e2b11c4573f3a210a14b62a18f8a",
+      "lowRes": false
+    },
+    {
+      "icon": "handbrake",
+      "path": "icons/handbrake.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 32,
+      "height": 32,
+      "bytes": 3114,
+      "sha256": "9cdeb3f66e0c0511e9886c9bb2745c37b6262df023005d4771f1eeefa4dd46e5",
+      "lowRes": true
+    },
+    {
+      "icon": "iina",
+      "path": "icons/iina.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 12557,
+      "sha256": "bffe0df81a95caaa122202584a4ffaa5d0e4fa716f67d968f13032512b5cac22",
+      "lowRes": false
+    },
+    {
+      "icon": "inkscape",
+      "path": "icons/inkscape.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 4040,
+      "sha256": "36a9584e95d928a292494efb6717c4f1ef1a9e096abbec1f55418ea52112c6a4",
+      "lowRes": false
+    },
+    {
+      "icon": "insomnia",
+      "path": "icons/insomnia.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 48,
+      "height": 48,
+      "bytes": 2202,
+      "sha256": "0d2c4ba326f7402406446da659a4db20e462d359ae615745d67db99f860756bb",
+      "lowRes": false
+    },
+    {
+      "icon": "joplin",
+      "path": "icons/joplin.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 13974,
+      "sha256": "73a99920dfe68e646f9ba4fedfc2ab55cfdbc6943a6ad90aa27748d678684f7a",
+      "lowRes": false
+    },
+    {
+      "icon": "keepassxc",
+      "path": "icons/keepassxc.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 3697,
+      "sha256": "6454781e6cb313ca437ee59ad7435c9f359605094edeeb5f63a32ccffc725a93",
+      "lowRes": false
+    },
+    {
+      "icon": "kicad",
+      "path": "icons/kicad.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1527,
+      "sha256": "288044ee6e5ab59845109c4f633b804543aa81afe7e5083aaadf4112dfaede6a",
+      "lowRes": false
+    },
+    {
+      "icon": "kodi",
+      "path": "icons/kodi.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1111,
+      "sha256": "1ac3dad3be7ae04ead87cb00a51fd95f4654d38a6d812eb3b6182a66ee5e55be",
+      "lowRes": false
+    },
+    {
+      "icon": "krita",
+      "path": "icons/krita.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 114,
+      "height": 117,
+      "bytes": 9180,
+      "sha256": "398847476f62a263ab6bd84632d1ab2afbe8b86a2894f063d355a5a15b559792",
+      "lowRes": false
+    },
+    {
+      "icon": "libreoffice",
+      "path": "icons/libreoffice.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 32,
+      "height": 32,
+      "bytes": 547,
+      "sha256": "6bae3ab1352d722e5833fae1e33bdcc817d3d1d04eab4cf5aac05d5de4829027",
+      "lowRes": true
+    },
+    {
+      "icon": "localsend",
+      "path": "icons/localsend.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 940,
+      "sha256": "189f97f0f346d64aaa4c28ed9dae200170208a2793b87f501cd1f6fc95bbc087",
+      "lowRes": false
+    },
+    {
+      "icon": "losslesscut",
+      "path": "icons/losslesscut.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 180,
+      "height": 180,
+      "bytes": 7294,
+      "sha256": "1e5a72ed00241bbb3be38c687011ace424666f94fc1c8b91cea244d398419409",
+      "lowRes": false
+    },
+    {
+      "icon": "maccy",
+      "path": "icons/maccy.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 39457,
+      "sha256": "4b82c48761c3c5bdc0b0b4df0fad3a95f0fc62a3775d5ec5764c6198f9da0a3c",
+      "lowRes": false
+    },
+    {
+      "icon": "mastodon",
+      "path": "icons/mastodon.png",
+      "platforms": [
+        "ios"
+      ],
+      "width": 32,
+      "height": 32,
+      "bytes": 1591,
+      "sha256": "c8869f56104cefffbc0f0b4184761dbc6fc51c538cef2de0871f1bb8475a31f3",
+      "lowRes": true
+    },
+    {
+      "icon": "mochy",
+      "path": "icons/mochy.png",
+      "platforms": [
+        "android"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1337,
+      "sha256": "eb6f603a4316833ec82fb83712bc9fcb6c108d4aa4daa4da0b916b89faac73f5",
+      "lowRes": false
+    },
+    {
+      "icon": "mpv",
+      "path": "icons/mpv.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 32,
+      "height": 32,
+      "bytes": 1802,
+      "sha256": "a7058267de1657f7654d6e8db8e0f3b673263d7ab1d68dde2ada7c5245852631",
+      "lowRes": true
+    },
+    {
+      "icon": "netnewswire",
+      "path": "icons/netnewswire.png",
+      "platforms": [
+        "ios"
+      ],
+      "width": 1024,
+      "height": 1024,
+      "bytes": 698468,
+      "sha256": "3578bc4fa7bc278d8b840b7fc862352af66ae30005efe0298f165b0f7a72d86c",
+      "lowRes": false
+    },
+    {
+      "icon": "newpipe",
+      "path": "icons/newpipe.png",
+      "platforms": [
+        "android"
+      ],
+      "width": 64,
+      "height": 64,
+      "bytes": 2263,
+      "sha256": "1eeb121ff39aa1f03ea4f40fd677d780152c380120730881ea5ca7f0c95d8994",
+      "lowRes": false
+    },
+    {
+      "icon": "nextcloud",
+      "path": "icons/nextcloud.png",
+      "platforms": [
+        "ios"
+      ],
+      "width": 32,
+      "height": 32,
+      "bytes": 1092,
+      "sha256": "98fb45595eaf2dd02e931f788307103a7bcf1a36ee9e40b4a1353b00b08e27cb",
+      "lowRes": true
+    },
+    {
+      "icon": "notepad",
+      "path": "icons/notepad.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 7954,
+      "sha256": "431a96f9e0a7bffd0a65c52dddd4210bbd70a9dcc2fc9211fbe621600543168f",
+      "lowRes": false
+    },
+    {
+      "icon": "obs",
+      "path": "icons/obs.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 96,
+      "height": 96,
+      "bytes": 14348,
+      "sha256": "4f5ccfda11695bfe3a45556387406427de5914c1c41378443899362195b1c7d1",
+      "lowRes": false
+    },
+    {
+      "icon": "opengym",
+      "path": "icons/opengym.png",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 337,
+      "sha256": "a9f9a4927675688f0fda9d5760d1fba9b8212b43fe83f26c408d844e10986949",
+      "lowRes": false
+    },
+    {
+      "icon": "openshot",
+      "path": "icons/openshot.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 64,
+      "height": 56,
+      "bytes": 6205,
+      "sha256": "773cd57097b1b7ceebd6338e5b4be26b64f52c6e714fc19ebd06a4a4d004d836",
+      "lowRes": false
+    },
+    {
+      "icon": "organicmaps",
+      "path": "icons/organicmaps.png",
+      "platforms": [
+        "ios"
+      ],
+      "width": 48,
+      "height": 48,
+      "bytes": 2714,
+      "sha256": "cbfdd63c2d8b73fbeb94f7e6e1b30b67db7ad5443c62cbdc0f48d435011e9e9a",
+      "lowRes": false
+    },
+    {
+      "icon": "powershell",
+      "path": "icons/powershell.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 9494,
+      "sha256": "1734e52435cf6cdddef2b340039986a8487fdd1ceaed44d1b93b39293e4a9dd4",
+      "lowRes": false
+    },
+    {
+      "icon": "powertoys",
+      "path": "icons/powertoys.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 144,
+      "height": 144,
+      "bytes": 3852,
+      "sha256": "5c59f98a5710a1dc44124af21e06ce4d83ecb07f18b48f300d7622895aaa8a03",
+      "lowRes": false
+    },
+    {
+      "icon": "qbittorrent",
+      "path": "icons/qbittorrent.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 64,
+      "height": 64,
+      "bytes": 5092,
+      "sha256": "f22794e2af98cfc41f4503f61898e5fb32ea0d273b8fe14db0b7c07eda1cafdd",
+      "lowRes": false
+    },
+    {
+      "icon": "rectangle",
+      "path": "icons/rectangle.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 2891,
+      "sha256": "54650726bc73b704f4d49ddffcbaf47adab042e2729f65baa2565f95b91b879d",
+      "lowRes": false
+    },
+    {
+      "icon": "rustdesk",
+      "path": "icons/rustdesk.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 6062,
+      "sha256": "a616453569885ec2f1e67ea39e13633d07e9ddb17f78bf5d779d8238990c4b5e",
+      "lowRes": false
+    },
+    {
+      "icon": "sharex",
+      "path": "icons/sharex.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 48,
+      "height": 48,
+      "bytes": 3185,
+      "sha256": "d3cf84fa09f51767142e2ed9a6335f4a930124009b1d4cae0ce502f3f39d266d",
+      "lowRes": false
+    },
+    {
+      "icon": "signal",
+      "path": "icons/signal.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1579,
+      "sha256": "53ee26f9ae0d2d0ffa8c673f62073473871528f3b677b4c3db677f8099346e11",
+      "lowRes": false
+    },
+    {
+      "icon": "standardnotes",
+      "path": "icons/standardnotes.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 75,
+      "height": 75,
+      "bytes": 1677,
+      "sha256": "cfe53ea100dc1e470772c1b322414dcf522e7ed1a6fdc0b292add4d31387f6e7",
+      "lowRes": false
+    },
+    {
+      "icon": "stats",
+      "path": "icons/stats.png",
+      "platforms": [
+        "macos"
+      ],
+      "width": 256,
+      "height": 256,
+      "bytes": 62073,
+      "sha256": "fd3cbd9e51614473127f6db34f1f18288234e24aa932841ab96738b0a317a0bf",
+      "lowRes": false
+    },
+    {
+      "icon": "sumatra",
+      "path": "icons/sumatra.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 48,
+      "height": 48,
+      "bytes": 3072,
+      "sha256": "a85d38dab2b178fab12d7597ffc85aa5746fc0d3aab8197eb81d0c3683fd566b",
+      "lowRes": false
+    },
+    {
+      "icon": "syncthing",
+      "path": "icons/syncthing.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 4044,
+      "sha256": "28ea0efc15fd2fa4bbc4416df8152d5ecdc7c41e25fe84ef9469ef25c3032954",
+      "lowRes": false
+    },
+    {
+      "icon": "thunderbird",
+      "path": "icons/thunderbird.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 3281,
+      "sha256": "9e10b755be7a7f7da545e4e177fd7c0f10e6185fc25a14509c3ff49c1ee61c45",
+      "lowRes": false
+    },
+    {
+      "icon": "transmission",
+      "path": "icons/transmission.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 3282,
+      "sha256": "2d78b658658b8b28701cacabff9e0fe1972d9491603b66b13ca91b95037ab84f",
+      "lowRes": false
+    },
+    {
+      "icon": "vlc",
+      "path": "icons/vlc.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 3537,
+      "sha256": "24e829d7fd98b0a6f2a44a3e08bcf2c0c3f44b81fa536309025cd660415fbb78",
+      "lowRes": false
+    },
+    {
+      "icon": "vscodium",
+      "path": "icons/vscodium.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 2714,
+      "sha256": "8422767d121a2ec3d002c7eec8918183b78db52dc35c8386968a9d2daf26286d",
+      "lowRes": false
+    },
+    {
+      "icon": "wikipedia",
+      "path": "icons/wikipedia.png",
+      "platforms": [
+        "ios"
+      ],
+      "width": 128,
+      "height": 128,
+      "bytes": 1294,
+      "sha256": "f48ec470e852199e1b30c2ba6a753851ef950d4f0a3c45fdcb2fdc650a05fd22",
+      "lowRes": false
+    },
+    {
+      "icon": "wireshark",
+      "path": "icons/wireshark.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 32,
+      "height": 32,
+      "bytes": 1882,
+      "sha256": "ded474bee4632ad63626e3c6eb08d8b0a993bb98fb0a1439dd592c2583acd0cc",
+      "lowRes": true
+    },
+    {
+      "icon": "zed",
+      "path": "icons/zed.png",
+      "platforms": [
+        "windows"
+      ],
+      "width": 64,
+      "height": 64,
+      "bytes": 2563,
+      "sha256": "383902e9d4b73f63d63fa460f1958b77569d54b3cfec28d6737f100bf95ffbdb",
+      "lowRes": false
+    }
+  ]
+}

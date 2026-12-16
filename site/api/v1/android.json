@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "platform": "android",
+  "label": "Android",
+  "checkedAt": "2026-12-16",
+  "count": 7,
+  "categories": [
+    {
+      "name": "Fitness",
+      "count": 1
+    },
+    {
+      "name": "Graphics",
+      "count": 1
+    },
+    {
+      "name": "Media",
+      "count": 3
+    },
+    {
+      "name": "Security",
+      "count": 1
+    },
+    {
+      "name": "Utilities",
+      "count": 1
+    }
+  ],
+  "apps": [
+    {
+      "id": "android/mochy",
+      "platform": "android",
+      "icon": "mochy",
+      "name": "Mochy Music",
+      "category": "Media",
+      "description": "Play music, customize the player and organize playlists with the universal Android build.",
+      "website": "https://mochy.app/",
+      "source": "https://github.com/realidkroo/Mochy-Music",
+      "download": "https://github.com/realidkroo/Mochy-Music/releases/download/mochy-10.3.1/app-universal-foss-release.apk",
+      "label": "APK",
+      "version": "10.3.1",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/mochy.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1337,
+        "sha256": "eb6f603a4316833ec82fb83712bc9fcb6c108d4aa4daa4da0b916b89faac73f5"
+      },
+      "preview": "https://raw.githubusercontent.com/realidkroo/Mochy-Music/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "profileUrl": "android/mochy.html",
+      "repository": {
+        "host": "github",
+        "stars": 8112,
+        "forks": 286,
+        "language": "Kotlin",
+        "created": "2026-06-15T12:13:15Z",
+        "pushed": "2026-12-16T05:34:28Z",
+        "topics": [
+          "music",
+          "music-player",
+          "player",
+          "player-video",
+          "players"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "10.3.1",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "android/opengym",
+      "platform": "android",
+      "icon": "opengym",
+      "name": "openGym",
+      "category": "Fitness",
+      "description": "Plan workouts and log sets, reps and weights offline, with optional self-hosted sync.",
+      "website": "https://opengym.ch/",
+      "source": "https://github.com/DuarteSantos8/openGym",
+      "download": "https://github.com/DuarteSantos8/openGym/releases/download/v1.4.7/openGym-1.4.7.apk",
+      "label": "APK",
+      "version": "1.4.7",
+      "license": "AGPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/opengym.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 337,
+        "sha256": "a9f9a4927675688f0fda9d5760d1fba9b8212b43fe83f26c408d844e10986949"
+      },
+      "preview": "https://opengym.ch/img/home-v2.png",
+      "profileUrl": "android/opengym.html",
+      "repository": {
+        "host": "github",
+        "stars": 26808,
+        "forks": 3676,
+        "language": "JavaScript",
+        "created": "2026-07-18T20:41:24Z",
+        "pushed": "2026-12-16T04:07:30Z",
+        "topics": [
+          "apple-watch",
+          "bodyweight",
+          "docker",
+          "fitness",
+          "fitness-tracker",
+          "gym",
+          "health",
+          "ios",
+          "mcp",
+          "nodejs",
+          "passkeys",
+          "progressive-web-applications",
+          "pwa",
+          "react",
+          "self-hosted",
+          "self-hosting",
+          "vite",
+          "webauthn",
+          "weightlifting",
+          "workout-tracker"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "1.4.7",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "android/antennapod",
+      "platform": "android",
+      "icon": "antennapod",
+      "name": "AntennaPod",
+      "category": "Media",
+      "description": "Queue podcast episodes, adjust playback speed and schedule offline downloads.",
+      "website": "https://antennapod.org/",
+      "source": "https://github.com/AntennaPod/AntennaPod",
+      "download": "https://play.google.com/store/apps/details?id=de.danoeh.antennapod",
+      "label": "Google Play",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/antennapod.png",
+      "logo": {
+        "width": 48,
+        "height": 48,
+        "bytes": 4257,
+        "sha256": "b7b86f10b0d182e293b85973d291263dc1bd68127d2ae912fd67351d8c7dcc19"
+      },
+      "preview": "https://antennapod.org/assets/images/screenshots/en/00.png",
+      "profileUrl": "android/antennapod.html",
+      "repository": {
+        "host": "github",
+        "stars": 8463,
+        "forks": 2020,
+        "language": "Java",
+        "created": "2012-07-31T10:25:08Z",
+        "pushed": "2026-12-14T15:06:28Z",
+        "topics": [
+          "android",
+          "apps",
+          "podcast-manager",
+          "podcasting20"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "android/aegis",
+      "platform": "android",
+      "icon": "aegis",
+      "name": "Aegis",
+      "category": "Security",
+      "description": "Generate two-factor login codes and export encrypted backups of your accounts.",
+      "website": "https://getaegis.app/",
+      "source": "https://github.com/beemdevelopment/Aegis",
+      "download": "https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis",
+      "label": "Google Play",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/aegis.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1913,
+        "sha256": "b165f8693a0fa238a7f811d4ffe2041ef397fc27c5ace14d424d03b18bc6563e"
+      },
+      "preview": "https://raw.githubusercontent.com/beemdevelopment/Aegis/master/metadata/en-US/images/phoneScreenshots/screenshot1.png",
+      "profileUrl": "android/aegis.html",
+      "repository": {
+        "host": "github",
+        "stars": 13828,
+        "forks": 646,
+        "language": "Java",
+        "created": "2016-08-15T19:10:31Z",
+        "pushed": "2026-11-27T12:25:54Z",
+        "topics": [
+          "2fa",
+          "android",
+          "authenticator",
+          "encryption",
+          "fingerprint",
+          "hotp",
+          "otp",
+          "secure",
+          "totp"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "android/newpipe",
+      "platform": "android",
+      "icon": "newpipe",
+      "name": "NewPipe",
+      "category": "Media",
+      "description": "Play videos in the background and keep channel subscriptions on your device.",
+      "website": "https://newpipe.net/",
+      "source": "https://github.com/TeamNewPipe/NewPipe",
+      "download": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
+      "label": "APK",
+      "version": "0.29.3",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/newpipe.png",
+      "logo": {
+        "width": 64,
+        "height": 64,
+        "bytes": 2263,
+        "sha256": "1eeb121ff39aa1f03ea4f40fd677d780152c380120730881ea5ca7f0c95d8994"
+      },
+      "preview": "https://raw.githubusercontent.com/TeamNewPipe/NewPipe/dev/fastlane/metadata/android/en-US/images/phoneScreenshots/00.png",
+      "profileUrl": "android/newpipe.html",
+      "repository": {
+        "host": "github",
+        "stars": 41458,
+        "forks": 4110,
+        "language": "Java",
+        "created": "2015-09-03T23:39:26Z",
+        "pushed": "2026-12-15T10:43:11Z",
+        "topics": [
+          "4k",
+          "android",
+          "bandcamp",
+          "download-videos",
+          "newpipe",
+          "peertube",
+          "soundcloud",
+          "translation",
+          "video",
+          "watch",
+          "youtube-video"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "0.29.3",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "android/fossify",
+      "platform": "android",
+      "icon": "fossify",
+      "name": "Fossify Gallery",
+      "category": "Graphics",
+      "description": "Organize photo folders, crop images and hide albums from the main view.",
+      "website": "https://www.fossify.org/",
+      "source": "https://github.com/FossifyOrg/Gallery",
+      "download": "https://play.google.com/store/apps/details?id=org.fossify.gallery",
+      "label": "Google Play",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/fossify.png",
+      "logo": {
+        "width": 48,
+        "height": 48,
+        "bytes": 4068,
+        "sha256": "03c40d054a5283e86ce066f5248e35184e8f681009ca479d20af37354edc75e9"
+      },
+      "preview": "https://www.fossify.org/assets/apps/gallery/screenshot-1.webp",
+      "profileUrl": "android/fossify.html",
+      "repository": {
+        "host": "github",
+        "stars": 4028,
+        "forks": 361,
+        "language": "Kotlin",
+        "created": "2022-06-12T10:39:25Z",
+        "pushed": "2026-12-15T00:23:26Z",
+        "topics": [
+          "android",
+          "foss",
+          "gallery",
+          "kotlin",
+          "open-source"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "android/fdroid",
+      "platform": "android",
+      "icon": "fdroid",
+      "name": "F-Droid",
+      "category": "Utilities",
+      "description": "Find free software for Android and manage updates from open-source repositories.",
+      "website": "https://f-droid.org/",
+      "source": "https://gitlab.com/fdroid/fdroidclient",
+      "download": "https://f-droid.org/F-Droid.apk",
+      "label": "APK",
+      "version": null,
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/fdroid.png",
+      "logo": {
+        "width": 48,
+        "height": 48,
+        "bytes": 2423,
+        "sha256": "63a9b2a7278c7c5929c5977a1e29419eabd89237beb6c00fb9a6b300da2e7473"
+      },
+      "preview": "https://f-droid.org/repo/org.fdroid.fdroid/en-US/phoneScreenshots/01-latest.png",
+      "profileUrl": "android/fdroid.html",
+      "repository": {
+        "host": "gitlab",
+        "stars": null,
+        "forks": null,
+        "language": null,
+        "created": null,
+        "pushed": null,
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    }
+  ]
+}

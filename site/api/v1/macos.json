@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "platform": "macos",
+  "label": "macOS",
+  "checkedAt": "2026-12-16",
+  "count": 5,
+  "categories": [
+    {
+      "name": "Development",
+      "count": 1
+    },
+    {
+      "name": "Media",
+      "count": 1
+    },
+    {
+      "name": "Productivity",
+      "count": 1
+    },
+    {
+      "name": "Utilities",
+      "count": 2
+    }
+  ],
+  "apps": [
+    {
+      "id": "macos/iina",
+      "platform": "macos",
+      "icon": "iina",
+      "name": "IINA",
+      "category": "Media",
+      "description": "Play local videos and network streams with trackpad gestures and picture-in-picture.",
+      "website": "https://iina.io/",
+      "source": "https://github.com/iina/iina",
+      "download": "https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg",
+      "label": "DMG",
+      "version": "1.5.2",
+      "license": "GPL-3.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/iina.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 12557,
+        "sha256": "bffe0df81a95caaa122202584a4ffaa5d0e4fa716f67d968f13032512b5cac22"
+      },
+      "preview": "https://iina.io/img/screenshot.png",
+      "profileUrl": "macos/iina.html",
+      "repository": {
+        "host": "github",
+        "stars": 47555,
+        "forks": 3030,
+        "language": "Swift",
+        "created": "2016-12-19T07:18:45Z",
+        "pushed": "2026-12-15T15:44:38Z",
+        "topics": [
+          "hacktoberfest",
+          "macos",
+          "mpv",
+          "swift",
+          "video",
+          "video-player"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "1.5.2",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/rectangle",
+      "platform": "macos",
+      "icon": "rectangle",
+      "name": "Rectangle",
+      "category": "Utilities",
+      "description": "Snap windows to halves, thirds or corners using keyboard shortcuts or drag targets.",
+      "website": "https://rectangleapp.com/",
+      "source": "https://github.com/rxhanson/Rectangle",
+      "download": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
+      "label": "DMG",
+      "version": "2.0.6",
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/rectangle.png",
+      "logo": {
+        "width": 128,
+        "height": 128,
+        "bytes": 2891,
+        "sha256": "54650726bc73b704f4d49ddffcbaf47adab042e2729f65baa2565f95b91b879d"
+      },
+      "preview": "https://rectangleapp.com/assets/images/shortcutScreenshot.jpg",
+      "profileUrl": "macos/rectangle.html",
+      "repository": {
+        "host": "github",
+        "stars": 30517,
+        "forks": 1068,
+        "language": "Swift",
+        "created": "2019-06-21T21:34:53Z",
+        "pushed": "2026-12-16T04:53:17Z",
+        "topics": [],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "2.0.6",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/maccy",
+      "platform": "macos",
+      "icon": "maccy",
+      "name": "Maccy",
+      "category": "Productivity",
+      "description": "Search your clipboard history and paste earlier copies without leaving the keyboard.",
+      "website": "https://maccy.app/",
+      "source": "https://github.com/p0deje/Maccy",
+      "download": "https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip",
+      "label": "ZIP",
+      "version": "2.8.0",
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/maccy.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 39457,
+        "sha256": "4b82c48761c3c5bdc0b0b4df0fad3a95f0fc62a3775d5ec5764c6198f9da0a3c"
+      },
+      "preview": "https://maccy.app/img/maccy/Instructions.png",
+      "profileUrl": "macos/maccy.html",
+      "repository": {
+        "host": "github",
+        "stars": 22712,
+        "forks": 1349,
+        "language": "Swift",
+        "created": "2018-01-31T05:01:53Z",
+        "pushed": "2026-12-06T15:50:16Z",
+        "topics": [
+          "clipboard-manager",
+          "maccy",
+          "macos"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "2.8.0",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/coteditor",
+      "platform": "macos",
+      "icon": "coteditor",
+      "name": "CotEditor",
+      "category": "Development",
+      "description": "Edit plain text and code with syntax highlighting and encoding controls.",
+      "website": "https://coteditor.com/",
+      "source": "https://github.com/coteditor/CotEditor",
+      "download": "https://apps.apple.com/us/app/coteditor/id1024640650",
+      "label": "App Store",
+      "version": null,
+      "license": "Apache-2.0",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/coteditor.png",
+      "logo": {
+        "width": 32,
+        "height": 32,
+        "bytes": 1879,
+        "sha256": "0fca42d32cb7040a9093f90f7c37e9c721e3a3423d3c40eb378c136115e969f1"
+      },
+      "preview": "https://raw.githubusercontent.com/coteditor/CotEditor/main/screenshot@2x.png",
+      "profileUrl": "macos/coteditor.html",
+      "repository": {
+        "host": "github",
+        "stars": 8791,
+        "forks": 556,
+        "language": "Swift",
+        "created": "2013-04-05T14:51:28Z",
+        "pushed": "2026-12-15T14:21:26Z",
+        "topics": [
+          "cocoa",
+          "coteditor",
+          "editor",
+          "mac-app",
+          "macos",
+          "macos-app",
+          "swift",
+          "texteditor"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": null,
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    },
+    {
+      "id": "macos/stats",
+      "platform": "macos",
+      "icon": "stats",
+      "name": "Stats",
+      "category": "Utilities",
+      "description": "Watch CPU load, memory pressure and battery levels from your menu bar.",
+      "website": "https://mac-stats.com/",
+      "source": "https://github.com/exelban/stats",
+      "download": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg",
+      "label": "DMG",
+      "version": "3.1.4",
+      "license": "MIT",
+      "tags": [
+        "Open Source",
+        "Free"
+      ],
+      "favorite": false,
+      "logoUrl": "icons/stats.png",
+      "logo": {
+        "width": 256,
+        "height": 256,
+        "bytes": 62073,
+        "sha256": "fd3cbd9e51614473127f6db34f1f18288234e24aa932841ab96738b0a317a0bf"
+      },
+      "preview": "https://mac-stats.com/img/Stats-1280.webp?v=479dd9f",
+      "profileUrl": "macos/stats.html",
+      "repository": {
+        "host": "github",
+        "stars": 44062,
+        "forks": 1702,
+        "language": "Swift",
+        "created": "2019-05-29T19:24:56Z",
+        "pushed": "2026-12-15T18:53:01Z",
+        "topics": [
+          "battery",
+          "bluetooth",
+          "clock",
+          "cpu",
+          "disk",
+          "fans",
+          "gpu",
+          "macos",
+          "menubar",
+          "monitor",
+          "network",
+          "sensors",
+          "stats",
+          "temperature"
+        ],
+        "archived": false
+      },
+      "release": {
+        "currentVersion": "3.1.4",
+        "latestTag": null,
+        "latestDate": null,
+        "updateAvailable": false
+      },
+      "status": {
+        "http": {
+          "website": 200,
+          "source": 200,
+          "download": 200
+        },
+        "mismatch": false,
+        "stale": null,
+        "warnings": []
+      }
+    }
+  ]
+}
