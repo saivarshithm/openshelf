@@ -19,7 +19,7 @@
 <meta property="og:image" content="https://saivarshithm.dev/openshelf/assets/icon-192.png">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/style.css">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <script defer src="../assets/site.js"></script>
 </head>
 <body data-platform="windows">
@@ -40,12 +40,16 @@
 <symbol id="refreshIcon" viewBox="0 0 24 24"><path d="M21 4v6h-6M3 20v-6h6M21 10A9 9 0 0 0 4 8m-1 6a9 9 0 0 0 17 2"/></symbol>
 <symbol id="tag-free" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
 <symbol id="tag-paid" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+<symbol id="shareIcon" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4m0-11-6.8 4"/></symbol>
+<symbol id="flag" viewBox="0 0 24 24"><path d="M4 21V4h11l-1.5 4L15 12H4"/></symbol>
 </defs></svg>
 <header><nav>
 <a class="brand" href="../index.html">OpenShelf</a>
 <div class="platforms"><a href="../windows/index.html" aria-current="page"><svg aria-hidden="true"><use href="#windows"/></svg>Windows</a><a href="../macos/index.html" ><svg aria-hidden="true"><use href="#macos"/></svg>macOS</a><a href="../ios/index.html" ><svg aria-hidden="true"><use href="#ios"/></svg>iOS</a><a href="../android/index.html" ><svg aria-hidden="true"><use href="#android"/></svg>Android</a></div>
 <a class="peopleLink"  href="../contributors.html">Contributors</a>
 <button id="about" class="aboutTrigger">About</button>
+<a class="ghStar" href="https://github.com/saivarshithm/openshelf" aria-label="Star OpenShelf on GitHub"><svg aria-hidden="true"><use href="#github"/></svg><span class="ghLabel">Star</span><b id="repoStars">1</b></a>
 <button id="theme" aria-label="Toggle dark theme" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg></button>
 <button class="primary suggest"><svg><use href="#plus"/></svg>Suggest an app</button>
 </nav></header>
@@ -54,15 +58,15 @@
     <section class="hero"><div><h1>Windows apps</h1><p>Free, open-source software for your PC.</p></div>
     <img src="../assets/desktop.svg" alt=""></section>
     <div class="bar">
-    <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search Windows apps" placeholder="Search Windows apps…" autocomplete="off"><kbd>/</kbd></label>
+    <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search Windows apps" placeholder="Search name, license, language, or topic…" autocomplete="off"><button type="button" id="clearInput" hidden aria-label="Clear search">×</button><kbd>/</kbd></label>
     <div class="sortPills" role="group" aria-label="Sort apps"><button type="button" class="sortPill" data-sort="featured" aria-pressed="true">Featured</button><button type="button" class="sortPill" data-sort="stars" aria-pressed="false">Most stars</button><button type="button" class="sortPill" data-sort="az" aria-pressed="false">Name A–Z</button><button type="button" class="sortPill" data-sort="za" aria-pressed="false">Name Z–A</button></div>
     </div>
-    <div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (47)</button><button type="button" class="catPill" data-cat="Browsers" aria-pressed="false">Browsers (2)</button><button type="button" class="catPill" data-cat="Communication" aria-pressed="false">Communication (3)</button><button type="button" class="catPill" data-cat="Design &amp; 3D" aria-pressed="false">Design &amp; 3D (3)</button><button type="button" class="catPill" data-cat="Development" aria-pressed="false">Development (7)</button><button type="button" class="catPill" data-cat="Education" aria-pressed="false">Education (3)</button><button type="button" class="catPill" data-cat="Files" aria-pressed="false">Files (2)</button><button type="button" class="catPill" data-cat="Graphics" aria-pressed="false">Graphics (4)</button><button type="button" class="catPill" data-cat="Media" aria-pressed="false">Media (9)</button><button type="button" class="catPill" data-cat="Networking" aria-pressed="false">Networking (3)</button><button type="button" class="catPill" data-cat="Productivity" aria-pressed="false">Productivity (5)</button><button type="button" class="catPill" data-cat="Security" aria-pressed="false">Security (1)</button><button type="button" class="catPill" data-cat="Utilities" aria-pressed="false">Utilities (5)</button></div>
+    <div class="filterRow"><div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (47)</button><button type="button" class="catPill" data-cat="Browsers" aria-pressed="false">Browsers (2)</button><button type="button" class="catPill" data-cat="Communication" aria-pressed="false">Communication (3)</button><button type="button" class="catPill" data-cat="Design &amp; 3D" aria-pressed="false">Design &amp; 3D (3)</button><button type="button" class="catPill" data-cat="Development" aria-pressed="false">Development (7)</button><button type="button" class="catPill" data-cat="Education" aria-pressed="false">Education (3)</button><button type="button" class="catPill" data-cat="Files" aria-pressed="false">Files (2)</button><button type="button" class="catPill" data-cat="Graphics" aria-pressed="false">Graphics (4)</button><button type="button" class="catPill" data-cat="Media" aria-pressed="false">Media (9)</button><button type="button" class="catPill" data-cat="Networking" aria-pressed="false">Networking (3)</button><button type="button" class="catPill" data-cat="Productivity" aria-pressed="false">Productivity (5)</button><button type="button" class="catPill" data-cat="Security" aria-pressed="false">Security (1)</button><button type="button" class="catPill" data-cat="Utilities" aria-pressed="false">Utilities (5)</button></div><div class="quickPills" role="group" aria-label="Quick filters"><button type="button" class="quickPill" data-quick="favorite" aria-pressed="false"><svg aria-hidden="true"><use href="#star"/></svg>Favorites</button><button type="button" class="quickPill" data-quick="direct" aria-pressed="false"><svg aria-hidden="true"><use href="#down"/></svg>Direct installer</button></div></div>
     <div class="summary"><output id="count" aria-live="polite">47 apps</output>
     <details><summary>Checked 2026-12-16 / GitHub stars</summary>
     <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
     <button type="button" id="refresh"><svg aria-hidden="true"><use href="#refreshIcon"/></svg>Refresh GitHub stars</button><output id="result"></output></details></div>
-    <div id="grid"><article id="app-obs" data-category="Media" data-stars="81039" data-name="OBS Studio" data-tags="open-source free" data-search="obs studio media record your screen or stream live with multiple audio and video sources. gpl-2.0 c c-plus-plus directshow facebook-live ffmpeg game-capture live-streaming screen-capture twitch-tv video-recording youtube-live open source free">
+    <div id="grid"><article id="app-obs" data-category="Media" data-stars="81039" data-name="OBS Studio" data-favorite="1" data-direct="1" data-tags="open-source free" data-search="obs studio media record your screen or stream live with multiple audio and video sources. gpl-2.0 c exe · x64 c c-plus-plus directshow facebook-live ffmpeg game-capture live-streaming screen-capture twitch-tv video-recording youtube-live open source free favorite">
     <div class="identity">
       <a class="logo logoFrame" href="obs.html" aria-label="OBS Studio details"><img src="../icons/obs.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -79,7 +83,7 @@
       <a class="download" href="https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe" aria-label="OBS Studio · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-sharex" data-category="Utilities" data-stars="42307" data-name="ShareX" data-tags="open-source free" data-search="sharex utilities capture screenshots, annotate them and record short gifs. gpl-3.0 avalonia capture color-picker csharp dropbox file-sharing file-upload ftp gif gif-recorder image-annotation ocr productivity region-capture screen-capture screen-recorder screenshot share sharex url-shortener open source free">
+<article id="app-sharex" data-category="Utilities" data-stars="42307" data-name="ShareX" data-favorite="1" data-direct="1" data-tags="open-source free" data-search="sharex utilities capture screenshots, annotate them and record short gifs. gpl-3.0 c# exe · x64 avalonia capture color-picker csharp dropbox file-sharing file-upload ftp gif gif-recorder image-annotation ocr productivity region-capture screen-capture screen-recorder screenshot share sharex url-shortener open source free favorite">
     <div class="identity">
       <a class="logo logoFrame" href="sharex.html" aria-label="ShareX details"><img src="../icons/sharex.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -96,7 +100,7 @@
       <a class="download" href="https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe" aria-label="ShareX · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-zed" data-category="Development" data-stars="97004" data-name="Zed" data-tags="open-source free" data-search="zed development edit code with teammates in a shared workspace. gpl-3.0 gpui rust-lang text-editor zed open source free">
+<article id="app-zed" data-category="Development" data-stars="97004" data-name="Zed" data-favorite="1" data-direct="0" data-tags="open-source free" data-search="zed development edit code with teammates in a shared workspace. gpl-3.0 rust get app gpui rust-lang text-editor zed open source free favorite">
     <div class="identity">
       <a class="logo logoFrame" href="zed.html" aria-label="Zed details"><img src="../icons/zed.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -113,7 +117,7 @@
       <a class="download" href="https://zed.dev/download" aria-label="Zed · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-libreoffice" data-category="Productivity" data-stars="4793" data-name="LibreOffice" data-tags="open-source free" data-search="libreoffice productivity write documents, build spreadsheets and create presentations offline. gpl-3.0 libreoffice tdf open source free">
+<article id="app-libreoffice" data-category="Productivity" data-stars="4793" data-name="LibreOffice" data-favorite="1" data-direct="0" data-tags="open-source free" data-search="libreoffice productivity write documents, build spreadsheets and create presentations offline. gpl-3.0 c++ get app libreoffice tdf open source free favorite">
     <div class="identity">
       <a class="logo logoFrame" href="libreoffice.html" aria-label="LibreOffice details"><img src="../icons/libreoffice.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -130,7 +134,7 @@
       <a class="download" href="https://www.libreoffice.org/download/download-libreoffice/" aria-label="LibreOffice · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-mpv" data-category="Media" data-stars="38614" data-name="mpv" data-tags="open-source free" data-search="mpv media play videos with custom keyboard shortcuts and subtitle settings. gpl-2.0 / lgpl-2.1 audio c ffmpeg mplayer mpv multimedia video open source free">
+<article id="app-mpv" data-category="Media" data-stars="38614" data-name="mpv" data-favorite="1" data-direct="0" data-tags="open-source free" data-search="mpv media play videos with custom keyboard shortcuts and subtitle settings. gpl-2.0 / lgpl-2.1 c get app audio c ffmpeg mplayer mpv multimedia video open source free favorite">
     <div class="identity">
       <a class="logo logoFrame" href="mpv.html" aria-label="mpv details"><img src="../icons/mpv.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -147,7 +151,7 @@
       <a class="download" href="https://mpv.io/installation/" aria-label="mpv · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-vscodium" data-category="Development" data-stars="34530" data-name="VSCodium" data-tags="open-source free" data-search="vscodium development write and debug code in a community build of the vs code editor. mit editor floss ide open-source-licensing vscode open source free">
+<article id="app-vscodium" data-category="Development" data-stars="34530" data-name="VSCodium" data-favorite="1" data-direct="1" data-tags="open-source free" data-search="vscodium development write and debug code in a community build of the vs code editor. mit shell exe · x64 editor floss ide open-source-licensing vscode open source free favorite">
     <div class="identity">
       <a class="logo logoFrame" href="vscodium.html" aria-label="VSCodium details"><img src="../icons/vscodium.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -164,7 +168,7 @@
       <a class="download" href="https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe" aria-label="VSCodium · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-firefox" data-category="Browsers" data-stars="14154" data-name="Firefox" data-tags="open-source free" data-search="firefox browsers browse the web with tracker blocking, extensions and synced tabs. mpl-2.0  open source free">
+<article id="app-firefox" data-category="Browsers" data-stars="14154" data-name="Firefox" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="firefox browsers browse the web with tracker blocking, extensions and synced tabs. mpl-2.0 javascript exe · x64  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="firefox.html" aria-label="Firefox details"><img src="../icons/firefox.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -181,7 +185,7 @@
       <a class="download" href="https://download.mozilla.org/?product=firefox-latest-ssl&amp;os=win64&amp;lang=en-US" aria-label="Firefox · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-vlc" data-category="Media" data-stars="20854" data-name="VLC media player" data-tags="open-source free" data-search="vlc media player media play videos, music and dvds without hunting for extra codecs. gpl-2.0 c framework gplv2 lgpl multimedia open-source vlc open source free">
+<article id="app-vlc" data-category="Media" data-stars="20854" data-name="VLC media player" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="vlc media player media play videos, music and dvds without hunting for extra codecs. gpl-2.0 c exe · x64 c framework gplv2 lgpl multimedia open-source vlc open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="vlc.html" aria-label="VLC media player details"><img src="../icons/vlc.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -198,7 +202,7 @@
       <a class="download" href="https://get.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe" aria-label="VLC media player · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-7zip" data-category="Utilities" data-stars="4826" data-name="7-Zip" data-tags="open-source free" data-search="7-zip utilities compress files and unpack zip, rar and 7z archives. lgpl-2.1  open source free">
+<article id="app-7zip" data-category="Utilities" data-stars="4826" data-name="7-Zip" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="7-zip utilities compress files and unpack zip, rar and 7z archives. lgpl-2.1 c++ exe · x64  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="7zip.html" aria-label="7-Zip details"><img src="../icons/7zip.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -215,7 +219,7 @@
       <a class="download" href="https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe" aria-label="7-Zip · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-blender" data-category="Design &amp; 3D" data-stars="23755" data-name="Blender" data-tags="open-source free" data-search="blender design &amp; 3d model 3d objects, animate characters and render scenes. gpl-3.0 3d animation b3d computer-graphics modeling rendering open source free">
+<article id="app-blender" data-category="Design &amp; 3D" data-stars="23755" data-name="Blender" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="blender design &amp; 3d model 3d objects, animate characters and render scenes. gpl-3.0 c++ get app 3d animation b3d computer-graphics modeling rendering open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="blender.html" aria-label="Blender details"><img src="../icons/blender.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -232,7 +236,7 @@
       <a class="download" href="https://www.blender.org/download/" aria-label="Blender · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-keepassxc" data-category="Security" data-stars="30641" data-name="KeePassXC" data-tags="open-source free" data-search="keepassxc security keep passwords in an encrypted vault on your own device. gpl-3.0 cross-platform hacktoberfest keepass keepassxc linux macos password password-manager privacy security windows yubikey open source free">
+<article id="app-keepassxc" data-category="Security" data-stars="30641" data-name="KeePassXC" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="keepassxc security keep passwords in an encrypted vault on your own device. gpl-3.0 c++ msi · x64 cross-platform hacktoberfest keepass keepassxc linux macos password password-manager privacy security windows yubikey open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="keepassxc.html" aria-label="KeePassXC details"><img src="../icons/keepassxc.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -249,7 +253,7 @@
       <a class="download" href="https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi" aria-label="KeePassXC · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
     </div>
   </article>
-<article id="app-gimp" data-category="Graphics" data-stars="6667" data-name="GIMP" data-tags="open-source free" data-search="gimp graphics retouch photos, remove backgrounds and combine images in layers. gpl-3.0  open source free">
+<article id="app-gimp" data-category="Graphics" data-stars="6667" data-name="GIMP" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="gimp graphics retouch photos, remove backgrounds and combine images in layers. gpl-3.0 c exe  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="gimp.html" aria-label="GIMP details"><img src="../icons/gimp.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -266,7 +270,7 @@
       <a class="download" href="https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe" aria-label="GIMP · EXE"><svg aria-hidden="true"><use href="#down"/></svg>EXE</a>
     </div>
   </article>
-<article id="app-notepad" data-category="Development" data-stars="30165" data-name="Notepad++" data-tags="open-source free" data-search="notepad++ development edit text and source code with tabs, syntax highlighting and regular expressions. gpl-3.0 editor notepad notepad-official windows open source free">
+<article id="app-notepad" data-category="Development" data-stars="30165" data-name="Notepad++" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="notepad++ development edit text and source code with tabs, syntax highlighting and regular expressions. gpl-3.0 c++ exe · x64 editor notepad notepad-official windows open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="notepad.html" aria-label="Notepad++ details"><img src="../icons/notepad.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -283,7 +287,7 @@
       <a class="download" href="https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe" aria-label="Notepad++ · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-localsend" data-category="Files" data-stars="104244" data-name="LocalSend" data-tags="open-source free" data-search="localsend files send files between nearby phones and computers over wi-fi. apache-2.0 dart file-sharing flutter flutter-apps open source free">
+<article id="app-localsend" data-category="Files" data-stars="104244" data-name="LocalSend" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="localsend files send files between nearby phones and computers over wi-fi. apache-2.0 dart exe · x64 dart file-sharing flutter flutter-apps open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="localsend.html" aria-label="LocalSend details"><img src="../icons/localsend.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -300,7 +304,7 @@
       <a class="download" href="https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe" aria-label="LocalSend · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-audacity" data-category="Media" data-stars="19352" data-name="Audacity" data-tags="open-source free" data-search="audacity media record a podcast, trim audio and clean up background noise. gpl-3.0 audio cross-platform editor gplv2 qt-application qt-qml wxwidgets-applications open source free">
+<article id="app-audacity" data-category="Media" data-stars="19352" data-name="Audacity" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="audacity media record a podcast, trim audio and clean up background noise. gpl-3.0 c++ msi · x64 audio cross-platform editor gplv2 qt-application qt-qml wxwidgets-applications open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="audacity.html" aria-label="Audacity details"><img src="../icons/audacity.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -317,7 +321,7 @@
       <a class="download" href="https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi" aria-label="Audacity · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
     </div>
   </article>
-<article id="app-powertoys" data-category="Utilities" data-stars="142385" data-name="PowerToys" data-tags="open-source free" data-search="powertoys utilities arrange windows in custom layouts and rename files in batches. mit advanced-paste color-picker command-palette desktop fancyzones keyboard-manager microsoft-powertoys powerrename powertoys windows windows-10 windows-11 open source free">
+<article id="app-powertoys" data-category="Utilities" data-stars="142385" data-name="PowerToys" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="powertoys utilities arrange windows in custom layouts and rename files in batches. mit c exe · x64 advanced-paste color-picker command-palette desktop fancyzones keyboard-manager microsoft-powertoys powerrename powertoys windows windows-10 windows-11 open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="powertoys.html" aria-label="PowerToys details"><img src="../icons/powertoys.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -334,7 +338,7 @@
       <a class="download" href="https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe" aria-label="PowerToys · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-joplin" data-category="Productivity" data-stars="57640" data-name="Joplin" data-tags="open-source free" data-search="joplin productivity organize markdown notes, to-do lists and attachments in notebooks. agpl-3.0 android dropbox electron enex-files evernote javascript joplin nextcloud nodejs note-taking notesnook obsidian onedrive react-native standardnotes synchronisation web-clipper webdav open source free">
+<article id="app-joplin" data-category="Productivity" data-stars="57640" data-name="Joplin" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="joplin productivity organize markdown notes, to-do lists and attachments in notebooks. agpl-3.0 typescript exe · x64 android dropbox electron enex-files evernote javascript joplin nextcloud nodejs note-taking notesnook obsidian onedrive react-native standardnotes synchronisation web-clipper webdav open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="joplin.html" aria-label="Joplin details"><img src="../icons/joplin.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -351,7 +355,7 @@
       <a class="download" href="https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe" aria-label="Joplin · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-krita" data-category="Graphics" data-stars="10963" data-name="Krita" data-tags="open-source free" data-search="krita graphics sketch and paint with customizable brushes and drawing tablet support. gpl-3.0  open source free">
+<article id="app-krita" data-category="Graphics" data-stars="10963" data-name="Krita" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="krita graphics sketch and paint with customizable brushes and drawing tablet support. gpl-3.0 c++ get app  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="krita.html" aria-label="Krita details"><img src="../icons/krita.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -368,7 +372,7 @@
       <a class="download" href="https://krita.org/en/download/" aria-label="Krita · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-thunderbird" data-category="Communication" data-stars="-1" data-name="Thunderbird" data-tags="open-source free" data-search="thunderbird communication manage email accounts, calendars and contacts in one place. mpl-2.0  open source free">
+<article id="app-thunderbird" data-category="Communication" data-stars="-1" data-name="Thunderbird" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="thunderbird communication manage email accounts, calendars and contacts in one place. mpl-2.0  exe · x64  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="thunderbird.html" aria-label="Thunderbird details"><img src="../icons/thunderbird.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -385,7 +389,7 @@
       <a class="download" href="https://download.mozilla.org/?product=thunderbird-latest-SSL&amp;os=win64&amp;lang=en-US" aria-label="Thunderbird · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-handbrake" data-category="Media" data-stars="25406" data-name="HandBrake" data-tags="open-source free" data-search="handbrake media convert videos to smaller files and add subtitles. gpl-2.0 gplv2 multi-platform video-transcoding open source free">
+<article id="app-handbrake" data-category="Media" data-stars="25406" data-name="HandBrake" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="handbrake media convert videos to smaller files and add subtitles. gpl-2.0 c exe · x64 gplv2 multi-platform video-transcoding open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="handbrake.html" aria-label="HandBrake details"><img src="../icons/handbrake.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -402,7 +406,7 @@
       <a class="download" href="https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe" aria-label="HandBrake · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-sumatra" data-category="Productivity" data-stars="18254" data-name="SumatraPDF" data-tags="open-source free" data-search="sumatrapdf productivity read pdfs, ebooks and comics in a lightweight viewer. gpl-3.0 c c-plus-plus pdf pdf-viewer win32 open source free">
+<article id="app-sumatra" data-category="Productivity" data-stars="18254" data-name="SumatraPDF" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="sumatrapdf productivity read pdfs, ebooks and comics in a lightweight viewer. gpl-3.0 c exe · x64 c c-plus-plus pdf pdf-viewer win32 open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="sumatra.html" aria-label="SumatraPDF details"><img src="../icons/sumatra.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -419,7 +423,7 @@
       <a class="download" href="https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe" aria-label="SumatraPDF · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-qbittorrent" data-category="Networking" data-stars="42768" data-name="qBittorrent" data-tags="open-source free" data-search="qbittorrent networking download and share torrents with bandwidth limits and scheduling. gpl-2.0 bittorrent bittorrent-client c-plus-plus crossplatform torrent torrent-client open source free">
+<article id="app-qbittorrent" data-category="Networking" data-stars="42768" data-name="qBittorrent" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="qbittorrent networking download and share torrents with bandwidth limits and scheduling. gpl-2.0 c++ get app bittorrent bittorrent-client c-plus-plus crossplatform torrent torrent-client open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="qbittorrent.html" aria-label="qBittorrent details"><img src="../icons/qbittorrent.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -436,7 +440,7 @@
       <a class="download" href="https://www.qbittorrent.org/download" aria-label="qBittorrent · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-inkscape" data-category="Graphics" data-stars="4035" data-name="Inkscape" data-tags="open-source free" data-search="inkscape graphics draw scalable illustrations, icons and diagrams in svg. other c++ gtk4 gtkmm hacktoberfest svg vectorgraphics open source free">
+<article id="app-inkscape" data-category="Graphics" data-stars="4035" data-name="Inkscape" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="inkscape graphics draw scalable illustrations, icons and diagrams in svg. other  get app c++ gtk4 gtkmm hacktoberfest svg vectorgraphics open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="inkscape.html" aria-label="Inkscape details"><img src="../icons/inkscape.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -453,7 +457,7 @@
       <a class="download" href="https://inkscape.org/release/" aria-label="Inkscape · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-digikam" data-category="Graphics" data-stars="33" data-name="digiKam" data-tags="open-source free" data-search="digikam graphics sort large photo libraries by date, tags and faces. other graphics open source free">
+<article id="app-digikam" data-category="Graphics" data-stars="33" data-name="digiKam" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="digikam graphics sort large photo libraries by date, tags and faces. other  get app graphics open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="digikam.html" aria-label="digiKam details"><img src="../icons/digikam.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -470,7 +474,7 @@
       <a class="download" href="https://www.digikam.org/download/" aria-label="digiKam · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-freecad" data-category="Design &amp; 3D" data-stars="36615" data-name="FreeCAD" data-tags="open-source free" data-search="freecad design &amp; 3d design precise 3d parts and prepare technical drawings. lgpl-2.1 3d 3d-printing architecture bim cad cam civil-engineering coin engineering fem freecad linux macos mechanical-engineering opencascade windows open source free">
+<article id="app-freecad" data-category="Design &amp; 3D" data-stars="36615" data-name="FreeCAD" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="freecad design &amp; 3d design precise 3d parts and prepare technical drawings. lgpl-2.1 c++ exe · x64 3d 3d-printing architecture bim cad cam civil-engineering coin engineering fem freecad linux macos mechanical-engineering opencascade windows open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="freecad.html" aria-label="FreeCAD details"><img src="../icons/freecad.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -487,7 +491,7 @@
       <a class="download" href="https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe" aria-label="FreeCAD · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-syncthing" data-category="Files" data-stars="91750" data-name="Syncthing" data-tags="open-source free" data-search="syncthing files keep folders in sync directly between your devices. mpl-2.0 go p2p peer-to-peer synchronization open source free">
+<article id="app-syncthing" data-category="Files" data-stars="91750" data-name="Syncthing" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="syncthing files keep folders in sync directly between your devices. mpl-2.0 go get app go p2p peer-to-peer synchronization open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="syncthing.html" aria-label="Syncthing details"><img src="../icons/syncthing.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -504,7 +508,7 @@
       <a class="download" href="https://syncthing.net/downloads/" aria-label="Syncthing · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-losslesscut" data-category="Media" data-stars="47146" data-name="LosslessCut" data-tags="open-source free" data-search="losslesscut media trim video clips and join segments without re-encoding the footage. gpl-2.0 codec cut editor ffmpeg lossless losslesscut player video video-editor video-files open source free">
+<article id="app-losslesscut" data-category="Media" data-stars="47146" data-name="LosslessCut" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="losslesscut media trim video clips and join segments without re-encoding the footage. gpl-2.0 typescript get app codec cut editor ffmpeg lossless losslesscut player video video-editor video-files open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="losslesscut.html" aria-label="LosslessCut details"><img src="../icons/losslesscut.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -521,7 +525,7 @@
       <a class="download" href="https://mifi.no/losslesscut/" aria-label="LosslessCut · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-brave" data-category="Browsers" data-stars="24500" data-name="Brave" data-tags="open-source free" data-search="brave browsers browse with built-in controls for ads, trackers and site permissions. mpl-2.0 brave browser chromium linux macos windows open source free">
+<article id="app-brave" data-category="Browsers" data-stars="24500" data-name="Brave" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="brave browsers browse with built-in controls for ads, trackers and site permissions. mpl-2.0  get app brave browser chromium linux macos windows open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="brave.html" aria-label="Brave details"><img src="../icons/brave.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -538,7 +542,7 @@
       <a class="download" href="https://brave.com/download/" aria-label="Brave · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-element" data-category="Communication" data-stars="13709" data-name="Element" data-tags="open-source free" data-search="element communication join matrix rooms and make group calls from your desktop. agpl-3.0 hacktoberfest matrix open source free">
+<article id="app-element" data-category="Communication" data-stars="13709" data-name="Element" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="element communication join matrix rooms and make group calls from your desktop. agpl-3.0 typescript exe · x64 hacktoberfest matrix open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="element.html" aria-label="Element details"><img src="../icons/element.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -555,7 +559,7 @@
       <a class="download" href="https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe" aria-label="Element · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-signal" data-category="Communication" data-stars="16797" data-name="Signal Desktop" data-tags="open-source free" data-search="signal desktop communication link your phone to send private messages and make calls from windows. agpl-3.0  open source free">
+<article id="app-signal" data-category="Communication" data-stars="16797" data-name="Signal Desktop" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="signal desktop communication link your phone to send private messages and make calls from windows. agpl-3.0 typescript get app  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="signal.html" aria-label="Signal Desktop details"><img src="../icons/signal.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -572,7 +576,7 @@
       <a class="download" href="https://signal.org/download/windows/" aria-label="Signal Desktop · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-dbeaver" data-category="Development" data-stars="52719" data-name="DBeaver Community" data-tags="open-source free" data-search="dbeaver community development explore database tables, write sql queries and export results. apache-2.0 ai database databricks db2 dbeaver erd gui java jdbc mysql nosql oracle postgresql redshift snowflake sql sqlite sqlserver open source free">
+<article id="app-dbeaver" data-category="Development" data-stars="52719" data-name="DBeaver Community" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="dbeaver community development explore database tables, write sql queries and export results. apache-2.0 java exe · x64 ai database databricks db2 dbeaver erd gui java jdbc mysql nosql oracle postgresql redshift snowflake sql sqlite sqlserver open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="dbeaver.html" aria-label="DBeaver Community details"><img src="../icons/dbeaver.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -589,7 +593,7 @@
       <a class="download" href="https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe" aria-label="DBeaver Community · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-flameshot" data-category="Utilities" data-stars="31919" data-name="Flameshot" data-tags="open-source free" data-search="flameshot utilities select a screen region and add arrows or blur details before sharing. gpl-3.0 capture cross-platform free-software gnu-linux gui hacktoberfest image-editing qt screenshot open source free">
+<article id="app-flameshot" data-category="Utilities" data-stars="31919" data-name="Flameshot" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="flameshot utilities select a screen region and add arrows or blur details before sharing. gpl-3.0 c++ msi · x64 capture cross-platform free-software gnu-linux gui hacktoberfest image-editing qt screenshot open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="flameshot.html" aria-label="Flameshot details"><img src="../icons/flameshot.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -606,7 +610,7 @@
       <a class="download" href="https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi" aria-label="Flameshot · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
     </div>
   </article>
-<article id="app-rustdesk" data-category="Utilities" data-stars="135689" data-name="RustDesk" data-tags="open-source free" data-search="rustdesk utilities connect to another computer to provide remote support. agpl-3.0 android anydesk dart flatpak flutter flutter-apps ios linux macos p2p rdp remote-control remote-desktop rust rust-lang teamviewer vnc wayland windows open source free">
+<article id="app-rustdesk" data-category="Utilities" data-stars="135689" data-name="RustDesk" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="rustdesk utilities connect to another computer to provide remote support. agpl-3.0 rust exe · x64 android anydesk dart flatpak flutter flutter-apps ios linux macos p2p rdp remote-control remote-desktop rust rust-lang teamviewer vnc wayland windows open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="rustdesk.html" aria-label="RustDesk details"><img src="../icons/rustdesk.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -623,7 +627,7 @@
       <a class="download" href="https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe" aria-label="RustDesk · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-standardnotes" data-category="Productivity" data-stars="6763" data-name="Standard Notes" data-tags="open-source free" data-search="standard notes productivity keep an encrypted notebook in sync across your devices. agpl-3.0 encrypted evernote markdown note-taking notes privacy secure snippets open source free">
+<article id="app-standardnotes" data-category="Productivity" data-stars="6763" data-name="Standard Notes" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="standard notes productivity keep an encrypted notebook in sync across your devices. agpl-3.0 typescript exe · x64 encrypted evernote markdown note-taking notes privacy secure snippets open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="standardnotes.html" aria-label="Standard Notes details"><img src="../icons/standardnotes.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -640,7 +644,7 @@
       <a class="download" href="https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win-x64.exe" aria-label="Standard Notes · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-transmission" data-category="Networking" data-stars="15563" data-name="Transmission" data-tags="open-source free" data-search="transmission networking download torrents and schedule bandwidth limits. gpl-2.0  open source free">
+<article id="app-transmission" data-category="Networking" data-stars="15563" data-name="Transmission" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="transmission networking download torrents and schedule bandwidth limits. gpl-2.0 c++ get app  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="transmission.html" aria-label="Transmission details"><img src="../icons/transmission.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -657,7 +661,7 @@
       <a class="download" href="https://transmissionbt.com/download" aria-label="Transmission · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-calibre" data-category="Productivity" data-stars="26761" data-name="calibre" data-tags="open-source free" data-search="calibre productivity organize an ebook collection, convert formats and send books to a reader. gpl-3.0 calibre ebook ebook-formats ebook-manager ebook-reader ebooks epub epub-generation kindle python open source free">
+<article id="app-calibre" data-category="Productivity" data-stars="26761" data-name="calibre" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="calibre productivity organize an ebook collection, convert formats and send books to a reader. gpl-3.0 python msi · x64 calibre ebook ebook-formats ebook-manager ebook-reader ebooks epub epub-generation kindle python open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="calibre.html" aria-label="calibre details"><img src="../icons/calibre.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -674,7 +678,7 @@
       <a class="download" href="https://calibre-ebook.com/dist/win64" aria-label="calibre · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
     </div>
   </article>
-<article id="app-kicad" data-category="Design &amp; 3D" data-stars="1117" data-name="KiCad" data-tags="open-source free" data-search="kicad design &amp; 3d draw electronic schematics and lay out printed circuit boards. gpl-3.0+ c++ kicad open source free">
+<article id="app-kicad" data-category="Design &amp; 3D" data-stars="1117" data-name="KiCad" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="kicad design &amp; 3d draw electronic schematics and lay out printed circuit boards. gpl-3.0+  exe · x64 c++ kicad open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="kicad.html" aria-label="KiCad details"><img src="../icons/kicad.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -691,7 +695,7 @@
       <a class="download" href="https://kicad-downloads.s3.cern.ch/windows/stable/kicad-10.0.9-x86_64.exe" aria-label="KiCad · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-insomnia" data-category="Development" data-stars="40227" data-name="Insomnia" data-tags="open-source free" data-search="insomnia development build and test api requests in reusable collections. apache-2.0 api api-client api-design curl electron-app graphql grpc http-client rest-api websockets open source free">
+<article id="app-insomnia" data-category="Development" data-stars="40227" data-name="Insomnia" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="insomnia development build and test api requests in reusable collections. apache-2.0 typescript get app api api-client api-design curl electron-app graphql grpc http-client rest-api websockets open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="insomnia.html" aria-label="Insomnia details"><img src="../icons/insomnia.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -708,7 +712,7 @@
       <a class="download" href="https://insomnia.rest/download" aria-label="Insomnia · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-kodi" data-category="Media" data-stars="21629" data-name="Kodi" data-tags="open-source free" data-search="kodi media browse a library of movies, tv shows and music from your couch. gpl-2.0 android c-plus-plus entertainment-hub hacktoberfest home-theater ios kodi linux macos media-center media-player multimedia python windows-desktop windows-uwp xbmc xml open source free">
+<article id="app-kodi" data-category="Media" data-stars="21629" data-name="Kodi" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="kodi media browse a library of movies, tv shows and music from your couch. gpl-2.0 c++ get app android c-plus-plus entertainment-hub hacktoberfest home-theater ios kodi linux macos media-center media-player multimedia python windows-desktop windows-uwp xbmc xml open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="kodi.html" aria-label="Kodi details"><img src="../icons/kodi.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -725,7 +729,7 @@
       <a class="download" href="https://kodi.tv/download/windows/" aria-label="Kodi · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-gpodder" data-category="Media" data-stars="1459" data-name="gPodder" data-tags="open-source free" data-search="gpodder media subscribe to podcasts and download episodes for offline listening. gpl-3.0  open source free">
+<article id="app-gpodder" data-category="Media" data-stars="1459" data-name="gPodder" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="gpodder media subscribe to podcasts and download episodes for offline listening. gpl-3.0 python exe  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="gpodder.html" aria-label="gPodder details"><img src="../icons/gpodder.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -742,7 +746,7 @@
       <a class="download" href="https://github.com/gpodder/gpodder/releases/download/3.11.5/windows-gpodder-3.11.5-installer.exe" aria-label="gPodder · EXE"><svg aria-hidden="true"><use href="#down"/></svg>EXE</a>
     </div>
   </article>
-<article id="app-wireshark" data-category="Networking" data-stars="1688" data-name="Wireshark" data-tags="open-source free" data-search="wireshark networking inspect network traffic to troubleshoot connection problems. gpl-2.0+ network analysis packet capture protocol analysis stratoshark tshark wireshark open source free">
+<article id="app-wireshark" data-category="Networking" data-stars="1688" data-name="Wireshark" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="wireshark networking inspect network traffic to troubleshoot connection problems. gpl-2.0+  exe · x64 network analysis packet capture protocol analysis stratoshark tshark wireshark open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="wireshark.html" aria-label="Wireshark details"><img src="../icons/wireshark.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -759,7 +763,7 @@
       <a class="download" href="https://2.na.dl.wireshark.org/win64/Wireshark-5.0.0-x64.exe" aria-label="Wireshark · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-alacritty" data-category="Development" data-stars="66486" data-name="Alacritty" data-tags="open-source free" data-search="alacritty development run a command shell in a gpu-accelerated terminal. apache-2.0 bsd gpu linux macos opengl rust terminal terminal-emulators vte windows open source free">
+<article id="app-alacritty" data-category="Development" data-stars="66486" data-name="Alacritty" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="alacritty development run a command shell in a gpu-accelerated terminal. apache-2.0 rust msi · x64 bsd gpu linux macos opengl rust terminal terminal-emulators vte windows open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="alacritty.html" aria-label="Alacritty details"><img src="../icons/alacritty.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -776,7 +780,7 @@
       <a class="download" href="https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi" aria-label="Alacritty · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
     </div>
   </article>
-<article id="app-powershell" data-category="Development" data-stars="56547" data-name="PowerShell" data-tags="open-source free" data-search="powershell development automate repetitive windows tasks with scripts and commands. mit command-line hacktoberfest linux macos netcore powershell shell windows open source free">
+<article id="app-powershell" data-category="Development" data-stars="56547" data-name="PowerShell" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="powershell development automate repetitive windows tasks with scripts and commands. mit c# msix bundle command-line hacktoberfest linux macos netcore powershell shell windows open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="powershell.html" aria-label="PowerShell details"><img src="../icons/powershell.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -793,7 +797,7 @@
       <a class="download" href="https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1.msixbundle" aria-label="PowerShell · MSIX bundle"><svg aria-hidden="true"><use href="#down"/></svg>MSIX bundle</a>
     </div>
   </article>
-<article id="app-openshot" data-category="Media" data-stars="6946" data-name="OpenShot" data-tags="open-source free" data-search="openshot media arrange video clips, titles and transitions on a timeline. gpl-3.0 c-plus-plus ffmpeg gplv3 openshot python qt5 video video-editing video-production open source free">
+<article id="app-openshot" data-category="Media" data-stars="6946" data-name="OpenShot" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="openshot media arrange video clips, titles and transitions on a timeline. gpl-3.0 python exe · x64 c-plus-plus ffmpeg gplv3 openshot python qt5 video video-editing video-production open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="openshot.html" aria-label="OpenShot details"><img src="../icons/openshot.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -810,7 +814,7 @@
       <a class="download" href="https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe" aria-label="OpenShot · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-anki" data-category="Education" data-stars="-1" data-name="Anki" data-tags="open-source free" data-search="anki education remember facts, languages and exam material with spaced-repetition flashcards. agpl-3.0  open source free">
+<article id="app-anki" data-category="Education" data-stars="-1" data-name="Anki" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="anki education remember facts, languages and exam material with spaced-repetition flashcards. agpl-3.0  msi · x64  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="anki.html" aria-label="Anki details"><img src="../icons/anki.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -827,7 +831,7 @@
       <a class="download" href="https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi" aria-label="Anki · MSI x64"><svg aria-hidden="true"><use href="#down"/></svg>MSI x64</a>
     </div>
   </article>
-<article id="app-stellarium" data-category="Education" data-stars="-1" data-name="Stellarium" data-tags="open-source free" data-search="stellarium education explore stars, constellations and planets in a real-time 3d desktop planetarium. gpl-2.0  open source free">
+<article id="app-stellarium" data-category="Education" data-stars="-1" data-name="Stellarium" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="stellarium education explore stars, constellations and planets in a real-time 3d desktop planetarium. gpl-2.0  exe · x64  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="stellarium.html" aria-label="Stellarium details"><img src="../icons/stellarium.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -844,7 +848,7 @@
       <a class="download" href="https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-win64.exe" aria-label="Stellarium · EXE x64"><svg aria-hidden="true"><use href="#down"/></svg>EXE x64</a>
     </div>
   </article>
-<article id="app-zotero" data-category="Education" data-stars="-1" data-name="Zotero" data-tags="open-source free" data-search="zotero education collect research papers, organize citations and generate bibliographies offline. agpl-3.0  open source free">
+<article id="app-zotero" data-category="Education" data-stars="-1" data-name="Zotero" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="zotero education collect research papers, organize citations and generate bibliographies offline. agpl-3.0  get app  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="zotero.html" aria-label="Zotero details"><img src="../icons/zotero.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -864,73 +868,18 @@
     <div hidden id="empty"><h2>No matching apps</h2><p>Try clearing your search terms or switching category filters.</p><button type="button" id="clear">Clear search and filters</button></div>
     <p class="hint">Check device compatibility on the app’s website before downloading. <a href="../terms.html#distribution">Download policies</a></p></main>
 <footer>
-  <div class="footerTop">
-    <div class="footerBrand">
-      <strong>OpenShelf</strong>
-      <p>Independent, community-maintained directory of free and open-source software across desktop and mobile.</p>
-      <div class="footerMeta"><span>© 2026 OpenShelf</span><a class="repo" hidden>GitHub</a><a class="report" hidden>Report a problem</a></div>
-    </div>
-    <div class="footerCol">
-      <h2>Platforms</h2>
-      <a href="../windows/index.html">Windows</a>
-      <a href="../macos/index.html">macOS</a>
-      <a href="../ios/index.html">iOS</a>
-      <a href="../android/index.html">Android</a>
-    </div>
-    <div class="footerCol">
-      <h2>Directory</h2>
-      <a href="../contributors.html">Contributors</a>
-      <button type="button" class="footerLink aboutTrigger">About</button>
-      <button type="button" class="footerLink suggest">Suggest an app</button>
-      <a href="../api/index.json">JSON API</a>
-    </div>
-    <div class="footerCol">
-      <h2>Policies</h2>
-      <a href="../terms.html">Terms &amp; policies</a>
-      <a href="../privacy.html">Privacy</a>
-      <a href="../copyright.html">Copyright</a>
-    </div>
+  <div class="footerBrand">
+    <strong>OpenShelf</strong>
+    <span>© 2026 OpenShelf · Free, open-source app directory</span>
   </div>
-  <div class="footerMark" aria-hidden="true">
-    <svg viewBox="0 0 1000 164">
-      <defs>
-        <pattern id="bpHatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-          <line x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1.2"/>
-        </pattern>
-      </defs>
-      <g class="bpLetters" fill="url(#bpHatch)" fill-rule="evenodd" stroke="currentColor" stroke-width="1.2" vector-effect="non-scaling-stroke">
-        <!-- o -->
-        <path d="M12 36H112V128H12ZM34 58V106H90V58Z"/>
-        <!-- p -->
-        <path d="M128 36H228V128H150V152H128ZM150 58V106H206V58Z"/>
-        <!-- e -->
-        <path d="M244 36H344V94H266V106H344V128H244ZM266 56V76H322V56Z"/>
-        <!-- n -->
-        <path d="M360 36H438V54H460V128H438V58H382V128H360Z"/>
-        <!-- s -->
-        <path d="M476 36H576V56H498V72H576V128H476V108H554V92H476Z"/>
-        <!-- h -->
-        <path d="M592 12H614V36H692V128H670V58H614V128H592Z"/>
-        <!-- e -->
-        <path d="M708 36H808V94H730V106H808V128H708ZM730 56V76H786V56Z"/>
-        <!-- l -->
-        <path d="M824 12H846V106H882V128H824Z"/>
-        <!-- f -->
-        <path d="M916 12H986V34H938V48H974V68H938V128H916V68H898V48H916Z"/>
-      </g>
-      <g class="bpNodes" stroke="currentColor" stroke-width="1">
-        <rect x="10" y="34" width="4" height="4"/><rect x="110" y="34" width="4" height="4"/><rect x="10" y="126" width="4" height="4"/><rect x="110" y="126" width="4" height="4"/>
-        <rect x="32" y="56" width="4" height="4"/><rect x="88" y="56" width="4" height="4"/><rect x="32" y="104" width="4" height="4"/><rect x="88" y="104" width="4" height="4"/>
-        <rect x="126" y="34" width="4" height="4"/><rect x="226" y="34" width="4" height="4"/><rect x="126" y="150" width="4" height="4"/><rect x="148" y="150" width="4" height="4"/><rect x="226" y="126" width="4" height="4"/>
-        <rect x="242" y="34" width="4" height="4"/><rect x="342" y="34" width="4" height="4"/><rect x="242" y="126" width="4" height="4"/><rect x="342" y="126" width="4" height="4"/>
-        <rect x="358" y="34" width="4" height="4"/><rect x="436" y="34" width="4" height="4"/><rect x="458" y="52" width="4" height="4"/><rect x="358" y="126" width="4" height="4"/><rect x="458" y="126" width="4" height="4"/>
-        <rect x="474" y="34" width="4" height="4"/><rect x="574" y="34" width="4" height="4"/><rect x="474" y="126" width="4" height="4"/><rect x="574" y="126" width="4" height="4"/>
-        <rect x="590" y="10" width="4" height="4"/><rect x="612" y="10" width="4" height="4"/><rect x="690" y="34" width="4" height="4"/><rect x="590" y="126" width="4" height="4"/><rect x="690" y="126" width="4" height="4"/>
-        <rect x="706" y="34" width="4" height="4"/><rect x="806" y="34" width="4" height="4"/><rect x="706" y="126" width="4" height="4"/><rect x="806" y="126" width="4" height="4"/>
-        <rect x="822" y="10" width="4" height="4"/><rect x="844" y="10" width="4" height="4"/><rect x="822" y="126" width="4" height="4"/><rect x="880" y="126" width="4" height="4"/>
-        <rect x="914" y="10" width="4" height="4"/><rect x="984" y="10" width="4" height="4"/><rect x="914" y="126" width="4" height="4"/><rect x="936" y="126" width="4" height="4"/>
-      </g>
-    </svg>
+  <div class="footerLinks">
+    <a href="../contributors.html">Contributors</a>
+    <button type="button" class="footerLink aboutTrigger">About</button>
+    <a href="../terms.html">Terms &amp; policies</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../copyright.html">Copyright</a>
+    <a class="repo" hidden>GitHub</a>
+    <a class="report" hidden>Report a problem</a>
   </div>
 </footer>
 <dialog id="info" aria-labelledby="title"><button class="close" aria-label="Close">×</button>

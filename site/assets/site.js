@@ -4,14 +4,18 @@ if ($('#grid')) setupDirectory()
 function setupDirectory() {
   const cards = [...document.querySelectorAll('article')]
   const search = $('input[type=search]')
+  const clearBtn = $('#clearInput')
   const pills = [...document.querySelectorAll('.catPill')]
   const sortPills = [...document.querySelectorAll('.sortPill')]
+  const quickPills = [...document.querySelectorAll('.quickPill')]
   let activeCat = ''
   let activeSort = 'featured'
+  let activeQuick = ''
 
   function show() {
     const rawQuery = search.value.trim().toLowerCase()
     const words = rawQuery ? rawQuery.split(/\s+/) : []
+    if (clearBtn) clearBtn.hidden = !search.value.length
     const sorted = [...cards]
     if (activeSort === 'stars') sorted.sort((a,b)=>Number(b.dataset.stars)-Number(a.dataset.stars))
     if (['az','za'].includes(activeSort)) sorted.sort((a,b)=>
@@ -19,7 +23,11 @@ function setupDirectory() {
     let count = 0
     for (const card of sorted) {
       const searchable = (card.dataset.search || '') + ' ' + card.textContent.toLowerCase()
+      const matchesQuick = !activeQuick ||
+        (activeQuick === 'favorite' && card.dataset.favorite === '1') ||
+        (activeQuick === 'direct' && card.dataset.direct === '1')
       card.hidden = (activeCat && activeCat !== card.dataset.category) ||
+        !matchesQuick ||
         !words.every(word => searchable.includes(word))
       if (!card.hidden) count++
     }
@@ -30,11 +38,14 @@ function setupDirectory() {
   function syncPills() {
     pills.forEach(p => p.setAttribute('aria-pressed', String(p.dataset.cat === activeCat)))
     sortPills.forEach(p => p.setAttribute('aria-pressed', String(p.dataset.sort === activeSort)))
+    quickPills.forEach(p => p.setAttribute('aria-pressed', String(p.dataset.quick === activeQuick)))
   }
   function syncHash() {
     const params = new URLSearchParams()
     if (search.value.trim()) params.set('q', search.value.trim())
     if (activeCat) params.set('c', activeCat)
+    if (activeQuick) params.set('f', activeQuick)
+    if (activeSort !== 'featured') params.set('s', activeSort)
     const qs = params.toString()
     const target = qs ? '#' + qs : location.pathname + location.search
     if (location.protocol !== 'file:') history.replaceState(null,'',target)
@@ -44,6 +55,10 @@ function setupDirectory() {
     if (params.get('q')) search.value = params.get('q')
     const cat = params.get('c')
     if (cat && pills.some(p => p.dataset.cat === cat)) activeCat = cat
+    const quick = params.get('f')
+    if (quick && quickPills.some(p => p.dataset.quick === quick)) activeQuick = quick
+    const sort = params.get('s')
+    if (sort && sortPills.some(p => p.dataset.sort === sort)) activeSort = sort
   }
   syncPills()
   let ignoreNextSlash = false
@@ -61,6 +76,21 @@ function setupDirectory() {
     show()
     syncHash()
   }
+  search.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && search.value) {
+      search.value = ''
+      show()
+      syncHash()
+    }
+  })
+  if (clearBtn) {
+    clearBtn.onclick = () => {
+      search.value = ''
+      show()
+      syncHash()
+      search.focus()
+    }
+  }
   pills.forEach(pill => pill.onclick = () => {
     activeCat = pill.dataset.cat
     syncPills()
@@ -71,10 +101,19 @@ function setupDirectory() {
     activeSort = pill.dataset.sort
     syncPills()
     show()
+    syncHash()
+  })
+  quickPills.forEach(pill => pill.onclick = () => {
+    activeQuick = activeQuick === pill.dataset.quick ? '' : pill.dataset.quick
+    syncPills()
+    show()
+    syncHash()
   })
   $('#clear').onclick = () => {
     search.value = ''
     activeCat = ''
+    activeQuick = ''
+    activeSort = 'featured'
     syncPills()
     show()
     syncHash()
@@ -165,6 +204,26 @@ $('#proposal form').onsubmit = e => {
   }
 }
 
+const repoStarsEl = $('#repoStars')
+if (repoStarsEl && location.protocol !== 'file:') {
+  const starEndpoint = 'https://api.github.com/repos/saivarshithm/openshelf'
+  try {
+    const cached = JSON.parse(sessionStorage.getItem('openshelf-repo-stars') || 'null')
+    if (cached && Date.now() - cached.at < 900000 && Number.isSafeInteger(cached.stars)) {
+      repoStarsEl.textContent = new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format(cached.stars)
+    } else {
+      fetch(starEndpoint, {signal: AbortSignal.timeout(6000)})
+        .then(r => r.ok ? r.json() : null)
+        .then(d => {
+          if (d && Number.isSafeInteger(d.stargazers_count)) {
+            repoStarsEl.textContent = new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format(d.stargazers_count)
+            try { sessionStorage.setItem('openshelf-repo-stars', JSON.stringify({stars: d.stargazers_count, at: Date.now()})) } catch {}
+          }
+        }).catch(() => {})
+    }
+  } catch {}
+}
+
 const theme = $('#theme')
 function applyTheme(dark) {
   document.documentElement.classList.toggle('dark',dark)
@@ -182,18 +241,70 @@ theme.onclick = () => {
 if ($('#find')) {
   const picker = $('#find select')
   const query = $('#find input')
+  const quickBox = $('#quickResults')
+  let catalogCache = null
   picker.value = /Android/i.test(navigator.userAgent)?'android':/iPhone|iPad|iPod/i.test(navigator.userAgent)?'ios':/Mac/i.test(navigator.platform)?(navigator.maxTouchPoints>1?'ios':'macos'):'windows'
   function updateShelf() {
     document.querySelectorAll('[data-picks]').forEach(row=>row.hidden=row.dataset.picks!==picker.value)
     $('.shelfTitle span').textContent=picker.selectedOptions[0].textContent
     $('#browse').href=picker.value+'/index.html'
-    const samples={windows:['video','files','notes'],android:['music','workouts','photos'],ios:['maps','workouts','reading'],macos:['windows','clipboard','video']}
+    const samples={windows:['video','files','education'],android:['music','workouts','education'],ios:['maps','workouts','reading'],macos:['windows','clipboard','education']}
     document.querySelectorAll('.examples button').forEach((button,i)=>{
       button.textContent=samples[picker.value][i]
       button.onclick=()=>{query.value=button.textContent;$('#find').requestSubmit()}
     })
   }
-  picker.onchange=updateShelf
+  async function loadCatalog() {
+    if (catalogCache || location.protocol === 'file:') return catalogCache
+    try {
+      const r = await fetch('api/v1/catalog.json', {signal: AbortSignal.timeout(6000)})
+      if (r.ok) catalogCache = (await r.json()).apps || []
+    } catch {}
+    return catalogCache
+  }
+  function renderQuick(apps) {
+    const q = query.value.trim().toLowerCase()
+    if (!q || !apps) { quickBox.hidden = true; quickBox.replaceChildren(); return }
+    const words = q.split(/\s+/)
+    const hits = apps
+      .filter(a => {
+        const hay = [a.name, a.category, a.description, a.license, a.platform, a.repository?.language, ...(a.repository?.topics || [])].join(' ').toLowerCase()
+        return words.every(w => hay.includes(w))
+      })
+      .sort((a, b) => Number(b.platform === picker.value) - Number(a.platform === picker.value) || (b.repository?.stars || 0) - (a.repository?.stars || 0))
+      .slice(0, 6)
+    if (!hits.length) {
+      quickBox.innerHTML = '<div class="quickEmpty">No matching apps yet. Press Enter to search ' + picker.selectedOptions[0].textContent + '.</div>'
+      quickBox.hidden = false
+      return
+    }
+    quickBox.replaceChildren(...hits.map(app => {
+      const a = document.createElement('a')
+      a.className = 'quickItem'
+      a.href = app.profileUrl
+      a.setAttribute('role', 'option')
+      const img = document.createElement('img')
+      img.src = app.logoUrl
+      img.width = 28
+      img.height = 28
+      img.alt = ''
+      const info = document.createElement('div')
+      info.className = 'quickText'
+      const title = document.createElement('strong')
+      title.textContent = app.name
+      const meta = document.createElement('span')
+      meta.textContent = app.platform.toUpperCase() + ' · ' + app.category + (app.license ? ' · ' + app.license : '')
+      info.append(title, meta)
+      a.append(img, info)
+      return a
+    }))
+    quickBox.hidden = false
+  }
+  query.addEventListener('focus', () => loadCatalog().then(renderQuick))
+  query.addEventListener('input', () => loadCatalog().then(renderQuick))
+  query.addEventListener('keydown', e => { if (e.key === 'Escape') quickBox.hidden = true })
+  document.addEventListener('click', e => { if (!e.target.closest('.findWrap')) quickBox.hidden = true })
+  picker.onchange = () => { updateShelf(); if (catalogCache) renderQuick(catalogCache) }
   updateShelf()
   $('#find').onsubmit=e=>{
     e.preventDefault()
@@ -202,10 +313,15 @@ if ($('#find')) {
 }
 if ($('#share')) {
   $('#share').onclick = async () => {
+    const label = $('#share span') || $('#share')
     try {
+      if (navigator.share && /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)) {
+        await navigator.share({title: document.title, url: location.href})
+        return
+      }
       await navigator.clipboard.writeText(location.href)
-      $('#share').textContent = 'Link copied'
-      setTimeout(()=>$('#share').textContent='Copy link',2200)
+      label.textContent = 'Link copied'
+      setTimeout(()=>label.textContent='Copy link',2200)
     } catch { window.prompt('Copy this app link',location.href) }
   }
 }

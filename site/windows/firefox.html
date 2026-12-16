@@ -19,7 +19,7 @@
 <meta property="og:image" content="https://www.firefox.com/media/img/firefox/home/desktop.b3208ab3d69a.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../assets/style.css">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <script defer src="../assets/site.js"></script>
 </head>
 <body data-platform="windows">
@@ -40,19 +40,23 @@
 <symbol id="refreshIcon" viewBox="0 0 24 24"><path d="M21 4v6h-6M3 20v-6h6M21 10A9 9 0 0 0 4 8m-1 6a9 9 0 0 0 17 2"/></symbol>
 <symbol id="tag-free" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
 <symbol id="tag-paid" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+<symbol id="shareIcon" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4m0-11-6.8 4"/></symbol>
+<symbol id="flag" viewBox="0 0 24 24"><path d="M4 21V4h11l-1.5 4L15 12H4"/></symbol>
 </defs></svg>
 <header><nav>
 <a class="brand" href="../index.html">OpenShelf</a>
 <div class="platforms"><a href="../windows/index.html" aria-current="page"><svg aria-hidden="true"><use href="#windows"/></svg>Windows</a><a href="../macos/index.html" ><svg aria-hidden="true"><use href="#macos"/></svg>macOS</a><a href="../ios/index.html" ><svg aria-hidden="true"><use href="#ios"/></svg>iOS</a><a href="../android/index.html" ><svg aria-hidden="true"><use href="#android"/></svg>Android</a></div>
 <a class="peopleLink"  href="../contributors.html">Contributors</a>
 <button id="about" class="aboutTrigger">About</button>
+<a class="ghStar" href="https://github.com/saivarshithm/openshelf" aria-label="Star OpenShelf on GitHub"><svg aria-hidden="true"><use href="#github"/></svg><span class="ghLabel">Star</span><b id="repoStars">1</b></a>
 <button id="theme" aria-label="Toggle dark theme" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg></button>
 <button class="primary suggest"><svg><use href="#plus"/></svg>Suggest an app</button>
 </nav></header>
 <main><div class="profile">
-    <div class="strip"><a href="index.html">← All Windows apps</a><button type="button" id="share">Copy link</button></div>
+    <div class="strip"><a href="index.html">← All Windows apps</a><div class="stripActions"><button type="button" id="share" class="stripBtn"><svg aria-hidden="true"><use href="#shareIcon"/></svg><span>Copy link</span></button><a class="correction stripBtn" href="https://github.com/saivarshithm/openshelf/issues/new?template=broken.md&amp;title=Correction%20for%20Firefox%20(windows)"><svg aria-hidden="true"><use href="#flag"/></svg><span>Report issue</span></a></div></div>
     <section class="overview"><span class="logoFrame profileLogo"><img src="../icons/firefox.png" alt=""></span><div><div class="category">Windows / Browsers</div>
-      <div class="tagRow"><a class="tag" href="https://github.com/mozilla-firefox/firefox"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</a><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
+      <div class="tagRow"><span class="tag"><svg aria-hidden="true"><use href="#code"/></svg>Open Source</span><span class="tag"><svg aria-hidden="true"><use href="#tag-free"/></svg>Free</span></div>
       <h1>Firefox</h1><p>Browse the web with tracker blocking, extensions and synced tabs.</p>
       <div class="buttons"><a class="primary" href="https://download.mozilla.org/?product=firefox-latest-ssl&amp;os=win64&amp;lang=en-US"><svg aria-hidden="true"><use href="#down"/></svg>Download EXE · x64</a>
       <a class="outline" href="https://github.com/mozilla-firefox/firefox"><svg aria-hidden="true"><use href="#code"/></svg>Source</a><a class="outline" href="https://www.firefox.com/">Website <svg aria-hidden="true"><use href="#external"/></svg></a></div>
@@ -71,78 +75,22 @@
       </dl>
 
 
-      <a class="correction" hidden>Report outdated information</a>
     </aside></div>
     <div class="strip">More for Windows</div><div class="related"><a href="brave.html"><span class="logoFrame relatedLogo"><img width="36" height="36" alt="" src="../icons/brave.png"></span><span>Brave</span> <svg aria-hidden="true"><use href="#external"/></svg></a><a href="vlc.html"><span class="logoFrame relatedLogo"><img width="36" height="36" alt="" src="../icons/vlc.png"></span><span>VLC media player</span> <svg aria-hidden="true"><use href="#external"/></svg></a><a href="7zip.html"><span class="logoFrame relatedLogo"><img width="36" height="36" alt="" src="../icons/7zip.png"></span><span>7-Zip</span> <svg aria-hidden="true"><use href="#external"/></svg></a></div>
   </div></main>
 <footer>
-  <div class="footerTop">
-    <div class="footerBrand">
-      <strong>OpenShelf</strong>
-      <p>Independent, community-maintained directory of free and open-source software across desktop and mobile.</p>
-      <div class="footerMeta"><span>© 2026 OpenShelf</span><a class="repo" hidden>GitHub</a><a class="report" hidden>Report a problem</a></div>
-    </div>
-    <div class="footerCol">
-      <h2>Platforms</h2>
-      <a href="../windows/index.html">Windows</a>
-      <a href="../macos/index.html">macOS</a>
-      <a href="../ios/index.html">iOS</a>
-      <a href="../android/index.html">Android</a>
-    </div>
-    <div class="footerCol">
-      <h2>Directory</h2>
-      <a href="../contributors.html">Contributors</a>
-      <button type="button" class="footerLink aboutTrigger">About</button>
-      <button type="button" class="footerLink suggest">Suggest an app</button>
-      <a href="../api/index.json">JSON API</a>
-    </div>
-    <div class="footerCol">
-      <h2>Policies</h2>
-      <a href="../terms.html">Terms &amp; policies</a>
-      <a href="../privacy.html">Privacy</a>
-      <a href="../copyright.html">Copyright</a>
-    </div>
+  <div class="footerBrand">
+    <strong>OpenShelf</strong>
+    <span>© 2026 OpenShelf · Free, open-source app directory</span>
   </div>
-  <div class="footerMark" aria-hidden="true">
-    <svg viewBox="0 0 1000 164">
-      <defs>
-        <pattern id="bpHatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-          <line x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1.2"/>
-        </pattern>
-      </defs>
-      <g class="bpLetters" fill="url(#bpHatch)" fill-rule="evenodd" stroke="currentColor" stroke-width="1.2" vector-effect="non-scaling-stroke">
-        <!-- o -->
-        <path d="M12 36H112V128H12ZM34 58V106H90V58Z"/>
-        <!-- p -->
-        <path d="M128 36H228V128H150V152H128ZM150 58V106H206V58Z"/>
-        <!-- e -->
-        <path d="M244 36H344V94H266V106H344V128H244ZM266 56V76H322V56Z"/>
-        <!-- n -->
-        <path d="M360 36H438V54H460V128H438V58H382V128H360Z"/>
-        <!-- s -->
-        <path d="M476 36H576V56H498V72H576V128H476V108H554V92H476Z"/>
-        <!-- h -->
-        <path d="M592 12H614V36H692V128H670V58H614V128H592Z"/>
-        <!-- e -->
-        <path d="M708 36H808V94H730V106H808V128H708ZM730 56V76H786V56Z"/>
-        <!-- l -->
-        <path d="M824 12H846V106H882V128H824Z"/>
-        <!-- f -->
-        <path d="M916 12H986V34H938V48H974V68H938V128H916V68H898V48H916Z"/>
-      </g>
-      <g class="bpNodes" stroke="currentColor" stroke-width="1">
-        <rect x="10" y="34" width="4" height="4"/><rect x="110" y="34" width="4" height="4"/><rect x="10" y="126" width="4" height="4"/><rect x="110" y="126" width="4" height="4"/>
-        <rect x="32" y="56" width="4" height="4"/><rect x="88" y="56" width="4" height="4"/><rect x="32" y="104" width="4" height="4"/><rect x="88" y="104" width="4" height="4"/>
-        <rect x="126" y="34" width="4" height="4"/><rect x="226" y="34" width="4" height="4"/><rect x="126" y="150" width="4" height="4"/><rect x="148" y="150" width="4" height="4"/><rect x="226" y="126" width="4" height="4"/>
-        <rect x="242" y="34" width="4" height="4"/><rect x="342" y="34" width="4" height="4"/><rect x="242" y="126" width="4" height="4"/><rect x="342" y="126" width="4" height="4"/>
-        <rect x="358" y="34" width="4" height="4"/><rect x="436" y="34" width="4" height="4"/><rect x="458" y="52" width="4" height="4"/><rect x="358" y="126" width="4" height="4"/><rect x="458" y="126" width="4" height="4"/>
-        <rect x="474" y="34" width="4" height="4"/><rect x="574" y="34" width="4" height="4"/><rect x="474" y="126" width="4" height="4"/><rect x="574" y="126" width="4" height="4"/>
-        <rect x="590" y="10" width="4" height="4"/><rect x="612" y="10" width="4" height="4"/><rect x="690" y="34" width="4" height="4"/><rect x="590" y="126" width="4" height="4"/><rect x="690" y="126" width="4" height="4"/>
-        <rect x="706" y="34" width="4" height="4"/><rect x="806" y="34" width="4" height="4"/><rect x="706" y="126" width="4" height="4"/><rect x="806" y="126" width="4" height="4"/>
-        <rect x="822" y="10" width="4" height="4"/><rect x="844" y="10" width="4" height="4"/><rect x="822" y="126" width="4" height="4"/><rect x="880" y="126" width="4" height="4"/>
-        <rect x="914" y="10" width="4" height="4"/><rect x="984" y="10" width="4" height="4"/><rect x="914" y="126" width="4" height="4"/><rect x="936" y="126" width="4" height="4"/>
-      </g>
-    </svg>
+  <div class="footerLinks">
+    <a href="../contributors.html">Contributors</a>
+    <button type="button" class="footerLink aboutTrigger">About</button>
+    <a href="../terms.html">Terms &amp; policies</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../copyright.html">Copyright</a>
+    <a class="repo" hidden>GitHub</a>
+    <a class="report" hidden>Report a problem</a>
   </div>
 </footer>
 <dialog id="info" aria-labelledby="title"><button class="close" aria-label="Close">×</button>

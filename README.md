@@ -1,4 +1,4 @@
-# OpenShelf
+# [![OpenShelf — Free, open-source apps for every device](docs/media/openshelf-banner.png)](https://saivarshithm.dev/openshelf/)
 
 [Browse OpenShelf](https://saivarshithm.dev/openshelf/) · [Suggest an app](https://github.com/saivarshithm/openshelf/issues/new?template=suggest.md)
 
@@ -45,6 +45,8 @@ OpenShelf publishes read-only JSON feeds alongside the website for updates, logo
 - `api/v1/logos.json` — verified PNG logo manifest (dimensions and SHA-256 checksums)
 
 ## Preview
+
+[![OpenShelf homepage with search and four platform drawers](docs/media/openshelf-thumbnail.png)](https://saivarshithm.dev/openshelf/)
 
 Open [index.html](site/index.html) in a browser. The homepage suggests a platform locally. Select an app for its profile, available preview, download and repository details. The four platform links load independent pages. Search and sorting work locally without network access. No account or build step is needed to browse.
 

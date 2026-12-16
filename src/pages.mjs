@@ -25,10 +25,13 @@ export function home() {
     <div class="welcome">
       <h1>A shelf of free,<br>open-source apps.</h1>
       <p>Find software for your device. See what each app does, explore its source code and download it from the publisher.</p>
-      <form id="find"><select aria-label="Search platform">${options.map(([os,name])=>`<option value="${os}">${name}</option>`).join('')}</select>
-        <input aria-label="Search apps" type="search" maxlength="80" placeholder="Search apps…">
-        <button type="submit" aria-label="Search">${pict('search')}</button>
-      </form>
+      <div class="findWrap">
+        <form id="find"><select aria-label="Search platform">${options.map(([os,name])=>`<option value="${os}">${name}</option>`).join('')}</select>
+          <input aria-label="Search apps" type="search" maxlength="80" placeholder="Search apps across platforms…">
+          <button type="submit" aria-label="Search">${pict('search')}</button>
+        </form>
+        <div id="quickResults" hidden role="listbox" aria-label="Matching apps"></div>
+      </div>
       <div class="examples">Try <button type="button">music</button><button type="button">files</button><button type="button">notes</button></div>
     </div>
     <div class="cabinet"><img src="assets/cabinet.svg" alt=""><div class="drawers">${drawers}</div></div>
@@ -53,11 +56,10 @@ export function profile(app,os,snapshot) {
   const stats=[['Stars',fmt(data.stars)],['Forks',fmt(data.forks)],['License',license],['Last push',data.pushed?.slice(0,10)],['Language',data.language]]
   const fileLabel=version?'Version '+version:label==='Get app'?'Publisher download page':label
   const packageLink=download.startsWith(source+'/releases/download/') ? download.slice(source.length+19).split('/').slice(0,-1).join('/') : ''
-  const tags=appTags(app).map(t=>t.id==='open-source'
-    ? `<a class="tag" href="${esc(source)}">${pict(t.icon)}${esc(t.label)}</a>`
-    : `<span class="tag">${pict(t.icon)}${esc(t.label)}</span>`).join('')
+  const tags=appTags(app).map(t=>`<span class="tag">${pict(t.icon)}${esc(t.label)}</span>`).join('')
+  const reportHref=`https://github.com/saivarshithm/openshelf/issues/new?template=broken.md&title=${encodeURIComponent(`Correction for ${name} (${os})`)}`
   return `<div class="profile">
-    <div class="strip"><a href="index.html">← All ${platforms[os]} apps</a><button type="button" id="share">Copy link</button></div>
+    <div class="strip"><a href="index.html">← All ${platforms[os]} apps</a><div class="stripActions"><button type="button" id="share" class="stripBtn">${pict('shareIcon')}<span>Copy link</span></button><a class="correction stripBtn" href="${esc(reportHref)}">${pict('flag')}<span>Report issue</span></a></div></div>
     <section class="overview"><span class="logoFrame profileLogo"><img src="../icons/${icon}.png" alt=""></span><div><div class="category">${platforms[os]} / ${esc(category)}</div>
       <div class="tagRow">${tags}${favorite(os,app)?`<span class="tag tagFavorite">${pict('star')}OpenShelf favorite</span>`:''}</div>
       <h1>${esc(name)}</h1><p>${esc(description)}</p>
@@ -77,8 +79,7 @@ export function profile(app,os,snapshot) {
       <div><dt>Repository</dt><dd><a href="${esc(source)}">${esc(repo||new URL(source).hostname)}</a></dd></div>
       ${!license?`<div><dt>License</dt><dd><a href="${esc(source)}">See source</a></dd></div>`:''}</dl>
       ${alsoOn.length?`<h2>Also on</h2><p class="alsoOn">${alsoOn.map(([otherOs])=>`<a href="../${otherOs}/${icon}.html">${platforms[otherOs]}</a>`).join(' · ')}</p>`:''}
-      ${data.topics?.length?`<h2>Topics</h2><p class="topics">${data.topics.slice(0,6).map(t=>esc(t)).join(', ')}</p>`:''}
-      <a class="correction" hidden>Report outdated information</a>
+      ${data.topics?.length?`<h2>Topics</h2><div class="topicRow">${data.topics.slice(0,8).map(t=>`<a class="topicChip" href="index.html#q=${encodeURIComponent(t)}">${esc(t)}</a>`).join('')}</div>`:''}
     </aside></div>
     <div class="strip">More for ${platforms[os]}</div><div class="related">${related.map(a=>`<a href="${a.icon}.html"><span class="logoFrame relatedLogo"><img width="36" height="36" alt="" src="../icons/${a.icon}.png"></span><span>${esc(a.name)}</span> ${pict('external')}</a>`).join('')}</div>
   </div>`

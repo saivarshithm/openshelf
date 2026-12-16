@@ -19,7 +19,7 @@
 <meta property="og:image" content="https://saivarshithm.dev/openshelf/assets/icon-192.png">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/style.css">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <script defer src="../assets/site.js"></script>
 </head>
 <body data-platform="macos">
@@ -40,12 +40,16 @@
 <symbol id="refreshIcon" viewBox="0 0 24 24"><path d="M21 4v6h-6M3 20v-6h6M21 10A9 9 0 0 0 4 8m-1 6a9 9 0 0 0 17 2"/></symbol>
 <symbol id="tag-free" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
 <symbol id="tag-paid" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+<symbol id="shareIcon" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4m0-11-6.8 4"/></symbol>
+<symbol id="flag" viewBox="0 0 24 24"><path d="M4 21V4h11l-1.5 4L15 12H4"/></symbol>
 </defs></svg>
 <header><nav>
 <a class="brand" href="../index.html">OpenShelf</a>
 <div class="platforms"><a href="../windows/index.html" ><svg aria-hidden="true"><use href="#windows"/></svg>Windows</a><a href="../macos/index.html" aria-current="page"><svg aria-hidden="true"><use href="#macos"/></svg>macOS</a><a href="../ios/index.html" ><svg aria-hidden="true"><use href="#ios"/></svg>iOS</a><a href="../android/index.html" ><svg aria-hidden="true"><use href="#android"/></svg>Android</a></div>
 <a class="peopleLink"  href="../contributors.html">Contributors</a>
 <button id="about" class="aboutTrigger">About</button>
+<a class="ghStar" href="https://github.com/saivarshithm/openshelf" aria-label="Star OpenShelf on GitHub"><svg aria-hidden="true"><use href="#github"/></svg><span class="ghLabel">Star</span><b id="repoStars">1</b></a>
 <button id="theme" aria-label="Toggle dark theme" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg></button>
 <button class="primary suggest"><svg><use href="#plus"/></svg>Suggest an app</button>
 </nav></header>
@@ -54,15 +58,15 @@
     <section class="hero"><div><h1>macOS apps</h1><p>Free, open-source software for your Mac.</p></div>
     <img src="../assets/macos.svg" alt=""></section>
     <div class="bar">
-    <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search macOS apps" placeholder="Search macOS apps…" autocomplete="off"><kbd>/</kbd></label>
+    <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" aria-label="Search macOS apps" placeholder="Search name, license, language, or topic…" autocomplete="off"><button type="button" id="clearInput" hidden aria-label="Clear search">×</button><kbd>/</kbd></label>
     <div class="sortPills" role="group" aria-label="Sort apps"><button type="button" class="sortPill" data-sort="featured" aria-pressed="true">Featured</button><button type="button" class="sortPill" data-sort="stars" aria-pressed="false">Most stars</button><button type="button" class="sortPill" data-sort="az" aria-pressed="false">Name A–Z</button><button type="button" class="sortPill" data-sort="za" aria-pressed="false">Name Z–A</button></div>
     </div>
-    <div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (8)</button><button type="button" class="catPill" data-cat="Development" aria-pressed="false">Development (1)</button><button type="button" class="catPill" data-cat="Education" aria-pressed="false">Education (3)</button><button type="button" class="catPill" data-cat="Media" aria-pressed="false">Media (1)</button><button type="button" class="catPill" data-cat="Productivity" aria-pressed="false">Productivity (1)</button><button type="button" class="catPill" data-cat="Utilities" aria-pressed="false">Utilities (2)</button></div>
+    <div class="filterRow"><div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (8)</button><button type="button" class="catPill" data-cat="Development" aria-pressed="false">Development (1)</button><button type="button" class="catPill" data-cat="Education" aria-pressed="false">Education (3)</button><button type="button" class="catPill" data-cat="Media" aria-pressed="false">Media (1)</button><button type="button" class="catPill" data-cat="Productivity" aria-pressed="false">Productivity (1)</button><button type="button" class="catPill" data-cat="Utilities" aria-pressed="false">Utilities (2)</button></div><div class="quickPills" role="group" aria-label="Quick filters"><button type="button" class="quickPill" data-quick="direct" aria-pressed="false"><svg aria-hidden="true"><use href="#down"/></svg>Direct installer</button></div></div>
     <div class="summary"><output id="count" aria-live="polite">8 apps</output>
     <details><summary>Checked 2026-12-16 / GitHub stars</summary>
     <p>Link checks inspect HTTP headers without downloading installers. A blocked check doesn’t mean the site is down. Stars reflect GitHub projects only. An asterisk marks an older count. Refreshing sends a request to GitHub for each listed repository on this platform.</p>
     <button type="button" id="refresh"><svg aria-hidden="true"><use href="#refreshIcon"/></svg>Refresh GitHub stars</button><output id="result"></output></details></div>
-    <div id="grid"><article id="app-iina" data-category="Media" data-stars="47555" data-name="IINA" data-tags="open-source free" data-search="iina media play local videos and network streams with trackpad gestures and picture-in-picture. gpl-3.0 hacktoberfest macos mpv swift video video-player open source free">
+    <div id="grid"><article id="app-iina" data-category="Media" data-stars="47555" data-name="IINA" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="iina media play local videos and network streams with trackpad gestures and picture-in-picture. gpl-3.0 swift dmg hacktoberfest macos mpv swift video video-player open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="iina.html" aria-label="IINA details"><img src="../icons/iina.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -79,7 +83,7 @@
       <a class="download" href="https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg" aria-label="IINA · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
     </div>
   </article>
-<article id="app-rectangle" data-category="Utilities" data-stars="30517" data-name="Rectangle" data-tags="open-source free" data-search="rectangle utilities snap windows to halves, thirds or corners using keyboard shortcuts or drag targets. mit  open source free">
+<article id="app-rectangle" data-category="Utilities" data-stars="30517" data-name="Rectangle" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="rectangle utilities snap windows to halves, thirds or corners using keyboard shortcuts or drag targets. mit swift dmg  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="rectangle.html" aria-label="Rectangle details"><img src="../icons/rectangle.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -96,7 +100,7 @@
       <a class="download" href="https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg" aria-label="Rectangle · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
     </div>
   </article>
-<article id="app-maccy" data-category="Productivity" data-stars="22712" data-name="Maccy" data-tags="open-source free" data-search="maccy productivity search your clipboard history and paste earlier copies without leaving the keyboard. mit clipboard-manager maccy macos open source free">
+<article id="app-maccy" data-category="Productivity" data-stars="22712" data-name="Maccy" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="maccy productivity search your clipboard history and paste earlier copies without leaving the keyboard. mit swift zip clipboard-manager maccy macos open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="maccy.html" aria-label="Maccy details"><img src="../icons/maccy.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -113,7 +117,7 @@
       <a class="download" href="https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip" aria-label="Maccy · ZIP"><svg aria-hidden="true"><use href="#down"/></svg>ZIP</a>
     </div>
   </article>
-<article id="app-coteditor" data-category="Development" data-stars="8791" data-name="CotEditor" data-tags="open-source free" data-search="coteditor development edit plain text and code with syntax highlighting and encoding controls. apache-2.0 cocoa coteditor editor mac-app macos macos-app swift texteditor open source free">
+<article id="app-coteditor" data-category="Development" data-stars="8791" data-name="CotEditor" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="coteditor development edit plain text and code with syntax highlighting and encoding controls. apache-2.0 swift app store cocoa coteditor editor mac-app macos macos-app swift texteditor open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="coteditor.html" aria-label="CotEditor details"><img src="../icons/coteditor.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -130,7 +134,7 @@
       <a class="download" href="https://apps.apple.com/us/app/coteditor/id1024640650" aria-label="CotEditor · App Store"><svg aria-hidden="true"><use href="#external"/></svg>App Store</a>
     </div>
   </article>
-<article id="app-stats" data-category="Utilities" data-stars="44062" data-name="Stats" data-tags="open-source free" data-search="stats utilities watch cpu load, memory pressure and battery levels from your menu bar. mit battery bluetooth clock cpu disk fans gpu macos menubar monitor network sensors stats temperature open source free">
+<article id="app-stats" data-category="Utilities" data-stars="44062" data-name="Stats" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="stats utilities watch cpu load, memory pressure and battery levels from your menu bar. mit swift dmg battery bluetooth clock cpu disk fans gpu macos menubar monitor network sensors stats temperature open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="stats.html" aria-label="Stats details"><img src="../icons/stats.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -147,7 +151,7 @@
       <a class="download" href="https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg" aria-label="Stats · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
     </div>
   </article>
-<article id="app-anki" data-category="Education" data-stars="-1" data-name="Anki" data-tags="open-source free" data-search="anki education remember facts, languages and exam material with spaced-repetition flashcards. agpl-3.0  open source free">
+<article id="app-anki" data-category="Education" data-stars="-1" data-name="Anki" data-favorite="0" data-direct="1" data-tags="open-source free" data-search="anki education remember facts, languages and exam material with spaced-repetition flashcards. agpl-3.0  dmg  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="anki.html" aria-label="Anki details"><img src="../icons/anki.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -164,7 +168,7 @@
       <a class="download" href="https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg" aria-label="Anki · DMG"><svg aria-hidden="true"><use href="#down"/></svg>DMG</a>
     </div>
   </article>
-<article id="app-zotero" data-category="Education" data-stars="-1" data-name="Zotero" data-tags="open-source free" data-search="zotero education collect research papers, organize citations and generate bibliographies offline. agpl-3.0  open source free">
+<article id="app-zotero" data-category="Education" data-stars="-1" data-name="Zotero" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="zotero education collect research papers, organize citations and generate bibliographies offline. agpl-3.0  get app  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="zotero.html" aria-label="Zotero details"><img src="../icons/zotero.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -181,7 +185,7 @@
       <a class="download" href="https://www.zotero.org/download/" aria-label="Zotero · Get app"><svg aria-hidden="true"><use href="#external"/></svg>Download page</a>
     </div>
   </article>
-<article id="app-kiwix" data-category="Education" data-stars="-1" data-name="Kiwix" data-tags="open-source free" data-search="kiwix education download wikipedia, textbooks and reference libraries for offline reading. gpl-3.0  open source free">
+<article id="app-kiwix" data-category="Education" data-stars="-1" data-name="Kiwix" data-favorite="0" data-direct="0" data-tags="open-source free" data-search="kiwix education download wikipedia, textbooks and reference libraries for offline reading. gpl-3.0  app store  open source free ">
     <div class="identity">
       <a class="logo logoFrame" href="kiwix.html" aria-label="Kiwix details"><img src="../icons/kiwix.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -201,73 +205,18 @@
     <div hidden id="empty"><h2>No matching apps</h2><p>Try clearing your search terms or switching category filters.</p><button type="button" id="clear">Clear search and filters</button></div>
     <p class="hint">Check device compatibility on the app’s website before downloading. <a href="../terms.html#distribution">Download policies</a></p></main>
 <footer>
-  <div class="footerTop">
-    <div class="footerBrand">
-      <strong>OpenShelf</strong>
-      <p>Independent, community-maintained directory of free and open-source software across desktop and mobile.</p>
-      <div class="footerMeta"><span>© 2026 OpenShelf</span><a class="repo" hidden>GitHub</a><a class="report" hidden>Report a problem</a></div>
-    </div>
-    <div class="footerCol">
-      <h2>Platforms</h2>
-      <a href="../windows/index.html">Windows</a>
-      <a href="../macos/index.html">macOS</a>
-      <a href="../ios/index.html">iOS</a>
-      <a href="../android/index.html">Android</a>
-    </div>
-    <div class="footerCol">
-      <h2>Directory</h2>
-      <a href="../contributors.html">Contributors</a>
-      <button type="button" class="footerLink aboutTrigger">About</button>
-      <button type="button" class="footerLink suggest">Suggest an app</button>
-      <a href="../api/index.json">JSON API</a>
-    </div>
-    <div class="footerCol">
-      <h2>Policies</h2>
-      <a href="../terms.html">Terms &amp; policies</a>
-      <a href="../privacy.html">Privacy</a>
-      <a href="../copyright.html">Copyright</a>
-    </div>
+  <div class="footerBrand">
+    <strong>OpenShelf</strong>
+    <span>© 2026 OpenShelf · Free, open-source app directory</span>
   </div>
-  <div class="footerMark" aria-hidden="true">
-    <svg viewBox="0 0 1000 164">
-      <defs>
-        <pattern id="bpHatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-          <line x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1.2"/>
-        </pattern>
-      </defs>
-      <g class="bpLetters" fill="url(#bpHatch)" fill-rule="evenodd" stroke="currentColor" stroke-width="1.2" vector-effect="non-scaling-stroke">
-        <!-- o -->
-        <path d="M12 36H112V128H12ZM34 58V106H90V58Z"/>
-        <!-- p -->
-        <path d="M128 36H228V128H150V152H128ZM150 58V106H206V58Z"/>
-        <!-- e -->
-        <path d="M244 36H344V94H266V106H344V128H244ZM266 56V76H322V56Z"/>
-        <!-- n -->
-        <path d="M360 36H438V54H460V128H438V58H382V128H360Z"/>
-        <!-- s -->
-        <path d="M476 36H576V56H498V72H576V128H476V108H554V92H476Z"/>
-        <!-- h -->
-        <path d="M592 12H614V36H692V128H670V58H614V128H592Z"/>
-        <!-- e -->
-        <path d="M708 36H808V94H730V106H808V128H708ZM730 56V76H786V56Z"/>
-        <!-- l -->
-        <path d="M824 12H846V106H882V128H824Z"/>
-        <!-- f -->
-        <path d="M916 12H986V34H938V48H974V68H938V128H916V68H898V48H916Z"/>
-      </g>
-      <g class="bpNodes" stroke="currentColor" stroke-width="1">
-        <rect x="10" y="34" width="4" height="4"/><rect x="110" y="34" width="4" height="4"/><rect x="10" y="126" width="4" height="4"/><rect x="110" y="126" width="4" height="4"/>
-        <rect x="32" y="56" width="4" height="4"/><rect x="88" y="56" width="4" height="4"/><rect x="32" y="104" width="4" height="4"/><rect x="88" y="104" width="4" height="4"/>
-        <rect x="126" y="34" width="4" height="4"/><rect x="226" y="34" width="4" height="4"/><rect x="126" y="150" width="4" height="4"/><rect x="148" y="150" width="4" height="4"/><rect x="226" y="126" width="4" height="4"/>
-        <rect x="242" y="34" width="4" height="4"/><rect x="342" y="34" width="4" height="4"/><rect x="242" y="126" width="4" height="4"/><rect x="342" y="126" width="4" height="4"/>
-        <rect x="358" y="34" width="4" height="4"/><rect x="436" y="34" width="4" height="4"/><rect x="458" y="52" width="4" height="4"/><rect x="358" y="126" width="4" height="4"/><rect x="458" y="126" width="4" height="4"/>
-        <rect x="474" y="34" width="4" height="4"/><rect x="574" y="34" width="4" height="4"/><rect x="474" y="126" width="4" height="4"/><rect x="574" y="126" width="4" height="4"/>
-        <rect x="590" y="10" width="4" height="4"/><rect x="612" y="10" width="4" height="4"/><rect x="690" y="34" width="4" height="4"/><rect x="590" y="126" width="4" height="4"/><rect x="690" y="126" width="4" height="4"/>
-        <rect x="706" y="34" width="4" height="4"/><rect x="806" y="34" width="4" height="4"/><rect x="706" y="126" width="4" height="4"/><rect x="806" y="126" width="4" height="4"/>
-        <rect x="822" y="10" width="4" height="4"/><rect x="844" y="10" width="4" height="4"/><rect x="822" y="126" width="4" height="4"/><rect x="880" y="126" width="4" height="4"/>
-        <rect x="914" y="10" width="4" height="4"/><rect x="984" y="10" width="4" height="4"/><rect x="914" y="126" width="4" height="4"/><rect x="936" y="126" width="4" height="4"/>
-      </g>
-    </svg>
+  <div class="footerLinks">
+    <a href="../contributors.html">Contributors</a>
+    <button type="button" class="footerLink aboutTrigger">About</button>
+    <a href="../terms.html">Terms &amp; policies</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../copyright.html">Copyright</a>
+    <a class="repo" hidden>GitHub</a>
+    <a class="report" hidden>Report a problem</a>
   </div>
 </footer>
 <dialog id="info" aria-labelledby="title"><button class="close" aria-label="Close">×</button>

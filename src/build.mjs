@@ -21,6 +21,8 @@ if (publish) {
 }
 function write(path,s) { writeFileSync(out+path,s.replace(/[ \t]+$/gm,'').trimEnd()+'\n') }
 
+const repoStars = String(Number.isSafeInteger(snapshot.repoStars) ? snapshot.repoStars : 1)
+const githubIcon = icon('github')
 function render(path,title,content,os='',description=title+' on OpenShelf, an independent open-source app directory.',previewImage='') {
   const base = path.includes('/') ? '../' : ''
   const tabs = entries.map(([id,label]) =>
@@ -29,7 +31,7 @@ function render(path,title,content,os='',description=title+' on OpenShelf, an in
   const canonical = SITE_URL + (path==='index.html' ? '' : path)
   const ogImage = previewImage || (SITE_URL + 'assets/icon-192.png')
   const twitterCard = previewImage ? 'summary_large_image' : 'summary'
-  const fields = {tabs,title:esc(title),description:esc(description),os,base,content,peopleState,canonical:esc(canonical),ogImage:esc(ogImage),twitterCard}
+  const fields = {tabs,title:esc(title),description:esc(description),os,base,content,peopleState,canonical:esc(canonical),ogImage:esc(ogImage),twitterCard,repoStars,githubIcon}
   write(path, template.replace(/{{(\w+)}}/g,(_,key)=>fields[key]))
   if (path !== '404.html') sitemapPaths.push(canonical)
 }
@@ -42,12 +44,15 @@ function card(app,os,base) {
   const repo = github(source)
   const blocked = blockedDownload(app, info)
   const license = info?.license || app.license || ''
+  const language = info?.language || ''
   const topics = Array.isArray(info?.topics) ? info.topics.join(' ') : ''
   const tags = appTags(app)
+  const isFav = favorite(os,app)
+  const direct = isFile(app)
   const tagHtml = tags.map(t=>`<span class="tag">${icon(t.icon)}${esc(t.label)}</span>`).join('')
-  const favHtml = favorite(os,app) ? `<span class="tag tagFavorite" title="OpenShelf favorite">${icon('star')}OpenShelf favorite</span>` : ''
+  const favHtml = isFav ? `<span class="tag tagFavorite" title="OpenShelf favorite">${icon('star')}OpenShelf favorite</span>` : ''
   const tooltip = count ? stars.toLocaleString('en')+' GitHub stars as of '+(info.stale||snapshot.checkedAt).slice(0,10) : 'Star count unavailable'
-  return `<article id="app-${app.icon}" data-category="${esc(category)}" data-stars="${count?stars:-1}" data-name="${esc(name)}" data-tags="${esc(tags.map(t=>t.id).join(' '))}" data-search="${esc([name,category,description,license,topics,tags.map(t=>t.label).join(' ')].join(' ').toLowerCase())}">
+  return `<article id="app-${app.icon}" data-category="${esc(category)}" data-stars="${count?stars:-1}" data-name="${esc(name)}" data-favorite="${isFav?'1':'0'}" data-direct="${direct?'1':'0'}" data-tags="${esc(tags.map(t=>t.id).join(' '))}" data-search="${esc([name,category,description,license,language,label,topics,tags.map(t=>t.label).join(' '),isFav?'favorite':''].join(' ').toLowerCase())}">
     <div class="identity">
       <a class="logo logoFrame" href="${app.icon}.html" aria-label="${esc(name)} details"><img src="${base}icons/${app.icon}.png" width="44" height="44" alt=""></a>
       <div class="titleBlock">
@@ -76,13 +81,14 @@ for (const [os,platform] of entries) {
   {
     const path = os+'/index.html'
     const base = '../'
-    const pills = `<div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (${apps.length})</button>${categories.map(c=>{const n=apps.filter(a=>a.category===c).length;return `<button type="button" class="catPill" data-cat="${esc(c)}" aria-pressed="false">${esc(c)} (${n})</button>`}).join('')}</div>`
+    const quickPills = `${apps.some(a=>favorite(os,a))?`<button type="button" class="quickPill" data-quick="favorite" aria-pressed="false">${icon('star')}Favorites</button>`:''}<button type="button" class="quickPill" data-quick="direct" aria-pressed="false">${icon('down')}Direct installer</button>`
+    const pills = `<div class="filterRow"><div class="catPills" role="group" aria-label="Categories"><button type="button" class="catPill" data-cat="" aria-pressed="true">All (${apps.length})</button>${categories.map(c=>{const n=apps.filter(a=>a.category===c).length;return `<button type="button" class="catPill" data-cat="${esc(c)}" aria-pressed="false">${esc(c)} (${n})</button>`}).join('')}</div><div class="quickPills" role="group" aria-label="Quick filters">${quickPills}</div></div>`
     render(path,platform+' apps',`
     <div class="strip"><a href="../index.html#platforms">← Platform index</a><span>${platform} directory</span></div>
     <section class="hero"><div><h1>${platform} apps</h1><p>${intro[os]}</p></div>
     <img src="${base}assets/${os==='windows'?'desktop':os}.svg" alt=""></section>
     <div class="bar">
-    <label class="search">${icon('search')}<input type="search" aria-label="Search ${platform} apps" placeholder="Search ${platform} apps…" autocomplete="off"><kbd>/</kbd></label>
+    <label class="search">${icon('search')}<input type="search" aria-label="Search ${platform} apps" placeholder="Search name, license, language, or topic…" autocomplete="off"><button type="button" id="clearInput" hidden aria-label="Clear search">×</button><kbd>/</kbd></label>
     <div class="sortPills" role="group" aria-label="Sort apps">${[['featured','Featured'],['stars','Most stars'],['az','Name A–Z'],['za','Name Z–A']].map(([val,text],i)=>`<button type="button" class="sortPill" data-sort="${val}" aria-pressed="${i===0}">${text}</button>`).join('')}</div>
     </div>
     ${pills}

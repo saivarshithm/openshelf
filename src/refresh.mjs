@@ -106,16 +106,26 @@ async function worker() {
 }
 await Promise.all(Array.from({length:5},worker))
 if (!Object.values(apps).some(a=>a.http.website===200)) throw Error('Network unavailable, keeping prior snapshot')
-return {checkedAt,apps}
+const result = {checkedAt, apps}
+if (Number.isSafeInteger(previous.repoStars)) result.repoStars = previous.repoStars
+return result
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const updated = await refresh(catalogs,json('data/snapshot.json'))
+  const previous = json('data/snapshot.json')
+  const updated = await refresh(catalogs, previous)
+  const repository = process.env.GITHUB_REPOSITORY || 'saivarshithm/openshelf'
+  const headers = process.env.GITHUB_TOKEN ? {Authorization:'Bearer '+process.env.GITHUB_TOKEN, 'User-Agent':UA} : {'User-Agent':UA}
+  try {
+    const repoRes = await fetch('https://api.github.com/repos/'+repository, {headers, signal:AbortSignal.timeout(10000)})
+    if (repoRes.ok) {
+      const repoJson = await repoRes.json()
+      if (Number.isSafeInteger(repoJson.stargazers_count)) updated.repoStars = repoJson.stargazers_count
+    }
+  } catch { /* Keep prior repoStars. */ }
   writeFileSync('data/snapshot.json', JSON.stringify(updated,null,2)+'\n')
   // Fetch at build time so custom domains and offline readers see the same list.
   try {
-    const repository = process.env.GITHUB_REPOSITORY || 'saivarshithm/openshelf'
-    const headers = process.env.GITHUB_TOKEN ? {Authorization:'Bearer '+process.env.GITHUB_TOKEN} : {}
     const authors = new Set()
     for (let page=1; ;page++) {
       const response = await fetch('https://api.github.com/repos/'+repository+'/contributors?per_page=100&page='+page,
