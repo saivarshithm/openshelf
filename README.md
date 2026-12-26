@@ -59,3 +59,7 @@ Only people may write and submit issues and pull requests. AI agents and bots ma
 [Deployment and maintenance](docs/MAINTENANCE.md) · [Security](SECURITY.md) · [Privacy](docs/PRIVACY.md) · [Copyright and attribution](docs/COPYRIGHT.md) · [Terms](docs/TERMS.md)
 
 OpenShelf is independent of the publishers and stores. Each app has its own license. No installer binaries are hosted in this repository.
+
+## Support
+
+<a href="https://www.buymeacoffee.com/saivarshithm"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=saivarshithm&amp;button_colour=5F7FFF&amp;font_colour=ffffff&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=FFDD00" alt="Buy saivarshithm a coffee" width="210"></a>
