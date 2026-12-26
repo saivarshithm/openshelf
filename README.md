@@ -22,7 +22,7 @@ Applications are labeled consistently with **Open Source**, **Free** and **Paid*
 
 ## Preview
 
-[Watch the 15-second OpenShelf demo](docs/media/openshelf-demo.mp4) · [Download MP4](https://raw.githubusercontent.com/saivarshithm/openshelf/main/docs/media/openshelf-demo.mp4)
+[Watch the 15-second OpenShelf demo](docs/media/openshelf-Pro.mp4) · [Download MP4](https://raw.githubusercontent.com/saivarshithm/openshelf/main/docs/media/openshelf-demo.mp4)
 
 Browse Android apps, find Mochy Music and open the suggestion form.
 
